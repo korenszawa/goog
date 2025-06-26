@@ -1,0 +1,146 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_zaz_Soggy_large" 
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Soggy.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_yak_Jasper_large" 
+		texturefile = "gfx/leaders/YAK/portrait_large_Jasper.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_yak_Jasper_small"
+		texturefile = "gfx/characters/YAK/portrait_small_Jasper.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Soggy_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Soggy.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Goog_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Goog.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Goog_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Goog.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_goober_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_goober.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_goober_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_goober.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_BruCerIII_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_BruCer_III.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_BruCerIII_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_BruCer_III.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_FascistZazu_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_FascistZazu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_WhiskerCat_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_WhiskerCat.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Zazu_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Zazu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Zazu_large"
+		texturefile = "gfx/leaders/ZAZ/ZazuCat.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Jezper_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Jezper.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Jezper_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Jezper.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Lily_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Lily.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Lily_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Lily.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_George_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_George.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_George_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_George.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Sasha_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Sasha.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Sasha_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Sasha.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Zapata_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Zapata.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Zapata_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Zapata.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Dobby_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Dobby.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Dobby_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Dobby.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Cheese_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Cheese.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Cheese_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Cheese.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Poser_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Poser.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Poser_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Poser.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Watermelon_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Watermelon.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Watermelon_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Watermelon.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Pepper_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Pepper.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Pepper_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Pepper.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Four_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Four.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_KitE_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_KitE.dds"
+	}
+}
