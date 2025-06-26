@@ -11,10 +11,6 @@ country_event = { #If you're reading this, you're going to hell.
 
 
 	is_triggered_only = yes
-		
-	mean_time_to_happen = {
-		days = 0
-	}
 	
 	fire_only_once = no
 	
@@ -32,10 +28,6 @@ country_event = {
 
 
 	is_triggered_only = yes
-		
-	mean_time_to_happen = {
-		days = 0
-	}
 	
 	fire_only_once = no
 	
@@ -51,10 +43,6 @@ country_event = {
 
 
 	is_triggered_only = yes
-		
-	mean_time_to_happen = {
-		days = 0
-	}
 	
 	fire_only_once = no
 	
@@ -62,29 +50,29 @@ country_event = {
 		name = "I think a Communist state, separate from Moscow, should be good."
 		add_popularity = {
 				ideology = communism
-				popularity = 15
+				popularity = 0.15
 			}
 		}
 	option = {
 		name = "I am VERY committed to Social Democracy..."
 		add_popularity = {
 				ideology = democratic
-				popularity = 10
+				popularity = 0.10
 			}
 		add_popularity = {
 				ideology = fascism
-				popularity = 1
+				popularity = 0.01
 			}
 		}
 	option = {
 		name = "A strong nation, a strong leader, a strong people."
 		add_popularity = {
 				ideology = neutrality
-				popularity = 5
+				popularity = 0.1
 			}
 		add_popularity = {
 				ideology = fascism
-				popularity = 5
+				popularity = 0.1
 			}
 		}
 }
@@ -96,10 +84,6 @@ country_event = {
 
 
 	is_triggered_only = yes
-		
-	mean_time_to_happen = {
-		days = 0
-	}
 	
 	fire_only_once = no
 	
@@ -109,9 +93,81 @@ country_event = {
 		}
 }
 country_event = {
-	id = zazu_event.7
-	title = zazu_event.7.t
-	desc = zazu_event.7.d
+	id = zazu_event.5
+	title = zazu_event.5.t
+	desc = zazu_event.5.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = no
+	
+	option = {
+		name = "Three Year Plan!"
+		add_popularity = {
+				ideology = communism
+				popularity = 0.15
+			}
+		}
+	option = {
+		name = "Lets just go with Market Socialism."
+		add_popularity = {
+				ideology = democratic
+				popularity = 0.15
+			}
+		}
+	option = {
+		name = "We'll create a corporatist economy."
+		add_popularity = {
+				ideology = fascism
+				popularity = 0.10
+			}
+		add_popularity = {
+				ideology = neutrality
+				popularity = 0.10
+			}
+		}
+}
+country_event = {
+	id = zazu_event.6
+	title = zazu_event.6.t
+	desc = zazu_event.6.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = no
+
+	option = {
+		name = "George's plan. We'll make our own blitzkrieg!"
+		set_country_flag = ZAZ_george_plan
+		set_country_flag = ZAZ_very_ready
+		mark_focus_tree_layout_dirty = yes
+		}
+	option = {
+		name = "Goober's plan. An elite force will destroy the enemy!"
+		set_country_flag = ZAZ_goober_plan
+		set_country_flag = ZAZ_very_ready
+		mark_focus_tree_layout_dirty = yes
+		}
+	option = {
+		name = "Jasper's plan. Mobilize the masses!"
+		set_country_flag = ZAZ_jasper_plan
+		set_country_flag = ZAZ_very_ready
+		mark_focus_tree_layout_dirty = yes
+		}
+}
+
+country_event = {
+	id = zazu_event.8
+	title = zazu_event.8.t
+	desc = zazu_event.8.d
 	picture = GFX_report_event_election_vote
 	
 	is_triggered_only = yes
@@ -123,45 +179,36 @@ country_event = {
 	fire_only_once = no
 	
 	option = {
-		name = "The Socialist-Democratic Coalition wins!"
-		complete_national_focus = ZAZ_socialist_democratic_coalition_victory
+		name = "Endorse the Communist protestors."
+			add_popularity = {
+				ideology = communism
+				popularity = 0.25
+			}	
 		}
 	option = {
-		name = "Zazu maintains his hold!"
-		complete_national_focus = ZAZ_oligarchy_rules
+		name = "Endorse the Socialist protestors."
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.25
+			}	
 		}
 	option = {
-		name = "The far right seizes control!"
-		complete_national_focus = ZAZ_nationalist_outlook
+		name = "Maintain a heavy police presence to watch the protestors."
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.25
+			}	
+		}
+	option = {
+		name = "Crush them."
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.25
+			}
+			add_stability = -0.05
+			add_manpower = -1592
 		}
 }
-
-
-country_event = {
-	id = zazu_event.8
-	title = zazu_event.8.t
-	desc = zazu_event.8.d
-	picture = GFX_report_event_SOV_young_builders_of_communism
-	
-	is_triggered_only = yes
-		
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = no
-	
-	option = {
-		name = "The Revolution arrives to Riga!"
-		complete_national_focus = ZAZ_the_rigan_revolution
-		}
-	option = {
-		name = "Social Democracy wins the people over!"
-		complete_national_focus = ZAZ_the_pearl_fades_pink
-		}
-}
-
-
 
 
 country_event = {
@@ -2270,15 +2317,8 @@ country_event = {
 	desc = zazu_event.24.d
 	picture = GFX_report_event_french_tanks
 	
-	trigger = {
-		
-	}
 	
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = yes
+	is_triggered_only = yes
 	
 	option = {
 		name = "Actually, I haven't seen Jasper today. Or yesterday."
@@ -2290,14 +2330,7 @@ country_event = {
 	desc = zazu_event.25.d
 	picture = GFX_report_event_ger_civil_war
 	
-	trigger = {
-	}
-	
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = yes
+	is_triggered_only = yes
 	
 	option = {
 		name = "Arrest these bastards! I'll deal with them later."
@@ -2313,14 +2346,7 @@ country_event = {
 	desc = zazu_event.26.d
 	picture = GFX_report_event_generic_train
 	
-	trigger = {
-	}
-	
-	mean_time_to_happen = {
-		days = 14
-	}
-	
-	fire_only_once = yes
+	is_triggered_only = yes
 	
 	option = {
 		name = "You three will be exiled to Yakutia. Permanently."
@@ -2372,102 +2398,10 @@ country_event = {
 	desc = zazu_event.27.d
 	picture = GFX_report_event_french_tanks
 	
-	trigger = {
-		
-	}
-	
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = yes
+	is_triggered_only = yes
 	
 	option = {
-		name = "First, Belarus."
-			country_event = {
-				id = zazu_event.28
-				days = 10
-		}
-	}
-}
-country_event = {
-	id = zazu_event.28
-	title = zazu_event.28.t
-	desc = zazu_event.28.d
-	picture = GFX_report_event_french_tanks
-	
-	trigger = {
 		
-	}
-	
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = yes
-	
-	option = {
-		name = "Well how about the Baltics?."
-	}
-}
-country_event = {
-	id = zazu_event.29
-	title = zazu_event.29.t
-	desc = zazu_event.29.d
-	picture = GFX_report_event_french_tanks
-	
-	trigger = {
-		
-	}
-	
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = yes
-	
-	option = {
-		name = "But surely the Caucasus are becoming more peaceful right?"
-	}
-}
-country_event = {
-	id = zazu_event.30
-	title = zazu_event.30.t
-	desc = zazu_event.30.d
-	picture = GFX_report_event_french_tanks
-	
-	trigger = {
-		
-	}
-	
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = yes
-	
-	option = {
-		name = "How's the situation in Muscovy and Novgorod?"
-	}
-}
-country_event = {
-	id = zazu_event.31
-	title = zazu_event.31.t
-	desc = zazu_event.31.d
-	picture = GFX_report_event_french_tanks
-	
-	trigger = {
-		
-	}
-	
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = yes
-	
-	option = {
-		name = "And the rest of the Empire?"
 	}
 }
 country_event = {
@@ -2476,15 +2410,7 @@ country_event = {
 	desc = zazu_event.32.d
 	picture = GFX_report_event_french_tanks
 	
-	trigger = {
-		
-	}
-	
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = yes
+	is_triggered_only = yes
 	
 	option = {
 		name = "Everything will be fine."
@@ -2496,19 +2422,13 @@ country_event = {
 	desc = zazu_event.33.d
 	picture = GFX_report_event_ZAZ_new_rvzzia
 	
-	trigger = {
-		
-	}
-	
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = yes
+	is_triggered_only = yes
 	
 	option = {
 		name = "Land of traitors..."
-		add_ideas = ZAZ_novorossiya
+		ZAZ = {
+			add_ideas = ZAZ_novorossiya
+		}
 		228 = {
 			add_core_of = NOV
 			add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier  } 
@@ -2527,4 +2447,85 @@ country_event = {
 		}
 		custom_effect_tooltip = novorossiya_tt
 	}
+}
+country_event = {
+	id = zazu_event.10000
+	title = zazu_event.10000.t
+	desc = zazu_event.10000.d
+	picture = GFX_report_event_election_vote
+	
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = no
+	
+	option = {
+		name = "And thus, Riga is reborn."
+		if = {
+			limit = {
+				ZAZ = {
+					fascism > 0.5
+				}
+			}
+				set_politics = {
+					ruling_party = fascism
+					elections_allowed = no
+					name = NR
+					long_name = "National Rally"
+				}
+			}
+			else_if = {
+			limit = {
+				ZAZ = {
+					communism > 0.5
+				}
+			}
+				set_politics = {
+					ruling_party = communism
+					elections_allowed = no
+					name = RCP
+					long_name = "Riga Communist Party"
+					}
+				set_country_flag = ZAZ_commie_rev
+				mark_focus_tree_layout_dirty = yes
+				complete_national_focus = ZAZ_the_rigan_revolution
+			}
+			else_if = {
+			limit = {
+				ZAZ = {
+					democratic > 0.5
+				}
+			}
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = no
+					name = PPP
+					long_name = "Party for Progress and Prosperity"
+					}
+			}
+			else_if = {
+			limit = {
+				ZAZ = {
+					neutrality > 0.5
+				}
+			}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+					name = UR
+					long_name = "United Riga"
+					}
+				}
+			else = {
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+					name = UR
+					long_name = "United Riga"
+					}
+				}
+		}
 }
