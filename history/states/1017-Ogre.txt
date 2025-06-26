@@ -1,0 +1,30 @@
+
+state = {
+	id=1017
+	name="Ogre"
+	resources={
+	}
+
+	history = {
+		owner = ZAZ
+		victory_points = { 13381 1 }
+		victory_points = { 13380 5 }
+		victory_points = { 13384 4 }
+		victory_points = { 10323 3 }
+		1017 = {
+			add_dynamic_modifier = { modifier = ZAZ_eastern_resistance5_state_modifier }
+		}
+		buildings = {
+			infrastructure = 1 
+
+		}
+		add_core_of = ZAZ
+	}
+
+	provinces = {
+		13381 10323 13384 13380
+	}
+	manpower=45268
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

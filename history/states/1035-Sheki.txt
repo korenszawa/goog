@@ -1,0 +1,29 @@
+state={
+	id=1035
+	name="Sheki"
+	state_category = rural
+	provinces={
+		6763 11645 13399 13422 13423 13424 13403
+	}
+	history={
+		owner = SOV
+		victory_points = {
+			13424 2
+		}
+		victory_points = {
+			13399 1
+		}
+		victory_points = {
+			13403 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = SOV
+		add_core_of = AZR
+	}
+	manpower=188110
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

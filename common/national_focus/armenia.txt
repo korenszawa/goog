@@ -1,0 +1,2779 @@
+focus_tree = {
+	id = armenia_postwar_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = ARM
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 3000 y = 3000 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	focus = {
+		id = ARM_start
+		icon = GFX_focus_chi_army_reform
+		x = 15
+		y = 3
+		
+		cost = 1.5
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_war_support = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_nakhchivan
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_start
+		
+		prerequisite = { focus = ARM_start }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+			ARM = {
+				owns_state = 1028
+				controls_state = 1028
+			}
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1028 = {
+				add_dynamic_modifier = {
+					modifier = ARM_nakhchivan_administration
+					}
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_nakhchivan_raids
+		icon = GFX_focus_chi_army_reform
+		x = -1
+		y = 1
+		relative_position_id = ARM_nakhchivan
+		
+		prerequisite = { focus = ARM_nakhchivan }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+			ARM = {
+				owns_state = 1028
+				controls_state = 1028
+			}
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1028 = {
+				add_resistance = -10
+				add_compliance = 10
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_arrest_suspects
+		icon = GFX_focus_chi_army_reform
+		x = 1
+		y = 1
+		relative_position_id = ARM_nakhchivan
+		
+		prerequisite = { focus = ARM_nakhchivan }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+			ARM = {
+				owns_state = 1028
+				controls_state = 1028
+			}
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1028 = {
+				add_manpower = -2500
+				add_compliance = -5
+				add_resistance = -5
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_death_blow
+		icon = GFX_focus_chi_army_reform
+		x = -1
+		y = 1
+		relative_position_id = ARM_arrest_suspects
+		
+		prerequisite = { focus = ARM_arrest_suspects }
+		prerequisite = { focus = ARM_nakhchivan_raids }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+			ARM = {
+				owns_state = 1028
+				controls_state = 1028
+			}
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1028 = {
+				remove_dynamic_modifier = { modifier = ARM_nakhchivan_administration }
+				add_dynamic_modifier = {
+					modifier = ARM_nakhchivan_administration1 
+					days = 100
+					}
+				add_compliance = 15
+				add_resistance = -15
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_zazu_treaty
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_death_blow
+		
+		prerequisite = { focus = ARM_death_blow }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+			ARM = {
+				owns_state = 1028
+				controls_state = 1028
+			}
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			ZAZ = {
+				country_event = armenia_event.5
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_claims
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_zazu_treaty
+		
+		prerequisite = { focus = ARM_zazu_treaty }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+			ARM = {
+				owns_state = 1028
+				controls_state = 1028
+				is_in_faction = no
+				is_puppet = no
+			}
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1032 = {
+				add_claim_by = ARM
+				}
+			800 = {
+				add_claim_by = ARM
+				}
+			1046 = {
+				add_claim_by = ARM
+				}
+			1045 = {
+				add_claim_by = ARM
+				}
+			1047 = {
+				add_claim_by = ARM
+				}
+			1029 = {
+				add_claim_by = ARM
+				}
+			1028 = {
+				add_core_of = ARM
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_unleash_the_wolves
+		icon = GFX_focus_chi_army_reform
+		x = -2
+		y = 1
+		relative_position_id = ARM_claims
+		
+		prerequisite = { focus = ARM_claims }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+
+
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			TUR = {
+				add_ideas = ARM_anatolian_wolves
+				}
+			1032 = {
+				add_core_of = WAC
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_supply_wac
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_unleash_the_wolves
+		
+		prerequisite = { focus = ARM_unleash_the_wolves }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+
+
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			WAC = {
+				add_ideas = ARM_expel_the_turk
+				add_ideas = ARM_survival
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 500
+					producer = ARM
+					}
+				add_war_support = 0.25
+				add_stability = 0.25
+				1032 = {
+					set_demilitarized_zone = yes
+					}
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_supply_artsakh
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_sons_of_artsakh
+		
+		prerequisite = { focus = ARM_sons_of_artsakh }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+
+
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			ART = {
+				add_ideas = ARM_expel_the_turk
+				add_ideas = ARM_survival
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 500
+					producer = ARM
+					}
+				add_war_support = 0.25
+				add_stability = 0.25
+				1029 = {
+					set_demilitarized_zone = yes
+					}
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_kars_uprising
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_supply_wac
+		
+		prerequisite = { focus = ARM_supply_wac }
+		cost = 2
+		
+
+
+
+
+
+
+		available = {
+
+
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+				1032 = {
+					transfer_state_to  = WAC
+				}
+			WAC = {
+				division_template = {
+					name = "All-Armenian Legions"
+					division_names_group = ARM_INF_01
+					force_allow_recruiting = yes
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+						}
+					}
+					support = {
+					}
+					give_military_access = ARM
+			ARM = {
+				give_military_access = WAC
+			}
+				}
+			1032 = {
+					create_unit = {
+						division = "division_template = \"All-Armenian Legions\" start_experience_factor = 0.1 start_equipment_factor = 0.7"
+						owner = WAC
+						count = 5
+					}
+				}
+			TUR = {
+				declare_war_on = {
+					target = WAC
+					type = annex_everything
+				}
+			}
+			hidden_effect = {
+				TUR = {
+					add_ideas = SOV_LOSE_NOW
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_artsakh_uprising
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_supply_artsakh
+		
+		prerequisite = { focus = ARM_supply_artsakh }
+		cost = 2
+		
+
+
+
+
+
+
+		available = {
+
+
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+				1029 = {
+					transfer_state_to = ART
+				}
+				
+			ART = {
+				division_template = {
+					name = "Artsakh Freedom Fighters"
+					division_names_group = ARM_INF_01
+					force_allow_recruiting = yes
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+						}
+					}
+					support = {
+					}
+					give_military_access = ARM
+				}
+			ARM = {
+				give_military_access = ART
+			}
+			1029 = {
+					create_unit = {
+						division = "division_template = \"Artsakh Freedom Fighters\" start_experience_factor = 0.1 start_equipment_factor = 0.7"
+						owner = ART
+						count = 5
+					}
+				}
+			AZR = {
+				declare_war_on = {
+					target = ART
+					type = annex_everything
+				}
+			}
+			hidden_effect = {
+				AZR = {
+					add_ideas = SOV_LOSE_NOW
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_above_all
+		icon = GFX_focus_chi_army_reform
+		x = -2
+		y = 1
+		relative_position_id = ARM_artsakh_uprising
+		
+		prerequisite = { focus = ARM_artsakh_uprising }
+		prerequisite = { focus = ARM_kars_uprising }
+		cost = 1
+		
+
+
+
+
+
+
+		available = {
+			country_exists = WAC
+			country_exists = ART
+			ART = {
+				has_war = no
+			}
+			WAC = {
+				has_war = no
+			}
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			ARM = {
+				puppet = ART
+				puppet = WAC
+			}
+			custom_effect_tooltip = yerevan_siege_warning_tt
+			hidden_effect = {
+				WAC = {
+					set_popularities = {
+					democratic = 0
+					fascism = 29
+					communism = 0
+					neutrality = 71
+				}		
+				set_politics = {
+					ruling_party = neutrality
+						}
+					}
+				ART = {
+					set_popularities = {
+					democratic = 2
+					fascism = 79
+					communism = 4
+					neutrality = 15
+				}		
+				set_politics = {
+					ruling_party = fascism
+						}
+					}
+				TUR = {
+					remove_ideas = SOV_LOSE_NOW
+				}
+				AZR = {
+					remove_ideas = SOV_LOSE_NOW
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_art_infrastructure
+		icon = GFX_focus_chi_army_reform
+		x = 2
+		y = 1
+		relative_position_id = ARM_above_all
+		
+		prerequisite = { focus = ARM_above_all }
+		cost = 2.9
+		
+
+
+
+
+
+
+		available = {
+				has_war = no
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+
+
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_art_econ_integrate
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_art_infrastructure
+		
+		prerequisite = { focus = ARM_art_infrastructure }
+		cost = 2.9
+		
+
+
+
+
+
+
+		available = {
+				has_war = no
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+
+
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_nakhchivan_settlers
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_art_econ_integrate
+		
+		prerequisite = { focus = ARM_art_econ_integrate }
+		cost = 2.9
+		
+
+
+
+
+
+
+		available = {
+				has_war = no
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			set_province_name = {
+				id = 6997
+				name = "Nakhijevan"
+			}
+			1028 = {
+				set_state_name = "Nakhijevan"
+				add_manpower = 10000
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_wac_econ_integrate
+		icon = GFX_focus_chi_army_reform
+		x = -2
+		y = 1
+		relative_position_id = ARM_above_all
+		
+		prerequisite = { focus = ARM_above_all }
+		cost = 2.9
+		
+
+
+
+
+
+
+		available = {
+				has_war = no
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+
+
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_invest_kars
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_wac_econ_integrate
+		
+		prerequisite = { focus = ARM_wac_econ_integrate }
+		cost = 2.9
+		
+
+
+
+
+
+
+		available = {
+				has_war = no
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+
+
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_settlers_kars
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_invest_kars
+		
+		prerequisite = { focus = ARM_invest_kars }
+		cost = 2.9
+		
+
+
+
+
+
+
+		available = {
+				has_war = no
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			set_province_name = {
+				id = 10472
+				name = "Ghars"
+			}
+			set_province_name = {
+				id = 12376
+				name = "Ararat"
+			}
+			1032 = {
+				set_state_name = "Ghars"
+				add_manpower = 10000
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_future_of_armenia
+		icon = GFX_focus_chi_army_reform
+		x = 2
+		y = 1
+		relative_position_id = ARM_settlers_kars
+		
+		prerequisite = { focus = ARM_settlers_kars }
+		prerequisite = { focus = ARM_nakhchivan_settlers }
+		cost = 2
+		
+
+
+
+
+
+
+		available = {
+				has_war = no
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			country_event = armenia_event.10
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_sons_of_artsakh
+		icon = GFX_focus_chi_army_reform
+		x = 2
+		y = 1
+		relative_position_id = ARM_claims
+		
+		prerequisite = { focus = ARM_claims }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+
+
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1029 = {
+				remove_core_of = AZR
+				add_resistance = 30
+				add_resistance_target = 100
+				}
+			1029 = {
+				add_core_of = ART
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_wolves_of_yerevan
+		icon = GFX_focus_chi_army_reform
+		x = -6
+		y = 1
+		relative_position_id = ARM_start
+		
+		prerequisite = { focus = ARM_start }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_war_support = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_airforce
+		icon = GFX_focus_chi_army_reform
+		x = -3
+		y = 2
+		relative_position_id = ARM_wolves_of_yerevan
+		
+		prerequisite = { focus = ARM_wolves_of_yerevan }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_war_support = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_mountaineer
+		icon = GFX_focus_chi_army_reform
+		x = 3
+		y = 2
+		relative_position_id = ARM_wolves_of_yerevan
+		
+		prerequisite = { focus = ARM_wolves_of_yerevan }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			ARM = {
+				division_template = {
+					name = "Armenian Mountaineer Corps"
+					division_names_group = ARM_INF_01
+					force_allow_recruiting = yes
+						regiments = {
+							mountaineers = { x = 0 y = 0 }
+							mountaineers = { x = 0 y = 1 }
+							mountaineers = { x = 0 y = 2 }
+							mountaineers = { x = 1 y = 0 }
+							mountaineers = { x = 1 y = 1 }
+							mountaineers = { x = 1 y = 2 }
+						}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+			230 = {
+					create_unit = {
+						division = "division_template = \"Armenian Mountaineer Corps\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = ARM
+						count = 2
+					}
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_loot_old_soviet_stockpiles
+		icon = GFX_focus_chi_army_reform
+		x = -2
+		y = 1
+		relative_position_id = ARM_wolves_of_yerevan
+		
+		prerequisite = { focus = ARM_wolves_of_yerevan }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			ARM = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 2500
+					producer = SOV
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 250
+					producer = SOV
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_rigorous_training
+		icon = GFX_focus_chi_army_reform
+		x = 2
+		y = 1
+		relative_position_id = ARM_wolves_of_yerevan
+		
+		prerequisite = { focus = ARM_wolves_of_yerevan }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			ARM = {
+				army_experience = 50
+				air_experience = 50
+				add_doctrine_cost_reduction = {
+					cost_reduction = 0.5
+					uses = 2
+					category = land_doctrine
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_new_generation_of_warriors
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_wolves_of_yerevan
+		
+		prerequisite = { focus = ARM_wolves_of_yerevan }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_military_state
+				add_idea = ARM_military_state1
+			}
+			add_war_support = 0.1
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_call_up_militias
+		icon = GFX_focus_chi_army_reform
+		x = -2
+		y = 3
+		relative_position_id = ARM_new_generation_of_warriors
+		
+		prerequisite = { focus = ARM_new_generation_of_warriors }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			ARM = {
+				division_template = {
+					name = "Militia"
+					division_names_group = ARM_INF_01
+					force_allow_recruiting = yes
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+						}
+					}
+					support = {
+					}
+				}
+			1039 = {
+					create_unit = {
+						division = "division_template = \"Militia\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
+						owner = ARM
+						count = 1
+					}
+				}
+			1031 = {
+					create_unit = {
+						division = "division_template = \"Militia\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
+						owner = ARM
+						count = 1
+					}
+				}
+			1030 = {
+					create_unit = {
+						division = "division_template = \"Militia\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
+						owner = ARM
+						count = 1
+					}
+				}
+			1040 = {
+					create_unit = {
+						division = "division_template = \"Militia\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
+						owner = ARM
+						count = 1
+					}
+				}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_armenian_stormtroopers
+		icon = GFX_focus_chi_army_reform
+		x = 2
+		y = 3
+		relative_position_id = ARM_new_generation_of_warriors
+		
+		prerequisite = { focus = ARM_new_generation_of_warriors }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			ARM = {
+				division_template = {
+					name = "Armenian Stormtroopers"
+					division_names_group = ARM_INF_01
+					force_allow_recruiting = yes
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+					support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						}
+					}
+				}
+			230 = {
+					create_unit = {
+						division = "division_template = \"Armenian Stormtroopers\" start_experience_factor = 0.5 start_equipment_factor = 1"
+						owner = ARM
+						count = 2
+					}
+				}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_new_technology
+		icon = GFX_focus_chi_army_reform
+		x = -1
+		y = 2
+		relative_position_id = ARM_new_generation_of_warriors
+		
+		prerequisite = { focus = ARM_new_generation_of_warriors }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = artillery
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = cat_mechanized_equipment
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = motorized_equipment
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_military_research
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 3
+		relative_position_id = ARM_new_technology
+		
+		prerequisite = { focus = ARM_new_technology }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_armenian_willpower
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 2
+		relative_position_id = ARM_supply_underground_cells
+		
+		prerequisite = { focus = ARM_supply_underground_cells }	
+		prerequisite = { focus = ARM_mountaineer }	
+		prerequisite = { focus = ARM_airforce }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_military_state1
+				add_idea = ARM_military_state2
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_fortress_yerevan
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_armenian_willpower
+		
+		prerequisite = { focus = ARM_armenian_willpower }
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_underground_cells
+				add_idea = ARM_underground_cells1
+			}
+			add_building_construction = {
+				type = bunker
+				level = 3
+				instant_build = yes
+				province = 12320
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 13450
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 13452
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 13449
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 13448
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 13447
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_unmatched_professionalism
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 3
+		relative_position_id = ARM_armenian_willpower
+		
+		prerequisite = { focus = ARM_train_in_cold }	
+		prerequisite = { focus = ARM_military_research }
+		prerequisite = { focus = ARM_antitank }
+		prerequisite = { focus = ARM_trucks }		
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_military_state3
+				add_idea = ARM_military_state4
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_greatmilitary
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_unmatched_professionalism
+		
+		prerequisite = { focus = ARM_unmatched_professionalism }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_military_state4
+				add_idea = ARM_military_state5
+			}
+			add_war_support = 0.2
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_train_in_cold
+		icon = GFX_focus_chi_army_reform
+		x = -2
+		y = 1
+		relative_position_id = ARM_armenian_willpower
+		
+		prerequisite = { focus = ARM_armenian_willpower }	
+		prerequisite = { focus = ARM_loot_old_soviet_stockpiles }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_military_state2
+				add_idea = ARM_military_state3
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_trucks
+		icon = GFX_focus_chi_army_reform
+		x = 2
+		y = 1
+		relative_position_id = ARM_armenian_willpower
+		
+		prerequisite = { focus = ARM_armenian_willpower }	
+		prerequisite = { focus = ARM_rigorous_training }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no 
+
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 2
+				category = motorized_equipment
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_new_tanks
+		icon = GFX_focus_chi_army_reform
+		x = 1
+		y = 2
+		relative_position_id = ARM_new_generation_of_warriors
+		
+		prerequisite = { focus = ARM_new_generation_of_warriors }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 2
+				category = armor
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 2
+				category = cat_armored_cars
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_antitank
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 3
+		relative_position_id = ARM_new_tanks
+		
+		prerequisite = { focus = ARM_new_tanks }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 2
+				category = cat_anti_tank
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_supply_underground_cells
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_new_generation_of_warriors
+		
+		prerequisite = { focus = ARM_new_generation_of_warriors }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_ideas = ARM_underground_cells
+			add_war_support = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_rebuild_the_homeland
+		icon = GFX_focus_generic_land_reclamation
+		x = 6
+		y = 1
+		relative_position_id = ARM_start
+		
+		prerequisite = { focus = ARM_start }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_war_support = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_mine_tungsten
+		icon = GFX_focus_generic_tungsten
+		x = -3
+		y = 2
+		relative_position_id = ARM_rebuild_the_homeland
+		
+		prerequisite = { focus = ARM_rebuild_the_homeland }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_resource = {
+				type = tungsten
+				amount = 6
+				state = 1038
+			}
+			add_resource = {
+				type = tungsten
+				amount = 6
+				state = 230
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_get_oil
+		icon = GFX_focus_PER_increase_oil_sales
+		x = 3
+		y = 2
+		relative_position_id = ARM_rebuild_the_homeland
+		
+		prerequisite = { focus = ARM_rebuild_the_homeland }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_resource = {
+				type = oil
+				amount = 10
+				state = 230
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_invest_gyumri
+		icon = GFX_focus_generic_industry_3
+		x = -2
+		y = 1
+		relative_position_id = ARM_rebuild_the_homeland
+		
+		prerequisite = { focus = ARM_rebuild_the_homeland }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1031 = {	
+				add_extra_state_shared_building_slots = 1 
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_northern_railways
+		icon = GFX_focus_generic_road_investment
+		x = 0
+		y = 2
+		relative_position_id = ARM_invest_gyumri
+		
+		prerequisite = { focus = ARM_invest_gyumri }	
+		prerequisite = { focus = ARM_northern_development }
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1031 = {	
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			build_railway = {
+				level = 2
+				build_only_on_allied = yes
+				controller_priority = {
+					base = 1
+					modifier = {
+						tag = ARM
+						add = 2
+					}
+				}
+				fallback = yes
+				path = { 12320 13452 3564 13453 13454 }
+				start_state = 230
+				target_state = 1031
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_connecting_to_northeast
+		icon = GFX_focus_chi_army_reform
+		x = 1
+		y = 1
+		relative_position_id = ARM_northern_railways
+		
+		prerequisite = { focus = ARM_northern_railways }	
+		prerequisite = { focus = ARM_stimulate_economy
+		}
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1040 = {	
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			build_railway = {
+				level = 2
+				build_only_on_allied = yes
+				controller_priority = {
+					base = 1
+					modifier = {
+						tag = ARM
+						add = 2
+					}
+				}
+				fallback = yes
+				path = { 12320 13449 13456 13457 11708 13465 13463 }
+				start_state = 230
+				target_state = 1040
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_northern_development
+		icon = GFX_focus_chi_army_reform
+		x = -1
+		y = 2
+		relative_position_id = ARM_rebuild_the_homeland
+		
+		prerequisite = { focus = ARM_rebuild_the_homeland }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1031 = {	
+				add_dynamic_modifier = {
+					modifier = ARM_regional_development
+					}
+				}
+			1038 = {	
+				add_dynamic_modifier = {
+					modifier = ARM_regional_development
+					}
+				}
+			1040 = {	
+				add_dynamic_modifier = {
+					modifier = ARM_regional_development
+					}
+				}
+			1040 = {
+				add_extra_state_shared_building_slots = 1 
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+					}
+			}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_southern_development
+		icon = GFX_focus_chi_army_reform
+		x = 1
+		y = 2
+		relative_position_id = ARM_rebuild_the_homeland
+		
+		prerequisite = { focus = ARM_rebuild_the_homeland }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1039 = {	
+				add_dynamic_modifier = {
+					modifier = ARM_regional_development
+					}
+				}
+			1030 = {	
+				add_dynamic_modifier = {
+					modifier = ARM_regional_development
+					}
+				}
+			1039 = {
+				add_extra_state_shared_building_slots = 1 
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_syunik_military_industry
+		icon = GFX_focus_chi_army_reform
+		x = 1
+		y = 1
+		relative_position_id = ARM_southern_development
+		
+		prerequisite = { focus = ARM_southern_development }	
+		prerequisite = { focus = ARM_syunik_railway }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1030 = {	
+				add_extra_state_shared_building_slots = 1 
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_gegharkunik_refinery
+		icon = GFX_focus_chi_army_reform
+		x = -1
+		y = 1
+		relative_position_id = ARM_syunik_military_industry
+		
+		prerequisite = { focus = ARM_syunik_military_industry }	
+		prerequisite = { focus = ARM_stimulate_economy }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1039 = {	
+				add_extra_state_shared_building_slots = 1 
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_renovate_yerevan
+		icon = GFX_focus_generic_modernize_industry
+		x = 0
+		y = 1
+		relative_position_id = ARM_rebuild_the_homeland
+		
+		prerequisite = { focus = ARM_rebuild_the_homeland }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			230 = {	
+				increase_state_category = yes
+			}
+			swap_ideas = {
+				remove_idea = ARM_weak_economy
+				add_idea = ARM_weak_economy1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_stimulate_economy
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 2
+		relative_position_id = ARM_renovate_yerevan
+		
+		prerequisite = { focus = ARM_renovate_yerevan }	
+		prerequisite = { focus = ARM_northern_development }	
+		prerequisite = { focus = ARM_southern_development }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_weak_economy1
+				add_idea = ARM_weak_economy2
+			}
+			add_stability = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_airbases
+		icon = GFX_focus_chi_army_reform
+		x = -2
+		y = 2
+		relative_position_id = ARM_stimulate_economy
+		
+		prerequisite = { focus = ARM_stimulate_economy }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_weak_economy1
+				add_idea = ARM_weak_economy2
+			}
+			add_stability = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_population_growth
+		icon = GFX_focus_chi_army_reform
+		x = 2
+		y = 2
+		relative_position_id = ARM_stimulate_economy
+		
+		prerequisite = { focus = ARM_stimulate_economy }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			ARM = {
+				every_owned_state = {
+					add_manpower = 10000
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_modern_transport_system
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 2
+		relative_position_id = ARM_stimulate_economy
+		
+		prerequisite = { focus = ARM_stimulate_economy }	
+		prerequisite = { focus = ARM_connecting_to_northeast }	
+		prerequisite = { focus = ARM_gegharkunik_refinery }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_weak_economy2
+				add_idea = ARM_weak_economy3
+			}
+			add_stability = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_new_supply_hubs
+		icon = GFX_focus_chi_army_reform
+		x = 1
+		y = 1
+		relative_position_id = ARM_modern_transport_system
+		
+		prerequisite = { focus = ARM_modern_transport_system }
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_building_construction = {
+				type = supply_node
+				level = 1
+				instant_build = yes
+				province = 13464
+			}
+			add_building_construction = {
+				type = supply_node
+				level = 1
+				instant_build = yes
+				province = 4660
+			}
+			add_building_construction = {
+				type = supply_node
+				level = 1
+				instant_build = yes
+				province = 6642
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_syunik_railway
+		icon = GFX_focus_SOV_the_road_of_life
+		x = 2
+		y = 1
+		relative_position_id = ARM_rebuild_the_homeland
+		
+		prerequisite = { focus = ARM_rebuild_the_homeland }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1030 = {	
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			build_railway = {
+				level = 2
+				build_only_on_allied = yes
+				controller_priority = {
+					base = 1
+					modifier = {
+						tag = ARM
+						add = 2
+					}
+				}
+				fallback = yes
+				path = { 12320 13448 13446 13460 6642 13401 13402 13400 4600 }
+				start_state = 230
+				target_state = 1030
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_industrial_revolution
+		icon = GFX_focus_chi_army_reform
+		x = -1
+		y = 1
+		relative_position_id = ARM_modern_transport_system
+		
+		prerequisite = { focus = ARM_modern_transport_system }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			1038 = {
+				add_extra_state_shared_building_slots = 1 
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+					}
+			}
+			1039 = {
+				add_extra_state_shared_building_slots = 1 
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			swap_ideas = {
+				remove_idea = ARM_weak_economy3
+				add_idea = ARM_weak_economy4
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_expand_steel_mines
+		icon = GFX_focus_generic_mining_industry
+		x = 1
+		y = 1
+		relative_position_id = ARM_industrial_revolution
+		
+		prerequisite = { focus = ARM_industrial_revolution }	
+		prerequisite = { focus = ARM_new_supply_hubs }
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_resource = {
+				type = steel
+				amount = 7
+				state = 1039
+			}
+			add_resource = {
+				type = steel
+				amount = 5
+				state = 1031
+			}
+			swap_ideas = {
+				remove_idea = ARM_weak_economy4
+				add_idea = ARM_weak_economy5
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_tiger_economy
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_expand_steel_mines
+		
+		prerequisite = { focus = ARM_expand_steel_mines }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ARM_weak_economy5
+				add_idea = ARM_caucasian_powerhouse
+			}
+			add_stability = 0.2
+		}
+ai_will_do = { factor = 1 }
+	}
+}

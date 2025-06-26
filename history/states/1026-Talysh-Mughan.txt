@@ -1,0 +1,25 @@
+state={
+	id=1026
+	name="Talysh-Mughan"
+	state_category = rural
+	provinces={
+		 12434 13408 13409 13410 13435
+	}
+	history={
+		owner = SOV
+		victory_points = {
+			13435 2
+		}
+		victory_points = {
+			13409 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = SOV
+		add_core_of = AZR
+	}
+	manpower=219842
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

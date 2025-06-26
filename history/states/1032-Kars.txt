@@ -1,0 +1,29 @@
+
+state={
+	id=1032
+	name="Kars"
+	manpower = 274829
+	
+	state_category = town
+
+	history={
+		owner = TUR
+		
+		victory_points = {
+			10472 5
+		}
+		victory_points = {
+			12376 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = TUR
+	}
+
+	provinces={
+		10472 10403 12376 4583
+	}
+
+	local_supplies=0.0 
+}

@@ -1,0 +1,22 @@
+characters={
+	YAK_jasper={
+		name="Jasper"
+		portraits={
+			army={
+				large=GFX_portrait_yak_Jasper_large
+				}
+			army={
+				small=GFX_portrait_yak_Jasper_small
+				}
+		}
+		field_marshal={
+			traits={ trait_cautious charismatic organizer logistics_wizard offensive_doctrine }
+			skill=6
+			attack_skill=4
+			defense_skill=5
+			planning_skill=5
+			logistics_skill=6
+			legacy_id=0
+		}
+	}
+}

@@ -1,0 +1,124 @@
+ZAZ_greed_resources = {
+	icon = GFX_decision_category_generic_economy
+	picture = GFX_decision_cat_picture_SWI_federal_council
+	
+	allowed = {
+		original_tag = ZAZ
+	}
+	
+	visible = {
+		has_completed_focus = ZAZ_under_the_earth
+		}
+}
+ZAZ_frontier_dev_projects = {
+	icon = GFX_decision_category_generic_economy
+	picture = GFX_decision_cat_picture_SWI_federal_council
+	
+	allowed = {
+		original_tag = ZAZ
+	}
+	
+	visible = {
+		has_completed_focus = ZAZ_frontier_projects
+		}
+}
+ZAZ_pacify_frontier = {
+	icon = GFX_decision_category_generic_economy
+	picture = GFX_decision_cat_picture_SWI_federal_council
+	
+	allowed = {
+		original_tag = ZAZ
+		has_idea = eastern_troubles
+	}
+	
+	visible = {
+		has_idea = eastern_troubles
+		}
+}
+ZAZ_kleptocracy = {
+	icon = GFX_decision_category_generic_economy
+	picture = GFX_decision_cat_picture_SWI_federal_council
+	
+	allowed = {
+		original_tag = ZAZ
+	}
+	
+	visible = {
+		has_completed_focus = ZAZ_oligarchy_rules
+		}
+}
+ZAZ_industrialization_program = {
+	icon = generic_industry
+	
+	allowed = {
+		original_tag = ZAZ
+	}
+
+	visible = {
+		has_completed_focus = ZAZ_baltic_industrialization_program
+	}
+}		
+
+ZAZ_supernova = {
+	picture = GFX_decision_cat_generic_commonwealth
+	
+	allowed = {
+		original_tag = ZAZ
+	}
+
+	visible = {
+		has_completed_focus = ZAZ_those_destroyed_us
+	}
+}		
+ZAZ_ukraine_rising = {
+	picture = GFX_decision_cat_picture_spr_the_inevitable_civil_war
+	
+	allowed = {
+		original_tag = ZAZ
+	}
+
+	visible = {
+		has_completed_focus = ZAZ_revolution_of_dignity
+	}
+}		
+YAK_eurasian_foundations = {
+	picture = GFX_decision_cat_picture_spr_the_inevitable_civil_war
+	icon = GFX_decision_category_generic_economy
+	
+	allowed = {
+		original_tag = YAK
+	}
+
+	visible = {
+		has_completed_focus = YAK_left2
+	}
+}	
+YAK_complex_foundations = {
+	picture = GFX_decision_cat_picture_spr_the_inevitable_civil_war
+	
+	allowed = {
+		original_tag = YAK
+	}
+
+	visible = {
+		has_completed_focus = YAK_right2
+	}
+}			
+YAK_balance_of_power_category = {
+	icon = GFX_decision_category_power_struggle
+	
+	allowed = {
+		original_tag = YAK
+		has_completed_focus = YAK_balance
+	}
+
+	available = {
+		has_completed_focus = YAK_balance
+	}
+	
+	priority = 100
+	
+	visible = {
+		has_completed_focus = YAK_left YAK_right
+	}
+}

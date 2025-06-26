@@ -1,0 +1,30 @@
+state={
+	id=1034
+	name="Ganja"
+
+	history={
+		owner = SOV
+		victory_points = {
+			11674 5
+		}
+		victory_points = {
+			13418 4
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		add_core_of = SOV
+		add_core_of = AZR
+
+		}
+
+	provinces={
+		1539 11674 13398 13404 13418 13419 13420 13425 13466 13467
+	}
+	manpower=332100
+	buildings_max_level_factor=1.000
+	state_category=town
+
+	local_supplies=0.0 
+}

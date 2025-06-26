@@ -1,0 +1,80 @@
+﻿division_template = {
+	name = "Infantry Brigade"			
+	division_names_group = LAT_INF_01
+	# Note: Divisions were nowhere near full strength until mobilized
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+	}
+}
+
+units = {
+	######## LAND OOB ########
+	##### Latvijas Augstas Komandu #####	
+	
+	division = { # "District Riga"
+		name = "Infantry Brigade"
+		location = 9340
+		division_template = "Infantry Brigade"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ZAZ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.5
+
+	}
+}
+units = {
+	######## LAND OOB ########
+	##### Latvijas Augstas Komandu #####	
+	
+	division = { # "District Riga"
+		name = "Infantry Brigade"
+		location = 13376
+		division_template = "Infantry Brigade"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ZAZ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.5
+
+	}
+}
+units = {
+	######## LAND OOB ########
+	##### Latvijas Augstas Komandu #####	
+	
+	division = { # "District Riga"
+		name = "Infantry Brigade"
+		location = 13382
+		division_template = "Infantry Brigade"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ZAZ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.5
+
+	}
+}
+units = {
+	######## LAND OOB ########
+	##### Latvijas Augstas Komandu #####	
+	
+	division = { # "District Riga"
+		name = "Infantry Brigade"
+		location = 13384
+		division_template = "Infantry Brigade"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ZAZ" } }
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.5
+
+	}
+}
+### Starting Production ###
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "ZAZ"
+		}
+		requested_factories = 2
+		progress = 0.25
+		efficiency = 100
+	}
+}

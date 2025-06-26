@@ -1,0 +1,42 @@
+state={
+	id=229
+	name="Absheron"
+	resources={
+		oil=70 # was: 126.000
+	}
+
+	history={
+		owner = SOV
+		victory_points = {
+			7661 10 
+		}
+		victory_points = {
+			13430 6 
+		}
+		victory_points = {
+			13431 4
+		}
+		victory_points = {
+			13429 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			fuel_silo = 1
+			air_base = 1
+		}
+		add_core_of = SOV
+		add_core_of = AZR
+
+	}
+
+	provinces={
+		7661 13429 13430 13431
+	}
+	manpower=801347
+	buildings_max_level_factor=1.000
+	state_category=large_town
+
+	local_supplies=7.0 
+}

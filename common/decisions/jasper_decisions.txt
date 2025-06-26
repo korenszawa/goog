@@ -1,0 +1,46 @@
+YAK_eurasian_foundations = {
+
+	YAK_chukotka = {
+	
+		icon = GFX_decision_category_infiltration
+		
+		cost = 20
+		fire_only_once = yes
+		days_remove = 10
+		targets = {
+			state = 822
+		}
+		state_target = yes
+		available = {
+			has_completed_focus = YAK_left2
+		}
+		complete_effect = {
+			822 = {
+				add_dynamic_modifier = { modifier = YAK_cultural_zone } 
+			}
+			875 = {
+				add_dynamic_modifier = { modifier = YAK_cultural_zone } 
+			}
+		}	
+	}
+	YAK_kamchatka = {
+	
+		icon = GFX_decision_category_infiltration
+		
+		cost = 20
+		fire_only_once = yes
+		days_remove = 10
+		targets = {
+			state = 637
+		}
+		state_target = yes
+		available = {
+			has_completed_focus = YAK_left2
+		}
+		complete_effect = {
+			637 = {
+				add_dynamic_modifier = { modifier = YAK_cultural_zone } 
+			}
+		}	
+	}
+}

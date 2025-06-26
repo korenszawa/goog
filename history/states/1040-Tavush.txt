@@ -1,0 +1,27 @@
+state={
+	id=1040
+	name="Tavush"
+
+	history={
+		owner = SOV
+		buildings = {
+			infrastructure = 1
+		}
+
+		victory_points = {
+			13465 2 
+		}
+		add_core_of = SOV
+		add_core_of = ARM
+
+		}
+
+	provinces={
+		13463 13464 13465
+	}
+	manpower=101245
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=0.0 
+}

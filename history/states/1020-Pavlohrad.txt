@@ -1,0 +1,27 @@
+
+state={
+	id=1020
+	name="Pavlohrad"
+	manpower = 101743
+	resources = {
+		}
+	state_category = large_town
+
+	history={
+		owner = SOV
+		buildings = {
+			infrastructure = 2 #was: 5
+			industrial_complex = 1
+		}
+		victory_points = { 11452 4 }
+		victory_points = { 9479 1 }
+		add_core_of = SOV
+		add_core_of = UKR
+	}
+
+	provinces={
+		453 9463 9479 11452 486 472
+	}
+
+	local_supplies=10.0 
+}

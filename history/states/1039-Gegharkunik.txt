@@ -1,0 +1,29 @@
+state={
+	id=1039
+	name="Gegharkunik"
+
+	history={
+		owner = SOV
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			13461 1 
+		}
+		victory_points = {
+			13462 1
+		}
+		add_core_of = SOV
+		add_core_of = ARM
+
+		}
+
+	provinces={
+		12450 13459 13460 13461 13462
+	}
+	manpower=187259
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=0.0 
+}

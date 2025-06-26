@@ -1,0 +1,26 @@
+
+state = {
+	id=1019
+	name="Outer Riga"
+	resources={
+	}
+
+	history = {
+		owner = ZAZ
+		victory_points = { 13378 3 }
+		victory_points = { 13383 2 }
+		
+		buildings = {
+			infrastructure = 1 
+
+		}
+		add_core_of = ZAZ
+	}
+
+	provinces = {
+		13378 13383
+	}
+	manpower=19934
+	buildings_max_level_factor=1.000
+	state_category=large_town
+}

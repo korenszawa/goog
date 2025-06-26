@@ -1,0 +1,32 @@
+state = {
+	id = 1046
+	name = "Erzurum"
+	manpower = 217492
+	
+	state_category = rural
+	
+	resources = {
+	}
+
+	history = {
+
+		owner = TUR
+		add_core_of = TUR
+
+		victory_points = {
+			11853 5
+		}
+		
+		buildings = {
+			infrastructure = 2
+			
+		}
+		
+	}
+
+	provinces = {
+		11853 6976 6991 652
+	}
+
+	local_supplies = 0.0 
+}

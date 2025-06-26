@@ -1,0 +1,24 @@
+
+state={
+	id=1048
+	name="Taganrog"
+	manpower = 167581
+	
+	state_category = rural
+
+	history={
+		owner = SOV
+		victory_points = {
+			13486 3
+		}
+		buildings = {
+		}
+		add_core_of = SOV
+	}
+
+	provinces={
+		6445 13486 9430
+	}
+
+	local_supplies=3.0 
+}

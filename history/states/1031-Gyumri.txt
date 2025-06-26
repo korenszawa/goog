@@ -1,0 +1,29 @@
+state={
+	id=1031
+	name="Gyumri"
+
+	history={
+		owner = SOV
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			13453 3
+		}
+		victory_points = {
+			3564 2
+		}
+		add_core_of = SOV
+		add_core_of = ARM
+
+		}
+
+	provinces={
+		13451 3564 13453 13454 13455
+	}
+	manpower=230500
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=0.0 
+}

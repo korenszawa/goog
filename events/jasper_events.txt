@@ -1,0 +1,219 @@
+add_namespace = jasper_event
+add_namespace = armenia_event
+
+
+
+country_event = { #If you're reading this, you're going to hell.
+	id = jasper_event.1
+	title = jasper_event.1.t
+	desc = jasper_event.1.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = no
+	
+	option = {
+		name = "Citizens of Yakutsk..."
+		country_event = { id = jasper_event.2 }	
+	}
+}
+country_event = { 
+	id = jasper_event.2
+	title = jasper_event.2.t
+	desc = jasper_event.2.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 30
+	}
+	
+	fire_only_once = no
+	
+	option = {
+		name = "Welcome back, Patriots!"
+			YAK = {
+				division_template = {
+					name = "Patriotic Forces"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						artillery_battalion = { x = 2 y = 1 }
+				}
+			}
+		}
+			574 = {
+					create_unit = {
+						division = "name = \"Patriotic Forces\" division_template = \"Patriotic Forces\" start_experience_factor = 0.75 start_equipment_factor = 1"
+						allow_spawning_on_enemy_provs = yes
+						owner = YAK
+						count = 5
+			}
+		}
+	}
+}
+country_event = { 
+	id = armenia_event.10
+	title = armenia_event.10.t
+	desc = armenia_event.10.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = no
+	
+	option = {
+		name = "Establish a strong federal state and integrate the protectorates!"
+		ARM = {
+			annex_country = {
+				target = ART
+				transfer_troops = yes
+			}
+			annex_country = {
+				target = WAC
+				transfer_troops = yes
+			}
+			set_cosmetic_tag = ARM_federative_state
+			add_ideas = ARM_fedstate
+			every_owned_state = {
+				add_core_of = ARM
+			}
+		}
+	}
+	option = {
+		name = "Absorb the little Armenias and consolidate Greater Armenia."
+		ARM = {
+			annex_country = {
+				target = ART
+				transfer_troops = yes
+			}
+			annex_country = {
+				target = WAC
+				transfer_troops = yes
+			}
+			set_cosmetic_tag = ARM_greater_armenia
+			add_ideas = ARM_greatstate
+			every_owned_state = {
+				add_core_of = ARM
+			}
+		}
+	}
+	option = {
+		name = "Create a confederal state with the protectorates."
+		ARM = {
+			add_ideas = ARM_confederal
+			set_cosmetic_tag = ARM_confederation
+			}
+
+			ART = {
+				set_cosmetic_tag = ART_confederation
+				add_ideas = ARM_confederal
+			}
+			WAC = {
+				set_cosmetic_tag = WAC_confederation
+				add_ideas = ARM_confederal
+			}
+			set_autonomy = {
+				target = ART
+				autonomous_state = collaboration_government
+				end_wars = yes
+				end_civil_wars = yes
+			}
+			set_autonomy = {
+				target = WAC
+				autonomous_state = collaboration_government
+				end_wars = yes
+				end_civil_wars = yes
+			}
+	}
+	option = {
+		name = "Page 2"
+		country_event = armenia_event.11
+	}
+}
+country_event = { 
+	id = armenia_event.11
+	title = armenia_event.11.t
+	desc = armenia_event.11.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = no
+	
+
+	option = {
+		name = "Annex Artsakh and create a Union State with West Armenia."
+		ARM = {
+			add_ideas = ARM_confederal
+			annex_country = {
+				target = ART
+				transfer_troops = yes
+			}
+			set_cosmetic_tag = ARM_confederation
+			every_owned_state = {
+				add_core_of = ARM
+			}	
+		}
+
+			WAC = {
+				set_cosmetic_tag = WAC_confederation
+				add_ideas = ARM_confederal
+			}
+			
+			set_autonomy = {
+				target = WAC
+				autonomous_state = collaboration_government
+				end_wars = yes
+				end_civil_wars = yes
+		}
+	}
+	option = {
+		name = "United States of Armenia!"
+		ARM = {
+			add_ideas = ARM_united_states
+			annex_country = {
+				target = ART
+				transfer_troops = no
+			}
+			annex_country = {
+				target = WAC
+				transfer_troops = no
+			}
+			set_cosmetic_tag = ARM_unitedstates
+			every_owned_state = {
+				add_core_of = ARM
+			}	
+		}
+	}
+	option = {
+		name = "Back to page 1"
+		country_event = armenia_event.10
+	}
+}

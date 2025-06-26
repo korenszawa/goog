@@ -1,0 +1,23 @@
+state={
+	id=1029
+	name="Nagorno-Karabakh"
+	provinces={
+		1467 9715 13393 13394 13395 13426 13427 13428
+	}
+	state_category=rural
+	history={
+		owner = SOV
+		victory_points = {
+			1467 2
+		}
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = SOV
+		add_core_of = AZR
+
+	}
+	manpower=114400
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

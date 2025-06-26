@@ -1,0 +1,9140 @@
+ideas = {
+
+	 country = {
+		LAT_legitimate = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				army_org_factor = 0.05
+				conscription_factor = 0.05
+			}
+		}		
+	
+	 
+		LAT_remnants = {
+			picture = FRA_army_of_aggression_focus
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.05
+				war_support_factor = 0.05
+				army_defence_factor = -0.05
+			}
+		}		
+	
+	 
+		LAT_civilwar = {
+			picture = bul_zveno
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+			removal_cost = -1
+			targeted_modifier = {
+				tag = LPR
+				attack_bonus_against = 0.3
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = LAT
+				attack_bonus_against = 0.3
+				defense_bonus_against = 0.05
+			}
+			modifier = {
+				ai_focus_aggressive_factor  = 0.5
+				river_crossing_factor  = -0.3
+				weekly_manpower = 100
+				stability_factor = -0.1
+				war_support_factor = 0.1
+				terrain_penalty_reduction = 0.2
+			}
+		}		
+	
+	 
+		LPR_rural = {
+			picture = generic_agrarian_reform
+			
+			allowed = {
+				tag = LPR
+			}
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+				industrial_capacity_factory = -0.15
+				production_factory_efficiency_gain_factor = -0.15
+				global_building_slots_factor = -0.2
+			}
+		}		
+	
+	 
+		LPR_soviet_backing = {
+			picture = SOV_system_decentralization
+			
+			allowed = {
+				tag = LPR
+			}
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.025
+				army_org_factor = 0.025
+				industrial_factory_donations  = 1
+				military_factory_donations = 1
+				political_power_gain = -0.25
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake_D = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.06
+				political_power_factor = -0.04
+				democratic_drift = -0.01
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake_F = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.06
+				political_power_factor = -0.04
+				fascism_drift = -0.01
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake_C = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.06
+				political_power_factor = -0.04
+				communism_drift = -0.01
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake1 = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+				consumer_goods_factor = 0.01
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake2 = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+				production_oil_factor = 0.075
+				consumer_goods_factor = 0.025
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake3 = {
+			picture = chi_army_corruption
+			
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+				country_resource_tungsten = 3
+				country_resource_steel = 3
+				consumer_goods_factor = 0.03
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake4 = {
+			picture = chi_army_corruption
+			
+
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+				consumer_goods_factor = 0.04
+				country_resource_rubber = 4
+				country_resource_aluminium = 2
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake5 = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+				consumer_goods_factor = 0.03
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake6 = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+				consumer_goods_factor = 0.06
+				country_resource_tungsten = 2
+				country_resource_aluminium = 1
+				country_resource_steel = 1
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake7 = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+				unit_infantry_design_cost_factor = -0.1
+				unit_artillery_design_cost_factor = -0.1
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_fake8 = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.075
+				political_power_factor = -0.075
+				unit_infantry_design_cost_factor = -0.125
+				unit_artillery_design_cost_factor = -0.125
+				civilian_intel_to_others = -5
+				army_intel_to_others = -5
+				airforce_intel_to_others = -5
+				navy_intel_to_others = -5
+			}
+		}		
+	
+	 
+		ZAZ_kleptocracy_favor = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+				consumer_goods_factor = 0.05
+				military_factory_donations = 1
+				industrial_factory_donations = 1
+				production_speed_buildings_factor = 0.075
+			}
+		}		
+	
+	
+		eastern_troubles = {
+			picture = RAJ_private_military_complex
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.15
+				weekly_manpower = -15
+				civilian_intel_to_others = 15
+				compliance_growth = -0.1
+			}
+		}	
+		zero_army = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				experience_gain_army_factor = -0.1
+				conscription_factor = -0.1
+				offence = -0.15
+				defence = -0.15
+				army_org = -5
+			}
+		}		
+	
+	 
+		zero_army2 = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				experience_gain_army_factor = -0.1
+				conscription_factor = -0.05
+				offence = -0.15
+				defence = -0.15
+				army_org = -4
+			}
+		}
+	
+	 
+		zero_army3 = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				experience_gain_army_factor = -0.075
+				conscription_factor = -0.05
+				offence = -0.1
+				defence = -0.15
+				army_org = -4
+			}
+		}	
+	
+	 
+		zero_army4 = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				experience_gain_army_factor = -0.05
+				conscription_factor = -0.025
+				offence = -0.1
+				defence = -0.1
+				army_org = -2
+			}
+		}	
+	
+	 
+		zero_army5 = {
+			picture = chi_army_corruption
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				experience_gain_army_factor = -0.05
+				conscription_factor = -0.025
+				offence = -0.05
+				defence = -0.05
+				army_org = -2
+			}
+		}	
+	
+	 
+		george_reform_plan = {
+			picture = generic_acquire_tanks
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.025
+				army_armor_speed_factor = 0.025
+			}
+		}	
+	
+	 
+		george_reform_plan2 = {
+			picture = generic_acquire_tanks
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.035
+				army_armor_speed_factor = 0.06
+				breakthrough_factor = 0.025
+				supply_consumption_factor = 0.015
+			}
+		}	
+	
+		george_reform_plan3 = {
+			picture = generic_acquire_tanks
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.065
+				army_armor_speed_factor = 0.1
+				breakthrough_factor = 0.05
+				supply_consumption_factor = 0.035
+				coordination_bonus = 0.025
+				org_loss_when_moving = -0.05
+			}
+		}	
+	
+	 
+		goober_reform_plan = {
+			picture = generic_infantry_bonus
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1			
+
+
+
+
+
+
+
+
+			
+			modifier = {
+				army_infantry_attack_factor = 0.025
+				army_morale_factor = 0.015
+			}
+		}	
+	
+	 
+		goober_reform_plan2 = {
+			picture = generic_infantry_bonus
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			equipment_bonus = {
+				artillery_equipment = {
+					build_cost_ic = -0.05 instant = yes
+				}
+			}
+			
+			modifier = {
+				army_infantry_attack_factor = 0.025
+				army_morale_factor = 0.015
+				army_artillery_attack_factor = 0.04
+			}
+		}	
+	
+	 
+		goober_reform_plan3 = {
+			picture = generic_infantry_bonus
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			equipment_bonus = {
+				artillery_equipment = {
+					build_cost_ic = -0.05 instant = yes
+				}
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.05 instant = yes
+				}
+			}
+			
+			modifier = {
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.025
+				army_morale_factor = 0.018
+				army_artillery_attack_factor = 0.06
+				experience_gain_army_unit_factor = 0.07
+			}
+		}	
+	
+	 
+		brucer_reform_plan = {
+			picture = eng_imperial_conscription
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = 0.075
+				army_org_factor = -0.02
+			}
+		}	
+	
+	 
+		brucer_reform_plan2 = {
+			picture = eng_imperial_conscription
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = 0.14
+				army_org_factor = -0.04
+				experience_loss_factor = -0.05
+			}
+		}	
+	
+	 
+		brucer_reform_plan3 = {
+			picture = eng_imperial_conscription
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = 0.17
+				conscription = 0.015
+				army_org_factor = -0.025
+				experience_loss_factor = -0.075
+				experience_gain_army_unit_factor = 0.05
+				training_time_army_factor = 0.05
+			}
+		}	
+	
+		ZAZ_threeyearplan_fake = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_speed_industrial_complex_factor = 0.1
+			}
+		}
+
+		ZAZ_threeyearplan_fake1 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.075
+				production_speed_industrial_complex_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		ZAZ_threeyearplan_fake2 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.075
+				production_speed_industrial_complex_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				monthly_population = 0.05
+			}  
+		}
+		ZAZ_threeyearplan_fake3 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				monthly_population = 0.05
+				industrial_capacity_factory = 0.05
+			}  
+		}
+		ZAZ_threeyearplan_fake4 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				monthly_population = 0.05
+				industrial_capacity_factory = 0.05
+				research_speed_factor = 0.05
+			}  
+		}
+		ZAZ_threeyearplan_fake5 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.075
+				production_speed_industrial_complex_factor = 0.05
+				production_speed_arms_factory_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.075
+				line_change_production_efficiency_factor = 0.05
+				monthly_population = 0.05
+				industrial_capacity_factory = 0.05
+				research_speed_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+			}  
+		}
+		ZAZ_threeyearplan_fake6 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.125
+				production_speed_industrial_complex_factor = 0.05
+				production_speed_arms_factory_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.075
+				line_change_production_efficiency_factor = 0.05
+				monthly_population = 0.2
+				stability_factor = 0.1
+				industrial_capacity_factory = 0.05
+				research_speed_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+			}  
+		}
+		ZAZ_threeyearplan_fake7 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+				production_speed_industrial_complex_factor = 0.075
+				production_speed_arms_factory_factor = 0.075
+				production_factory_efficiency_gain_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				monthly_population = 0.2
+				stability_factor = 0.1
+				industrial_capacity_factory = 0.075
+				research_speed_factor = 0.05
+				production_factory_max_efficiency_factor = 0.125
+			}  
+		}
+		ZAZ_threeyearplan_fake8 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.175
+				production_speed_industrial_complex_factor = 0.075
+				production_speed_arms_factory_factor = 0.075
+				production_factory_efficiency_gain_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				monthly_population = 0.2
+				stability_factor = 0.1
+				industrial_capacity_factory = 0.075
+				research_speed_factor = 0.075
+				production_factory_max_efficiency_factor = 0.125
+			}  
+		}
+		ZAZ_threeyearplan_fake9 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.175
+				production_speed_industrial_complex_factor = 0.075
+				production_speed_arms_factory_factor = 0.075
+				production_factory_efficiency_gain_factor = 0.15
+				line_change_production_efficiency_factor = 0.1
+				monthly_population = 0.2
+				stability_factor = 0.1
+				industrial_capacity_factory = 0.075
+				research_speed_factor = 0.075
+				production_factory_max_efficiency_factor = 0.175
+			}  
+		}
+		ZAZ_ongoing_project = {
+			picture = man_five_year_plan_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_speed_buildings_factor = -0.2
+			}  
+		}
+		the_port_of_riga = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = -0.1
+				industrial_capacity_factory = -0.15
+				production_factory_start_efficiency_factor = -0.1
+				production_factory_max_efficiency_factor = -0.2
+			}
+		}	
+		the_port_of_riga1 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = -0.05
+				industrial_capacity_factory = -0.1
+				production_factory_start_efficiency_factor = -0.1
+				production_factory_max_efficiency_factor = -0.2
+			}
+		}
+		the_port_of_riga2 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = -0.05
+				industrial_capacity_factory = -0.1
+				production_factory_start_efficiency_factor = -0.05
+				production_factory_max_efficiency_factor = -0.15
+			}
+		}
+	
+	 
+		ZAZ_national_literacy_efforts = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+			removal_cost = -1
+			
+
+			modifier = {
+				research_speed_factor = 0.10
+				consumer_goods_factor = 0.1
+				stability_factor = 0.05
+			}
+		}	
+	
+	 
+		ZAZ_western_aid_arrived_idea = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				industry_repair_factor = 0.25
+				industry_free_repair_factor = 0.25	
+				production_oil_factor = 0.15
+			}
+		}	
+	
+	 
+		ZAZ_workers_support = {
+			picture = por_iberian_workers_united
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+
+			modifier = {
+				consumer_goods_factor = 0.15
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_start_efficiency_factor = -0.05 
+				production_factory_max_efficiency_factor = -0.05
+				line_change_production_efficiency_factor = -0.05
+				stability_weekly_factor = 0.001
+				democratic_drift = 0.05
+			}
+		}	
+	
+	 
+		ZAZ_roses_idea = {
+			picture = por_iberian_workers_united
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+
+			modifier = {
+				army_morale_factor = 0.05
+				industry_free_repair_factor = 0.15
+				industry_repair_factor = 0.1
+				resistance_activity = -0.05
+				global_building_slots_factor = 0.1
+				stability_weekly_factor = 0.001
+				democratic_drift = 0.05
+			}
+		}	
+	
+	 
+		ZAZ_anti_fascist_diplomacy = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+				targeted_modifier = {
+					tag = GER
+					attack_bonus_against = 0.05
+					defense_bonus_against = 0.05
+				}
+				targeted_modifier = {
+					tag = ITA
+					attack_bonus_against = 0.05
+					defense_bonus_against = 0.05
+				}
+			modifier = {
+			}
+		}	
+	
+	 
+		ZAZ_towards_marxism = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				party_popularity_stability_factor = 0.025
+				political_power_factor = 0.05
+				communism_drift = 0.03
+			}
+		}	
+	
+	 	ZAZ_food_shortages = {
+			picture = food_shortage
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				monthly_population = -0.2
+				stability_factor = -0.1
+				stability_weekly = -0.002
+				political_power_factor = -0.1
+			}
+		}
+	 	ZAZ_food_shortages1 = {
+			picture = food_shortage
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				monthly_population = -0.15
+				stability_factor = -0.05
+				stability_weekly = -0.001
+				political_power_factor = -0.05
+			}
+		}
+	 	ZAZ_food_shortages2 = {
+			picture = food_shortage
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				monthly_population = -0.1
+				political_power_factor = -0.05
+			}
+		}
+		ZAZ_our_own_agitprop_idea = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				war_support_weekly_factor = 0.002
+				weekly_casualties_war_support = 0.002
+				weekly_convoys_war_support = 0.002
+				weekly_bombing_war_support = 0.002
+			}
+		}	
+	
+	 
+		ZAZ_confiscate_their_wealth_idea = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.25
+				stability_factor = -0.1
+			}
+		}	
+	
+	 
+		ZAZ_indoctrinate_schools = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = 0.1
+				stability_factor = 0.05
+			}
+		}	
+	
+	 
+		ZAZ_market_socialism_idea = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_factory_start_efficiency_factor = 0.05
+			}
+		}	
+	
+	 
+		ZAZ_market_socialism_idea2 = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+				production_factory_start_efficiency_factor = 0.05	
+				production_factory_efficiency_gain_factor = 0.075		
+				production_speed_buildings_factor = 0.05				
+			}
+		}	
+	
+	 
+		ZAZ_market_socialism_idea3a = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+				production_factory_start_efficiency_factor = 0.075	
+				production_factory_efficiency_gain_factor = 0.1	
+				production_speed_buildings_factor = 0.075
+				monthly_population = -0.25
+			}
+		}	
+	
+	 
+		ZAZ_market_socialism_idea3b = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.075
+				production_speed_buildings_factor = 0.125
+				monthly_population = 0.1
+			}
+		}	
+	
+	 
+		ZAZ_revolution_secured_idea = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {	
+			drift_defence_factor = 0.2
+			army_core_attack_factor = 0.05
+			army_core_defence_factor = 0.05
+			}
+		}	
+	
+	 
+		new_zazu_army = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.025
+				army_defence_factor = 0.025								
+			}
+		}	
+	
+
+		dobby_reform_plan = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				convoy_raiding_efficiency_factor = 0.02
+				critical_receive_chance = -0.025
+			}
+		}	
+	
+	 
+		dobby_reform_plan2 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				convoy_raiding_efficiency_factor = 0.04
+				naval_torpedo_hit_chance_factor = 0.03
+				critical_receive_chance = -0.025
+			}
+		}	
+	
+	 
+		dobby_reform_plan3 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			equipment_bonus = {
+				ship_hull_heavy = {
+					build_cost_ic = 0.05 instant = yes
+				}
+			}
+			equipment_bonus = {
+				ship_hull_cruiser = {
+					build_cost_ic = 0.05 instant = yes
+				}
+			}
+			equipment_bonus = {
+				ship_hull_carrier = {
+					build_cost_ic = 0.05 instant = yes
+				}
+			}
+			equipment_bonus = {
+				ship_hull_submarine = {
+					build_cost_ic = 0.05 instant = yes
+				}
+			}
+			
+			modifier = {
+				convoy_raiding_efficiency_factor = 0.05
+				naval_torpedo_hit_chance_factor = 0.05
+				critical_receive_chance = -0.03
+				navy_fuel_consumption_factor = 0.05
+				naval_damage_factor = 0.025
+				naval_coordination = 0.025
+			}
+		}	
+	
+	 
+		dobby_reform_plan4 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			equipment_bonus = {
+				ship_hull_heavy = {
+					build_cost_ic = 0.05 instant = yes
+				}
+			}
+			equipment_bonus = {
+				ship_hull_cruiser = {
+					build_cost_ic = 0.05 instant = yes
+				}
+			}
+			equipment_bonus = {
+				ship_hull_carrier = {
+					build_cost_ic = 0.05 instant = yes
+				}
+			}
+			equipment_bonus = {
+				ship_hull_submarine = {
+					build_cost_ic = 0.05 instant = yes
+				}
+			}
+			
+			modifier = {
+				convoy_raiding_efficiency_factor = 0.05
+				naval_torpedo_hit_chance_factor = 0.075
+				critical_receive_chance = -0.035
+				navy_fuel_consumption_factor = 0.075
+				naval_damage_factor = 0.04
+				naval_coordination = 0.04
+			}
+		}	
+	
+	 
+		cheeses_reform_plan = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				navy_max_range_factor = 0.025
+				navy_org_factor = 0.02
+			}
+		}	
+	
+	 
+		new_zazu_navy = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				convoy_retreat_speed = 0.02
+				critical_receive_chance = 0.02
+			}
+		}	
+	
+	 
+		zazu_air_academy = {
+			picture = air_war_plans_division_focus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			equipment_bonus = {
+				small_plane_airframe = {
+					build_cost_ic = -0.08 instant = yes
+				}
+			}
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.05
+				air_accidents_factor = -0.05				
+			}
+		}	
+	
+	
+		zazu_air_academy2 = {
+			picture = air_war_plans_division_focus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			equipment_bonus = {
+				small_plane_airframe = {
+					build_cost_ic = -0.08 instant = yes
+				}
+			}
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.1
+				air_accidents_factor = -0.05		
+				air_weather_penalty = -0.1		
+				air_training_xp_gain_factor = 0.1
+			}
+		}	
+	
+	 
+		zazu_air_academy3 = {
+			picture = air_war_plans_division_focus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			equipment_bonus = {
+				small_plane_airframe = {
+					build_cost_ic = -0.08 instant = yes
+				}
+			}
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.15
+				air_accidents_factor = -0.08	
+				air_weather_penalty = -0.15		
+				air_training_xp_gain_factor = 0.15
+				air_mission_xp_gain_factor = 0.1
+			}
+		}	
+	
+	 
+		joint_operations_command = {
+			picture = generic_reserve_divisions
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			modifier = {
+			army_org_factor = 0.05
+			}
+		}	
+	
+	 
+		joint_operations_command2 = {
+			picture = generic_reserve_divisions
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			modifier = {
+			army_org_factor = 0.05
+			cas_damage_reduction = 0.05
+			}
+		}	
+	
+	 
+		joint_operations_command3 = {
+			picture = generic_reserve_divisions
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			modifier= {
+				army_org_factor = 0.05
+				cas_damage_reduction = 0.05
+				resistance_decay_on_our_occupied_states = -0.25
+				resistance_target_on_our_occupied_states = 0.15
+				resistance_damage_to_garrison_on_our_occupied_states = 0.1
+				compliance_growth_on_our_occupied_states = -0.2
+			}
+		}	
+	
+	 
+		new_zazu_airforce = {
+			picture = air_support_focus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				air_attack_factor = 0.05
+				air_defence_factor = 0.05							
+			}
+		}	
+	
+		 
+		new_zazu_airforce2 = {
+			picture = air_support_focus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				air_attack_factor = 0.05
+				air_defence_factor = 0.05
+				air_maximum_speed_factor = 0.04
+				air_intercept_efficiency = 0.04
+				air_superiority_efficiency = 0.04
+				
+			}
+		}	
+	
+		 
+		new_zazu_airforce3 = {
+			picture = air_support_focus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				air_attack_factor = 0.05
+				air_defence_factor = 0.05
+				air_maximum_speed_factor = 0.04
+				air_intercept_efficiency = 0.04
+				air_superiority_efficiency = 0.04
+				air_range_factor = 0.05
+				air_agility_factor = 0.05
+				air_fuel_consumption_factor = -0.05
+				
+			}
+		}	
+	
+		 
+		new_zazu_airforce4 = {
+			picture = air_support_focus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				air_attack_factor = 0.05
+				air_defence_factor = 0.05
+				air_maximum_speed_factor = 0.04
+				air_intercept_efficiency = 0.04
+				air_superiority_efficiency = 0.04
+				air_range_factor = 0.05
+				air_agility_factor = 0.05
+				air_fuel_consumption_factor = -0.05
+				air_cas_efficiency = 0.1
+				ground_attack_factor = 0.1
+				air_cas_present_factor = 0.15
+				air_mission_efficiency = 0.05
+			}
+		}	
+	
+		 
+		new_zazu_airforce5 = {
+			picture = air_support_focus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			equipment_bonus = {
+				small_plane_airframe = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+			
+			modifier = {
+				air_attack_factor = 0.08
+				air_defence_factor = 0.05
+				air_maximum_speed_factor = 0.05
+				air_intercept_efficiency = 0.05
+				air_superiority_efficiency = 0.05
+				air_range_factor = 0.05
+				air_agility_factor = 0.05
+				air_fuel_consumption_factor = -0.05
+				air_cas_efficiency = 0.1
+				ground_attack_factor = 0.1
+				air_cas_present_factor = 0.15
+				air_mission_efficiency = 0.05
+				air_ace_generation_chance_factor = 0.15
+				air_accidents_factor = -0.1
+				air_weather_penalty = -0.15		
+				air_training_xp_gain_factor = 0.15
+				air_mission_xp_gain_factor = 0.1
+			}
+		}	
+	
+		 
+		the_lotta_svard = {
+			picture = FIN_lotta_svard
+			allowed = {
+				always = no
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = no
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = 0.1
+				experience_loss_factor = -0.1	
+				industrial_capacity_factory = 0.05
+			}
+		}
+	
+		 
+		ZAZ_market_capitalism_idea = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = no
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				industrial_capacity_factory = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+			}
+		}
+	
+		 
+		political_nightmare = {
+			picture = zaz_great_uncertainty
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.5
+			}
+		}	
+	
+		
+		 
+		ZAZ_crusader_state_idea = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.05
+				political_power_factor = 0.1
+				drift_defence_factor = 0.05
+			}
+		}	
+	
+	
+		 
+		ZAZ_crusader_state2_idea = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.05
+				political_power_factor = 0.1
+				drift_defence_factor = 0.05
+				monthly_population = -0.1
+			}
+		}	
+	
+		 
+		ZAZ_crusader_state3_idea = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.15
+				drift_defence_factor = 0.1
+				monthly_population = -0.2
+			}
+		}	
+	
+		 
+		ZAZ_crusader_state4_idea = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.2
+				stability_factor = -0.05
+				conscription_factor = 0.1
+				drift_defence_factor = 0.25
+				monthly_population = -0.25
+				army_attack_factor = 0.05
+			}
+		}	
+	
+		 
+		ZAZ_fascist_regime_idea = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = 0.05
+			}
+		}	
+	
+		 
+		ZAZ_fascist_regime2_idea = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = 0.05
+				army_org_factor = 0.05
+				experience_gain_army_factor = 0.05
+				conscription_factor = 0.1
+			}
+		}	
+	
+		 
+		ZAZ_german_trade_agreements_idea = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				license_production_speed = 0.05
+				line_change_production_efficiency_factor = 0.1
+				consumer_goods_factor = -0.1
+			}
+		}	
+	
+		 
+		political_nightmare2 = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.25
+				political_power_gain = -0.20
+				communism_drift = 0.05
+				fascism_drift = 0.05
+				democratic_drift = 0.05
+				stability_weekly = -0.003
+			}
+		}	
+	
+		 
+		political_nightmare3 = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.175
+				political_power_gain = -0.20
+				communism_drift = 0.05
+				fascism_drift = 0.05
+				democratic_drift = 0.05
+				stability_weekly = -0.003
+			}
+		}	
+	
+		 
+		latvian_battleplan_idea = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1			
+			
+			targeted_modifier = {
+				tag = LAT
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.07
+				}
+			}
+			
+		 
+		latvian_battleplan_idea2 = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1			
+			
+			targeted_modifier = {
+				tag = LAT
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.07
+				}
+			
+			modifier = {
+				attrition = -0.025
+				acclimatization_cold_climate_gain_factor = 0.025
+				}
+			}
+			
+	
+		 
+		devalued_the_lats = {
+			picture = chi_war_of_resistance3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.12
+				stability_factor = -0.06
+			}
+		}	
+	
+	 
+		new_zazu_army2 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.025
+				army_defence_factor = 0.025				
+				army_org_factor = 0.05
+			}
+		}	
+	
+		 
+		modernized_logistics = {
+			picture = MEX_politicised_army
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				attrition = -0.05				
+			}
+		}	
+	
+		 
+		new_zazu_army3 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.025
+				army_defence_factor = 0.025				
+				army_org_factor = 0.05
+				industrial_capacity_factory = 0.05
+				experience_gain_army_unit_factor = 0.025
+			}
+		}	
+	
+		 
+		modernized_logistics2 = {
+			picture = MEX_politicised_army
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				attrition = -0.08
+				equipment_capture_factor = 0.05
+				supply_consumption_factor = -0.05
+				production_lack_of_resource_penalty_factor = -0.10 
+			}
+		}	
+	
+			 
+		profits_of_riga = {
+			picture = SOV_third_five_year_plan_civilian
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.1
+			}
+		}	
+	
+		 
+		profits_of_riga2 = {
+			picture = SOV_third_five_year_plan_civilian
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.08
+				research_speed_factor = 0.1
+			}
+		}	
+	
+		 
+		profits_of_riga3 = {
+			picture = SOV_third_five_year_plan_civilian
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.06
+				research_speed_factor = 0.1
+				local_resources_factor = 0.05					
+				global_building_slots = 1
+			}
+		}	
+	
+		 
+		profits_of_riga4 = {
+			picture = SOV_third_five_year_plan_civilian
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.04
+				research_speed_factor = 0.1
+				local_resources_factor = 0.05					
+				global_building_slots = 1
+				army_morale_factor = 0.05
+			}
+		}	
+	
+		 
+		profits_of_riga5 = {
+			picture = SOV_third_five_year_plan_civilian
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.01
+				research_speed_factor = 0.1
+				local_resources_factor = 0.05	
+				global_building_slots = 2
+				army_morale_factor = 0.05
+				stability_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}	
+	
+		 
+		rival_the_autobahn = {
+			picture = SOV_third_five_year_plan_civilian
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {		
+				production_speed_infrastructure_factor = 0.10
+				production_speed_buildings_factor = 0.05		
+			}
+		}
+	
+
+			 
+		rejuvenate_riga = {
+			picture = generic_local_self_management
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.05			
+			}
+		}	
+	
+		 
+		rejuvenate_riga2 = {
+			picture = generic_local_self_management
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.05	
+				production_lack_of_resource_penalty_factor = -0.05
+				truck_attrition_factor = -0.05
+				supply_factor = 0.05
+			}
+		}	
+	
+		 
+		rejuvenate_riga3 = {
+			picture = generic_local_self_management
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				production_lack_of_resource_penalty_factor = -0.05
+				truck_attrition_factor = -0.05
+				supply_factor = 0.05
+				consumer_goods_factor = -0.10
+			}
+		}	
+	
+		 
+		rejuvenate_riga4 = {
+			picture = generic_local_self_management
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				production_lack_of_resource_penalty_factor = -0.05
+				truck_attrition_factor = -0.05
+				supply_factor = 0.05
+				consumer_goods_factor = -0.10
+				production_factory_max_efficiency_factor = 0.05 
+				production_factory_efficiency_gain_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+			}
+		}	
+	
+				 
+	
+		 
+		the_port_of_riga3 = {
+			picture = ARG_public_works_investment
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				local_resources_factor = 0.12
+				industry_repair_factor = 0.05
+				political_power_gain = 0.1						
+				global_building_slots = 1
+				consumer_goods_factor = -0.1
+			}
+		}	
+	
+		 
+		new_zazu_economy = {
+			picture = generic_navy_bonus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.25
+				local_resources_factor = 0.2
+				political_power_gain = 0.1						
+				global_building_slots = 3
+				consumer_goods_factor = -0.20
+				trade_opinion_factor = 0.1
+				opinion_gain_monthly_factor = 0.1
+				production_lack_of_resource_penalty_factor = -0.075
+				truck_attrition_factor = -0.05
+				supply_factor = 0.05
+				production_factory_max_efficiency_factor = 0.075
+				production_factory_efficiency_gain_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				research_speed_factor = 0.125
+				army_morale_factor = 0.075
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				production_speed_infrastructure_factor = 0.1
+				industrial_capacity_factory = 0.05
+			}
+		}	
+	
+		 
+		increased_exports = {
+			picture = generic_navy_bonus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				trade_opinion_factor = 0.1
+				opinion_gain_monthly_factor = 0.1
+			}
+		}	
+	
+		 
+		capture_and_retool = {
+			picture = MEX_politicised_army
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				equipment_capture_factor = 0.3
+				attrition = -0.08
+				supply_consumption_factor = -0.08
+				production_lack_of_resource_penalty_factor = -0.25				
+			}
+		}	
+	
+		 
+		capture_and_retool2 = {
+			picture = MEX_politicised_army
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				equipment_capture_factor = 0.3
+				attrition = -0.1
+				supply_consumption_factor = -0.08
+				production_lack_of_resource_penalty_factor = -0.25		
+				unit_upkeep_attrition_factor = -0.04				
+				winter_attrition_factor = -0.1
+			}
+		}	
+	
+		 
+		capture_and_retool3 = {
+			picture = MEX_politicised_army
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				equipment_capture_factor = 0.3
+				attrition = -0.1
+				supply_consumption_factor = -0.08
+				production_lack_of_resource_penalty_factor = -0.25		
+				unit_upkeep_attrition_factor = -0.04				
+				winter_attrition_factor = -0.1	
+				river_crossing_factor = -0.12
+				breakthrough_factor = 0.06				
+			}
+		}	
+	
+		 
+		capture_and_retool4 = {
+			picture = MEX_politicised_army
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				equipment_capture_factor = 0.3
+				attrition = -0.1
+				supply_consumption_factor = -0.08
+				production_lack_of_resource_penalty_factor = -0.25		
+				unit_upkeep_attrition_factor = -0.04				
+				winter_attrition_factor = -0.1	
+				river_crossing_factor = -0.12
+				breakthrough_factor = 0.06		
+				max_planning_factor = 0.08
+				land_night_attack = 0.1
+				experience_gain_army_unit_factor = 0.06
+				sickness_chance = -0.07
+				wounded_chance_factor = -0.07
+			}
+		}	
+	
+		 
+		zazu_motherland = {
+			picture = generic_volunteer_expedition_bonus
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_core_defence_factor = 0.1
+				war_support_factor = 0.1
+			}
+		}	
+	
+
+
+
+
+
+
+
+
+		 
+		new_zazu_army3a = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.025
+				army_defence_factor = 0.025				
+				army_org_factor = 0.065
+				industrial_capacity_factory = 0.05
+				experience_gain_army_unit_factor = 0.025
+				army_speed_factor = 0.015
+				army_attack_speed_factor = 0.03
+				army_org_regain = 0.01
+			}
+		}	
+	
+		 
+		new_zazu_army3b = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.025
+				army_defence_factor = 0.025				
+				army_org_factor = 0.065
+				industrial_capacity_factory = 0.05
+				experience_gain_army_unit_factor = 0.025
+				army_speed_factor = 0.015
+				army_attack_speed_factor = 0.03
+				army_org_regain = 0.01	
+				dig_in_speed_factor = 0.1
+				experience_loss_factor = -0.075
+				max_dig_in_factor = 0.1
+			}
+		}	
+	
+		 
+		new_zazu_army3c = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.025
+				army_defence_factor = 0.025				
+				army_org_factor = 0.065
+				industrial_capacity_factory = 0.05
+				experience_gain_army_unit_factor = 0.025
+				army_speed_factor = 0.015
+				army_attack_speed_factor = 0.03
+				army_org_regain = 0.01	
+				dig_in_speed_factor = 0.1
+				experience_loss_factor = -0.075
+				max_dig_in_factor = 0.1
+				intel_from_combat_factor = 0.05
+				recon_factor_while_entrenched = 0.1
+				initiative_factor = 0.075
+				coordination_bonus = 0.01
+				local_intel_to_enemies = -0.05
+			}
+		}	
+	
+		 
+		new_zazu_army3d = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.025
+				army_defence_factor = 0.025				
+				army_org_factor = 0.065
+				industrial_capacity_factory = 0.05
+				experience_gain_army_unit_factor = 0.025
+				army_speed_factor = 0.015
+				army_attack_speed_factor = 0.03
+				army_org_regain = 0.01	
+				dig_in_speed_factor = 0.1
+				experience_loss_factor = -0.075
+				max_dig_in_factor = 0.1
+				intel_from_combat_factor = 0.05
+				recon_factor_while_entrenched = 0.1
+				initiative_factor = 0.075
+				coordination_bonus = 0.01
+				local_intel_to_enemies = -0.05
+				terrain_penalty_reduction = 0.05
+				land_night_attack = 0.05
+				acclimatization_cold_climate_gain_factor = 0.05
+				acclimatization_hot_climate_gain_factor = 0.075
+			}
+		}	
+	
+		 
+		new_zazu_army3e = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.075				
+				army_org_factor = 0.075
+				industrial_capacity_factory = 0.05
+				experience_gain_army_unit_factor = 0.025
+				army_speed_factor = 0.015
+				army_attack_speed_factor = 0.03
+				army_org_regain = 0.01	
+				dig_in_speed_factor = 0.1
+				experience_loss_factor = -0.075
+				max_dig_in_factor = 0.125
+				intel_from_combat_factor = 0.05
+				recon_factor_while_entrenched = 0.1
+				initiative_factor = 0.075
+				coordination_bonus = 0.01
+				local_intel_to_enemies = -0.05
+				terrain_penalty_reduction = 0.05
+				land_night_attack = 0.075
+				acclimatization_cold_climate_gain_factor = 0.05
+				acclimatization_hot_climate_gain_factor = 0.075	
+				surrender_limit = 0.1
+				pocket_penalty = -0.05
+				
+			}
+		}	
+	
+		 
+		ZAZ_destroyed_economy_fake = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.3
+				production_lack_of_resource_penalty_factor = 0.3	
+				industrial_capacity_dockyard = -0.3			
+				industrial_capacity_factory = -0.3
+				production_factory_efficiency_gain_factor = -0.2
+				production_factory_max_efficiency_factor = -0.2
+				production_factory_start_efficiency_factor = -0.2	
+				line_change_production_efficiency_factor = -0.1
+			}
+		}	
+	
+		 
+		ZAZ_occupation_burden_fake = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				resistance_target_on_our_occupied_states = 0.2
+				resistance_growth_on_our_occupied_states = 0.2
+				resistance_activity  = 0.2		
+				conscription_factor = -0.8
+				weekly_manpower = -500
+			}
+		}	
+	
+		 
+		ZAZ_reorganizing_army_fake = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_org_factor = -0.3
+				army_attack_factor = -0.2
+				army_defence_factor = -0.2
+				army_speed_factor = -0.2		
+				army_strength_factor = -0.2
+				air_superiority_bonus_in_combat = -0.2
+				army_morale_factor = -0.2
+				breakthrough_factor = -0.2
+				army_org_regain = -0.2
+			}
+		}	
+	
+		 
+		ZAZ_fake_supernova = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				max_planning_factor = 0.05
+			}
+		}	
+	
+	#Bandera
+		 
+		ZAZ_our_greatest_hour = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = 500
+				consumer_goods_factor = -0.15
+			}
+			targeted_modifier = {
+				tag = SOV
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = POL
+				defense_bonus_against = 0.05
+			}
+		}	
+	
+		 
+		ZAZ_our_greatest_hour1 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = 500
+				consumer_goods_factor = -0.15
+				war_support_factor = 0.1
+				weekly_casualties_war_support = 0.0005
+				army_org_factor = 0.05
+			}
+			targeted_modifier = {
+				tag = SOV
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = POL
+				defense_bonus_against = 0.05
+			}
+		}	
+	
+		 
+		ZAZ_our_greatest_hour2 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = 750
+				consumer_goods_factor = -0.15
+				war_support_factor = 0.15
+				weekly_casualties_war_support = 0.0005
+				army_org_factor = 0.05
+				army_core_defence_factor = 0.05
+				supply_combat_penalties_on_core_factor = -0.1
+				
+			}
+			targeted_modifier = {
+				tag = SOV
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = POL
+				defense_bonus_against = 0.05
+			}
+		}	
+	
+		 
+		ZAZ_our_greatest_hour3 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = 750
+				consumer_goods_factor = -0.15
+				war_support_factor = 0.25
+				weekly_casualties_war_support = 0.0005
+				army_org_factor = 0.075
+				army_core_defence_factor = 0.05
+				supply_combat_penalties_on_core_factor = -0.1
+				
+			}
+			targeted_modifier = {
+				tag = SOV
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = POL
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+		}	
+	
+		 
+		ZAZ_our_greatest_hour4 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = 750
+				consumer_goods_factor = -0.15
+				war_support_factor = 0.25
+				weekly_casualties_war_support = 0.0005
+				army_org_factor = 0.1
+				army_core_defence_factor = 0.05
+				supply_combat_penalties_on_core_factor = -0.1
+				
+			}
+			targeted_modifier = {
+				tag = SOV
+				attack_bonus_against = 0.125
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = POL
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+		}	
+	
+		 
+		ZAZ_the_ukrainian_rebirth = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_speed_factor = 0.05
+				army_attack_against_major_factor = 0.05
+				fascism_drift = 0.01
+				stability_weekly = 0.001
+			}
+		}	
+	
+	 
+		ZAZ_the_ukrainian_rebirth1 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_speed_factor = 0.05
+				army_attack_against_major_factor = 0.05
+				fascism_drift = 0.01
+				stability_weekly = 0.001	
+				base_fuel_gain_factor = 0.1
+				army_fuel_consumption_factor = -0.1
+				
+			}
+		}	
+	
+		 
+		ZAZ_the_ukrainian_rebirth2 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_speed_factor = 0.05
+				army_attack_against_major_factor = 0.05
+				fascism_drift = 0.01
+				stability_weekly = 0.001
+				base_fuel_gain_factor = 0.1
+				army_fuel_consumption_factor = -0.1
+				no_supply_grace = 50
+				truck_attrition_factor = -0.05
+			}
+		}	
+	
+		 
+		ZAZ_the_ukrainian_rebirth3 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_speed_factor = 0.05
+				army_attack_against_major_factor = 0.05
+				fascism_drift = 0.01
+				stability_weekly = 0.001
+				base_fuel_gain_factor = 0.1
+				army_fuel_consumption_factor = -0.1
+				no_supply_grace = 50
+				truck_attrition_factor = -0.05
+				encryption_factor = 0.3
+				decryption_factor = 0.3
+				drift_defence_factor = 0.25
+				surrender_limit = 0.2
+			}
+		}	
+	
+		 
+		ZAZ_in_this_together = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				industrial_capacity_factory = 0.1
+				stability_factor = -0.05
+			}
+		}	
+	
+	 
+		ZAZ_in_this_together1 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				industrial_capacity_factory = 0.1
+				production_speed_buildings_factor = 0.05
+			}
+		}	
+	
+		 
+		ZAZ_in_this_together2 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				industrial_capacity_factory = 0.15
+				research_speed_factor = -0.025
+				production_speed_buildings_factor = 0.1
+				stability_factor = -0.025
+				consumer_goods_factor = -0.10
+			}
+		}	
+	
+		 
+		ZAZ_in_this_together3 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				industrial_capacity_factory = 0.15
+				research_speed_factor = -0.01
+				production_speed_buildings_factor = 0.125
+				stability_factor = -0.02
+				consumer_goods_factor = -0.125
+			}
+		}	
+	
+		 
+		SOV_missing_food = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				monthly_population = -0.15
+				stability_factor = -0.1
+				research_speed_factor = -0.1
+			}
+		}	
+	
+		 
+		ZAZ_extra_food = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				monthly_population = 0.25
+				stability_factor = 0.1
+			}
+		}	
+	
+		 
+		UKR_for_freedom = {
+			picture = generic_victors_of_ww1
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+			}
+		}	
+	
+		 
+		UKR_for_freedom1 = {
+			picture = generic_victors_of_ww1
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05	
+				army_org_factor = 0.1
+				cas_damage_reduction = 0.1
+				
+			}
+		}	
+	
+		 
+		UKR_for_freedom2 = {
+			picture = generic_victors_of_ww1
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05	
+				army_org_factor = 0.1
+				cas_damage_reduction = 0.1
+				army_morale_factor = 0.05
+				army_strength_factor = 0.05
+			}
+		}	
+	
+		 
+		UKR_for_freedom3 = {
+			picture = generic_victors_of_ww1
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05	
+				army_org_factor = 0.1
+				cas_damage_reduction = 0.1
+				army_morale_factor = 0.05
+				army_strength_factor = 0.05
+				army_speed_factor = 0.05	
+				army_org_regain = 0.05
+			}
+		}	
+	
+		 
+		UKR_for_freedom4 = {
+			picture = generic_victors_of_ww1
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05	
+				army_org_factor = 0.1
+				cas_damage_reduction = 0.1
+				army_morale_factor = 0.05
+				army_strength_factor = 0.05
+				army_speed_factor = 0.05	
+				army_org_regain = 0.05
+				dig_in_speed_factor = 0.1
+				max_dig_in_factor = 0.1
+			}
+		}	
+	
+		 
+		UKR_for_freedom5 = {
+			picture = generic_victors_of_ww1
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05	
+				army_org_factor = 0.1
+				cas_damage_reduction = 0.1
+				army_morale_factor = 0.05
+				army_strength_factor = 0.05
+				army_speed_factor = 0.05	
+				army_org_regain = 0.05
+				dig_in_speed_factor = 0.1
+				max_dig_in_factor = 0.1
+				max_planning_factor = 0.05
+				planning_speed = 0.1
+			}
+		}	
+	
+		 
+		UKR_for_freedom6 = {
+			picture = generic_victors_of_ww1
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05	
+				army_org_factor = 0.1
+				cas_damage_reduction = 0.1
+				army_morale_factor = 0.05
+				army_strength_factor = 0.05
+				army_speed_factor = 0.05	
+				army_org_regain = 0.05
+				dig_in_speed_factor = 0.1
+				max_dig_in_factor = 0.1
+				max_planning_factor = 0.05
+				planning_speed = 0.1
+				pocket_penalty = -0.15
+				experience_loss_factor = -0.15			
+				initiative_factor = 0.1
+			}
+		}	
+	
+		 
+		UKR_for_freedom7 = {
+			picture = generic_victors_of_ww1
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = 0.15
+				cas_damage_reduction = 0.15
+				army_morale_factor = 0.1
+				army_strength_factor = 0.1
+				army_speed_factor = 0.1	
+				army_org_regain = 0.1
+				dig_in_speed_factor = 0.15
+				max_dig_in_factor = 0.15
+				max_planning_factor = 0.1
+				planning_speed = 0.15
+				pocket_penalty = -0.2
+				experience_loss_factor = -0.2			
+				initiative_factor = 0.15
+			}
+		}	
+	
+		 
+		ZAZ_operation_ongoing = {
+			picture = generic_supply_lines
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_org_factor = 0.01
+			}
+		}	
+	
+		 
+		SOV_the_rapture = {
+			picture = bul_zveno
+		
+			allowed = {
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = -0.25
+				army_defence_factor = -0.25
+				army_org_factor = -0.25
+				army_org_regain = -0.25
+			}
+		}	
+	
+		 
+		UKR_to_the_last = {
+			picture = eng_imperial_conscription
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				surrender_limit = 1
+			}
+		}	
+	
+		 
+		ZAZ_chemical_weapons_idea = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_org_factor = -0.15
+				attrition = 0.1
+				army_attack_factor = 0.2
+				army_defence_factor = -0.05
+				army_org_regain = -0.1
+			}
+		}	
+		ZAZ_all_eyes_on_zazu = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.1
+				political_power_factor = -0.15
+				drift_defence_factor  = -0.1
+				stability_weekly_factor  = -0.0025
+			}
+		}
+		ZAZ_all_eyes_on_zazu1 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.08
+				political_power_factor = -0.125
+				drift_defence_factor  = -0.08
+				stability_weekly_factor  = -0.002
+			}
+		}
+		ZAZ_all_eyes_on_zazu2 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.06
+				political_power_factor = -0.1
+				drift_defence_factor  = -0.06
+				stability_weekly_factor  = -0.0015
+			}
+		}
+		ZAZ_all_eyes_on_zazu3 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.04
+				political_power_factor = -0.075
+				drift_defence_factor  = -0.04
+				stability_weekly_factor  = -0.001
+			}
+		}
+		ZAZ_all_eyes_on_zazu4 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.02
+				political_power_factor = -0.05
+				drift_defence_factor  = -0.02
+				stability_weekly_factor  = -0.001
+			}
+		}
+		ZAZ_transitioning_economy_fake = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.5
+				line_change_production_efficiency_factor = -0.125
+				production_factory_max_efficiency_factor = -0.175
+				production_factory_efficiency_gain_factor = -0.15
+				production_factory_start_efficiency_factor = -0.2
+				industrial_capacity_factory = -0.25
+				industrial_capacity_dockyard = -0.25
+				production_lack_of_resource_penalty_factor = 0.2
+			}
+		}
+		ZAZ_zazukrnomics_fake = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+			}
+		}		
+		ZAZ_zazukrnomics_fake1 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = 0.1
+			}
+		}
+		ZAZ_transitioning_economy_fake1 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.4
+				line_change_production_efficiency_factor = -0.125
+				production_factory_max_efficiency_factor = -0.175
+				production_factory_efficiency_gain_factor = -0.15
+				production_factory_start_efficiency_factor = -0.2
+				industrial_capacity_factory = -0.25
+				industrial_capacity_dockyard = -0.25
+				production_lack_of_resource_penalty_factor = 0.2
+			}
+		} 
+		ZAZ_transitioning_economy_fake2 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.4
+				line_change_production_efficiency_factor = -0.125
+				production_factory_max_efficiency_factor = -0.175
+				production_factory_efficiency_gain_factor = -0.15
+				production_factory_start_efficiency_factor = -0.2
+				industrial_capacity_factory = -0.25
+				industrial_capacity_dockyard = -0.25
+				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		ZAZ_transitioning_economy_fake3 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.4
+				line_change_production_efficiency_factor = -0.125
+				production_factory_max_efficiency_factor = -0.175
+				production_factory_efficiency_gain_factor = -0.10
+				production_factory_start_efficiency_factor = -0.15
+				industrial_capacity_factory = -0.2
+				industrial_capacity_dockyard = -0.25
+				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		ZAZ_transitioning_economy_fake4 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.3
+				line_change_production_efficiency_factor = -0.05
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_efficiency_gain_factor = -0.10
+				production_factory_start_efficiency_factor = -0.15
+				industrial_capacity_factory = -0.2
+				industrial_capacity_dockyard = -0.25
+				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		ZAZ_transitioning_economy_fake5 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.3
+				line_change_production_efficiency_factor = -0.05
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_efficiency_gain_factor = -0.10
+				production_factory_start_efficiency_factor = -0.15
+				industrial_capacity_factory = -0.2
+				industrial_capacity_dockyard = -0.1
+				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		ZAZ_transitioning_economy_fake6 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.3
+				line_change_production_efficiency_factor = -0.05
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_efficiency_gain_factor = -0.10
+				production_factory_start_efficiency_factor = -0.075
+				industrial_capacity_factory = -0.2
+				industrial_capacity_dockyard = -0.1
+				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		ZAZ_transitioning_economy_fake7 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+				line_change_production_efficiency_factor = -0.05
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_efficiency_gain_factor = -0.10
+				production_factory_start_efficiency_factor = -0.075
+				industrial_capacity_factory = -0.2
+				industrial_capacity_dockyard = -0.1
+				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		ZAZ_transitioning_economy_fake8 = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+				line_change_production_efficiency_factor = -0.05
+				production_factory_max_efficiency_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_start_efficiency_factor = -0.025
+				industrial_capacity_factory = -0.2
+				industrial_capacity_dockyard = -0.1
+				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		ZAZ_transitioning_economy_timed = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				line_change_production_efficiency_factor = -0.05
+				production_factory_max_efficiency_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_start_efficiency_factor = -0.025
+				industrial_capacity_factory = -0.2
+				industrial_capacity_dockyard = -0.1
+				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		ZAZ_ukrzaliznytsia_idea = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+				has_war = no
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_rail_way_factor  = 0.1
+				production_speed_infrastructure_factor = 0.1
+			}
+		}
+		KBK_after_end = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.5
+				production_factory_efficiency_gain_factor = -0.5
+				production_factory_max_efficiency_factor = -0.5
+				production_factory_start_efficiency_factor = -0.5
+				production_speed_buildings_factor = -0.5
+				industrial_capacity_dockyard = -0.5
+				industrial_capacity_factory = -0.5
+				conscription_factor = -0.5
+				stability_factor = -0.5
+				war_support_factor = -0.5
+			}
+		}	
+	
+		 
+		OVO_ruin = {
+			picture = generic_devalue_currency
+		
+			allowed = {
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.5
+				production_factory_efficiency_gain_factor = -0.75
+				production_speed_buildings_factor = -0.75
+				industrial_capacity_factory = -0.75
+				conscription_factor = -0.8
+			}
+		}	
+	
+         
+		DON_economy = {
+			picture = ARG_economic_reactivation
+		
+			allowed = {
+			}
+
+
+
+
+
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+
+
+
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+
+
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+				industrial_capacity_factory = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				stability_factor = 0.05
+				monthly_population = 0.1
+			}
+		}	
+	
+		 
+		KAL_volga = {
+			picture = HABSBURG_cavalry
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.1
+				army_core_defence_factor = 0.2
+				monthly_population = 0.1
+			}
+		}	
+	
+		 
+		KAL_grain_idea = {
+			picture = HABSBURG_cavalry
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				monthly_population = 0.05
+				state_resources_factor = 0.05
+			}
+		}	
+	
+		 
+		KAL_grain_idea1 = {
+			picture = HABSBURG_cavalry
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				monthly_population = 0.15
+				state_resources_factor = 0.1
+				stability_factor = 0.05
+			}
+		}	
+	
+		 
+		KAL_grain_idea2 = {
+			picture = HABSBURG_cavalry
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				monthly_population = 0.175
+				state_resources_factor = 0.125
+				stability_factor = 0.05
+				local_factories = 0.05
+			}
+		}	
+	
+		 
+		KAR_freedom = {
+			picture = FIN_academic_karelian_society
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_core_attack_factor = 0.3
+				army_core_defence_factor = 0.3
+			}
+		}	
+	
+		 
+		KAR_pro_finland = {
+			picture = SWE_save_finland
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.1
+				stability_weekly_factor = -0.001
+			}
+		}	
+	
+		 
+		CIN_melting = {
+			picture = RAJ_partition_chaos_bad
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.25
+				stability_weekly_factor = -0.002
+				army_org_factor = -0.3
+				industrial_capacity_factory = -0.3
+			}
+		}	
+	
+		 
+		AZR_exploited = {
+			picture = GER_economy_of_conquest
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				cic_to_overlord_factor = 0.2
+				mic_to_overlord_factor = 0.2
+				extra_trade_to_overlord_factor = 0.5
+				consumer_goods_factor = 0.25
+			}
+		}	
+	
+		AZR_whispers = {
+			picture = SPR_crush_the_revolution
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.25
+				drift_defence_factor = -0.25
+				war_support_factor = -0.25
+				communism_drift = 0.04
+				democratic_drift = 0.04
+			}
+		}
+		 
+		AZR_baron_without_oil = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.3
+				industrial_capacity_factory = -0.3
+				production_factory_efficiency_gain_factor = -0.3
+				production_lack_of_resource_penalty_factor = 0.3
+				production_oil_factor = -0.5
+			}
+		}
+
+		AZR_low_army_loyalty = {
+			picture = RAJ_red_in_the_shadows
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_org_factor = -0.4
+				army_attack_factor = -0.2
+				army_defence_factor  = -0.2
+			}
+		}
+		
+		ARM_military_state = {
+			picture = generic_women_in_the_army
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = 100
+				conscription = 0.01
+				consumer_goods_factor = 0.1
+			}
+		}	
+		
+		ARM_expel_the_turk = {
+			picture = FRA_army_of_aggression_focus
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			targeted_modifier = {
+				tag = TUR
+				attack_bonus_against = 0.3
+				defense_bonus_against = 0.3
+			}
+			targeted_modifier = {
+				tag = AZR
+				attack_bonus_against = 0.3
+				defense_bonus_against = 0.3
+			}
+			modifier = {
+				terrain_penalty_reduction = 0.2
+				attrition = -0.2
+			}
+		}	
+	
+		ARM_survival = {
+			picture = SPR_torchbearers_of_tomorrow
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_core_defence_factor = 0.05
+				army_core_attack_factor = 0.05
+				surrender_limit = 1
+			}
+		}	
+		 
+		ARM_weak_economy = {
+			picture = usa_great_depression_3
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.1
+				production_factory_max_efficiency_factor = -0.15
+				production_speed_buildings_factor = -0.2
+				industry_repair_factor = -0.2
+				industrial_capacity_factory = -0.1
+				production_factory_start_efficiency_factor = -0.3
+			}
+		}	
+		
+		TAY_duty = {
+			picture = generic_license_production
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				winter_attrition_factor = -0.2
+				acclimatization_cold_climate_gain_factor = 0.2
+				army_core_defence_factor = 0.1
+				army_core_attack_factor = 0.1
+				breakthrough_factor = 0.05
+			}
+		}	
+	
+		 
+			KOM_arctic = {
+			picture = generic_navy_cruiser_warfare
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			equipment_bonus = {
+				ship_hull_heavy = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			equipment_bonus = {
+				ship_hull_cruiser = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			equipment_bonus = {
+				ship_hull_carrier = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			equipment_bonus = {
+				ship_hull_submarine = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			modifier = {
+				industrial_capacity_dockyard = 0.3
+			}
+		}	
+	
+		 
+			DAG_emirate = {
+			picture = NOR_complacent_cabinet_ns
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				political_power_factor = -0.1
+			}
+		}	
+	
+		 
+			LAT_forest = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.15
+				stability_weekly_factor = -0.002
+				industrial_capacity_factory = -0.25
+			}
+		}	
+	
+		 
+			EST_city = {
+			picture = generic_economic_increase
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.2
+				production_speed_buildings_factor = 0.2
+				industrial_capacity_factory = 0.2
+				industrial_factory_donations = 2
+				military_factory_donations = 2
+				stability_factor = 0.2
+			}
+		}	
+	
+		 
+			TAT_tatar_economics = {
+			picture = HABSBURG_economy
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_max_efficiency_factor = 0.05
+				industrial_capacity_factory = -0.05
+				production_speed_buildings_factor = -0.05
+				production_factory_start_efficiency_factor = 0.1
+			}
+		}	
+	
+		 
+			BSK_south_ural = {
+			picture = SWI_spirit_of_helvetia_aggressive_war
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.1
+				army_defence_factor = 0.05
+				industrial_capacity_factory = 0.05
+				attrition = -0.05
+			}
+		}	
+	
+		 
+			YAM_middle = {
+			picture = generic_fortify_the_borders
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_defence_factor = 0.1
+				acclimatization_hot_climate_gain_factor = 0.2
+			}
+		}	
+	
+		 
+			KHA_many = {
+			picture = FRA_scw_intervention_republicans_focus
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = 0.2
+				conscription_factor = 0.25
+				training_time_army_factor = -0.2
+				industrial_capacity_factory = -0.05
+			}
+		}	
+	
+		 
+		ALT_pale_horse = {
+			picture = BEL_legacy_of_the_great_war
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				terrain_penalty_reduction = 0.3
+				breakthrough_factor = 0.3
+				coordination_bonus = 0.05
+				initiative_factor = 0.1
+			}
+		}	
+	
+		 
+		BYA_resources = {
+			picture = ARG_resource_extration_focus
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				state_resources_factor = 0.15
+				trade_opinion_factor = 0.15
+				stability_factor = 0.1
+				political_power_factor = 0.10
+			}
+		}	
+	
+		 
+		FER_amur = {
+			picture = generic_improved_industries
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				consumer_goods_factor = 0.05
+				stability_factor = 0.1
+				monthly_population = 0.1
+			}
+		}	
+	
+		 
+		YAK_nothing = {
+			picture = POL_disjointed_industry
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = -0.8
+				consumer_goods_factor = 0.8
+				stability_factor = -0.5
+				war_support_factor = -0.5
+				production_factory_efficiency_gain_factor = -0.8
+				industrial_capacity_dockyard = -0.8
+				industrial_capacity_factory = -0.8
+				army_org_factor = -0.4
+			}
+		}	
+	
+		 
+		KAZ_reckoning = {
+			picture = anti_soviet_pact
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.25
+				stability_weekly_factor = -0.0025
+				fascism_drift = 0.04
+				communism_drift = 0.04
+				army_org_factor = -0.2
+			}
+		}	
+	
+		 
+		ZAZ_tiny_output_recov_ukraine = {
+			picture = anti_soviet_pact
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.3
+				production_lack_of_resource_penalty_factor = 0.3	
+				industrial_capacity_dockyard = -0.3
+				industrial_capacity_factory = -0.25
+				production_factory_efficiency_gain_factor = -0.2
+				production_factory_max_efficiency_factor = -0.2
+				production_factory_start_efficiency_factor = -0.2	
+				line_change_production_efficiency_factor = -0.1
+			}
+		}	
+	
+		 
+		ZAZ_tiny_resource_recov_ukraine = {
+			picture = anti_soviet_pact
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.3
+				production_lack_of_resource_penalty_factor = 0.25
+				industrial_capacity_dockyard = -0.3
+				industrial_capacity_factory = -0.3
+				production_factory_efficiency_gain_factor = -0.2
+				production_factory_max_efficiency_factor = -0.2
+				production_factory_start_efficiency_factor = -0.2	
+				line_change_production_efficiency_factor = -0.1
+			}
+		}	
+	
+		 
+		KBK_after_end1 = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.45
+				production_factory_efficiency_gain_factor = -0.45
+				production_factory_max_efficiency_factor = -0.45
+				production_factory_start_efficiency_factor = -0.45
+				production_speed_buildings_factor = -0.45
+				industrial_capacity_dockyard = -0.45
+				industrial_capacity_factory = -0.45
+				conscription_factor = -0.45
+				stability_factor = -0.45
+				war_support_factor = -0.45
+			}
+		}	
+	
+		 
+			EST_city1 = {
+			picture = generic_economic_increase
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+
+
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.25
+				production_speed_buildings_factor = 0.25
+				industrial_capacity_factory = 0.25
+				industrial_factory_donations = 2
+				military_factory_donations = 2
+				stability_factor = 0.25
+			}
+		}	
+	
+		 
+			LAT_forest1 = {
+			picture = chi_army_corruption3
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+
+
+
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.125
+				stability_weekly_factor = -0.002
+				industrial_capacity_factory = -0.225
+			}
+		}
+	}
+		hidden_ideas = {
+		SOV_LOSE_NOW = {
+			picture = ""
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = -0.1
+				army_defence_factor = -0.1
+				army_org_factor = -0.1
+				army_org_regain = -0.1
+				breakthrough_factor = -0.1
+				coordination_bonus = -0.02
+				initiative_factor = -0.1
+				land_night_attack = -0.1
+				experience_loss_factor = 0.2
+				pocket_penalty = 0.2
+			}
+		}	
+	}		
+}

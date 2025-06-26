@@ -1,0 +1,35 @@
+
+state = {
+	id=808
+	name="Riga"
+	resources={
+		steel=6.000
+		oil=1.000
+	}
+
+	history = {
+		owner = ZAZ
+		victory_points = { 9340 20 }
+		victory_points = { 13376 8 }
+		victory_points = { 13377 1 }
+		
+		buildings = {
+			infrastructure = 3 #was: 5
+			arms_factory = 1
+			industrial_complex = 4
+			air_base = 2
+			9340 = {
+				naval_base = 5
+			}
+
+		}
+		add_core_of = ZAZ
+	}
+
+	provinces = {
+		9340 13376 13377 
+	}
+	manpower=557182
+	buildings_max_level_factor=1.000
+	state_category=city
+}

@@ -1,0 +1,33 @@
+state = {
+	id = 1047
+	name = "Maku"
+	manpower = 36581
+	
+	state_category = rural
+	
+	resources = {
+	}
+
+	history = {
+
+		owner = PER
+		add_core_of = PER
+		add_core_of = AZR
+
+		victory_points = {
+			1636 1
+		}
+		
+		buildings = {
+			infrastructure = 1
+			
+		}
+		
+	}
+
+	provinces = {
+		1636
+	}
+
+	local_supplies = 0.0 
+}

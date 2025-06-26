@@ -1,0 +1,475 @@
+ZAZ_eastern_resistance5_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.15
+	attrition = 0.1
+	local_org_regain = -0.2
+}
+ZAZ_eastern_resistance4_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.125
+	attrition = 0.075
+	local_org_regain = -0.15
+}
+ZAZ_eastern_resistance3_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.1
+	attrition = 0.05
+	local_org_regain = -0.1
+}
+ZAZ_eastern_resistance2_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.1
+	attrition = 0.025
+	local_org_regain = -0.05
+}
+ZAZ_eastern_resistance1_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.05
+	local_org_regain = -0.05
+}
+ZAZ_kleptocracy = {
+	enable = { always = yes }
+
+	icon = GFX_idea_ETH_corrupt_bureaucracy
+	
+		party_popularity_stability_factor = ZAZ_klept_party_stability
+		political_power_factor = ZAZ_klept_ppfactor
+		political_power_gain = ZAZ_klept_ppgain
+		stability_factor = ZAZ_klept_stability
+		war_support_factor = ZAZ_klept_ws
+		drift_defence_factor = ZAZ_klept_driftdefence
+		communism_drift = ZAZ_klept_Cdrift
+		fascism_drift = ZAZ_klept_Fdrift
+		democratic_drift = ZAZ_klept_Ddrift
+		neutrality_drift = ZAZ_klept_Ndrift
+		military_factory_donations = ZAZ_klept_MILdonation
+		industrial_factory_donations - ZAZ_klept_CIVdonation
+		consumer_goods_expected_value = ZAZ_klept_consumergoods
+		production_oil_factor = ZAZ_klept_oil
+		airforce_intel_to_others = ZAZ_klept_air_intel
+		army_intel_to_others = ZAZ_klept_army_intel
+		civilian_intel_to_others = ZAZ_klept_civ_intel
+		navy_intel_to_others = ZAZ_klept_navy_intel
+		unit_infantry_design_cost_factor = ZAZ_klept_infantrycost
+		unit_artillery_design_cost_factor = ZAZ_klept_artillerycost
+		production_speed_buildings_factor = ZAZ_klept_buildspeed
+		country_resource_tungsten = ZAZ_klept_tungsten
+		country_resource_steel = ZAZ_klept_steel
+}
+ZAZ_zazunomics ={
+	enable = { always = yes }
+	
+	icon = GFX_idea_SOV_fourth_five_year_plan
+		
+		stability_factor = ZAZ_typ_stab
+		consumer_goods_factor = ZAZ_typ_congoodsfactor
+		production_lack_of_resource_penalty_factor = ZAZ_typ_resourcelackpenalty	
+		industrial_capacity_factory = ZAZ_typ_facout
+		production_factory_efficiency_gain_factor = ZAZ_typ_effgain
+		production_factory_max_efficiency_factor = ZAZ_typ_maxeff
+		production_factory_start_efficiency_factor = ZAZ_typ_starteff
+		line_change_production_efficiency_factor = ZAZ_typ_line_effchange
+		production_speed_arms_factory_factor = ZAZ_typ_milfac_buildspeed
+		production_speed_industrial_complex_factor = ZAZ_typ_civfac_buildspeed
+		monthly_population = ZAZ_typ_monpop
+		research_speed_factor = ZAZ_typ_research
+}
+ZAZ_army_spirit = {
+	enable = { always = yes }
+
+	icon = GFX_idea_zaz_the_army
+	
+		army_attack_factor = ZAZ_army_attack_factor 
+		army_defence_factor	= ZAZ_army_defence_factor			
+		army_org_factor = ZAZ_army_org_factor
+		industrial_capacity_factory = ZAZ_industrial_capacity_factory
+		experience_gain_army_unit_factor = ZAZ_experience_gain_army_unit_factor
+		army_speed_factor = ZAZ_army_speed_factor
+		army_attack_speed_factor = ZAZ_army_attack_speed_factor
+		army_org_regain = ZAZ_army_org_regain
+		dig_in_speed_factor = ZAZ_dig_in_speed_factor
+		experience_loss_factor = ZAZ_experience_loss_factor 
+		max_dig_in_factor = ZAZ_max_dig_in_factor 
+		intel_from_combat_factor = ZAZ_intel_from_combat_factor 
+		recon_factor_while_entrenched = ZAZ_recon_factor_while_entrenched 
+		initiative_factor = ZAZ_initiative_factor 
+		coordination_bonus = ZAZ_coordination_bonus 
+		local_intel_to_enemies = ZAZ_local_intel_to_enemies
+		terrain_penalty_reduction = ZAZ_terrain_penalty_reduction
+		land_night_attack = ZAZ_land_night_attack 
+		acclimatization_cold_climate_gain_factor = ZAZ_acclimatization_cold_climate_gain_factor 
+		acclimatization_hot_climate_gain_factor = ZAZ_acclimatization_hot_climate_gain_factor
+		surrender_limit = ZAZ_surrender_limit
+		pocket_penalty = ZAZ_pocket_penalty 
+		
+		equipment_capture_factor = ZAZ_equipment_capture_factor 
+		attrition = ZAZ_attrition 
+		supply_consumption_factor = ZAZ_supply_consumption_factor 
+		production_lack_of_resource_penalty_factor = ZAZ_production_lack_of_resource_penalty_factor
+		unit_upkeep_attrition_factor = ZAZ_unit_upkeep_attrition_factor			
+		winter_attrition_factor = ZAZ_winter_attrition_factor
+		river_crossing_factor = ZAZ_river_crossing_factor 
+		breakthrough_factor = ZAZ_breakthrough_factor 	
+		max_planning_factor = ZAZ_max_planning_factor 
+		sickness_chance = ZAZ_sickness_chance
+		wounded_chance_factor = ZAZ_wounded_chance_factor
+}
+ZAZ_airforce_spirit = {
+	enable = { always = yes }
+
+	icon = GFX_idea_zaz_the_airforce
+	
+		air_attack_factor = ZAZ_air_attack_factor
+		air_defence_factor = ZAZ_air_defence_factor
+		air_maximum_speed_factor = ZAZ_air_maximum_speed_factor
+		air_intercept_efficiency = ZAZ_air_intercept_efficiency
+		air_superiority_efficiency = ZAZ_air_superiority_efficiency
+		air_range_factor = ZAZ_air_range_factor
+		air_agility_factor = ZAZ_air_agility_factor
+		air_fuel_consumption_factor = ZAZ_air_fuel_consumption_factor
+		air_cas_efficiency = ZAZ_air_cas_efficiency
+		ground_attack_factor = ZAZ_ground_attack_factor
+		air_cas_present_factor = ZAZ_air_cas_present_factor
+		air_mission_efficiency = ZAZ_air_mission_efficiency
+		air_ace_generation_chance_factor = ZAZ_air_ace_generation_chance_factor
+		air_accidents_factor = ZAZ_air_accidents_factor
+		air_weather_penalty = ZAZ_air_weather_penalty	
+		air_training_xp_gain_factor = ZAZ_air_training_xp_gain_factor
+		air_mission_xp_gain_factor = ZAZ_air_mission_xp_gain_factor
+		ace_effectiveness_factor = ZAZ_ace_effectiveness_factor
+		air_interception_detect_factor = ZAZ_air_interception_detect_factor
+		air_close_air_support_org_damage_factor = ZAZ_air_close_air_support_org_damage_factor
+		air_night_penalty = ZAZ_air_night_penalty
+		air_wing_xp_loss_when_killed_factor = ZAZ_air_wing_xp_loss_when_killed_factor
+		army_bonus_air_superiority_factor = ZAZ_army_bonus_air_superiority_factor
+		enemy_army_bonus_air_superiority_factor = ZAZ_enemy_army_bonus_air_superiority_factor
+}
+
+ZAZ_supernova = {
+	enable = { always = yes }
+
+	icon = GFX_idea_zaz_the_army
+	
+		army_attack_factor = ZAZ_S_army_attack_factor 
+		army_defence_factor	= ZAZ_S_army_defence_factor			
+		army_org_factor = ZAZ_S_army_org_factor
+		industrial_capacity_factory = ZAZ_S_industrial_capacity_factory
+		experience_gain_army_unit_factor = ZAZ_S_experience_gain_army_unit_factor
+		army_speed_factor = ZAZ_S_army_speed_factor
+		army_attack_speed_factor = ZAZ_S_army_attack_speed_factor
+		army_org_regain = ZAZ_S_army_org_regain
+		dig_in_speed_factor = ZAZ_S_dig_in_speed_factor
+		experience_loss_factor = ZAZ_S_experience_loss_factor 
+		max_dig_in_factor = ZAZ_S_max_dig_in_factor 
+		intel_from_combat_factor = ZAZ_S_intel_from_combat_factor 
+		recon_factor_while_entrenched = ZAZ_S_recon_factor_while_entrenched 
+		initiative_factor = ZAZ_S_initiative_factor 
+		coordination_bonus = ZAZ_S_coordination_bonus 
+		local_intel_to_enemies = ZAZ_S_local_intel_to_enemies
+		terrain_penalty_reduction = ZAZ_S_terrain_penalty_reduction
+		land_night_attack = ZAZ_S_land_night_attack 
+		acclimatization_cold_climate_gain_factor = ZAZ_S_acclimatization_cold_climate_gain_factor 
+		acclimatization_hot_climate_gain_factor = ZAZ_S_acclimatization_hot_climate_gain_factor
+		surrender_limit = ZAZ_S_surrender_limit
+		pocket_penalty = ZAZ_S_pocket_penalty 
+		
+		equipment_capture_factor = ZAZ_S_equipment_capture_factor 
+		attrition = ZAZ_S_attrition 
+		supply_consumption_factor = ZAZ_S_supply_consumption_factor 
+		production_lack_of_resource_penalty_factor = ZAZ_S_production_lack_of_resource_penalty_factor
+		unit_upkeep_attrition_factor = ZAZ_S_unit_upkeep_attrition_factor			
+		winter_attrition_factor = ZAZ_S_winter_attrition_factor
+		river_crossing_factor = ZAZ_S_river_crossing_factor 
+		breakthrough_factor = ZAZ_S_breakthrough_factor 	
+		max_planning_factor = ZAZ_S_max_planning_factor 
+		sickness_chance = ZAZ_S_sickness_chance
+		wounded_chance_factor = ZAZ_S_wounded_chance_factor
+}
+ZAZ_occupation_burden = {
+	enable = { always = yes }
+
+	icon = GFX_idea_SWE_varnplikt
+	
+		resistance_target_on_our_occupied_states = ZAZ_resistance_target_on_our_occupied_states
+		resistance_growth_on_our_occupied_states = ZAZ_resistance_growth_on_our_occupied_states
+		resistance_activity  = ZAZ_resistance_activity		
+		conscription_factor = ZAZ_occupation_conscription_factor
+		weekly_manpower = ZAZ_occupation_weekly_manpower
+}
+ZAZ_reorganizing_army = {
+	enable = { always = yes }
+
+	icon = GFX_idea_generic_army_problems
+	
+		army_org_factor = ZAZ_re_army_org_factor
+		army_attack_factor = ZAZ_re_army_attack_factor
+		army_defence_factor = ZAZ_re_army_defence_factor
+		army_speed_factor = ZAZ_re_army_speed_factor	
+		army_strength_factor = ZAZ_re_army_strength_factor
+		air_superiority_bonus_in_combat = ZAZ_re_air_superiority_bonus_in_combat
+		army_morale_factor = ZAZ_re_army_morale_factor
+		breakthrough_factor = ZAZ_re_breakthrough_factor
+		army_org_regain = ZAZ_re_army_org_regain
+		army_core_attack_factor = ZAZ_re_core_att
+		army_core_defence_factor = ZAZ_re_core_def
+		resistance_growth_on_our_occupied_states = ZAZ_re_res_grow
+}
+ZAZ_transitioning_economy ={
+	enable = { always = yes }
+	
+	icon = GFX_idea_generic_economic_crisis
+	
+		consumer_goods_factor = ZAZ_re_consumer_goods_factor
+		production_lack_of_resource_penalty_factor = ZAZ_re_production_lack_of_resource_penalty_factor	
+		industrial_capacity_dockyard = ZAZ_re_industrial_capacity_dockyard			
+		industrial_capacity_factory = ZAZ_re_industrial_capacity_factory
+		production_factory_efficiency_gain_factor = ZAZ_re_production_factory_efficiency_gain_factor
+		production_factory_max_efficiency_factor = ZAZ_re_production_factory_max_efficiency_factor
+		production_factory_start_efficiency_factor = ZAZ_re_production_factory_start_efficiency_factor	
+		line_change_production_efficiency_factor = ZAZ_re_line_change_production_efficiency_factor
+}
+TAT_reorganization = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_HABSBURG_economy
+		consumer_goods_factor = TAT_consumergoods
+		monthly_population = TAT_monthly_population
+		production_lack_of_resource_penalty_factor = TAT_production_lack_of_resource_penalty_factor	
+		industrial_capacity_factory = TAT_industrial_capacity_factory
+		production_factory_efficiency_gain_factor = TAT_production_factory_efficiency_gain_factor
+		production_factory_max_efficiency_factor = TAT_production_factory_max_efficiency_factor
+		production_factory_start_efficiency_factor = TAT_production_factory_start_efficiency_factor	
+		line_change_production_efficiency_factor = TAT_line_change_production_efficiency_factor
+		production_speed_buildings_factor = TAT_buildspeed
+		research_speed_factor = TAT_research_speed_factor
+		local_resources_factor = TAT_local_resources
+		trade_opinion_factor = TAT_trade_op
+		stability_factor = TAT_st
+		stability_weekly_factor = TAT_st_weekly
+		war_support_factor = TAT_ws
+		war_support_weekly_factor = TAT_ws_weekly
+		political_power_factor = TAT_ppf
+		military_factory_donations = TAT_mil
+		industrial_factory_donations = TAT_civ
+		base_fuel_gain_factor = TAT_basefuelgain
+		fuel_gain_factor_from_states = TAT_statefuel
+		max_fuel_factor = TAT_maxfuel
+		production_oil_factor = TAT_oil
+		global_building_slots_factor = TAT_b_slots
+}
+TAT_army_idea = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_MEX_revolutionary_army
+		army_attack_factor = TAT_armyatt 
+		army_defence_factor	= TAT_armydef			
+		army_org_factor = TAT_armyorg
+		army_speed_factor = TAT_armyspeed
+		max_planning_factor = TAT_maxplan
+		terrain_penalty_reduction = TAT_tpr
+		org_loss_when_moving = TAT_olwm
+		supply_consumption_factor = TAT_supplycon
+		breakthrough_factor = TAT_breakthrough
+		winter_attrition_factor = TAT_winatt
+		acclimatization_cold_climate_gain_factor = TAT_coldacc
+		conscription = TAT_conscrip
+}
+YAK_old_guard_idea = {
+	enable = { always = yes }
+
+	icon = GFX_idea_YAK_old_guard
+	
+		army_org_factor = YAK_armyorg
+		experience_gain_army_unit_factor = YAK_xpgain
+		army_org_regain = YAK_orgreg
+		conscription = YAK_conscrip
+		experience_loss_factor = YAK_exploss 
+		max_dig_in_factor = YAK_maxentren 
+		initiative_factor = YAK_initiative 
+		coordination_bonus = YAK_coord 
+		local_intel_to_enemies = YAK_lite
+		surrender_limit = YAK_surrenderlim
+		pocket_penalty = YAK_encirpen 
+		equipment_capture_factor = YAK_ecf 
+		winter_attrition_factor = YAK_wintatt
+		weekly_manpower = YAK_wm
+		experience_gain_air_factor = YAK_airxp
+}
+YAK_eurasian_army_idea = {
+	enable = { always = yes }
+
+	icon = GFX_idea_YAK_eaf
+	
+		army_attack_factor = YAK_E_armyatt 
+		army_defence_factor	= YAK_E_armydef			
+		army_org_factor = YAK_E_armyorg
+		experience_gain_army_unit_factor = YAK_E_xpgain
+		army_speed_factor = YAK_E_armyspeed
+		army_attack_speed_factor = YAK_E_attspeed
+		army_org_regain = YAK_E_orgreg
+		land_reinforce_rate = YAK_E_reinforce
+		conscription = YAK_E_conscrip
+		dig_in_speed_factor = YAK_E_entrenspeed
+		experience_loss_factor = YAK_E_exploss 
+		max_dig_in_factor = YAK_E_maxentren 
+		intel_from_combat_factor = YAK_E_intelcombat 
+		recon_factor_while_entrenched = YAK_E_reconentren 
+		initiative_factor = YAK_E_initiative 
+		coordination_bonus = YAK_E_coord 
+		local_intel_to_enemies = YAK_E_lite
+		terrain_penalty_reduction = YAK_E_tpr
+		land_night_attack = YAK_E_nightatt 
+		acclimatization_cold_climate_gain_factor = YAK_E_coldacc 
+		acclimatization_hot_climate_gain_factor = YAK_E_hotacc
+		surrender_limit = YAK_E_surrenderlim
+		pocket_penalty = YAK_E_encirpen 
+		equipment_capture_factor = YAK_E_ecf 
+		attrition = YAK_E_attrition 
+		supply_consumption_factor = YAK_E_scf 
+		unit_upkeep_attrition_factor = YAK_E_upkeep			
+		winter_attrition_factor = YAK_E_wintatt
+		river_crossing_factor = YAK_E_river 
+		breakthrough_factor = YAK_E_break 	
+		max_planning_factor = YAK_E_maxplan 
+		sickness_chance = YAK_E_sick
+		wounded_chance_factor = YAK_E_wounded
+		weekly_manpower = YAK_E_wm
+		experience_gain_air_factor = YAK_E_airxp
+		air_attack_factor = YAK_E_airatt
+		air_defence_factor = YAK_E_airdef
+		air_agility_factor = YAK_E_airagi
+}
+YAK_economy_idea = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_YAK_resistance_economy
+		consumer_goods_factor = YAK_consumergoods
+		monthly_population = YAK_monthly_population
+		production_lack_of_resource_penalty_factor = YAK_production_lack_of_resource_penalty_factor	
+		industrial_capacity_factory = YAK_industrial_capacity_factory
+		production_factory_efficiency_gain_factor = YAK_production_factory_efficiency_gain_factor
+		production_factory_max_efficiency_factor = YAK_production_factory_max_efficiency_factor
+		production_factory_start_efficiency_factor = YAK_production_factory_start_efficiency_factor	
+		line_change_production_efficiency_factor = YAK_line_change_production_efficiency_factor
+		production_speed_buildings_factor = YAK_buildspeed
+		research_speed_factor = YAK_research_speed_factor
+		local_resources_factor = YAK_local_resources
+		trade_opinion_factor = YAK_trade_op
+		stability_factor = YAK_st
+		stability_weekly_factor = YAK_st_weekly
+		dockyard_capacity_factory = YAK_dock
+		war_support_factor = YAK_ws
+		political_power_factor = YAK_ppf
+		military_factory_donations = YAK_mil
+		industrial_factory_donations = YAK_civ
+		base_fuel_gain_factor = YAK_basefuelgain
+		fuel_gain_factor_from_states = YAK_statefuel
+		max_fuel_factor = YAK_maxfuel
+		production_oil_factor = YAK_oil
+		global_building_slots_factor = YAK_b_slots
+}
+warszawa_redoubt = { #state modifier
+	enable = { always = yes}
+	icon = GFX_MODIFIER_ARMY_SPEED_FACTOR
+	defense = 0.10 
+	supply_consumption = -0.10 
+	enemy_air_support = -0.10 
+}
+ice_break = { #state modifier
+	enable = { always = yes}
+	icon = GFX_MODIFIER_ARMY_SPEED_FACTOR
+	army_attack_factor = 0.05
+	breakthrough_factor = 0.1
+}
+ZAZ_novgorod_offensive_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_MODIFIER_ARMY_SPEED_FACTOR
+	army_speed_factor = 0.05
+	terrain_penalty_reduction = 0.05
+	acclimatization_cold_climate_gain_factor = 0.05
+	river_crossing_factor = -0.1
+}
+ZAZ_novorossiya_strength_1_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.075
+	attrition = 0.025
+	production_speed_buildings_factor  = -0.025
+	industry_repair_factor = -0.1
+}
+ZAZ_novorossiya_strength_2_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.1
+	attrition = 0.04
+	production_speed_buildings_factor  = -0.05
+	industry_repair_factor = -0.2
+}
+ZAZ_novorossiya_strength_3_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.15
+	attrition = 0.065
+	production_speed_buildings_factor  = -0.075
+	industry_repair_factor = -0.25
+}
+ZAZ_novorossiya_strength_4_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.225
+	attrition = 0.08
+	production_speed_buildings_factor  = -0.1
+	industry_repair_factor = -0.3
+}
+ZAZ_novorossiya_strength_5_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.3
+	attrition = 0.01
+	production_speed_buildings_factor  = -0.15
+	industry_repair_factor = -0.35
+}
+YAK_cultural_zone = { #state modifier
+	enable = { always = yes}
+	icon = GFX_MODIFIER_ARMY_SPEED_FACTOR
+	local_manpower = -0.1
+	local_factories  = -0.1
+	production_speed_buildings_factor  = 0.05
+	stability_factor = 0.025
+	army_core_defence_factor = 0.1
+	local_resources_factor = -0.05
+}
+ARM_regional_development = { #STATE MODIFIER
+	enable = { always = yes }
+
+	icon = GFX_modifiers_SOV_armored_battery
+	
+	local_org_regain = 0.1
+	local_factories = 0.1
+	local_supplies = 0.1
+}
+ARM_nakhchivan_administration = { #STATE MODIFIER
+	enable = { always = yes }
+
+	icon = GFX_modifiers_SOV_armored_battery
+	
+	resistance_target = 0.5
+	resistance_growth = 1.5
+	resistance_garrison_penetration_chance = 0.5
+	resistance_damage_to_garrison = 0.5
+}
+ARM_nakhchivan_administration1 = { #STATE MODIFIER
+	enable = { always = yes }
+
+	icon = GFX_modifiers_SOV_armored_battery
+	
+	resistance_target = 0.15
+	resistance_growth = 0.25
+	resistance_garrison_penetration_chance = 0.1
+	resistance_damage_to_garrison = 0.2
+}

@@ -1,0 +1,444 @@
+characters={
+	ZAZ_business={
+		name= "Business Zazu"
+		portraits={
+			civilian={
+				large="GFX_portrait_zaz_FascistZazu_large"
+			}
+		}
+	}
+	ZAZ_poser={
+		name= "Posing Zazu"
+		portraits={
+			civilian={
+				large="GFX_portrait_zaz_Poser_large"
+			}
+		}
+	}
+	ZAZ_watermelon={
+		name= "Watermelon Zazu"
+		portraits={
+			civilian={
+				large="GFX_portrait_zaz_Watermelon_large"
+			}
+		}
+	}
+	ZAZ_whisker={
+		name= "Whisker Zazu"
+		portraits={
+			civilian={
+				large="GFX_portrait_zaz_WhiskerCat_large"
+			}
+		}
+	}
+	ZAZ_goober={
+		name="Goober"
+		portraits={
+			civilian={
+				large="GFX_portrait_zaz_goober_large"
+				small="GFX_portrait_zaz_goober_small"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = sasha
+			allowed = {
+				original_tag = ZAZ
+			}
+			available = {
+			}
+			traits = {
+				army_chief_maneuver_2
+			}
+			cost = 100
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+		corps_commander={
+			traits={ infantry_officer }
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=3
+			legacy_id=0
+		}
+	}
+	ZAZ_zapata={
+		name="Zapata"
+		portraits={
+			civilian={
+				large="GFX_portrait_zaz_Zapata_large"
+				small="GFX_portrait_zaz_Zapata_small"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = zapata
+			allowed = {
+				original_tag = ZAZ
+			}
+			available = {
+			}
+			traits = {
+				army_chief_organizational_2
+			}
+			cost = 100
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+		corps_commander={
+			traits={ infantry_officer }
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			planning_skill=3
+			logistics_skill=1
+			legacy_id=0
+		}
+	}
+
+
+	ZAZ_brucer={
+		name="Jasper"
+		portraits={
+			army={
+				large=GFX_portrait_zaz_BruCerIII_large
+				}
+			army={
+				small="GFX_portrait_zaz_BruCerIII_small"
+			}
+		}
+		corps_commander={
+			traits={ trait_reckless }
+			skill=4
+			attack_skill=4
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=3
+			legacy_id=0
+		}
+	}
+
+
+	ZAZ_zazu={
+		name="Zazu"
+		portraits={
+			army={
+				large=GFX_portrait_zaz_Zazu_large
+				}
+			army={
+				small="GFX_portrait_zaz_Zazu_small"
+			}
+		}
+		field_marshal={
+			traits={ trait_cautious charismatic organizer logistics_wizard offensive_doctrine }
+			skill=5
+			attack_skill=3
+			defense_skill=3
+			planning_skill=5
+			logistics_skill=5
+			legacy_id=0
+		}
+	}
+	
+	ZAZ_lily={
+		name="Lily"
+		portraits={
+			army={
+				large=GFX_portrait_zaz_Lily_large
+				}
+			army={
+				small="GFX_portrait_zaz_Lily_small"
+			}
+		}
+
+
+		advisor={
+			slot = high_command
+			idea_token = lily
+			ledger = army
+				allowed = {
+					original_tag = ZAZ
+				}
+				traits = {
+					army_infantry_2
+				}
+				cost = 150
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+
+
+		corps_commander={
+			traits={ trait_cautious adaptable }
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+	
+	ZAZ_jezper={
+		name="Jezper"
+		portraits={
+			army={
+				large=GFX_portrait_zaz_Jezper_large
+				}
+			army={
+				small="GFX_portrait_zaz_Jezper_small"
+			}
+		}
+		corps_commander={
+			traits={ career_officer trickster }
+			skill=4
+			attack_skill=2
+			defense_skill=4
+			planning_skill=5
+			logistics_skill=3
+			legacy_id=0
+		}
+	}
+	
+	ZAZ_george={
+		name="George"
+		portraits={
+			army={
+				large=GFX_portrait_zaz_George_large
+				}
+			army={
+				small="GFX_portrait_zaz_George_small"
+			}
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = george
+			ledger = army
+				allowed = {
+					original_tag = ZAZ
+				}
+				traits = {
+					army_regrouping_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		
+		field_marshal={
+			traits={ old_guard urban_assault_specialist defensive_doctrine armor_officer }
+			skill=5
+			attack_skill=4
+			defense_skill=3
+			planning_skill=3
+			logistics_skill=1
+			legacy_id=0
+		}
+	}
+	ZAZ_sasha = {
+		name = "Sasha"
+		portraits = {
+			army = {
+				large = GFX_portrait_zaz_Sasha_large
+				}
+			army = {
+				small = "GFX_portrait_zaz_Sasha_small"
+				}
+			}			
+		advisor = {
+			slot = army_chief
+			idea_token = sasha
+			allowed = {
+				original_tag = ZAZ
+			}
+			available = {
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+			cost = 100
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+	}
+	ZAZ_dobby = {
+		name = "Dobby"
+		portraits = {
+			army = {
+				large = GFX_portrait_ZAZ_Dobby_large
+			}
+			army = {
+				small = GFX_portrait_ZAZ_Dobby_small
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = dobby
+			allowed = {
+				original_tag = ZAZ
+			}
+			traits = {
+				navy_chief_commerce_raiding_2
+			}
+			cost = 100
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+	}
+	ZAZ_cheese = {
+		name = "Cheese"
+		portraits = {
+			army = {
+				large = GFX_portrait_ZAZ_Cheese_large
+			}
+			army = {
+				small = GFX_portrait_ZAZ_Cheese_small
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = cheese
+			allowed = {
+				original_tag = ZAZ
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+			cost = 100
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+	}
+	ZAZ_pepper ={
+		name= "Pepper"
+		portraits={
+			army={
+				small = GFX_portrait_zaz_Pepper_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = pepper
+			allowed  = {
+				original_tag  = ZAZ
+			}
+			cost = 75
+			traits  = {
+				war_industrialist 
+			}
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+	}
+	ZAZ_four ={
+		name= "Council of Four"
+		portraits={
+			army={
+				small = GFX_portrait_zaz_Four_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = big_four
+			allowed  = {
+				original_tag  = ZAZ
+			}
+			cost = 100
+			traits  = {
+				financial_expert 
+			}
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+	}
+	ZAZ_kite = {
+		name = "KitE"
+		portraits={
+			army={
+				small= GFX_portrait_zaz_KitE_small
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = kitE
+			allowed  = {
+				original_tag  = ZAZ
+			}
+			traits  = {
+				armaments_organizer 
+			}
+		}
+	}
+	ZAZ_soggy={
+		name="Soggy Cat"
+		portraits={
+			army={
+				large=GFX_portrait_zaz_Soggy_large
+				}
+			army={
+				small="GFX_portrait_zaz_Soggy_small"
+			}
+		}
+		field_marshal={
+			traits={ trait_cautious charismatic organizer logistics_wizard offensive_doctrine }
+			skill=5
+			attack_skill=3
+			defense_skill=3
+			planning_skill=5
+			logistics_skill=5
+		}
+	}
+	ZAZ_goog={
+		name="Goog"
+		portraits={
+			army={
+				small="GFX_portrait_zaz_Goog_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = goog
+			ledger = army
+				allowed = {
+					original_tag = ZAZ
+				}
+				traits = {
+					army_logistics_2
+				}
+				cost = 150
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+	}
+	ZAZ_petro_diachenko={
+		name = "Petro Dichenko"
+		portraits = {
+			army = {
+				large = GFX_portrait_ZAZ_petro_diachenko_army_large
+				small = GFX_portrait_ZAZ_petro_diachenko_army_small
+			}
+		}
+		corps_commander = {
+			desc = UKR_petro_diachenko_commander_desc
+			traits = { trait_reckless }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+}

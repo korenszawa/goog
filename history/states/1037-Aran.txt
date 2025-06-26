@@ -1,0 +1,29 @@
+state={
+	id=1037
+	name="Aran"
+
+	history={
+		owner = SOV
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			1610 2
+		}
+		victory_points = {
+			13442 3
+		}
+		add_core_of = SOV
+		add_core_of = AZR
+
+		}
+
+	provinces={
+		4473 1610 11704 4477 4614 1536 7495 13432 13433 13434 13436 13437 13438 13439 13440 13421 13441 13442 13443 13444
+	}
+	manpower=228700
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=0.0 
+}

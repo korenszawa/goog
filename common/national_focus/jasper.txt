@@ -1,0 +1,3398 @@
+focus_tree = {
+	id = jasper_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = YAK
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 6000 y = 0 }
+
+	focus = {
+		id = YAK_arrival
+		icon = GFX_focus_ZAZ_break_the_ice
+		x = 10
+		y = 1
+		
+		cost = 4
+		
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			country_event = { id = jasper_event.1 }
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_gateway
+		icon = GFX_focus_SOV_reinforce_eastern_naval_bases
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_arrival }
+		relative_position_id = YAK_arrival
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			874 = {
+				add_building_construction = {
+					type = naval_base
+					level = 3
+					instant_build = yes
+					province = 12683
+				}
+			}
+			add_victory_points = {
+				province = 12683
+				value = 3
+			}
+			swap_ideas = {
+				remove_idea = YAK_nothing
+				add_idea = YAK_nothing1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_reach_japan
+		icon = GFX_focus_PER_fascist_reach_out_to_japan
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_arrival }
+		relative_position_id = YAK_arrival
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			JAP = {
+				add_opinion_modifier = { target = YAK modifier = medium_increase }
+			}
+			YAK = {
+				add_opinion_modifier = { target = JAP modifier = medium_increase }
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_refugees
+		icon = GFX_focus_YAK_russian_refugees
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_gateway }
+		relative_position_id = YAK_gateway
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			563 = {
+				add_manpower = -20000
+			}
+			561 = {
+				add_manpower = -20000
+			}
+			562 = {
+				add_manpower = 20000
+			}
+			574 = {
+				add_manpower = 20000
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_japanese_recognition
+		icon = GFX_focus_generic_japanese_imperial_glory
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_gateway }
+		prerequisite = { focus = YAK_reach_japan }
+		relative_position_id = YAK_gateway
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			JAP = {
+				add_opinion_modifier = { target = YAK modifier = huge_increase }
+			}
+			YAK = {
+				add_opinion_modifier = { target = JAP modifier = huge_increase }
+			}
+			swap_ideas = {
+				remove_idea = YAK_nothing1
+				add_idea = YAK_nothing2
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_reach_usa
+		icon = GFX_focus_YAK_american_recognition
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_japanese_recognition }
+		relative_position_id = YAK_reach_japan
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			USA = {
+				add_opinion_modifier = { target = YAK modifier = medium_increase }
+			}
+			YAK = {
+				add_opinion_modifier = { target = USA modifier = medium_increase }
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_early_forts
+		icon = GFX_focus_NOR_drobak_coastal_fort
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_refugees }
+		relative_position_id = YAK_refugees
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_southern_airbase
+		icon = GFX_focus_PER_perfect_iranian_airforce
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_refugees }
+		relative_position_id = YAK_refugees
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_american_recognition
+		icon = GFX_focus_generic_befriend_usa
+		x = 3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_early_forts }
+		prerequisite = { focus = YAK_southern_airbase }
+		prerequisite = { focus = YAK_reach_usa }
+		relative_position_id = YAK_early_forts
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			JAP = {
+				add_opinion_modifier = { target = YAK modifier = huge_increase }
+			}
+			YAK = {
+				add_opinion_modifier = { target = JAP modifier = huge_increase }
+			}
+			custom_effect_tooltip = YAK_jasper_new_focus_tt
+			mark_focus_tree_layout_dirty = yes
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_old_guard
+		icon = GFX_focus_YAK_old
+		x = -5
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_free }
+		relative_position_id = YAK_free
+		allow_branch = { has_completed_focus = YAK_american_recognition }
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = yak_old_guard_tt
+			hidden_effect = {
+				add_dynamic_modifier = {modifier = YAK_old_guard_idea}
+				add_to_variable = {YAK_armyorg = -0.05}
+				add_to_variable = {YAK_intelcombat = 0.025}
+				add_to_variable = {YAK_wintatt = -0.05}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_free
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_american_recognition }
+		relative_position_id = YAK_american_recognition
+		allow_branch = { has_completed_focus = YAK_american_recognition }
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			set_cosmetic_tag = YAK_jasper
+			ZAZ = {
+				set_autonomy = {
+					target = YAK
+					autonomous_state = autonomy_free
+					end_wars = yes
+					end_civil_wars = yes
+				}
+			}
+			YAK = {
+				leave_faction = yes
+			}
+			ZAZ = {
+				add_opinion_modifier = { target = YAK modifier = hostile_status }
+			}
+			YAK = {
+				add_opinion_modifier = { target = ZAZ modifier = hostile_status }
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_left
+		icon = GFX_focus_YAK_eurasianist
+		x = -2
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = YAK_free }
+		relative_position_id = YAK_free
+		mutually_exclusive = { focus = YAK_right }
+		allow_branch = { has_completed_focus = YAK_american_recognition }
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			set_power_balance = {
+				id = YAK_balance_of_power
+				left_side = YAK_eurasianist_side
+				right_side = YAK_god_side
+			}
+			add_power_balance_value = {
+				id = YAK_balance_of_power
+				value = -0.05
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_left1
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_left }
+		relative_position_id = YAK_left
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			set_power_balance = {
+				id = YAK_balance_of_power
+				left_side = YAK_eurasianist_side
+				right_side = YAK_god_side
+			}
+			add_power_balance_value = {
+				id = YAK_balance_of_power
+				value = -0.05
+			}
+			add_research_slot = 1
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_left2
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_left1 }
+		relative_position_id = YAK_left1
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			set_power_balance = {
+				id = YAK_balance_of_power
+				left_side = YAK_eurasianist_side
+				right_side = YAK_god_side
+			}
+			add_power_balance_value = {
+				id = YAK_balance_of_power
+				value = -0.05
+			}
+			add_stability = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_right
+		icon = GFX_focus_YAK_god
+		x = 2
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = YAK_free }
+		relative_position_id = YAK_free
+		mutually_exclusive = { focus = YAK_left }
+		allow_branch = { has_completed_focus = YAK_american_recognition }
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			set_power_balance = {
+				id = YAK_balance_of_power
+				left_side = YAK_eurasianist_side
+				right_side = YAK_god_side
+			}
+			add_power_balance_value = {
+				id = YAK_balance_of_power
+				value = 0.05
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_right1
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_right }
+		relative_position_id = YAK_right
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			set_power_balance = {
+				id = YAK_balance_of_power
+				left_side = YAK_eurasianist_side
+				right_side = YAK_god_side
+			}
+			add_power_balance_value = {
+				id = YAK_balance_of_power
+				value = 0.05
+			}
+			add_war_support = 0.05
+
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_right2
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_right1 }
+		relative_position_id = YAK_right1
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			set_power_balance = {
+				id = YAK_balance_of_power
+				left_side = YAK_eurasianist_side
+				right_side = YAK_god_side
+			}
+			add_power_balance_value = {
+				id = YAK_balance_of_power
+				value = -0.05
+			}
+			add_political_power = 50
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_industry_siberia
+		icon = GFX_focus_ZAZ_burning_factories
+		x = 5
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_free }
+		relative_position_id = YAK_free
+		allow_branch = { has_completed_focus = YAK_american_recognition }
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YAK_nothing2
+				add_idea = YAK_econ
+			}
+			hidden_effect = {
+				remove_ideas = YAK_econ
+				add_dynamic_modifier = {modifier = YAK_economy_idea}
+				add_to_variable = {YAK_consumergoods = 0.6}
+				add_to_variable = {YAK_st = -0.4}
+				add_to_variable = {YAK_ws = -0.4}
+				add_to_variable = {YAK_industrial_capacity_factory = -0.7}
+				add_to_variable = {YAK_dock = -0.7}
+				add_to_variable = {YAK_buildspeed = -0.7}
+				add_to_variable = {YAK_production_factory_efficiency_gain_factor = -0.7}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_tungsten
+		icon = GFX_focus_generic_tungsten
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_industry_siberia }
+		relative_position_id = YAK_industry_siberia
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_resource = {
+				type = tungsten
+				amount = 9
+				state = 574
+			}
+				add_to_variable = {
+					var = YAK_local_resources
+					value = 0.05
+					tooltip = yak_tung_effect_tt
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_gas
+		icon = GFX_focus_YAK_refinery
+		x = -1
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_tungsten }
+		prerequisite = { focus = YAK_factory }
+		relative_position_id = YAK_tungsten
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_resource = {
+				type = oil
+				amount = 5
+				state = 574
+			}
+			574 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_japan_tools
+		icon = GFX_focus_generic_modernize_industry
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_industry_siberia }
+		relative_position_id = YAK_industry_siberia
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_industrial_capacity_factory
+				value = 0.1
+				tooltip = yak_JT_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_production_factory_efficiency_gain_factor
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_dock
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_st
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_ws
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_buildspeed
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_consumergoods
+				value = -0.1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_factory
+		icon = GFX_focus_generic_modernize_industry
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_japan_tools }
+		relative_position_id = YAK_japan_tools
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			574 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_wide
+		icon = GFX_focus_generic_befriend_usa
+		x = -3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_old_guard }
+		relative_position_id = YAK_old_guard
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_coord
+				value = 0.05
+				tooltip = yak_wider_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_initiative
+				value = 0.05
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_call
+		icon = GFX_focus_ZAZ_guard_up
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_wide }
+		relative_position_id = YAK_wide
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_wm
+				value = 250
+				tooltip = yak_call_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_surrenderlim
+				value = 0.1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_capture
+		icon = GFX_focus_AFG_against_kabul
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_call }
+		relative_position_id = YAK_call
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_ecf
+				value = 0.05
+				tooltip = yak_capture_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_xpgain
+				value = -0.05
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_air
+		icon = GFX_focus_ZAZ_scramble_bombers
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_old_guard }
+		relative_position_id = YAK_old_guard
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_airxp
+				value = 0.05
+				tooltip = yak_air_effect_tt
+			}
+			air_experience = 25
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_american_planes
+		icon = GFX_focus_usa_escort_fighters
+		x = -1
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_air }
+		relative_position_id = YAK_air
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		add_equipment_to_stockpile = {
+			type = small_plane_airframe_1
+			amount = 150
+			producer = USA
+				}
+		add_equipment_to_stockpile = {
+			type = small_plane_cas_airframe_1
+			amount = 150
+			producer = USA
+				}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_eternal
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 1
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_old_guard }
+		relative_position_id = YAK_old_guard
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_maxentren
+				value = 0.05
+				tooltip = yak_eternal_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_orgreg
+				value = 0.025
+			}
+			army_experience = 25
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_survive
+		icon = GFX_focus_YAK_survive_weather
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_eternal }
+		relative_position_id = YAK_eternal
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_encirpen
+				value = -0.1
+				tooltip = yak_survive_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_exploss
+				value = 0.05
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_bodaybo
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		x = 0
+		y = 5
+		
+		cost = 4
+		prerequisite = { focus = YAK_free }
+		prerequisite = { focus = YAK_survive }
+		prerequisite = { focus = YAK_capture }
+		prerequisite = { focus = YAK_american_planes }
+		prerequisite = { focus = YAK_gas }
+		prerequisite = { focus = YAK_left2 focus = YAK_right2 }
+		relative_position_id = YAK_free
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			565 = {
+				transfer_state_to = YAK
+			}
+			KHA = {
+				add_opinion_modifier = { target = YAK modifier = hostile_status }
+			}
+			YAK = {
+				add_opinion_modifier = { target = KHA modifier = hostile_status }
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_rail_border
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_bodaybo }
+		relative_position_id = YAK_bodaybo
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			build_railway = {
+				level = 3
+				controller_priority = {
+					base = 1
+					modifier = {
+						tag = YAK
+						add = 2
+					}
+				}
+				fallback = no
+				path = { 10641 7817 7765 12611 4795 4868 10583 1761 }
+				start_state = 574
+				target_state = 565
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_supply_border
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_bodaybo }
+		relative_position_id = YAK_bodaybo
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			565 = {
+			add_building_construction = {
+				type = supply_node
+				level = 1
+				instant_build = yes
+				province = 1761 
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_buryat
+		icon = GFX_focus_YAK_buryat
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_rail_border }
+		prerequisite = { focus = YAK_supply_border }
+		relative_position_id = YAK_rail_border
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			hidden_effect = {
+				ZAZ = {
+				set_autonomy = {
+					target = BYA
+					autonomous_state = autonomy_free
+					end_wars = yes
+					end_civil_wars = yes
+				}
+			}
+			BYA = {
+				leave_faction = yes
+				}
+			}
+			YAK = {
+			declare_war_on = { 
+				target = BYA
+				type = annex_everything 
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_rebel
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_buryat }
+		relative_position_id = YAK_buryat
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_buryatrebel
+			564 = {
+				add_resistance = 50
+				add_resistance_target = 80
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_rebel_propaganda
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_rebel_left focus = YAK_rebel_right }
+		relative_position_id = YAK_rebel_left
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			564 = {
+				add_resistance = -10
+				add_resistance_target = -10
+				add_compliance = 10
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_rebel_left
+		icon = GFX_focus_YAK_buryat
+		x = -4
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_rebel }
+		relative_position_id = YAK_rebel
+		mutually_exclusive = { focus = YAK_rebel_right }
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+			has_completed_focus = YAK_left
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_buryatrebel
+			564 = {
+				add_resistance = 50
+				add_resistance_target = 80
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_rebel_left1
+		icon = GFX_focus_YAK_buryat
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_rebel_left }
+		relative_position_id = YAK_rebel_left
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YAK_buryatrebel
+				add_idea = YAK_buryatrebel1a
+			}
+			564 = {
+				add_compliance = 15
+				add_resistance = 5
+			}
+			add_stability = 0.025
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_rebel_left2
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_rebel_left1 }
+		relative_position_id = YAK_rebel_left1
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YAK_buryatrebel1a
+				add_idea = YAK_buryatrebel2a
+			}
+			add_political_power = 50
+			564 = {
+				add_compliance = 25
+				increase_state_category = yes
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_rebel_3
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_rebel_left2 focus = YAK_rebel_right2 }
+		prerequisite = { focus = YAK_rebel_propaganda }
+		relative_position_id = YAK_rebel_left2
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = YAK_rebel_left2
+				}
+				remove_ideas = YAK_buryatrebel2a
+			}
+			else_if = {
+				limit = {
+					has_completed_focus = YAK_rebel_right2
+				}
+				remove_ideas = YAK_buryatrebel2b
+			}
+			add_political_power = 50
+			564 = {
+				add_compliance = 20
+				add_resistance = -20
+				add_resistance_target = -20
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_rebel_right
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_rebel }
+		relative_position_id = YAK_rebel
+		mutually_exclusive = { focus = YAK_rebel_left }
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+			has_completed_focus = YAK_right
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_buryatrebel
+			564 = {
+				add_resistance = 50
+				add_resistance_target = 80
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_rebel_right1
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_rebel_right }
+		relative_position_id = YAK_rebel_right
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YAK_buryatrebel
+				add_idea = YAK_buryatrebel1b
+			}
+			
+			564 = {
+				add_resistance = -15
+				add_resistance_target = -15
+				add_manpower = -10000
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_rebel_right2
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_rebel_right1 }
+		relative_position_id = YAK_rebel_right1
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YAK_buryatrebel1b
+				add_idea = YAK_buryatrebel2b
+			}
+			564 = {
+				add_resistance = -25
+				add_resistance_target = -25
+			}
+			damage_building = {
+				type = infrastructure
+				state = 564
+				damage = 1
+				}
+			damage_building = {
+				type = infrastructure
+				state = 564
+				damage = 1
+				}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_buryat_resources
+		icon = GFX_focus_YAK_buryat
+		x = 3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_rebel }
+		relative_position_id = YAK_rebel
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+			has_completed_focus = YAK_rebel_3
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_resource = {
+				type = steel
+				amount = 2
+				state = 564
+			}
+			add_resource = {
+				type = aluminium
+				amount = 2
+				state = 564
+			}
+			add_resource = {
+				type = tungsten
+				amount = 2
+				state = 564
+			}
+			add_resource = {
+				type = chromium
+				amount = 2
+				state = 565
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_connect_buryatia
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_buryat_resources }
+		relative_position_id = YAK_buryat_resources
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_building_construction = {
+				type = supply_node
+				level = 1
+				instant_build = yes
+				province = 7835
+			}
+			build_railway = {
+				level = 3
+				build_only_on_allied = yes
+				controller_priority = {
+					base = 1
+					modifier = {
+						tag = YAK
+						add = 2
+					}
+				}
+				fallback = yes
+				path = { 10528 7835 12644 4716 4835 1761 }
+				start_state = 564
+				target_state = 565
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_infrastructure
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_connect_buryatia }
+		prerequisite = { focus = YAK_so_many_fucking_diamonds }
+		relative_position_id = YAK_connect_buryatia
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			574 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			562 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			564 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_yakut_diamonds
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_buryat_resources }
+		relative_position_id = YAK_buryat_resources
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_diamonds_idea
+			add_to_variable = {
+				var = YAK_industrial_capacity_factory
+				value = 0.1
+				tooltip = yak_JT_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_production_factory_efficiency_gain_factor
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_dock
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_st
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_ws
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_buildspeed
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_consumergoods
+				value = -0.1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_so_many_fucking_diamonds
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_yakut_diamonds }
+		relative_position_id = YAK_yakut_diamonds
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YAK_diamonds_idea
+				add_idea = YAK_diamonds_idea1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_integrate_buryat
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_infrastructure }
+		prerequisite = { focus = YAK_rebel_3 }
+		relative_position_id = YAK_infrastructure
+
+		available = {	
+			YAK = {
+				owns_state = 564
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			565 = {
+				add_core_of = YAK
+			}
+			564 = {
+				add_core_of = YAK
+			}
+			hidden_effect = {
+				FER = {	
+					add_ideas = SOV_LOSE_NOW
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_conscript
+		icon = GFX_focus_YAK_buryat
+		x = -3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_integrate_buryat }
+		relative_position_id = YAK_integrate_buryat
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_conscrip
+				value = 0.01
+				tooltip = yak_conscrip_effect_tt
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_chita
+		icon = GFX_focus_YAK_buryat
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_conscript }
+		relative_position_id = YAK_conscript
+
+		available = {	
+
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_buy_old_ships
+		icon = GFX_focus_YAK_buryat
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_conscript }
+		relative_position_id = YAK_conscript
+
+		available = {	
+
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_green_ukraine_raids
+		icon = GFX_focus_YAK_buryat
+		x = 3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_integrate_buryat }
+		relative_position_id = YAK_integrate_buryat
+
+		available = {	
+
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_prepare_winter
+		icon = GFX_focus_YAK_buryat
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_green_ukraine_raids }
+		relative_position_id = YAK_green_ukraine_raids
+
+		available = {	
+
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_raid_their_armories
+		icon = GFX_focus_YAK_buryat
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_green_ukraine_raids }
+		relative_position_id = YAK_green_ukraine_raids
+
+		available = {	
+
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_seize_north_sakhalin
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 3
+		
+		cost = 4
+		prerequisite = { focus = YAK_chita }
+		prerequisite = { focus = YAK_raid_their_armories }
+		prerequisite = { focus = YAK_buy_old_ships }
+		prerequisite = { focus = YAK_prepare_winter }
+		relative_position_id = YAK_integrate_buryat
+
+		available = {	
+
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		YAK = {
+			set_state_controller = 655
+			set_state_owner = 655
+			}
+		655 = {
+			add_core_of = YAK
+			}
+		set_technology = {
+			marines = 1
+			}
+				division_template = {
+					name = "Sakhalin Marines"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+
+
+					regiments = {
+						marine = { x = 0 y = 0 }
+						marine = { x = 0 y = 1 }
+						marine = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+						artillery = { x = 0 y = 0 }
+					}
+				}
+				655 = {
+					create_unit = {
+						division = "division_template = \"Sakhalin Marines\" start_experience_factor = 0.8 start_equipment_factor = 1"
+						owner = YAK
+						count = 1
+					}
+				}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_green_ukraine
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_seize_north_sakhalin }
+		relative_position_id = YAK_seize_north_sakhalin
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			hidden_effect = {
+				ZAZ = {
+				set_autonomy = {
+					target = FER
+					autonomous_state = autonomy_free
+					end_wars = yes 
+					end_civil_wars = yes
+				}
+			}
+			FER = {
+				leave_faction = yes
+				}
+			}
+			YAK = {
+				declare_war_on = { 
+					target = FER 
+					type = annex_everything 
+				}
+				add_ideas = YAK_neptune_idea
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_phase3
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_green_ukraine }
+		relative_position_id = YAK_green_ukraine
+
+		available = {	
+			YAK = {
+				owns_state = 408
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			set_capital = {
+				state = 408
+				remember_old_capital = no
+			}
+			remove_ideas = YAK_neptune_idea
+			hidden_effect = {
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_awakening
+		icon = GFX_focus_ZAZ_into_fire
+		x = -6
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_phase3 }
+		relative_position_id = YAK_phase3
+		allow_branch = { has_completed_focus = YAK_phase3 }
+
+		available = {	
+			has_completed_focus = YAK_left
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_united_against_imperialism
+		icon = GFX_focus_ZAZ_into_fire
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_fed_reg focus = YAK_the_third_empire }
+		relative_position_id = YAK_fed_reg
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_unity_diversity
+		icon = GFX_focus_ZAZ_into_fire
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_united_against_imperialism }
+		prerequisite = { focus = YAK_secure_politics }
+		relative_position_id = YAK_united_against_imperialism
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_fed_reg
+		icon = GFX_focus_ZAZ_into_fire
+		x = -3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_awakening }
+		relative_position_id = YAK_awakening
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_the_third_empire
+		icon = GFX_focus_ZAZ_into_fire
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_awakening }
+		relative_position_id = YAK_awakening
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_bloody_rage
+			add_war_support = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_secure_politics
+		icon = GFX_focus_ZAZ_into_fire
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_fed_reg }
+		prerequisite = { focus = YAK_the_third_empire }
+		relative_position_id = YAK_fed_reg
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_million_voices
+		icon = GFX_focus_ZAZ_into_fire
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_solarist_order }
+		prerequisite = { focus = YAK_secure_politics }
+		relative_position_id = YAK_secure_politics
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_solarist_order
+		icon = GFX_focus_ZAZ_into_fire
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_awakening }
+		relative_position_id = YAK_awakening
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_obliterate_nationalism
+		icon = GFX_focus_ZAZ_into_fire
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_awakening }
+		relative_position_id = YAK_awakening
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_eurasian_nationalism
+		icon = GFX_focus_ZAZ_into_fire
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_obliterate_nationalism }
+		relative_position_id = YAK_obliterate_nationalism
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_eurasionomics
+		icon = GFX_focus_ZAZ_into_fire
+		x = 3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_awakening }
+		relative_position_id = YAK_awakening
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasionomics_idea
+			add_to_variable = {
+				var = YAK_industrial_capacity_factory
+				value = 0.1
+				tooltip = yak_JT_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_production_factory_efficiency_gain_factor
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_dock
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_st
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_ws
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_buildspeed
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_consumergoods
+				value = -0.1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_autarky
+		icon = GFX_focus_ZAZ_into_fire
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_eurasionomics }
+		relative_position_id = YAK_eurasionomics
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YAK_eurasionomics_idea
+				add_idea = YAK_eurasionomics_idea1
+			}
+			add_to_variable = {
+				var = YAK_industrial_capacity_factory
+				value = 0.1
+				tooltip = yak_JT_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_production_factory_efficiency_gain_factor
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_dock
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_st
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_ws
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_buildspeed
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_consumergoods
+				value = -0.1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_vladivostok
+		icon = GFX_focus_ZAZ_into_fire
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_eurasionomics }
+		relative_position_id = YAK_eurasionomics
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_keynesian
+		icon = GFX_focus_ZAZ_into_fire
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_autarky }
+		prerequisite = { focus = YAK_vladivostok }
+		relative_position_id = YAK_autarky
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YAK_eurasionomics_idea1
+				add_idea = YAK_eurasionomics_idea2
+			}
+			add_to_variable = {
+				var = YAK_industrial_capacity_factory
+				value = 0.1
+				tooltip = yak_JT_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_production_factory_efficiency_gain_factor
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_dock
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_st
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_ws
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_buildspeed
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_consumergoods
+				value = -0.1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+		focus = {
+		id = YAK_accelerate_vladivostok_urbanization
+		icon = GFX_focus_ZAZ_into_fire
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_vladivostok }
+		relative_position_id = YAK_vladivostok
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_industrial_capacity_factory
+				value = 0.1
+				tooltip = yak_JT_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_production_factory_efficiency_gain_factor
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_dock
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_buildspeed
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_st
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_ws
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_consumergoods
+				value = -0.1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+		focus = {
+		id = YAK_motherland
+		icon = GFX_focus_ZAZ_into_fire
+		x = 0
+		y = 4
+		
+		cost = 4
+		prerequisite = { focus = YAK_unity_diversity }
+		prerequisite = { focus = YAK_million_voices }
+		prerequisite = { focus = YAK_eurasian_nationalism }
+		prerequisite = { focus = YAK_keynesian }
+		prerequisite = { focus = YAK_accelerate_vladivostok_urbanization }
+		relative_position_id = YAK_awakening
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_eurasian_awakening
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_eaf
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_phase3 }
+		relative_position_id = YAK_phase3
+		allow_branch = { has_completed_focus = YAK_phase3 }
+
+		available = {	
+			YAK = {
+				owns_state = 408
+			}
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_bloody_rage
+			swap_ideas = {
+				remove_idea = YAK_oldguard_fake
+				add_idea = YAK_eaf_fake
+			}
+			add_manpower = 50000
+			add_war_support = 0.1
+			hidden_effect = {
+				remove_ideas = YAK_eaf_fake
+				remove_dynamic_modifier = {modifier = YAK_old_guard_idea}
+				add_dynamic_modifier = {modifier = YAK_eurasian_army_idea}
+				add_to_variable = {YAK_E_xpgain = -0.05}
+				add_to_variable = {YAK_E_airxp = 0.05}
+				add_to_variable = {YAK_E_wm = 250}
+				add_to_variable = {YAK_E_conscrip = 0.01}
+				add_to_variable = {YAK_E_wintatt = -0.05}
+				add_to_variable = {YAK_E_orgreg = 0.025}
+				add_to_variable = {YAK_E_surrenderlim = 0.1}
+				add_to_variable = {YAK_E_exploss = 0.05}
+				add_to_variable = {YAK_E_maxentren = 0.05}
+				add_to_variable = {YAK_E_encirpen = -0.1}
+				add_to_variable = {YAK_E_ecf = 0.05}
+				add_to_variable = {YAK_E_intelcombat = 0.025}
+				add_to_variable = {YAK_E_initiative = 0.05}
+				add_to_variable = {YAK_E_coord = 0.05}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_banners
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_eaf }
+		relative_position_id = YAK_eaf
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_E_conscrip
+				value = 0.015
+				tooltip = yak_banners_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_E_tpr
+				value = 0.05
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_military_industry_renewal
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_banners }
+		relative_position_id = YAK_banners
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			563 = { 
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			408 = { 
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_blood_iron
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_military_industry_renewal }
+		prerequisite = { focus = YAK_eurasian_storm }
+		relative_position_id = YAK_military_industry_renewal
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_E_nightatt
+				value = 0.1
+				tooltip = yak_bloodiron_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_E_exploss
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_E_attspeed
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_E_scf
+				value = -0.05
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_march_forwards
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_new_airforce }
+		prerequisite = { focus = YAK_blood_iron }
+		relative_position_id = YAK_blood_iron
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_E_break
+				value = 0.025
+				tooltip = yak_marchfqrwqrds_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_E_conscrip
+				value = 0.005
+			}
+			add_to_variable = {
+				var = YAK_E_lite
+				value = -0.15
+			}
+			add_to_variable = {
+				var = YAK_E_reinforce
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_E_wm
+				value = 100
+			}
+			add_to_variable = {
+				var = YAK_E_armydef
+				value = 0.025
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_eurasian_storm
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_advanced_research }
+		relative_position_id = YAK_advanced_research
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_E_armyatt
+				value = 0.05
+				tooltip = yak_stqrm_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_E_armydef
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_E_armyorg
+				value = 0.05
+			}
+			add_to_variable = {
+				var = YAK_E_break
+				value = 0.05
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_advanced_research
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_eaf }
+		relative_position_id = YAK_eaf
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 1
+				category = infantry_weapons
+				category = motorized_equipment 
+			}
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 2
+				category = cat_mechanized_equipment
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 2
+				category = industry
+				category = electronics
+			}
+			add_research_slot = 1
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_new_vehicles_production
+		icon = GFX_focus_YAK_buryat
+		x = 3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_eaf }
+		relative_position_id = YAK_eaf
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_vehicle_production
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_new_airforce
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 2
+
+		cost = 4
+		prerequisite = { focus = YAK_new_vehicles_production }
+		relative_position_id = YAK_new_vehicles_production
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {	
+			swap_ideas = {
+				remove_idea = YAK_vehicle_production
+				add_idea = YAK_vehicle_production1
+			}
+			add_to_variable = {
+				var = YAK_E_airatt
+				value = 0.1
+				tooltip = yak_newair_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_E_airdef
+				value = 0.1
+			}
+			add_to_variable = {
+				var = YAK_E_airagi
+				value = 0.1
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_our_moment
+		icon = GFX_focus_YAK_buryat
+		x = 6
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_phase3 }
+		relative_position_id = YAK_phase3
+		allow_branch = { has_completed_focus = YAK_phase3 }
+
+		available = {	
+			has_completed_focus = YAK_right
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_strengthen_economy
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_our_moment }
+		relative_position_id = YAK_our_moment
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = YAK_consumergoods
+				value = -0.2
+				tooltip = yak_strengthen_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_production_factory_efficiency_gain_factor
+				value = 0.2
+			}
+			add_to_variable = {
+				var = YAK_st
+				value = 0.2
+			}
+			add_to_variable = {
+				var = YAK_ws
+				value = 0.2
+			}
+			add_to_variable = {
+				var = YAK_buildspeed
+				value = 0.2
+			}
+			add_to_variable = {
+				var = YAK_industrial_capacity_factory
+				value = 0.2
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_war_money
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_strengthen_economy }
+		relative_position_id = YAK_strengthen_economy
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_domestic
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_strengthen_economy }
+		relative_position_id = YAK_strengthen_economy
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_develop_chita
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_strengthen_economy }
+		relative_position_id = YAK_strengthen_economy
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_eliminate_communism
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_our_moment }
+		relative_position_id = YAK_our_moment
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_defend_against_woke
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_eliminate_communism }
+		relative_position_id = YAK_eliminate_communism
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_endless_military_training
+		icon = GFX_focus_YAK_buryat
+		x = 3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_our_moment }
+		relative_position_id = YAK_our_moment
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_military_first
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_endless_military_training }
+		relative_position_id = YAK_endless_military_training
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_jasper_savior
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_military_first }
+		prerequisite = { focus = YAK_endless_military_training }
+		relative_position_id = YAK_military_first
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_an_eye_on_everything
+		icon = GFX_focus_YAK_buryat
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_all_loyalty }
+		relative_position_id = YAK_all_loyalty
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_intensify_propaganda
+		icon = GFX_focus_YAK_buryat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_all_loyalty }
+		relative_position_id = YAK_all_loyalty
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_army_with_state
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_an_eye_on_everything }
+		prerequisite = { focus = YAK_intensify_propaganda }
+		relative_position_id = YAK_all_loyalty
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_all_loyalty
+		icon = GFX_focus_YAK_buryat
+		x = 5
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_our_moment }
+		relative_position_id = YAK_our_moment
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_defender_of_order
+		icon = GFX_focus_YAK_buryat
+		x = 0
+		y = 4
+		
+		cost = 4
+		prerequisite = { focus = YAK_develop_chita }
+		prerequisite = { focus = YAK_defend_against_woke }
+		prerequisite = { focus = YAK_army_with_state }
+		prerequisite = { focus = YAK_jasper_savior }
+		relative_position_id = YAK_our_moment
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YAK_cop
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_earth_tremble
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_march_forwards }
+		prerequisite = { focus = YAK_motherland focus = YAK_defender_of_order }
+		relative_position_id = YAK_march_forwards
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_destroy_mongols
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_earth_tremble }
+		relative_position_id = YAK_earth_tremble
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_lessons_mongolia
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_destroy_mongols }
+		relative_position_id = YAK_destroy_mongols
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_push_for_sakhalin
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_earth_tremble }
+		relative_position_id = YAK_earth_tremble
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_drop_the_mask
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_push_for_sakhalin }
+		relative_position_id = YAK_push_for_sakhalin
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_attu_island
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_earth_tremble }
+		relative_position_id = YAK_earth_tremble
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_american_weapons
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_attu_island }
+		relative_position_id = YAK_attu_island
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_slaughter_siberia
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_attu_island }
+		relative_position_id = YAK_attu_island
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_ITS_ALMOST_TIME_BITCHES
+		icon = GFX_focus_YAK_transcontinental_war
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_lessons_mongolia }
+		prerequisite = { focus = YAK_drop_the_mask }
+		prerequisite = { focus = YAK_slaughter_siberia }
+		relative_position_id = YAK_drop_the_mask
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_high_alert
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_ITS_ALMOST_TIME_BITCHES }
+		relative_position_id = YAK_ITS_ALMOST_TIME_BITCHES
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_collaborate_oyrots
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_ITS_ALMOST_TIME_BITCHES }
+		relative_position_id = YAK_ITS_ALMOST_TIME_BITCHES
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_war_economy
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_ITS_ALMOST_TIME_BITCHES }
+		relative_position_id = YAK_ITS_ALMOST_TIME_BITCHES
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_avalanche
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = YAK_war_economy }
+		prerequisite = { focus = YAK_high_alert }
+		prerequisite = { focus = YAK_collaborate_oyrots }
+		relative_position_id = YAK_ITS_ALMOST_TIME_BITCHES
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = { factor = 1 }
+	}
+}

@@ -1,0 +1,237 @@
+YAK_balance_of_power = {
+	initial_value = 0.0
+	left_side = YAK_eurasianist_side	
+	right_side = YAK_god_side
+	decision_category = YAK_balance_of_power_category
+
+#### EURASIANIST ####
+	side = {
+		id = YAK_eurasianist_side	
+		icon = GFX_bop_DEN_welfare_side
+
+		range = {
+			id = YAK_eurasianist_low_range
+			min = -0.25
+			max = -0
+			modifier = {
+				breakthrough_factor = 0.025
+				army_attack_factor = 0.025
+				army_morale_factor  = -0.025
+				army_strength_factor = -0.025
+				army_defence_factor = -0.025
+				army_org_factor = 0.025
+				supply_consumption_factor = 0.025
+				stability_factor = 0.02
+				training_time_factor = 0.10
+				industry_repair_factor = 0.025
+				army_speed_factor = 0.025
+				coordination_bonus = -0.02
+				initiative_factor = -0.025
+			}
+			on_activate = {
+			
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = YAK_eurasianist_medium_range
+			min = -0.55
+			max = -0.25
+			modifier = {
+				breakthrough_factor = 0.04
+				army_attack_factor = 0.05
+				army_morale_factor  = -0.03
+				army_strength_factor = -0.05
+				army_defence_factor = -0.06
+				army_org_factor = 0.03
+				supply_consumption_factor = 0.05
+				stability_weekly_factor  = -0.001
+				training_time_factor = 0.15
+				industry_repair_factor = 0.05
+				army_speed_factor = 0.03
+				coordination_bonus = -0.03
+				industrial_factory_donations = 1
+				initiative_factor = -0.05
+			}
+			on_activate = {
+				
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = YAK_eurasianist_high_range
+			min = -0.85
+			max = -0.55
+			modifier = {
+				breakthrough_factor = 0.065
+				army_attack_factor = 0.065
+				army_morale_factor  = -0.045
+				army_strength_factor = -0.065
+				army_defence_factor = -0.075
+				army_org_factor = 0.05
+				supply_consumption_factor = 0.075
+				stability_weekly_factor  = -0.0025
+				training_time_factor = 0.15
+				industry_repair_factor = 0.075
+				army_speed_factor = 0.05
+				coordination_bonus = -0.04
+				industrial_factory_donations = 2
+				initiative_factor = -0.05
+			}
+			on_activate = {
+			
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = YAK_eurasianist_max_range
+			min = -1
+			max = -0.9
+			modifier = {
+				breakthrough_factor = 0.075
+				army_attack_factor = 0.075
+				army_morale_factor  = -0.05
+				army_strength_factor = -0.075
+				army_defence_factor = -0.125
+				army_org_factor = 0.05
+				supply_consumption_factor = 0.1
+				stability_weekly_factor  = 0.001
+				training_time_factor = 0.20
+				industry_repair_factor = 0.1
+				army_speed_factor = 0.05
+				coordination_bonus = -0.05
+				industrial_factory_donations = 3
+				initiative_factor = -0.075
+			}
+			on_activate = {
+			}
+			on_deactivate = {
+			}
+
+		}
+	}
+
+#### GOD-COMPLEX ####
+	side = {
+		id = YAK_god_side	
+		icon = GFX_bop_DEN_warfare_side
+
+		range = {
+			id = YAK_god_low_range
+			min = 0
+			max = 0.25
+			modifier = {
+				breakthrough_factor = -0.025
+				army_attack_factor = -0.025
+				army_morale_factor  = 0.025
+				army_strength_factor = 0.025
+				army_defence_factor = 0.025
+				army_org_factor = -0.025
+				supply_consumption_factor = -0.025
+				stability_factor = -0.02
+				training_time_factor = -0.10
+				industry_repair_factor = -0.025
+				army_speed_factor = -0.025
+				coordination_bonus = 0.02
+				initiative_factor = 0.025
+				}
+			on_activate = {
+			
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = YAK_god_medium_range
+			min = 0.25
+			max = 0.55
+			modifier = {
+				breakthrough_factor = -0.03
+				army_attack_factor = -0.03
+				army_morale_factor  = 0.05
+				army_strength_factor = 0.05
+				army_defence_factor = 0.05
+				army_org_factor = -0.05
+				supply_consumption_factor = -0.05
+				stability_weekly_factor = -0.001
+				training_time_factor = -0.15
+				industry_repair_factor = -0.04
+				army_speed_factor = -0.05
+				military_factory_donations = 1
+				coordination_bonus = 0.03
+				initiative_factor = 0.05
+				}
+			on_activate = {
+				
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = YAK_god_high_range
+			min = 0.55
+			max = 0.9
+			modifier = {
+				breakthrough_factor = -0.045
+				army_attack_factor = -0.045
+				army_morale_factor  = 0.1
+				army_strength_factor = 0.075
+				army_defence_factor = 0.1
+				army_org_factor = -0.075
+				supply_consumption_factor = -0.1
+				stability_weekly_factor = -0.002
+				training_time_factor = -0.20
+				industry_repair_factor = -0.055
+				army_speed_factor = -0.075
+				military_factory_donations = 2
+				coordination_bonus = 0.04
+				initiative_factor = 0.075
+				}
+			on_activate = {
+				
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = YAK_god_max_range
+			min = 0.9
+			max = 1
+			modifier = {
+				breakthrough_factor = -0.05
+				army_attack_factor = -0.05
+				army_morale_factor  = 0.15
+				army_strength_factor = 0.125
+				army_defence_factor = 0.15
+				army_org_factor = -0.1
+				supply_consumption_factor = -0.15
+				stability_weekly_factor = 0.001
+				training_time_factor = -0.25
+				industry_repair_factor = -0.07
+				army_speed_factor = -0.09
+				military_factory_donations = 3
+				coordination_bonus = 0.05
+				initiative_factor = 0.1
+			on_activate = {
+			}	
+			on_deactivate = {
+			}
+
+		}
+	}
+}

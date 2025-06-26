@@ -1,0 +1,23 @@
+
+state={
+	id=1042
+	name="Lepel"
+	manpower =  17106
+	
+	state_category = rural
+
+	history={
+		owner = SOV
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = SOV
+		add_core_of = BLR
+	}
+
+	provinces={
+		 3331 6220 6371 9241    
+	}
+
+	local_supplies=5.0 
+}

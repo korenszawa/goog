@@ -1,0 +1,533 @@
+focus_tree = {
+	id = yellow_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = KAL
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 6000 y = -222 }
+
+	focus = {
+		id = KAL_yellow_volga
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 10
+		y = 1
+		
+		cost = 4
+		
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_war_support = 0.1
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_north
+		icon = GFX_focus_DEN_no_regulations
+		x = 3
+		y = 1
+		
+		cost = 1
+		prerequisite = { focus = KAL_yellow_volga }
+		relative_position_id = KAL_yellow_volga
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			set_province_name = {
+				id = 11225
+				name = "Samara"
+			}
+			251 = {
+				set_state_name = "Samara"
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_samara
+		icon = GFX_goal_generic_construct_civilian
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_north }
+		relative_position_id = KAL_north
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			251 = { 
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_aviakor
+		icon = GFX_focus_generic_aircraft_production
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_north }
+		relative_position_id = KAL_north
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			251 = { 
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			251 = { 
+				add_building_construction = {
+					type = air_base
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_kdb
+		icon = GFX_focus_KAL_kdb
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_aviakor }
+		prerequisite = { focus = KAL_samara }
+		relative_position_id = KAL_aviakor
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			251 = { 
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			251 = { 
+				add_building_construction = {
+					type = air_base
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_automotive
+		icon = GFX_focus_generic_truck
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_kdb }
+		relative_position_id = KAL_kdb
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_center
+		icon = GFX_focus_NORDIC_com_capstone_civilian
+		x = 0
+		y = 1
+		
+		cost = 1
+		prerequisite = { focus = KAL_yellow_volga }
+		relative_position_id = KAL_yellow_volga
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			217 = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_dam
+		icon = GFX_focus_generic_hydroelectric_energy
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_center }
+		relative_position_id = KAL_center
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			217 = {
+				add_building_construction = {
+					type = dam
+					level = 1
+					instant_build = yes
+					province = {
+						id = 3555
+					}
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_aluminum
+		icon = GFX_focus_generic_hydroelectric_energy
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_dam }
+		prerequisite = { focus = KAL_astrakhan_mines }
+		relative_position_id = KAL_dam
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			217 = {
+				add_building_construction = {
+					type = dam
+					level = 1
+					instant_build = yes
+					province = {
+						id = 3555
+					}
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_grain
+		icon = GFX_focus_generic_agricultural_subsidies
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_center }
+		relative_position_id = KAL_center
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = KAL_grain_idea
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_more_grain
+		icon = GFX_focus_ZAZ_wheat
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_grain }
+		prerequisite = { focus = KAL_samara }
+		relative_position_id = KAL_grain
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = KAL_grain_idea
+				add_idea = KAL_grain_idea1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_south
+		icon = GFX_focus_DEN_civilian_preparations
+		x = -3
+		y = 1
+		
+		cost = 1
+		prerequisite = { focus = KAL_yellow_volga }
+		relative_position_id = KAL_yellow_volga
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			236 = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_kalmyk
+		icon = GFX_focus_SOV_restore_cossack_units
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_south }
+		relative_position_id = KAL_south
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			237 = {
+				add_state_modifier = {
+					modifier = {
+						monthly_population = 0.25
+					}	
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_astrakhan_mines
+		icon = GFX_focus_generic_tungsten
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_south }
+		relative_position_id = KAL_south
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_resource = {
+				type = tungsten
+				amount = 6
+				state = 236
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_deport_one
+		icon = GFX_focus_TAT_no_russia
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = KAL_center }
+		prerequisite = { focus = KAL_south }
+		prerequisite = { focus = KAL_north }
+		relative_position_id = KAL_center
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			KAL = {
+				every_owned_state = {
+					add_manpower = -15000
+				}
+			}
+			KBK = {
+				add_timed_idea = {
+					idea = KAL_russian_immigrants
+					days = 150
+				}
+			}
+			OVO = {
+				add_timed_idea = {
+					idea = KAL_russian_immigrants
+					days = 150
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_destroy_volgagermans
+		icon = GFX_focus_GER_subdue_the_wehrmacht 
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_deport_one }
+		relative_position_id = KAL_deport_one
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			829 = {
+				remove_core_of = VGE
+				add_manpower = -100000
+			}
+			GER = {
+				add_timed_idea = {
+					idea = KAL_volga_immigrants
+					days = 150
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_deport_two
+		icon = GFX_focus_generic_strike_at_democracy3
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_deport_one }
+		relative_position_id = KAL_deport_one
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			KAL = {
+				every_owned_state = {
+					add_manpower = -20000
+				}
+			}
+			KOM = {
+				add_timed_idea = {
+					idea = KAL_russian_immigrants
+					days = 150
+				}
+			}
+			KHA = {
+				add_timed_idea = {
+					idea = KAL_russian_immigrants
+					days = 150
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KAL_ukraine_settlement
+		icon = GFX_focus_ZAZ_second_coming
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KAL_deport_two }
+		prerequisite = { focus = KAL_destroy_volgagermans }
+		relative_position_id = KAL_deport_two
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			KAL = {
+				every_owned_state = {
+					add_manpower = -20000
+				}
+			}
+			KOM = {
+				add_timed_idea = {
+					idea = KAL_russian_immigrants
+					days = 150
+				}
+			}
+			KHA = {
+				add_timed_idea = {
+					idea = KAL_russian_immigrants
+					days = 150
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+}

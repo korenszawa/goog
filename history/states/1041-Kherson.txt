@@ -1,0 +1,38 @@
+state = {
+	id = 1041
+	name = "Kherson"
+	manpower = 728363
+	
+	state_category = rural
+	
+	resources = {
+		chromium = 15 # was: 22
+	}
+
+	history = {
+
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = UKR
+
+		victory_points = {
+			13484 6 # Kherson
+		}
+		
+		buildings = {
+			infrastructure = 3 #was: 5
+			air_base = 3
+
+			# Kakhovka Dam
+			#737 = { dam = 1 }
+			
+		}
+		
+	}
+
+	provinces = {
+		11715 13484 13485
+	}
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,32 @@
+state = {
+	id = 1043
+	name = "Ingushetia"
+	manpower = 728363
+	
+	state_category = rural
+	
+	resources = {
+		chromium = 4
+	}
+
+	history = {
+
+		owner = SOV
+		add_core_of = SOV
+
+		victory_points = {
+		}
+		
+		buildings = {
+			infrastructure = 2
+			
+		}
+		
+	}
+
+	provinces = {
+		13482 13483 
+	}
+
+	local_supplies = 0.0 
+}
