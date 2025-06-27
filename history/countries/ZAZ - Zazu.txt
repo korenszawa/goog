@@ -21,9 +21,10 @@ set_technology = {
 	fuel_refining = 1
 }
 
-load_focus_tree = zazu_ukraine_focus
+load_focus_tree = zazu_focus
 recruit_character = ZAZ_zazu
-set_country_flag = ZAZ_chvddie_save_evrasia
+set_country_flag = ZAZ_chvddie_save_evrasia ###REMOVE THIS LATER
+
 set_oob = "ZAZ_1936"
 
 set_convoys = 47
@@ -58,6 +59,9 @@ recruit_character = ZAZ_four
 recruit_character = ZAZ_kite
 recruit_character = ZAZ_goog
 recruit_character = ZAZ_soggy
+recruit_character = ZAZ_uni
+recruit_character = ZAZ_rigby
+recruit_character = ZAZ_milly
 
 set_variable = { ZAZ_militias_cap = 15 }
 

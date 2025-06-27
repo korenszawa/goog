@@ -65,6 +65,32 @@ characters={
 			legacy_id=0
 		}
 	}
+	ZAZ_uni = {
+		name = "Uni"
+		portraits={
+			civilian={
+				large="GFX_portrait_zaz_Uni_large"
+			}
+			army={
+				small= GFX_portrait_zaz_Uni_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = uni
+			allowed  = {
+				original_tag  = ZAZ
+			}
+			cost = 150
+			traits  = {
+				economist 
+				rearmer
+			}
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+	}
 	ZAZ_zapata={
 		name="Zapata"
 		portraits={
@@ -100,7 +126,41 @@ characters={
 		}
 	}
 
-
+	ZAZ_milly={
+		name="Milly"
+		portraits={
+			civilian={
+				large="GFX_portrait_zaz_Milly_large"
+				small="GFX_portrait_zaz_Milly_small"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = milly
+			allowed = {
+				original_tag = ZAZ
+			}
+			available = {
+			}
+			traits = {
+				air_chief_reform_2
+				air_chief_all_weather_2
+			}
+			cost = 150
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist trait_cautious war_hero }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = 0
+		}
+	}
 	ZAZ_brucer={
 		name="Jasper"
 		portraits={
@@ -204,7 +264,26 @@ characters={
 			legacy_id=0
 		}
 	}
-	
+	ZAZ_rigby={
+		name="Rigby"
+		portraits={
+			army={
+				large=GFX_portrait_zaz_Rigby_large
+				}
+			army={
+				small="GFX_portrait_zaz_Rigby_small"
+			}
+		}
+		corps_commander={
+			traits={ adaptable }
+			skill=3
+			attack_skill=2
+			defense_skill=2
+			planning_skill=5
+			logistics_skill=4
+			legacy_id=0
+		}
+	}
 	ZAZ_george={
 		name="George"
 		portraits={
@@ -332,7 +411,7 @@ characters={
 			allowed  = {
 				original_tag  = ZAZ
 			}
-			cost = 75
+			cost = 100
 			traits  = {
 				war_industrialist 
 			}
@@ -373,6 +452,7 @@ characters={
 		advisor={
 			slot = political_advisor
 			idea_token = kitE
+			cost = 100
 			allowed  = {
 				original_tag  = ZAZ
 			}
@@ -388,16 +468,16 @@ characters={
 				large=GFX_portrait_zaz_Soggy_large
 				}
 			army={
-				small="GFX_portrait_zaz_Soggy_small"
+				small = GFX_portrait_zaz_Soggy_small
 			}
 		}
 		field_marshal={
-			traits={ trait_cautious charismatic organizer logistics_wizard offensive_doctrine }
-			skill=5
+			traits={ charismatic }
+			skill=4
 			attack_skill=3
-			defense_skill=3
+			defense_skill=2
 			planning_skill=5
-			logistics_skill=5
+			logistics_skill=4
 		}
 	}
 	ZAZ_goog={

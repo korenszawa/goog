@@ -143,4 +143,28 @@ spriteTypes = {
 		name = "GFX_portrait_zaz_KitE_small"
 		texturefile = "gfx/characters/ZAZ/portrait_small_KitE.dds"
 	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Uni_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Uni.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Uni_large"
+		texturefile = "gfx/characters/ZAZ/portrait_large_Uni.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Rigby_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Rigby.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Rigby_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Rigby.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Milly_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Milly.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_Milly_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Milly.dds"
+	}
 }

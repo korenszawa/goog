@@ -1333,7 +1333,7 @@ ZAZ_ukraine_rising = {
 		state_target = yes
 		on_map_mode = map_only
 		targets = {
-			state = 834
+			state = 1022
 			state = 198
 			state = 199
 			state = 201
@@ -1348,6 +1348,9 @@ ZAZ_ukraine_rising = {
 			state = 137
 			state = 228
 			state = 227
+			state = 1041
+			state = 1020
+			state = 1021
 		}
 		
 		available = {	
@@ -1396,6 +1399,8 @@ ZAZ_ukraine_rising = {
 			state = 241
 			state = 204
 			state = 207
+			state = 1024
+			state = 1042
 		}
 		
 		available = {	
@@ -1468,8 +1473,8 @@ ZAZ_ukraine_rising = {
 		
 		cost = 50
 		fire_only_once = no
-		days_re_enable = 100
-		days_remove = 30
+		days_re_enable = 30
+		days_remove = 15
 		available = {
 			has_completed_focus = ZAZ_fund_UIA
 			NOT = {
@@ -1507,15 +1512,6 @@ ZAZ_ukraine_rising = {
 			210 = {
 				is_controlled_by_ROOT_or_ally = yes
 			}
-			246 = {
-				is_controlled_by_ROOT_or_ally = yes
-			}
-			247 = {
-				is_controlled_by_ROOT_or_ally = yes
-			}
-			264 = {
-				is_controlled_by_ROOT_or_ally = yes
-			}
 			263 = {
 				is_controlled_by_ROOT_or_ally = yes
 			}
@@ -1528,7 +1524,7 @@ ZAZ_ukraine_rising = {
 		}
 		icon = mission_icon	 # For GFX_decision_mission_icon
 		is_good = no
-		days_mission_timeout = 45
+		days_mission_timeout = 60
 		selectable_mission = no
 		complete_effect  = {
 			swap_ideas = {
@@ -1656,7 +1652,7 @@ ZAZ_ukraine_rising = {
 		}
 		icon = mission_icon	 # For GFX_decision_mission_icon
 		is_good = no
-		days_mission_timeout = 45
+		days_mission_timeout = 75
 		selectable_mission = no
 		complete_effect  = {
 			swap_ideas = {
