@@ -6,7 +6,7 @@ characters={
 				large=GFX_portrait_yak_Jasper_large
 				}
 			army={
-				small=GFX_portrait_yak_Jasper_small
+				small="GFX_portrait_yak_Jasper_small"
 				}
 		}
 		field_marshal={

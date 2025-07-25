@@ -1551,6 +1551,35 @@ ideas = {
 				production_speed_industrial_complex_factor = 0.1
 			}
 		}
+		ZAZ_threeyearplan_fake10 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_speed_industrial_complex_factor = 0.1
+				local_resources_factor = 0.05
+			}
+		}
+
+
 
 		ZAZ_threeyearplan_fake1 = {
 			picture = zaz_decimated_industry
@@ -1861,10 +1890,10 @@ ideas = {
 			
 			modifier = {
 				consumer_goods_factor = 0.1
-				production_speed_buildings_factor = -0.2
+				production_speed_buildings_factor = -0.1
 			}  
 		}
-		the_port_of_riga = {
+		the_port_of_riga_fake = {
 			picture = zaz_decimated_industry
 		
 			allowed = {
@@ -1887,12 +1916,12 @@ ideas = {
 			
 			modifier = {
 				production_speed_buildings_factor = -0.1
-				industrial_capacity_factory = -0.15
+				industrial_capacity_factory = -0.1
 				production_factory_start_efficiency_factor = -0.1
-				production_factory_max_efficiency_factor = -0.2
+				production_factory_max_efficiency_factor = -0.1
 			}
 		}	
-		the_port_of_riga1 = {
+		the_port_of_riga_fake1 = {
 			picture = zaz_decimated_industry
 		
 			allowed = {
@@ -1914,13 +1943,15 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				production_speed_buildings_factor = -0.05
-				industrial_capacity_factory = -0.1
-				production_factory_start_efficiency_factor = -0.1
-				production_factory_max_efficiency_factor = -0.2
+				production_speed_buildings_factor = -0.12
+				industrial_capacity_factory = -0.12
+				production_factory_start_efficiency_factor = -0.12
+				production_factory_max_efficiency_factor = -0.12
+				stability_weekly_factor = -0.001
 			}
 		}
-		the_port_of_riga2 = {
+
+		the_port_of_riga_fake3 = {
 			picture = zaz_decimated_industry
 		
 			allowed = {
@@ -1942,14 +1973,71 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				production_speed_buildings_factor = -0.05
-				industrial_capacity_factory = -0.1
-				production_factory_start_efficiency_factor = -0.05
-				production_factory_max_efficiency_factor = -0.15
+				production_speed_buildings_factor = -0.08
+				industrial_capacity_factory = -0.08
+				production_factory_start_efficiency_factor = -0.08
+				production_factory_max_efficiency_factor = -0.08
 			}
 		}
 	
-	 
+		the_port_of_riga_fake4 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = -0.06
+				industrial_capacity_factory = -0.06
+				production_factory_start_efficiency_factor = -0.06
+				production_factory_max_efficiency_factor = -0.06
+				stability_weekly_factor = 0.001
+			}
+		}	 
+		the_port_of_riga_fake5 = {
+			picture = zaz_decimated_industry
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {				
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_weekly_factor = -0.002
+				production_speed_buildings_factor = -0.2
+				industrial_capacity_factory = -0.2
+				production_factory_start_efficiency_factor = -0.2
+				production_factory_max_efficiency_factor = -0.2
+			}
+		}
 		ZAZ_national_literacy_efforts = {
 			picture = ARG_public_works_investment
 		

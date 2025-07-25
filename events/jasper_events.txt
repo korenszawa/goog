@@ -1,6 +1,6 @@
 add_namespace = jasper_event
 add_namespace = armenia_event
-
+add_namespace = muscovy_event
 
 
 country_event = { #If you're reading this, you're going to hell.
@@ -215,5 +215,27 @@ country_event = {
 	option = {
 		name = "Back to page 1"
 		country_event = armenia_event.10
+	}
+}
+country_event = { #If you're reading this, you're going to hell.
+	id = muscovy_event.100
+	title = muscovy_event.100.t
+	desc = muscovy_event.100.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = no
+	
+	option = {
+		name = "We will return..."
+		248 = {
+			set_demilitarized_zone = yes
+		}
 	}
 }

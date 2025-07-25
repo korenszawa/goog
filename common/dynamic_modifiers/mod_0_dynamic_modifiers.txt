@@ -61,6 +61,17 @@ ZAZ_kleptocracy = {
 		country_resource_tungsten = ZAZ_klept_tungsten
 		country_resource_steel = ZAZ_klept_steel
 }
+ZAZ_economic_malaise ={
+	enable = { always = yes }
+	
+	icon = GFX_idea_zaz_decimated_industry
+		
+		stability_weekly_factor = ZAZ_mal_stability_weekly
+		industrial_capacity_factory = ZAZ_mal_facout
+		production_factory_max_efficiency_factor = ZAZ_mal_maxeff
+		production_factory_start_efficiency_factor = ZAZ_mal_starteff
+		production_speed_buildings_factor = ZAZ_mal_line_effchange
+}
 ZAZ_zazunomics ={
 	enable = { always = yes }
 	
@@ -78,6 +89,7 @@ ZAZ_zazunomics ={
 		production_speed_industrial_complex_factor = ZAZ_typ_civfac_buildspeed
 		monthly_population = ZAZ_typ_monpop
 		research_speed_factor = ZAZ_typ_research
+		local_resources_factor = ZAZ_typ_resourcegain
 }
 ZAZ_army_spirit = {
 	enable = { always = yes }
@@ -472,4 +484,61 @@ ARM_nakhchivan_administration1 = { #STATE MODIFIER
 	resistance_growth = 0.25
 	resistance_garrison_penetration_chance = 0.1
 	resistance_damage_to_garrison = 0.2
+}
+KBK_between_abyss_and_hell = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_kbk_between_abyss_and_hell
+		consumer_goods_factor = KBK_consumer_goods_factor
+		monthly_population = KBK_monthly_population
+		industrial_capacity_factory = KBK_industrial_capacity_factory
+		production_factory_efficiency_gain_factor = KBK_production_factory_efficiency_gain_factor
+		production_speed_buildings_factor = KBK_buildspeed
+		local_resources_factor = KBK_local_resources
+}
+KBK_debt = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_pay_yuor_fucking_debt
+		production_factory_max_efficiency_factor = KBK_production_factory_max_efficiency_factor
+		stability_factor = KBK_st
+		political_power_factor  = KBK_political_power_gain
+}
+KBK_the_crumbling_pillars = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_kbk_crumbling_pillars
+		local_factory_sabotage = KBK_local_factory_sabotage 
+		resistance_activity = KBK_resistance_activity
+		required_garrison_factor = KBK_required_garrison_factor 
+		resistance_target  = KBK_resistance_target
+		root_out_resistance_effectiveness_factor = KBK_root_out_resistance_effectiveness_factor 
+		conscription_factor = KBK_local_manpower 
+		supply_consumption_factor  = KBK_supply_consumption_factor 
+		war_support_factor  = KBK_war_support_factor 
+}
+KBK_indefensible_self_defense_force = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_KBK_bad_army
+		army_fuel_consumption_factor = KBK_army_fuel_consumption_factor 
+		training_time_army_factor = KBK_training_time_army_factor 
+		experience_gain_army_factor  = KBK_experience_gain_army_factor 
+		army_attack_factor = KBK_army_attack_factor 
+		army_speed_factor = KBK_army_speed_factor 
+		army_defence_factor  = KBK_army_defence_factor 
+		attrition = KBK_attrition 
+		army_org_factor = KBK_army_org_factor 
+		initiative_factor = KBK_initiative_factor 
+		experience_loss_factor = KBK_experience_loss_factor 
+}
+KBK_the_ruin_state_modifier = { #STATE MODIFIER
+	enable = { always = yes }
+
+	icon = GFX_modifiers_SOV_armored_battery
+	
+	local_factories = -0.3
+	local_building_slots_factor = -0.3
+	local_resources = -0.3
+	state_production_speed_buildings_factor = -0.3
 }

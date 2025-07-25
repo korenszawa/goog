@@ -284,6 +284,26 @@ characters={
 			legacy_id=0
 		}
 	}
+	KBK_rigby2={
+		name="Rigby"
+		portraits={
+			army={
+				large=GFX_portrait_zaz_Rigby_large
+				}
+			army={
+				small="GFX_portrait_zaz_Rigby_small"
+			}
+		}
+		corps_commander={
+			traits={ adaptable }
+			skill=3
+			attack_skill=2
+			defense_skill=2
+			planning_skill=5
+			logistics_skill=4
+			legacy_id=0
+		}
+	}
 	ZAZ_george={
 		name="George"
 		portraits={

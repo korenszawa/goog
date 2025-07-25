@@ -5,12 +5,12 @@
 		factor = 0
 		
 		modifier = {
-			add = 10
+			add = 12
 			tag = ZAZ
 		}
 	}
 	
-	default = no
+	default = yes
 	
 	continuous_focus_position = { x = 8 y = 8 }
 
@@ -50,7 +50,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = ZAZ_dusk_latvia
-		icon = GFX_focus_GER_integrated_economies
+		icon = GFX_focus_ZAZ_and_again_the_storm
 		x = 0
 		y = 1
 		relative_position_id = ZAZ_dawn_in_riga
@@ -4734,13 +4734,7 @@ ai_will_do = {
 		cost = 5
 		prerequisite = { focus = ZAZ_socialist_democratic_coalition_victory }
 		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				#JAP = { has_government = communism }
-				factor = 0
-			}
-		}
+		ai_will_do = { factor = 1 }
 
 
 
@@ -4782,26 +4776,249 @@ ai_will_do = {
 		}			
 	}
 		focus = {
-		id = ZAZ_the_rigan_revolution
+		id = ZAZ_the_strongman
 		icon = GFX_focus_ZAZ_the_rigan_revolution
-		x = 0
+		x = 2
 		y = 5
 		
 		cost = 1
 		relative_position_id = ZAZ_dusk_latvia
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-			}
-		}
 
 		available = {		
 		}		
 		bypass = {
 		}
 		allow_branch = {
-			has_country_flag = ZAZ_commie_rev
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_war_on_opposition
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_the_strongman
+		prerequisite = { focus = ZAZ_the_strongman }
+
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_our_friends_at_the_top
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_war_on_opposition
+		prerequisite = { focus = ZAZ_war_on_opposition }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_invest_in_riga
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_our_friends_at_the_top
+		prerequisite = { focus = ZAZ_our_friends_at_the_top }
+
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_freedom_security_peace
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_war_on_opposition
+		prerequisite = { focus = ZAZ_war_on_opposition }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_total_authority
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_freedom_security_peace
+		prerequisite = { focus = ZAZ_freedom_security_peace }
+		prerequisite = { focus = ZAZ_our_friends_at_the_top }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_efficiency_drive
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_total_authority
+		prerequisite = { focus = ZAZ_total_authority }
+		prerequisite = { focus = ZAZ_invest_in_riga }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_a_new_nationalist_capitalism
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_total_authority
+		prerequisite = { focus = ZAZ_fight_the_food_crisis }
+		prerequisite = { focus = ZAZ_total_authority }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_the_national_revolution
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = -2
+		y = 5
+		
+		cost = 1
+		relative_position_id = ZAZ_dusk_latvia
+		
+		ai_will_do = { factor = 1 }
+
+		available = {	
+			always = no
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -4811,30 +5028,495 @@ ai_will_do = {
 
 		completion_reward = {
 		set_politics = {
-			ruling_party = communism
+			ruling_party = neutrality
 			}			
-			add_country_leader_role = {
-				character = ZAZ_watermelon
-                country_leader = {
-                    expire = "1965.1.1"
-                    ideology = marxism
-                    traits = {
-						}
-                    }
-                    promote_leader = yes
-                }
+			set_country_leader_ideology = moderatism
 			add_popularity = {
-				ideology = communism
+				ideology = neutrality
 				popularity = 0.05
 			}
-		set_cosmetic_tag = ZAZ_SOCIALIST
-		set_country_flag = ZAZ_commie_rev
+		#set_cosmetic_tag = ZAZ_POPULIST
+		set_country_flag = ZAZ_oligarchz
 		set_country_flag = ZAZ_very_ready
 		}
 ai_will_do = {			
 		}			
 	}
+		focus = {
+		id = ZAZ_against_the_rigan_elite
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_the_national_revolution
+		prerequisite = { focus = ZAZ_the_national_revolution }
 
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_heighten_industrial_output
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_the_national_revolution
+		prerequisite = { focus = ZAZ_the_national_revolution focus = ZAZ_the_strongman }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake3
+				}
+			}
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_land_clearing_initiative
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 3
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_the_national_revolution
+		prerequisite = { focus = ZAZ_the_national_revolution focus = ZAZ_the_strongman }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_bright_minds_of_riga
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_land_clearing_initiative
+		prerequisite = { focus = ZAZ_land_clearing_initiative }
+		prerequisite = { focus = ZAZ_heighten_industrial_output }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_excavation_programs
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_bright_minds_of_riga
+		prerequisite = { focus = ZAZ_bright_minds_of_riga }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_national_infrastructure_program
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_excavation_programs
+		prerequisite = { focus = ZAZ_excavation_programs }
+		prerequisite = { focus = ZAZ_fight_the_food_crisis }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_rural_rehabilitation
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 0
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_national_infrastructure_program
+		prerequisite = { focus = ZAZ_national_infrastructure_program }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_fight_the_food_crisis
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_bright_minds_of_riga
+		prerequisite = { focus = ZAZ_bright_minds_of_riga }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_sharing_our_wealth
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_against_the_rigan_elite
+		prerequisite = { focus = ZAZ_against_the_rigan_elite }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake4
+				}
+			}
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_for_the_poor_man
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_sharing_our_wealth
+		prerequisite = { focus = ZAZ_sharing_our_wealth }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_each_man_a_king
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_for_the_poor_man
+		prerequisite = { focus = ZAZ_for_the_poor_man }
+		prerequisite = { focus = ZAZ_excavation_programs }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_a_distinct_rigan_identity
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_against_the_rigan_elite
+		prerequisite = { focus = ZAZ_against_the_rigan_elite }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_defend_our_borders
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_a_distinct_rigan_identity
+		prerequisite = { focus = ZAZ_a_distinct_rigan_identity }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_keynesian_economics
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_defend_our_borders
+		prerequisite = { focus = ZAZ_defend_our_borders }
+		prerequisite = { focus = ZAZ_for_the_poor_man }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_the_peoples_president
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_keynesian_economics
+		prerequisite = { focus = ZAZ_each_man_a_king }
+		prerequisite = { focus = ZAZ_keynesian_economics }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_liberty_equality_fraternity
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 0
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_the_peoples_president
+		prerequisite = { focus = ZAZ_the_peoples_president }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+	focus = {
+		id = ZAZ_the_rigan_revolution
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 0
+		y = 5
+		relative_position_id = ZAZ_dusk_latvia
+		
+		cost = 4
+
+
+		available = {	
+
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_commie_rev
+		}
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+		}	
+	}
 	focus = {
 		id = ZAZ_threeyearplan
 		icon = GFX_focus_ZAZ_the_rigan_revolution
@@ -4877,7 +5559,7 @@ ai_will_do = {
 		id = ZAZ_towards_marxism
 		icon = GFX_focus_AUS_danubian_socialist_communes
 		x = 0
-		y = 2
+		y = 1
 		relative_position_id = ZAZ_threeyearplan
 		
 		cost = 4
@@ -4901,7 +5583,13 @@ ai_will_do = {
 
 		completion_reward = {
 			add_ideas = ZAZ_towards_marxism
+			hidden_effect = {
+				country_event = {
+				id = zazu_event.10
+				days = 150
+				}
 		}	
+		}
 	}
 
 	focus = {
@@ -5048,6 +5736,12 @@ ai_will_do = {
 
 		completion_reward = {
 			remove_ideas = ZAZ_food_shortages2
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake4
+				}
+			}
 		}	
 	}
 	focus = {
@@ -5161,12 +5855,14 @@ ai_will_do = {
 		available_if_capitulated = no
 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = the_port_of_riga
-				add_idea = the_port_of_riga1
-			}
-			add_ideas = export_focus
-		}	
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake3
+				}
+				add_ideas = export_focus
+			}	
+		}
 	}
 	focus = {
 		id = ZAZ_export_more_resources
@@ -5538,6 +6234,12 @@ ai_will_do = {
 					add_idea = ZAZ_threeyearplan_fake5
 				}
 			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake3
+				}
+			}
 			add_to_variable = {ZAZ_typ_congoodsfactor = -0.025}
 			add_to_variable = {ZAZ_typ_maxeff = 0.05}
 			add_to_variable = {ZAZ_typ_civfac_buildspeed = -0.05}
@@ -5572,6 +6274,14 @@ ai_will_do = {
 		available_if_capitulated = no
 
 		completion_reward = {
+			custom_effect_tooltip = new_decisions_tooltip
+			add_political_power = 10
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake3
+				}
+			}
 			add_to_variable = {ZAZ_typ_congoodsfactor = 0.025}
 			add_to_variable = {ZAZ_typ_effgain = 0.05}
 			effect_tooltip = {
@@ -5581,13 +6291,6 @@ ai_will_do = {
 				}
 			}
 			1018 = {
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-			1017 = {
 				add_building_construction = {
 					type = industrial_complex
 					level = 1
@@ -5680,7 +6383,16 @@ ai_will_do = {
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = resource_stealing_tt
+			custom_effect_tooltip = new_decisions_tooltip
+			add_political_power = 10
+			add_stability = 0.01
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_threeyearplan_fake
+					add_idea = ZAZ_threeyearplan_fake10
+				}
+			}
+			add_to_variable = {ZAZ_typ_resourcegain = 0.05}
 		}	
 	}
 	focus = {
@@ -5725,13 +6437,11 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_the_pearl_fades_pink
 		icon = GFX_focus_ZAZ_the_pearl_fades_pink
-		x = 3
-		y = 1
-		relative_position_id = ZAZ_the_coalition_breaks
+		x = 5
+		y = 25
+		relative_position_id = ZAZ_dusk_latvia
 		
 		cost = 5
-		prerequisite = { focus = ZAZ_the_coalition_breaks }
-		mutually_exclusive = { focus = ZAZ_the_rigan_revolution }
 		
 		ai_will_do = {
 			factor = 1
@@ -8165,7 +8875,6 @@ ai_will_do = {
 		relative_position_id = ZAZ_reach_out
 		
 		cost = 5
-		prerequisite = { focus = ZAZ_entrenched focus = ZAZ_nationalist_society focus = ZAZ_to_last_forever focus = ZAZ_roses focus = ZAZ_the_revolution_secured }
 		
 		ai_will_do = {
 			factor = 1
@@ -8326,7 +9035,7 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_prepare_daugava
 		icon = GFX_focus_LAT_lightning_strike
-		x = -8
+		x = -10
 		y = -1
 		relative_position_id = ZAZ_threeyearplan
 		
@@ -11629,7 +12338,7 @@ focus_tree = {
 		factor = 0
 		
 		modifier = {
-			add = 10
+			add = 2
 			tag = ZAZ
 		}
 	}
@@ -11672,6 +12381,10 @@ focus_tree = {
 				country_event = {
 					id = zazu_event.33
 					days = 100
+				}
+				country_event = {
+					id = zazu_event.25
+					days = 55
 				}
 			}
 		}
@@ -12322,7 +13035,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_ukrainian_hussars
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_ZAZ_ukraine_hussars
 		x = 0
 		y = 1
 		

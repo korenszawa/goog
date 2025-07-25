@@ -57,7 +57,7 @@ country_event = {
 		name = "I am VERY committed to Social Democracy..."
 		add_popularity = {
 				ideology = democratic
-				popularity = 0.10
+				popularity = 0.075
 			}
 		add_popularity = {
 				ideology = fascism
@@ -68,11 +68,11 @@ country_event = {
 		name = "A strong nation, a strong leader, a strong people."
 		add_popularity = {
 				ideology = neutrality
-				popularity = 0.1
+				popularity = 0.05
 			}
 		add_popularity = {
 				ideology = fascism
-				popularity = 0.1
+				popularity = 0.05
 			}
 		}
 }
@@ -114,7 +114,7 @@ country_event = {
 		name = "Lets just go with Market Socialism."
 		add_popularity = {
 				ideology = democratic
-				popularity = 0.15
+				popularity = 0.1
 			}
 		}
 	option = {
@@ -182,28 +182,28 @@ country_event = {
 		name = "Endorse the Communist protestors."
 			add_popularity = {
 				ideology = communism
-				popularity = 0.25
+				popularity = 0.2
 			}	
 		}
 	option = {
 		name = "Endorse the Socialist protestors."
 			add_popularity = {
 				ideology = democratic
-				popularity = 0.25
+				popularity = 0.2
 			}	
 		}
 	option = {
 		name = "Maintain a heavy police presence to watch the protestors."
 			add_popularity = {
 				ideology = neutrality
-				popularity = 0.25
+				popularity = 0.2
 			}	
 		}
 	option = {
 		name = "Crush them."
 			add_popularity = {
 				ideology = fascism
-				popularity = 0.25
+				popularity = 0.2
 			}
 			add_stability = -0.05
 			add_manpower = -1592
@@ -230,7 +230,40 @@ country_event = {
 		}
 }
 
-
+country_event = {
+	id = zazu_event.10
+	title = zazu_event.10.t
+	desc = zazu_event.10.d
+	picture = GFX_report_event_degaulle_inspect_troops
+	
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = no
+	
+	option = {
+		name = "Crush these reactionaries!"
+		hidden_effect = {
+			news_event = zazu_event.11
+			}
+		}
+}
+news_event = {
+	id = zazu_event.11
+	title = zazu_event.11.t
+	desc = zazu_event.11.d
+	picture = GFX_news_event_generic_focus_chaco_war
+	
+	major = yes
+	
+	is_triggered_only = yes
+	option = {
+		name = "Thunder crosses over Riga."
+	}
+}
 country_event = {
 	id = zazu_event.15
 	title = zazu_event.15.t
@@ -1506,56 +1539,155 @@ country_event = {
 			add_core_of = ZAZ
 		}
 		KBK = {
-			set_state_owner = 220
-			set_state_controller = 220
-			set_state_owner = 224
-			set_state_controller = 224
-			set_state_owner = 222
-			set_state_controller = 222
-			set_state_owner = 223
-			set_state_controller = 223
-			set_state_owner = 205
-			set_state_controller = 205
-			set_state_owner = 242
-			set_state_controller = 242
-			set_state_owner = 243
-			set_state_controller = 243
-			set_state_owner = 351
-			set_state_controller = 351
-			set_state_owner = 400
-			set_state_controller = 400
-			set_state_owner = 252
-			set_state_controller = 252
-			set_state_owner = 219
-			set_state_controller = 219
-			set_state_owner = 254
-			set_state_controller = 254
-			set_state_owner = 255
-			set_state_controller = 255
-			set_state_owner = 260
-			set_state_controller = 260
-			set_state_owner = 248
-			set_state_controller = 248
-			set_state_owner = 253
-			set_state_controller = 253
-			set_state_owner = 257
-			set_state_controller = 257
-			set_state_owner = 258
-			set_state_controller = 258
+			transfer_state  = 220
+			transfer_state  = 224
+			transfer_state  = 222
+			transfer_state  = 223
+			transfer_state  = 205
+			transfer_state  = 242
+			transfer_state  = 243
+			transfer_state  = 351
+			transfer_state  = 400
+			transfer_state  = 252
+			transfer_state  = 219
+			transfer_state  = 254
+			transfer_state  = 255
+			transfer_state  = 260
+			transfer_state  = 248
+			transfer_state  = 253
+			transfer_state  = 257
+			transfer_state  = 258
 			set_cosmetic_tag = KBK_moscow
-			add_ideas = KBK_after_end
-			load_focus_tree = generic_focus
+					add_country_leader_role = {
+						character = KBK_rigby2
+						promote_leader = yes
+							country_leader = {
+								expire = "1965.1.1"
+								ideology = moderatism
+								traits = {
+									man_of_the_nation
+								}
+							}
+					}
 			every_owned_state = {
-				add_core_of = KBK
+				remove_building = {
+					tag = infrastructure
+					level = 1
 				}
-				add_popularity = {
-					ideology = neutrality
-					popularity = 0.4
+				add_dynamic_modifier = {
+					modifier = KBK_the_ruin_state_modifier
+				}
+			}
+			
+			add_dynamic_modifier = {modifier = KBK_between_abyss_and_hell}
+			add_dynamic_modifier = {modifier = KBK_debt}
+				add_to_variable = {KBK_consumer_goods_factor = 0.6}
+				add_to_variable = {KBK_monthly_population = -0.25}
+				add_to_variable = {KBK_industrial_capacity_factory = -0.25}
+				add_to_variable = {KBK_buildspeed = -0.6}
+				add_to_variable = {KBK_local_resources = -0.25}
+				add_to_variable = {KBK_st = -0.50}
+				add_to_variable = {KBK_production_factory_max_efficiency_factor = -0.4}
+				
+			add_dynamic_modifier = {modifier = KBK_the_crumbling_pillars}
+				add_to_variable = {KBK_local_factory_sabotage = 0.1}
+				add_to_variable = {KBK_required_garrison_factor = 0.15}
+				add_to_variable = {KBK_resistance_activity = 0.15}
+				add_to_variable = {KBK_resistance_target = 0.3}
+				add_to_variable = {KBK_supply_consumption_factor = 0.25}
+				add_to_variable = {KBK_root_out_resistance_effectiveness_factor = -0.2}
+				add_to_variable = {KBK_war_support_factor = -0.50}
+				add_to_variable = {KBK_local_manpower = -0.2}
+				add_to_variable = {KBK_political_power_gain = -0.25}
+
+			add_dynamic_modifier = {modifier = KBK_indefensible_self_defense_force}
+				add_to_variable = {KBK_initiative_factor = -0.1}
+				add_to_variable = {KBK_experience_loss_factor = 0.25}
+				add_to_variable = {KBK_army_org_factor = -0.25}
+				add_to_variable = {KBK_attrition = 0.3}
+				add_to_variable = {KBK_army_defence_factor = -0.20}
+				add_to_variable = {KBK_army_attack_factor = -0.20}
+				add_to_variable = {KBK_army_speed_factor = -0.20}
+				add_to_variable = {KBK_training_time_army_factor = 1}
+				add_to_variable = {KBK_experience_gain_army_factor = -0.5}
+				add_to_variable = {KBK_army_fuel_consumption_factor = 0.5}
+				
+			load_focus_tree = kbk_postwar_focus
+			inherit_technology = ZAZ
+			set_popularities = {
+				democratic = 12
+				neutrality = 49
+				commnunism = 36
+				fascism = 3
+			}
+			set_party_name = {
+				ideology = neutrality
+				long_name = "Rigby's Reconstruction Authority"
+				name = RRA
+			}
+			set_party_name = {
+				ideology = communism
+				long_name = "Communist Resistance"
+				name = Resistance
+			}
+			set_party_name = {
+				ideology = democratic
+				long_name = "Democratic Resistance"
+				name = Resistance
+			}
+			set_party_name = {
+				ideology = fascism
+				long_name = "Liberal Democratic Party of Muscovy"
+				name = LDPM
+			}
+			every_owned_state = {
+				add_resistance = 30
+				}
+				219 = {
+					add_core_of = KBK
 				}
 				set_politics = {
 					ruling_party = neutrality
 					elections_allowed = no
 				}
+			}
+			KBK = {
+				division_template = {
+					name = "Muscovy Self Defense Forces"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 0 y = 3 }
+						}
+					
+					support = {
+						}
+					}
+				}
+			219 = {
+					create_unit = {
+						division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
+						owner = KBK
+						count = 2
+					}
+				}
+			257 = {
+					create_unit = {
+						division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
+						owner = KBK
+						count = 1
+					}
+				}
+			252 = {
+					create_unit = {
+						division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
+						owner = KBK
+						count = 1
+					}
+
 			}
 			ZAZ = {
 				puppet = {
@@ -1774,6 +1906,7 @@ country_event = {
 				every_owned_state = {
 					add_core_of = YAK
 				}
+				inherit_technology = ZAZ
 			}
 			ZAZ = {
 				puppet = {
@@ -1824,6 +1957,7 @@ country_event = {
 			}
 		###BALTIC UNION###
 			LAT = {
+				remove_ideas = all
 				set_state_owner = 810
 				set_state_controller = 810
 				set_state_owner = 12
@@ -2308,7 +2442,9 @@ country_event = {
 	option = {
 		name = "Out of the ashes..."
 		custom_effect_tooltip = ZAZ_end_for_now_tt
-		create_faction = "Zazuan Empire"
+		ZAZ = {
+			create_faction = "Zazuan Empire"
+		}
 	}
 }
 country_event = {
@@ -2334,22 +2470,17 @@ country_event = {
 	
 	option = {
 		name = "Arrest these bastards! I'll deal with them later."
-		retire_character = ZAZ_brucer
-		retire_character = ZAZ_lily
-		retire_character = ZAZ_soggy
+		effect_tooltip = {
+			retire_character = ZAZ_brucer
+			retire_character = ZAZ_lily
+			retire_character = ZAZ_soggy
+		}
 		add_stability = -0.2
-	}
-}
-country_event = {
-	id = zazu_event.26
-	title = zazu_event.26.t
-	desc = zazu_event.26.d
-	picture = GFX_report_event_generic_train
-	
-	is_triggered_only = yes
-	
-	option = {
-		name = "You three will be exiled to Yakutia. Permanently."
+			hidden_effect = {
+				country_event = {
+					id = zazu_event.26
+					days = 30
+				}
 		set_nationality = {
 			target_country = YAK
 			character = ZAZ_brucer
@@ -2362,27 +2493,39 @@ country_event = {
 			target_country = YAK
 			character = ZAZ_soggy
 		}
+			}
+	}
+}
+country_event = {
+	id = zazu_event.26
+	title = zazu_event.26.t
+	desc = zazu_event.26.d
+	picture = GFX_report_event_generic_train
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "You three will be exiled to Yakutia for the rest of your days."
 		hidden_effect = {
 			YAK = {
-				retire_character = ZAZ_brucer
 				load_focus_tree = jasper_focus
 				set_politics = {
 					ruling_party = fascism
 					}
-				YAK_jasper = { 
 					add_country_leader_role = {
-						country_leader = {
-							expire = "1965.1.1"
-							ideology = supremacism_group
-							traits = {
-								indomitable_perseverance
-								great_survivor
-								empire_builder
-							}
-						}
+						character = YAK_jasper
 						promote_leader = yes
+							country_leader = {
+								expire = "1965.1.1"
+								ideology = fascism
+								traits = {
+									indomitable_perseverance
+									great_survivor
+									empire_builder
+								}
+							}
 					}
-				}
+				
             set_party_name = { 
                 ideology = fascism
                 long_name = "Eurasian Supremacist Party"
@@ -2391,7 +2534,36 @@ country_event = {
 			}
 		}
 	}
-}
+	option = {
+		name = "You three will be exiled to Yakutia for the rest of your days. (Play as Yakutia)"
+		YAK = {
+			change_tag_from = ZAZ
+		}
+		hidden_effect = {
+			YAK = {
+				load_focus_tree = jasper_focus
+				set_politics = {
+					ruling_party = fascism
+					}
+				set_popularities = {
+					democratic = 1
+					neutrality = 2
+					fascism = 80
+					communism = 17
+				}
+				promote_character = { 
+					character = YAK_jasper
+					ideology = supremacism
+					}
+				}
+            set_party_name = { 
+                ideology = fascism
+                long_name = "Eurasian Supremacist Party"
+                name = Eurasianists
+               }
+			}
+		}
+	}
 country_event = {
 	id = zazu_event.27
 	title = zazu_event.27.t
@@ -2470,12 +2642,14 @@ country_event = {
 					fascism > 0.5
 				}
 			}
+				custom_effect_tooltip = ZAZ_fascist_wins_tt
 				set_politics = {
 					ruling_party = fascism
 					elections_allowed = no
 					name = NR
 					long_name = "National Rally"
 				}
+				set_cosmetic_tag = ZAZ_NATIONALIST_fascism
 			}
 			else_if = {
 			limit = {
@@ -2483,6 +2657,7 @@ country_event = {
 					communism > 0.5
 				}
 			}
+				custom_effect_tooltip = ZAZ_commie_wins_tt
 				set_politics = {
 					ruling_party = communism
 					elections_allowed = no
@@ -2492,6 +2667,7 @@ country_event = {
 				set_country_flag = ZAZ_commie_rev
 				mark_focus_tree_layout_dirty = yes
 				complete_national_focus = ZAZ_the_rigan_revolution
+				set_cosmetic_tag = ZAZ_SOCIALIST
 			}
 			else_if = {
 			limit = {
@@ -2499,12 +2675,17 @@ country_event = {
 					democratic > 0.5
 				}
 			}
+				custom_effect_tooltip = ZAZ_demsoc_tt
 				set_politics = {
 					ruling_party = democratic
 					elections_allowed = no
 					name = PPP
 					long_name = "Party for Progress and Prosperity"
 					}
+					set_cosmetic_tag = ZAZ_REPUBLIC_democratic
+					set_country_flag = ZAZ_wholesum_democracy
+					mark_focus_tree_layout_dirty = yes
+					complete_national_focus = ZAZ_roses
 			}
 			else_if = {
 			limit = {
@@ -2512,20 +2693,33 @@ country_event = {
 					neutrality > 0.5
 				}
 			}
+				custom_effect_tooltip = ZAZ_auth_wins_tt
 				set_politics = {
 					ruling_party = neutrality
 					elections_allowed = no
 					name = UR
 					long_name = "United Riga"
 					}
+				set_country_flag = ZAZ_oligarchz
+				mark_focus_tree_layout_dirty = yes
+				complete_national_focus = ZAZ_the_national_revolution
+				#set_cosmetic_tag = ZAZ_POPULIST
 				}
 			else = {
+				custom_effect_tooltip = ZAZ_epic_fail_tt
 				set_politics = {
 					ruling_party = neutrality
 					elections_allowed = no
 					name = UR
 					long_name = "United Riga"
 					}
+				set_country_flag = ZAZ_oligarchz
+				mark_focus_tree_layout_dirty = yes
+				complete_national_focus = ZAZ_the_strongman					
+		add_popularity = {
+				ideology = neutrality
+				popularity = 0.15
+			}
 				}
 		}
 }

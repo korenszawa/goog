@@ -1480,5 +1480,220 @@ ideas = {
 				foreign_subversive_activites  = -0.25
 			}
 		}
+		KBK_between_abyss_and_hell_fake = {
+			picture = generic_usa_conflict
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				local_resources_factor = -0.25
+				monthly_population = -0.25
+				consumer_goods_factor = 0.6
+				production_speed_buildings_factor = -0.6
+				industrial_capacity_factory = -0.25
+			}
+		}
+		KBK_begin_relief_efforts_idea = {
+			picture = generic_usa_conflict
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				local_resources_factor = -0.25
+				monthly_population = -0.25
+				consumer_goods_factor = 0.5
+				production_speed_buildings_factor = -0.6
+				industrial_capacity_factory = -0.25
+			}
+		}
+		KBK_the_crumbling_pillars_fake = {
+			picture = generic_usa_conflict
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				local_factory_sabotage = 0.1
+				resistance_activity = 0.15
+				required_garrison_factor = 0.15
+				resistance_target = 0.3
+				root_out_resistance_effectiveness_factor = -0.2
+				local_manpower = -0.2
+				supply_consumption_factor = 0.25
+				war_support_factor = -0.5
+				political_power_factor = -0.25
+			}
+		}
+		KBK_muscovy_propaganda_idea = {
+			picture = generic_usa_conflict
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				local_factory_sabotage = 0.1
+				resistance_activity = 0.14
+				required_garrison_factor = 0.15
+				resistance_target = 0.3
+				root_out_resistance_effectiveness_factor = -0.18
+				local_manpower = -0.2
+				supply_consumption_factor = 0.25
+				war_support_factor = -0.49
+				political_power_factor = -0.24
+			}
+		}
+		KBK_raid_bases = {
+			picture = generic_usa_conflict
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				local_factory_sabotage = 0.1
+				resistance_activity = 0.15
+				required_garrison_factor = 0.14
+				resistance_target = 0.28
+				root_out_resistance_effectiveness_factor = -0.2
+				local_manpower = -0.2
+				supply_consumption_factor = 0.24
+				war_support_factor = -0.5
+				political_power_factor = -0.25
+			}
+		}
+		KBK_secure_moscow_idea = {
+			picture = generic_usa_conflict
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				local_factory_sabotage = 0.1
+				resistance_activity = 0.15
+				required_garrison_factor = 0.15
+				resistance_target = 0.3
+				root_out_resistance_effectiveness_factor = -0.2
+				local_manpower = -0.2
+				supply_consumption_factor = 0.25
+				war_support_factor = -0.5
+				political_power_factor = -0.15
+			}
+		}
+		KBK_put_down_rebels_idea = {
+			picture = generic_usa_conflict
+		
+			allowed = {
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+			removal_cost = -1
+			
+			modifier = {
+				command_power_gain_mult = 0.4
+			}
+		}
 	}
 }

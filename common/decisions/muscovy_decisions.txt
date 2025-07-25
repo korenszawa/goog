@@ -1,0 +1,138 @@
+KBK_quelling_resistance = {
+
+	KBK_situation_deteriorates = {
+		icon = GFX_decision_CHL_carabineros
+		fire_only_once = no
+		ai_will_do = {
+			factor = 10000
+		}
+		priority = 10
+		activation = {
+			has_completed_focus = KBK_put_down_resistance
+		}
+		available = {
+			has_completed_focus = KBK_emergency_powers_to_rigby
+		}
+		cancel_trigger = {
+			
+		}
+		icon = mission_icon	 # For GFX_decision_mission_icon
+		is_good = no
+		days_mission_timeout = 50
+		selectable_mission = no
+		timeout_effect = {
+			if = {
+				limit = {
+					248 = {
+						is_demilitarized_zone  = no
+					}
+				}
+					248 = {
+						set_demilitarized_zone = yes
+					}
+			}
+			else_if = {
+				limit = {
+					248 = {
+						is_demilitarized_zone  = yes
+					}
+				}
+					400 = {
+						set_demilitarized_zone = yes
+					}
+			}
+			else_if = {
+				limit = {
+					400 = {
+						is_demilitarized_zone  = yes
+					}
+				}
+					351 = {
+						set_demilitarized_zone = yes
+					}
+			}
+			else_if = {
+				limit = {
+					351 = {
+						is_demilitarized_zone  = yes
+					}
+				}
+					257 = {
+						set_demilitarized_zone = yes
+					}
+			}
+		}
+	}
+	
+	KBK_muscovy_propaganda = {
+	
+		icon = GFX_decision_category_infiltration
+		allowed = {
+			tag = KBK 
+		}
+		
+		
+
+		fire_only_once = no
+		days_remove = 30
+		available = {
+			has_completed_focus = KBK_mass_propaganda_distribution
+		}
+		on_map_mode = map_only
+		cost = 30
+		state_target = yes
+		target_array = KBK.owned_states
+		custom_cost_text = decision_cost_CP_25
+		visible = {
+			has_completed_focus = KBK_mass_propaganda_distribution
+		}
+		complete_effect = {
+			add_political_power = -30
+		}
+		remove_effect = {
+			swap_ideas = {
+				remove_idea = KBK_the_crumbling_pillars_fake
+				add_idea = KBK_muscovy_propaganda_idea
+			}
+			FROM = {
+				add_compliance = 5
+			}
+		}	
+	}
+	KBK_raid_base = {
+	
+		icon = GFX_decision_category_infiltration
+		allowed = {
+			tag = KBK 
+		}
+		
+		
+
+		fire_only_once = no
+		days_remove = 14
+		available = {
+			has_completed_focus = KBK_put_down_resistance
+		}
+		custom_cost_trigger = {
+			command_power > 25
+		}
+		state_target = yes
+		target_array = KBK.owned_states
+		custom_cost_text = decision_cost_CP_25
+		visible = {
+			has_completed_focus = KBK_put_down_resistance
+		}
+		complete_effect = {
+			add_command_power = -25
+		}
+		remove_effect = {
+			swap_ideas = {
+				remove_idea = KBK_the_crumbling_pillars_fake
+				add_idea = KBK_raid_bases
+			}
+			FROM = {
+			add_resistance = -5
+			}
+		}	
+	}
+}

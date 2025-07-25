@@ -1,8 +1,131 @@
-ZAZ_greed_resources = {
+ZAZ_zazu_economics = {
 
+	ZAZ_the_malaise_worsens = {
+	
+
+		icon = GFX_decision_category_infiltration
+		
+		fire_only_once = no
+		days_mission_timeout = 20
+		available = {
+			has_country_flag = ZAZ_econ_stabilize
+		}
+		activation = {
+			NOT = {
+				has_country_flag = ZAZ_econ_stabilize
+			}
+		}
+		visible = {
+			NOT = {
+				has_country_flag = ZAZ_econ_stabilize
+			}
+		}
+		days_re_enable = 1
+		priority = 10
+		cancel_trigger = {
+		}
+		timeout_effect = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake1
+				}
+			}
+			add_to_variable = {ZAZ_mal_facout = -0.02}
+			add_to_variable = {ZAZ_mal_stability_weekly = -0.001}
+			add_to_variable = {ZAZ_mal_maxeff = -0.02}
+			add_to_variable = {ZAZ_mal_line_effchange = -0.02}
+			add_to_variable = {ZAZ_mal_starteff = -0.02}
+		}
+	}
+	ZAZ_mil_construct_focus = {
+	
+
+		icon = GFX_RAJ_decision_investment_mils_icon
+		
+		cost = 25
+		fire_only_once = no
+		days_remove = 60
+		days_re_enable = 30
+		available = {
+			NOT = {
+				has_decision = ZAZ_civ_construct_focus
+			}
+		}
+		visible = {
+		}
+		modifier = {
+			consumer_goods_factor = 0.05
+			production_speed_arms_factory_factor = 0.3
+			production_speed_industrial_complex_factor = -0.3
+		}	
+	}
+	ZAZ_civ_construct_focus = {
+	
+
+		icon = GFX_RAJ_decision_investment_civs_icon
+		
+		cost = 25
+		fire_only_once = no
+		days_remove = 60
+		days_re_enable = 30
+		
+		available = {
+			NOT = {
+				has_decision = ZAZ_mil_construct_focus
+			}
+		}
+		visible = {
+		}
+		modifier = {
+			consumer_goods_factor = 0.05
+			production_speed_industrial_complex_factor = 0.3
+			production_speed_arms_factory_factor = -0.3
+		}	
+	}
+	ZAZ_new_heavy_industry = {		
+
+		icon = GFX_decision_category_infiltration
+		
+		on_map_mode = map_only
+		
+		cost = 25
+		days_remove = 100
+		state_target = yes
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_heavy_industry_check
+			}
+		}
+		target_array = ROOT.owned_states
+		modifier = {
+			consumer_goods_factor = 0.1
+			production_speed_buildings_factor = -0.1
+		}	
+		complete_effect = {
+			set_country_flag = ZAZ_heavy_industry_check
+		}
+		remove_effect = {
+		FROM = {
+			add_extra_state_shared_building_slots  = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			clr_country_flag = ZAZ_heavy_industry_check
+		}
+	}
 	ZAZ_riga_steel_mining_1 = {
 	
-		icon = GFX_decision_category_infiltration
+
+		icon = GFX_decision_steel
 		
 		cost = 25
 		fire_only_once = yes
@@ -28,71 +151,11 @@ ZAZ_greed_resources = {
 			remove_ideas = ZAZ_ongoing_project
 		}	
 	}
-	ZAZ_riga_steel_mining_2 = {
-	
-		icon = GFX_decision_category_infiltration
-		
-		cost = 25
-		fire_only_once = yes
-		days_remove = 30
-		available = {
-			has_completed_focus = ZAZ_under_the_earth
-			NOT = {
-				has_idea = ZAZ_ongoing_project
-			}
-		}
-		visible = {
-			has_completed_focus = ZAZ_under_the_earth
-			
-		}
-		complete_effect = {
-			add_ideas = ZAZ_ongoing_project
-		}
-		remove_effect = {
-			add_resource = {
-				type = steel
-				amount = 4
-				state = 808
-			}
-			add_resource = {
-				type = steel
-				amount = 3
-				state = 1017
-			}
-			remove_ideas = ZAZ_ongoing_project
-		}	
-	}
+
+
 	ZAZ_riga_oil_drilling_1 = {
 	
-		icon = GFX_decision_category_infiltration
-		
-		cost = 25
-		fire_only_once = yes
-		days_remove = 30
-		available = {
-			has_completed_focus = ZAZ_under_the_earth
-			NOT = {
-				has_idea = ZAZ_ongoing_project
-			}
-		}
-		visible = {
-			has_completed_focus = ZAZ_under_the_earth
-		}
-		complete_effect = {
-			add_ideas = ZAZ_ongoing_project
-		}
-		remove_effect = {
-			add_resource = {
-				type = oil
-				amount = 11
-				state = 808
-			}
-			remove_ideas = ZAZ_ongoing_project
-		}	
-	}
-	ZAZ_riga_oil_drilling_2 = {
-	
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_oil
 		
 		cost = 25
 		fire_only_once = yes
@@ -125,7 +188,7 @@ ZAZ_greed_resources = {
 	}
 	ZAZ_riga_rubber_extracting_1 = {
 	
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_rubber
 		
 		cost = 25
 		fire_only_once = yes
@@ -151,42 +214,10 @@ ZAZ_greed_resources = {
 			remove_ideas = ZAZ_ongoing_project
 		}	
 	}
-	ZAZ_riga_rubber_extracting_2 = {
-	
-		icon = GFX_decision_category_infiltration
-		
-		cost = 25
-		fire_only_once = yes
-		days_remove = 30
-		available = {
-			has_completed_focus = ZAZ_under_the_earth
-			NOT = {
-				has_idea = ZAZ_ongoing_project
-			}
-		}
-		visible = {
-			has_completed_focus = ZAZ_under_the_earth
-		}
-		complete_effect = {
-			add_ideas = ZAZ_ongoing_project
-		}
-		remove_effect = {
-			add_resource = {
-				type = rubber
-				amount = 3
-				state = 808
-			}
-			add_resource = {
-				type = rubber
-				amount = 4
-				state = 1019
-			}
-			remove_ideas = ZAZ_ongoing_project
-		}	
-	}
+
 	ZAZ_riga_tungsten_mining_1 = {
 	
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_tungsten
 		
 		cost = 25
 		fire_only_once = yes
@@ -212,47 +243,10 @@ ZAZ_greed_resources = {
 			remove_ideas = ZAZ_ongoing_project
 		}	
 	}
-	ZAZ_riga_tungsten_mining_2 = {
-	
-		icon = GFX_decision_category_infiltration
-		
-		cost = 25
-		fire_only_once = yes
-		days_remove = 30
-		available = {
-			has_completed_focus = ZAZ_under_the_earth
-			NOT = {
-				has_idea = ZAZ_ongoing_project
-			}
-		}
-		visible = {
-			has_completed_focus = ZAZ_under_the_earth
-		}
-		complete_effect = {
-			add_ideas = ZAZ_ongoing_project
-		}
-		remove_effect = {
-			add_resource = {
-				type = tungsten
-				amount = 4
-				state = 808
-			}
-			add_resource = {
-				type = tungsten
-				amount = 2
-				state = 1017
-			}
-			add_resource = {
-				type = tungsten
-				amount = 2
-				state = 1018
-			}
-			remove_ideas = ZAZ_ongoing_project
-		}	
-	}
+
 	ZAZ_riga_aluminum_mining_1 = {
 	
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_aluminium
 		
 		cost = 25
 		fire_only_once = yes
@@ -283,42 +277,10 @@ ZAZ_greed_resources = {
 			remove_ideas = ZAZ_ongoing_project
 		}	
 	}
-	ZAZ_riga_aluminum_mining_2 = {
-	
-		icon = GFX_decision_category_infiltration
-		
-		cost = 25
-		fire_only_once = yes
-		days_remove = 30
-		available = {
-			has_completed_focus = ZAZ_under_the_earth
-			NOT = {
-				has_idea = ZAZ_ongoing_project
-			}
-		}
-		visible = {
-			has_completed_focus = ZAZ_under_the_earth
-		}
-		complete_effect = {
-			add_ideas = ZAZ_ongoing_project
-		}
-		remove_effect = {
-			add_resource = {
-				type = aluminium
-				amount = 4
-				state = 808
-			}
-			add_resource = {
-				type = aluminium
-				amount = 3
-				state = 1019
-			}
-			remove_ideas = ZAZ_ongoing_project
-		}	
-	}
+
 	ZAZ_riga_chromium_mining_1 = {
 	
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_chromium
 		
 		cost = 25
 		fire_only_once = yes
@@ -344,45 +306,11 @@ ZAZ_greed_resources = {
 			remove_ideas = ZAZ_ongoing_project
 		}	
 	}
-	ZAZ_riga_chromium_mining_2 = {
-	
-		icon = GFX_decision_category_infiltration
-		
-		cost = 25
-		fire_only_once = yes
-		days_remove = 30
-		available = {
-			has_completed_focus = ZAZ_under_the_earth
-			NOT = {
-				has_idea = ZAZ_ongoing_project
-			}
-		}
-		visible = {
-			has_completed_focus = ZAZ_under_the_earth
-		}
-		complete_effect = {
-			add_ideas = ZAZ_ongoing_project
-		}
-		remove_effect = {
-			add_resource = {
-				type = chromium
-				amount = 5
-				state = 1019
-			}
-			add_resource = {
-				type = chromium
-				amount = 2
-				state = 1017
-			}
-			remove_ideas = ZAZ_ongoing_project
-		}	
-	}
-}
-ZAZ_frontier_dev_projects = {
+
 
 	ZAZ_riga_limbazi_railway = {
 	
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_generic_train
 		
 		cost = 25
 		fire_only_once = yes
@@ -421,7 +349,7 @@ ZAZ_frontier_dev_projects = {
 	}
 	ZAZ_riga_aizkraukle_railway = {
 	
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_generic_train
 		
 		cost = 25
 		fire_only_once = yes
@@ -459,7 +387,7 @@ ZAZ_frontier_dev_projects = {
 	}
 	ZAZ_adazi_development = {
 	
-		icon = GFX_decision_category_infiltration
+		icon = GFX_RAJ_decision_investment_infra_icon
 		
 		cost = 30
 		fire_only_once = yes
@@ -485,7 +413,7 @@ ZAZ_frontier_dev_projects = {
 	}
 	ZAZ_ogre_development = {
 	
-		icon = GFX_decision_category_infiltration
+		icon = GFX_RAJ_decision_investment_infra_icon
 		
 		cost = 30
 		fire_only_once = yes
@@ -511,7 +439,7 @@ ZAZ_frontier_dev_projects = {
 	}
 	ZAZ_salisplis_refinery = {
 	
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_category_generic_prospect_for_resources
 		
 		cost = 30
 		fire_only_once = yes
@@ -539,6 +467,34 @@ ZAZ_frontier_dev_projects = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+	}
+}
+ZAZ_zazu_defense_force = {
+
+	ZAZ_issue_draft = {
+	
+
+		icon = GFX_decision_category_infiltration
+		
+		fire_only_once = no
+		days_remove = 30
+		available = {
+		}
+		custom_cost_trigger = {
+			command_power > 5
+		}
+		custom_cost_text = decision_cost_CP_5
+		visible = {
+		}
+		days_re_enable = 75
+		priority = 10
+		cancel_trigger = {
+		}
+		remove_effect = {
+			add_manpower = 2000
+			add_war_support = -0.02
+			add_stability = -0.02
+		}
 	}
 }
 ZAZ_pacify_frontier = {

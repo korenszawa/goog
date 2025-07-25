@@ -3,6 +3,12 @@ spriteTypes = {
 	#### Generic continuous goal icons
 	
 	SpriteType = {
+	name = "GFX_decision_category_picture_riga_economy"
+	texturefile = "gfx/interface/decisions/ZAZ/decision_category_picture_riga_economy.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
 	name = "GFX_focus_YAK_american_recognition"
 	texturefile = "gfx/interface/goals/focus_YAK_america_recognition.dds"			
 	}
@@ -107,6 +113,11 @@ spriteTypes = {
 	texturefile = "gfx/interface/goals/focus_ZAZ_invest_riga.png"			
 	}
 
+	SpriteType = {
+	name = "GFX_focus_ZAZ_and_again_the_storm"
+	texturefile = "gfx/interface/goals/focus_ZAZ_and_again_the_storm.png"			
+	}
+	
 	SpriteType = {
 	name = "GFX_focus_ZAZ_heavy_industry"
 	texturefile = "gfx/interface/goals/focus_ZAZ_heavy_industry.png"			
@@ -535,6 +546,11 @@ spriteTypes = {
 	SpriteType = {
 	name = "GFX_focus_ZAZ_revive_ukraine_culture"
 	texturefile = "gfx/interface/goals/focus_ZAZ_revive_ukraine_culture.png"
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_ukraine_hussars"
+	texturefile = "gfx/interface/goals/focus_ZAZ_ukrainian_hussars.png"
 	}
 	
 	SpriteType = {

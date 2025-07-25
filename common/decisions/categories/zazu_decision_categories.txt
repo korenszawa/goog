@@ -1,13 +1,38 @@
-ZAZ_greed_resources = {
-	icon = GFX_decision_category_generic_economy
-	picture = GFX_decision_cat_picture_SWI_federal_council
+ZAZ_zazu_economics = {
 	
 	allowed = {
 		original_tag = ZAZ
 	}
 	
+	priority = 5
+
 	visible = {
-		has_completed_focus = ZAZ_under_the_earth
+		original_tag = ZAZ
+	}
+}
+ZAZ_zazu_defense_force = {
+	
+	allowed = {
+		original_tag = ZAZ
+	}
+	
+	priority =  4
+
+	visible = {
+		original_tag = ZAZ
+	}
+}
+ZAZ_pacify_frontier = {
+	icon = GFX_decision_category_generic_economy
+	picture = GFX_decision_cat_picture_SWI_federal_council
+	
+	allowed = {
+		original_tag = ZAZ
+		has_idea = eastern_troubles
+	}
+	priority = 3
+	visible = {
+		has_idea = eastern_troubles
 		}
 }
 ZAZ_frontier_dev_projects = {
@@ -22,19 +47,18 @@ ZAZ_frontier_dev_projects = {
 		has_completed_focus = ZAZ_frontier_projects
 		}
 }
-ZAZ_pacify_frontier = {
-	icon = GFX_decision_category_generic_economy
+KBK_quelling_resistance = {
 	picture = GFX_decision_cat_picture_SWI_federal_council
 	
 	allowed = {
-		original_tag = ZAZ
-		has_idea = eastern_troubles
+		original_tag = KBK
 	}
-	
+
 	visible = {
-		has_idea = eastern_troubles
-		}
+		has_completed_focus = KBK_put_down_resistance
+	}
 }
+
 ZAZ_kleptocracy = {
 	icon = GFX_decision_category_generic_economy
 	picture = GFX_decision_cat_picture_SWI_federal_council

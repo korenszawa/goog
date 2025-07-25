@@ -1,0 +1,196 @@
+focus_tree = {
+	id = kbk_postwar_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = KBK
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 3000 y = 3000 }
+
+	focus = {
+		id = KBK_secure_moscow
+		icon = GFX_focus_chi_army_reform
+		x = 15
+		y = 3
+		
+		cost = 1.5
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = KBK_the_crumbling_pillars_fake
+				add_idea = KBK_secure_moscow_idea
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = KBK_emergency_powers_to_rigby
+		icon = GFX_focus_chi_army_reform
+		x = -6
+		y = 1
+		
+		cost = 4
+		
+		prerequisite = { focus = KBK_secure_moscow }
+		relative_position_id = KBK_secure_moscow
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_trait = {
+				character = KBK_rigby2
+				ideology = moderatism
+				trait = emergency_powers
+			}
+			set_country_leader_ideology = despotism
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+				}
+		}
+ai_will_do = { factor = 3 }
+	}
+	focus = {
+		id = KBK_begin_relief_efforts
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		
+		cost = 4
+		
+		prerequisite = { focus = KBK_secure_moscow }
+		relative_position_id = KBK_secure_moscow
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = KBK_between_abyss_and_hell_fake
+				add_idea = KBK_begin_relief_efforts_idea
+			}
+		}
+ai_will_do = { factor = 3 }
+	}
+	focus = {
+		id = KBK_put_down_resistance
+		icon = GFX_focus_chi_army_reform
+		x = 6
+		y = 1
+		
+		cost = 4
+		
+		prerequisite = { focus = KBK_secure_moscow }
+		relative_position_id = KBK_secure_moscow
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_ideas = KBK_put_down_rebels_idea
+		}
+ai_will_do = { factor = 3 }
+	}
+	focus = {
+		id = KBK_mass_propaganda_distribution
+		icon = GFX_focus_chi_army_reform
+		x = 1
+		y = 1
+		
+		cost = 4
+		
+		prerequisite = { focus = KBK_put_down_resistance }
+		relative_position_id = KBK_put_down_resistance
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_ideas = KBK_put_down_rebels_idea
+		}
+ai_will_do = { factor = 3 }
+	}
+}

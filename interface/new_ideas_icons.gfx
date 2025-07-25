@@ -16,6 +16,26 @@ spriteTypes = {
 	}
 	
 	spriteType = {
+		name = "GFX_idea_KBK_bad_army"
+		texturefile = "gfx/interface/ideas/zaz_no_army.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_pay_yuor_fucking_debt"
+		texturefile = "gfx/interface/ideas/debts.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kbk_crumbling_pillars"
+		texturefile = "gfx/interface/ideas/kbk_crumbling_pillars.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kbk_between_abyss_and_hell"
+		texturefile = "gfx/interface/ideas/kbk_between_abyss_and_hell.png"
+	}
+	
+	spriteType = {
 		name = "GFX_idea_YAK_old_guard"
 		texturefile = "gfx/interface/ideas/idea_YAK_old_guard.dds"
 	}

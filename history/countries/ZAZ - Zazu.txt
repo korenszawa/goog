@@ -40,6 +40,12 @@ add_ideas = {
 	ZAZ_food_shortages
 }
 
+add_dynamic_modifier = { modifier = ZAZ_economic_malaise }
+set_variable = { ZAZ_mal_starteff = -0.1 }
+set_variable = { ZAZ_mal_line_effchange = -0.1}
+set_variable = { ZAZ_mal_stability_weekly = -0.001 }
+set_variable = { ZAZ_mal_maxeff = -0.1}
+set_variable = { ZAZ_mal_facout = -0.1}
 recruit_character = ZAZ_goober
 recruit_character = ZAZ_brucer
 recruit_character = ZAZ_zazu
