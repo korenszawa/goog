@@ -4973,6 +4973,63 @@ ai_will_do = {
 		}			
 	}
 		focus = {
+		id = ZAZ_a_perfect_oligarchy
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_a_new_nationalist_capitalism
+		prerequisite = { focus = ZAZ_a_new_nationalist_capitalism }
+		prerequisite = { focus = ZAZ_efficiency_drive }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_unitedriga
+		icon = GFX_focus_ZAZ_the_rigan_revolution
+		x = 0
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_a_perfect_oligarchy
+		prerequisite = { focus = ZAZ_a_perfect_oligarchy }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
 		id = ZAZ_a_new_nationalist_capitalism
 		icon = GFX_focus_ZAZ_the_rigan_revolution
 		x = -1
@@ -5035,6 +5092,7 @@ ai_will_do = {
 				ideology = neutrality
 				popularity = 0.05
 			}
+		add_dynamic_modifier = {modifier = ZAZ_zazunomics}
 		#set_cosmetic_tag = ZAZ_POPULIST
 		set_country_flag = ZAZ_oligarchz
 		set_country_flag = ZAZ_very_ready
@@ -5065,6 +5123,7 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			add_ideas = ZAZ_smite_the_elite
 		}
 ai_will_do = {			
 		}			
@@ -5092,12 +5151,22 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			custom_effect_tooltip = new_decisions_tooltip
+			add_political_power = 10
+			set_country_flag = ZAZ_heavy_indus
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = the_port_of_riga_fake
 					add_idea = the_port_of_riga_fake3
 				}
 			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = zaznomics_fake
+					add_idea = zaznomics_heighten_industrial_output
+				}
+			}
+			add_to_variable = {ZAZ_typ_facout = 0.1}
 		}
 ai_will_do = {			
 		}			
@@ -5123,8 +5192,16 @@ ai_will_do = {
 		available_if_capitulated = no
 
 		ai_will_do = { factor = 1 }
-
+		
 		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = zaznomics_fake
+					add_idea = zaznomics_land_clearing
+				}
+			}
+			add_to_variable = {ZAZ_typ_buildslot = 0.2}
+			add_stability = 0.05
 		}
 ai_will_do = {			
 		}			
@@ -5295,6 +5372,10 @@ ai_will_do = {
 					add_idea = the_port_of_riga_fake4
 				}
 			}
+			swap_ideas = {
+				remove_idea = ZAZ_smite_the_elite
+				add_idea = ZAZ_sharing_our_wealth_idea
+			}
 		}
 ai_will_do = {			
 		}			
@@ -5322,6 +5403,16 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_sharing_our_wealth_idea
+				add_idea = ZAZ_sharing_our_wealth_idea1
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake3
+				}
+			}
 		}
 ai_will_do = {			
 		}			
@@ -5350,6 +5441,10 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_sharing_our_wealth_idea1
+				add_idea = ZAZ_sharing_our_wealth_idea2
+			}
 		}
 ai_will_do = {			
 		}			
@@ -5432,6 +5527,12 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake3
+				}
+			}
 		}
 ai_will_do = {			
 		}			

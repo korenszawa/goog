@@ -88,6 +88,7 @@ ZAZ_zazunomics ={
 		production_speed_arms_factory_factor = ZAZ_typ_milfac_buildspeed
 		production_speed_industrial_complex_factor = ZAZ_typ_civfac_buildspeed
 		monthly_population = ZAZ_typ_monpop
+		local_building_slots_factor = ZAZ_typ_buildslot
 		research_speed_factor = ZAZ_typ_research
 		local_resources_factor = ZAZ_typ_resourcegain
 }

@@ -1,13 +1,11 @@
 ideas = {
-
 	 country = {
-		LAT_legitimate = {
+		ZAZ_smite_the_elite = {
 			picture = generic_constitutional_guarantees
 			
 			allowed = {
 				tag = LAT
 			}
-
 
 
 
@@ -17,14 +15,203 @@ ideas = {
 			cancel = {
 			}
 
+			allowed_civil_war = {
+				always = yes
+			}
 
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = -0.05
+				production_oil_factor = 0.1
+			}
+		}	
+		ZAZ_sharing_our_wealth_idea = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
 
 			allowed_civil_war = {
 				always = yes
 			}
 
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = -0.05
+				production_oil_factor = 0.1
+				stability_factor = 0.05
+				production_lack_of_resource_penalty_factor = -0.05
+			}
+		}
+		ZAZ_sharing_our_wealth_idea1 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
 
 
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = -0.05
+				production_oil_factor = 0.1
+				stability_factor = 0.05
+				production_lack_of_resource_penalty_factor = -0.05
+				local_org_regain = 0.05
+				state_resources_factor = 0.05
+			}
+		}
+		ZAZ_sharing_our_wealth_idea2 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = -0.05
+				production_oil_factor = 0.1
+				stability_factor = 0.1
+				drift_defence_factor = 0.2
+				line_change_production_efficiency_factor = 0.05
+				production_lack_of_resource_penalty_factor = -0.05
+				local_org_regain = 0.05
+				state_resources_factor = 0.05
+			}
+		}
+		zaznomics_fake = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+			}
+		}	
+		zaznomics_heighten_industrial_output = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = 0.1
+			}
+		}
+		zaznomics_land_clearing = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				local_building_slots_factor  = 0.2
+			}
+		}
+		LAT_legitimate = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
 
 			removal_cost = -1
 			
@@ -35,7 +222,6 @@ ideas = {
 			}
 		}		
 	
-	 
 		LAT_remnants = {
 			picture = FRA_army_of_aggression_focus
 			
