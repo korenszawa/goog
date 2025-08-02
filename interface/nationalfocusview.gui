@@ -14,7 +14,7 @@ guiTypes = {
 			name = "national_focus_title"
 			position = { x = 45 y = 8 }
 			textureFile = ""
-			font = "DevilFont16size"
+			font = "hoi_36header"
 			borderSize = {x = 0 y = 0}
 			text = "NATIONAL_FOCUS_TITLE"
 			maxWidth = 500
@@ -533,7 +533,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "name"
 			position = { x = 5 y = 58 }
-			font = "hoi_16mbs" # hoi_16mbs # DevilFontButtons
+			font = "hoi_16mbs" # hoi_16mbs # 
 			text = ""
 			maxWidth = 167
 			maxHeight = 20
@@ -707,7 +707,7 @@ guiTypes = {
 			name = "name"
 			position = { x = 55 y = 13 }
 			textureFile = ""
-			font = "DevilFontButtons"
+			font = "hoi_24header"
 			borderSize = {x = 0 y = 0}
 			text = ""
 			maxWidth = 450
@@ -731,7 +731,7 @@ guiTypes = {
 			name = "prerequisites"
 			position = { x = 235 y = 100 }
 			textureFile = ""
-			font = "ScarletDevil"
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
 			text = ""
 			maxWidth = 287
@@ -759,7 +759,7 @@ guiTypes = {
             name = "desc"
             position = { x = 34 y = 250 }
             textureFile = ""
-            font = "ScarletDevil16"    
+            font = "hoi_18mbs"    
             borderSize = {x = 5 y = 0}
             text = "Description"
             scrollbarType = standardtext_slider
@@ -779,7 +779,7 @@ guiTypes = {
 			name = "reward_label"
 			position = { x = 50 y = 502 }               
 			textureFile = ""
-			font = "DevilFontButtons"
+			font = "hoi_24header"
 			borderSize = {x = 0 y = 0}
 			text = "FOCUS_REWARD"
 			maxWidth = 485
@@ -791,7 +791,7 @@ guiTypes = {
 			name = "reward"
 			position = { x = 50 y = 540 }   
 			textureFile = ""
-			font = "ScarletDevil"
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
 			text = ""
 			maxWidth = 455
@@ -804,7 +804,7 @@ guiTypes = {
 			name = "start"
 			quadTextureSprite = "GFX_button_123x34"
 			buttonText = "START_FOCUS"
-			buttonFont = "ScarletDevil"
+			buttonFont = "hoi_20b"
 			position = { x=410 y=53 }
 			clicksound = select_focus
 			shortcut = "RETURN"
@@ -825,7 +825,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "status"
 			position = { x = 228 y = 62 }
-			font = "ScarletDevil"
+			font = "hoi_20b"
 			borderSize = {x = 0 y = 0}
 			text = ""
 			maxWidth = 170

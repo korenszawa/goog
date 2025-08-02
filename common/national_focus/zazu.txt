@@ -314,13 +314,16 @@ focus = {
 		}		
 ai_will_do = { factor = 1 }
 	}		
-	focus = {
-		id = ZAZ_establish_the_armed_forces
-		icon = GFX_focus_NORDIC_com_selector_army
-		x = 9
-		y = 5
-		relative_position_id = ZAZ_dusk_latvia
-		cost = 2
+
+
+		focus = {
+		id = ZAZ_begin_the_reforms
+		icon = GFX_focus_generic_military_mission
+		x = 10
+		y = 2
+		relative_position_id = ZAZ_a_decision
+		
+		cost = 3
 		
 		ai_will_do = {
 			factor = 1
@@ -333,66 +336,6 @@ ai_will_do = { factor = 1 }
 		allow_branch = {
 			has_country_flag = ZAZ_very_ready
 		}
-
-
-
-
-
-
-		available = {
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {
-			add_manpower = 10000
-			hidden_effect = {
-				load_oob = ZAZ_properarmy
-			}
-			custom_effect_tooltip = ZAZ_properarmy_tt
-			army_experience = 5
-		}
-ai_will_do = {			
-		}
-	}		
-
-		focus = {
-		id = ZAZ_begin_the_reforms
-		icon = GFX_focus_generic_military_mission
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_establish_the_armed_forces
-		
-		cost = 5
-		prerequisite = { focus = ZAZ_establish_the_armed_forces }		
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
 
 		available = {
 						
@@ -415,343 +358,30 @@ ai_will_do = {
 				remove_idea = zero_army
 				add_idea = zero_army2
 			}
+			add_manpower = 10000
+			hidden_effect = {
+				load_oob = ZAZ_properarmy
+			}
+			custom_effect_tooltip = ZAZ_properarmy_tt
+			army_experience = 5
 		}
 ai_will_do = {			
 		}
 	}	
+
 		focus = {
-		id = ZAZ_georges_reform_plan
-		icon = GFX_goal_generic_army_tanks
-		x = -2
-		y = 1
-		relative_position_id = ZAZ_begin_the_reforms
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_begin_the_reforms }	
-		mutually_exclusive = { focus = ZAZ_goober_reform_plan }	
-		mutually_exclusive = { focus = ZAZ_brucer_reform_plan }		
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {
-			has_country_flag = ZAZ_george_plan			
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {	
-			add_ideas = george_reform_plan
-			swap_ideas = {
-				remove_idea = zero_army2
-				add_idea = zero_army3
-				}
-			add_doctrine_cost_reduction = {
-	               cost_reduction = 0.25
-	               uses = 2
-	               category = cat_mobile_warfare
-                }
-		}
-ai_will_do = {			
-		}
-	}
-		focus = {
-		id = ZAZ_the_fastest_tanks
-		icon = GFX_focus_generic_tankette
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_georges_reform_plan
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_georges_reform_plan }		
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-		available = {
-						
-		}		
-		bypass = {
-		}
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-		completion_reward = {	
-			swap_ideas = {
-				remove_idea = george_reform_plan
-				add_idea = george_reform_plan2
-				}
-			swap_ideas = {
-				remove_idea = zero_army3
-				add_idea = zero_army4
-				}
-			add_tech_bonus = {
-				bonus = 0.2
-				uses = 2
-				category = armor
-			}
-		}
-ai_will_do = {			
-		}
-	}
-		focus = {
-		id = ZAZ_our_own_blitzkrieg
-		icon = GFX_focus_BRA_acquire_german_tanks
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_the_fastest_tanks
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_the_fastest_tanks }		
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {
-						
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {	
-			swap_ideas = {
-				remove_idea = george_reform_plan2
-				add_idea = george_reform_plan3
-				}
-			swap_ideas = {
-				remove_idea = zero_army4
-				add_idea = zero_army5
-				}
-			add_tech_bonus = {
-				bonus = 0.2
-				uses = 1
-				category = motorized_equipment
-			}
-			add_tech_bonus = {
-				bonus = 0.2
-				uses = 1
-				category = cat_mechanized_equipment
-			}
-		}
-ai_will_do = {			
-		}
-	}
-		focus = {
-		id = ZAZ_goober_reform_plan
-		icon = GFX_goal_generic_allies_build_infantry
+		id = ZAZ_the_new_army
+		icon = GFX_focus_NORDIC_mon_army
 		x = 0
 		y = 1
 		relative_position_id = ZAZ_begin_the_reforms
 		
 		cost = 4
-		prerequisite = { focus = ZAZ_begin_the_reforms }	
-		mutually_exclusive = { focus = ZAZ_georges_reform_plan }
-		mutually_exclusive = { focus = ZAZ_brucer_reform_plan }
-		
+		prerequisite = { focus = ZAZ_begin_the_reforms }		
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {
-			has_country_flag = ZAZ_goober_plan	
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {	
-			add_ideas = goober_reform_plan
-			swap_ideas = {
-				remove_idea = zero_army2
-				add_idea = zero_army3
-				}
-			add_doctrine_cost_reduction = {
-	               cost_reduction = 0.25
-	               uses = 2
-	               category = cat_superior_firepower
-                }
-		}
-ai_will_do = {			
-		}
-	}		
-		focus = {
-		id = ZAZ_artillery_capabilities
-		icon = GFX_goal_generic_army_artillery
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_goober_reform_plan
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_goober_reform_plan }	
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {	
-			swap_ideas = {
-				remove_idea = goober_reform_plan
-				add_idea = goober_reform_plan2
-				}
-			swap_ideas = {
-				remove_idea = zero_army3
-				add_idea = zero_army4
-				}
-			add_tech_bonus = {
-				bonus = 0.2
-				uses = 2
-				category = artillery
-			}
-		}
-ai_will_do = {			
-		}
-	}		
-		focus = {
-		id = ZAZ_guns_blazing
-		icon = GFX_focus_SWE_let_fly_all_guns
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_artillery_capabilities
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_artillery_capabilities }	
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
+ 
 				factor = 0
 			}
 		}
@@ -764,258 +394,7 @@ ai_will_do = {
 
 
 		available = {	
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {	
-			swap_ideas = {
-				remove_idea = goober_reform_plan2
-				add_idea = goober_reform_plan3
-				}
-			swap_ideas = {
-				remove_idea = zero_army4
-				add_idea = zero_army5
-				}
-			add_tech_bonus = {
-				bonus = 0.5
-				uses = 1
-				category = infantry_weapons
-			}
-		}
-ai_will_do = {			
-		}
-	}		
-		focus = {
-		id = ZAZ_brucer_reform_plan
-		icon = GFX_focus_generic_full_social_mobilization
-		x = 2
-		y = 1
-		relative_position_id = ZAZ_begin_the_reforms
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_begin_the_reforms }		
-		mutually_exclusive = { focus = ZAZ_georges_reform_plan }
-		mutually_exclusive = { focus = ZAZ_goober_reform_plan }
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {
-			has_country_flag = ZAZ_jasper_plan							
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {	
-			add_ideas = brucer_reform_plan
-			swap_ideas = {
-				remove_idea = zero_army2
-				add_idea = zero_army3
-				}
-			add_doctrine_cost_reduction = {
-	               cost_reduction = 0.25
-	               uses = 2
-	               category = cat_mass_assault
-                }
-		}
-ai_will_do = {			
-		}
-	}		
-		focus = {
-		id = ZAZ_quantity_over_quality
-		icon = GFX_focus_ZAZ_call_the_reserves
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_brucer_reform_plan
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_brucer_reform_plan }		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {
-						
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {	
-			swap_ideas = {
-				remove_idea = brucer_reform_plan
-				add_idea = brucer_reform_plan2
-				}
-			swap_ideas = {
-				remove_idea = zero_army3
-				add_idea = zero_army4
-				}
-		}
-ai_will_do = {			
-		}
-	}		
-		focus = {
-		id = ZAZ_the_unstoppable_wave
-		icon = GFX_focus_SOV_mobilization_plan
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_quantity_over_quality
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_quantity_over_quality }		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {
-						
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {	
-			swap_ideas = {
-				remove_idea = brucer_reform_plan2
-				add_idea = brucer_reform_plan3
-				}
-			swap_ideas = {
-				remove_idea = zero_army4
-				add_idea = zero_army5
-				}
-		}
-ai_will_do = {			
-		}
-	}	
-		focus = {
-		id = ZAZ_the_new_army
-		icon = GFX_focus_NORDIC_mon_army
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_guns_blazing
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_our_own_blitzkrieg focus = ZAZ_guns_blazing focus = ZAZ_the_unstoppable_wave }		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {		
+			has_idea = zero_army5
 		}		
 		bypass = {
 		}
@@ -1907,8 +1286,8 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_new_military_academy
 		icon = GFX_focus_generic_military_academy
-		x = 3
-		y = 5
+		x = 2
+		y = 2
 		relative_position_id = ZAZ_begin_the_reforms
 		
 		cost = 4
@@ -1952,8 +1331,8 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_improve_logistics
 		icon = GFX_focus_FIN_motti_tactics
-		x = -3
-		y = 5
+		x = -2
+		y = 2
 		relative_position_id = ZAZ_begin_the_reforms
 		
 		cost = 4
@@ -2132,7 +1511,7 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_capture_and_retool
 		icon = GFX_focus_NORDIC_mon_materiel
-		x = 1
+		x = 0
 		y = 2
 		relative_position_id = ZAZ_efficient_supply_management
 		
@@ -3898,8 +3277,8 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_purchase_artillery
 		icon = GFX_goal_generic_army_artillery2
-		x = -1
-		y = 5
+		x = -2
+		y = 1
 		relative_position_id = ZAZ_begin_the_reforms
 		
 		cost = 4
@@ -3957,7 +3336,7 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_fortify_riga
 		icon = GFX_focus_generic_home_defense
-		x = -1
+		x = 0
 		y = 1
 		relative_position_id = ZAZ_expand_the_war_machines
 		
@@ -4020,7 +3399,7 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_full_steam_ahead
 		icon = GFX_focus_CHL_domestic_production_of_the_willys_mb
-		x = 1
+		x = 0
 		y = 1
 		relative_position_id = ZAZ_efficient_supply_management
 		
@@ -4085,7 +3464,7 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_ultimate_firepower
 		icon = GFX_focus_NORDIC_mon_selector_materiel
-		x = -1
+		x = 0
 		y = 2
 		relative_position_id = ZAZ_expand_the_war_machines
 		
@@ -4143,8 +3522,8 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_purchase_guns
 		icon = GFX_focus_ETH_freedom_at_gunpoint
-		x = 1
-		y = 5
+		x = 2
+		y = 1
 		relative_position_id = ZAZ_begin_the_reforms
 		
 		cost = 4
@@ -4368,7 +3747,7 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_advanced_tactics
 		icon = GFX_focus_generic_limited_social_mobilization
-		x = 1
+		x = 0
 		y = 1
 		relative_position_id = ZAZ_river_crossing
 		
@@ -4490,7 +3869,7 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_terrain_training
 		icon = GFX_focus_ETH_peacekeeping_forces
-		x = -1
+		x = 0
 		y = 1
 		relative_position_id = ZAZ_intelligence_advantage
 		
@@ -5167,6 +4546,10 @@ ai_will_do = {
 				}
 			}
 			add_to_variable = {ZAZ_typ_facout = 0.1}
+			add_to_variable = {ZAZ_mal_line_effchange = 0.02}
+			add_to_variable = {ZAZ_mal_facout = 0.02}
+			add_to_variable = {ZAZ_mal_starteff = 0.02}
+			add_to_variable = {ZAZ_mal_maxeff = 0.02}
 		}
 ai_will_do = {			
 		}			
@@ -5230,6 +4613,15 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 40
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = zaznomics_fake
+					add_idea = ZAZ_bright_minds_idea_fake
+				}
+			}
+			add_to_variable = {ZAZ_typ_research = 0.05}
 		}
 ai_will_do = {			
 		}			
@@ -5257,6 +4649,18 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			add_political_power = 25
+			add_stability = 0.03
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = zaznomics_fake
+					add_idea = ZAZ_excavation_idea
+					}	
+				}
+			set_country_flag = ZAZ_resourceexcav
+			
+			custom_effect_tooltip = new_decisions_tooltip
+			add_to_variable = {ZAZ_typ_resourcegain = 0.1}
 		}
 ai_will_do = {			
 		}			
@@ -5285,6 +4689,16 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			set_country_flag = ZAZ_ROADS_ROADS_ROADS
+			custom_effect_tooltip = new_decisions_tooltip
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = zaznomics_fake
+					add_idea = rival_the_autobahn
+					}	
+				}
+			add_to_variable = {ZAZ_typ_roadbuild = 0.1}
+			add_to_variable = {ZAZ_typ_construct = 0.05}
 		}
 ai_will_do = {			
 		}			
@@ -5339,6 +4753,12 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			add_stability = 0.03
+			swap_ideas = {
+				remove_idea = ZAZ_food_shortages
+				add_idea = ZAZ_food_shortages2
+			}
+			
 		}
 ai_will_do = {			
 		}			
@@ -5376,6 +4796,10 @@ ai_will_do = {
 				remove_idea = ZAZ_smite_the_elite
 				add_idea = ZAZ_sharing_our_wealth_idea
 			}
+			add_to_variable = {ZAZ_mal_line_effchange = 0.04}
+			add_to_variable = {ZAZ_mal_facout = 0.04}
+			add_to_variable = {ZAZ_mal_starteff = 0.04}
+			add_to_variable = {ZAZ_mal_maxeff = 0.04}
 		}
 ai_will_do = {			
 		}			
@@ -5413,6 +4837,10 @@ ai_will_do = {
 					add_idea = the_port_of_riga_fake3
 				}
 			}
+			add_to_variable = {ZAZ_mal_line_effchange = 0.02}
+			add_to_variable = {ZAZ_mal_facout = 0.02}
+			add_to_variable = {ZAZ_mal_starteff = 0.02}
+			add_to_variable = {ZAZ_mal_maxeff = 0.02}
 		}
 ai_will_do = {			
 		}			
@@ -5472,6 +4900,11 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.05
+			add_ideas = {
+				ZAZ_rigan_culture_separate_latvia_idea
+			}
 		}
 ai_will_do = {			
 		}			
@@ -5499,6 +4932,58 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_rigan_culture_separate_latvia_idea
+				add_idea = ZAZ_rigan_culture_separate_latvia_idea1
+			}
+			808 = {
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+						limit_to_victory_point > 1
+						}
+				}
+			}
+			1019 = {
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+						limit_to_victory_point > 1
+						}
+				}
+			}
+			1017 = {
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+						limit_to_victory_point > 1
+						}
+				}
+			}
+			1018 = {
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+						limit_to_victory_point > 1
+						}
+				}
+			}
 		}
 ai_will_do = {			
 		}			
@@ -5533,6 +5018,10 @@ ai_will_do = {
 					add_idea = the_port_of_riga_fake3
 				}
 			}
+			add_to_variable = {ZAZ_mal_line_effchange = 0.02}
+			add_to_variable = {ZAZ_mal_facout = 0.02}
+			add_to_variable = {ZAZ_mal_starteff = 0.02}
+			add_to_variable = {ZAZ_mal_maxeff = 0.02}
 		}
 ai_will_do = {			
 		}			

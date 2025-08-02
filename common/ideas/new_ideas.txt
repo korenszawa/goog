@@ -1,5 +1,56 @@
 ideas = {
 	 country = {
+		ZAZ_bright_minds_idea_fake = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		ZAZ_excavation_idea = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				local_resources_factor = 0.1
+			}
+		}
+
 		ZAZ_smite_the_elite = {
 			picture = generic_constitutional_guarantees
 			
@@ -27,6 +78,56 @@ ideas = {
 				production_oil_factor = 0.1
 			}
 		}	
+		ZAZ_rigan_culture_separate_latvia_idea = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				army_core_defence_factor = 0.025
+			}
+		}
+		ZAZ_rigan_culture_separate_latvia_idea1 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				army_core_defence_factor = 0.05
+			}
+		}
 		ZAZ_sharing_our_wealth_idea = {
 			picture = generic_constitutional_guarantees
 			
@@ -2133,7 +2234,6 @@ ideas = {
 				industrial_capacity_factory = -0.12
 				production_factory_start_efficiency_factor = -0.12
 				production_factory_max_efficiency_factor = -0.12
-				stability_weekly_factor = -0.001
 			}
 		}
 
@@ -2192,7 +2292,6 @@ ideas = {
 				industrial_capacity_factory = -0.06
 				production_factory_start_efficiency_factor = -0.06
 				production_factory_max_efficiency_factor = -0.06
-				stability_weekly_factor = 0.001
 			}
 		}	 
 		the_port_of_riga_fake5 = {

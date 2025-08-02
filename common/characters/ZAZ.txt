@@ -32,7 +32,7 @@ characters={
 		}
 	}
 	ZAZ_goober={
-		name="Goober"
+		name="Ollie"
 		portraits={
 			civilian={
 				large="GFX_portrait_zaz_goober_large"
