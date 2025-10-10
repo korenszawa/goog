@@ -1,0 +1,20 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = africa_colonization_status
+						option = AFRICA_DECOLONIZED
+					}
+				}
+				ENG = {
+					set_autonomy = { target = EGY autonomy_state = autonomy_free }
+				}
+				EGY = {
+					drop_cosmetic_tag = yes
+				}
+			}
+		}
+	}
+}

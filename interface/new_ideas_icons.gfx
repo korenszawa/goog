@@ -9,7 +9,80 @@ spriteTypes = {
 	}
 
 	### new tfv nat spirit icons
+	spriteType = {
+		name = "GFX_idea_GFX_idea_native_code"
+		texturefile = "gfx/interface/ideas/idea_native_code.dds"
+	}	
+
+	spriteType = {
+		name = "GFX_idea_GFX_idea_fra_integrated_colony"
+		texturefile = "gfx/interface/ideas/idea_fra_integrated_colony.dds"
+	}		
 	
+	spriteType = {
+		name = "GFX_idea_GFX_colonial_administration"
+		texturefile = "gfx/interface/ideas/idea_colonial_administration.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_GFX_aof_war_measures"
+		texturefile = "gfx/interface/ideas/idea_aof_war_measures.dds"
+	}	
+
+	spriteType = {
+		name = "GFX_idea_GFX_aof_united_tribes"
+		texturefile = "gfx/interface/ideas/idea_aof_united_measures.dds"
+	}	
+
+	spriteType = {
+		name = "GFX_idea_GFX_aof_industrialization"
+		texturefile = "gfx/interface/ideas/idea_aof_industrialization.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_GFX_aof_industrialization"
+		texturefile = "gfx/interface/ideas/idea_aof_industrialization.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_GFX_fra_colonists_purged"
+		texturefile = "gfx/interface/ideas/aof_officers_purged.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_GFX_aof_kolchoz"
+		texturefile = "gfx/interface/ideas/idea_aof_kolchoz.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_GFX_aof_kolchoz"
+		texturefile = "gfx/interface/ideas/idea_aof_kolchoz.dds"
+	}	
+
+	spriteType = {
+		name = "GFX_idea_GFX_aef_communist_paramilitaries"
+		texturefile = "gfx/interface/ideas/idea_aef_communist_paramilitaries.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GFX_aef_cpm_integrated"
+		texturefile = "gfx/interface/ideas/idea_aef_cpm_integrated.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_GFX_aef_cpm_destroyed"
+		texturefile = "gfx/interface/ideas/idea_aef_cpm_destroyed.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GFX_aef_parliament_opened"
+		texturefile = "gfx/interface/ideas/idea_aef_parliament_opened.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_GFX_aef_one_people"
+		texturefile = "gfx/interface/ideas/idea_aef_one_people.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_GFX_aef_nationalization"
+		texturefile = "gfx/interface/ideas/idea_aef_nationalization.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_GFX_aef_home_of_revolution"
+		texturefile = "gfx/interface/ideas/home_of_the_revolution.dds"
+	}			
 	spriteType = {
 		name = "GFX_idea_food_shortage"
 		texturefile = "gfx/interface/ideas/food_shortage.png"

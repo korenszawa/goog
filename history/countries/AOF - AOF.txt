@@ -1,0 +1,73 @@
+﻿capital = 272
+
+set_oob = "AOF_1936"
+
+set_research_slots = 2
+set_stability = 0.7
+set_war_support = 0.2
+
+add_ideas = {
+	AEF_integrated_colony
+	AEF_colonial_administration
+	AEF_native_code
+	free_trade
+}
+
+set_cosmetic_tag = AOF_subject
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	fuel_silos = 1
+	basic_train = 1
+}
+if = {
+	limit = {
+		has_dlc = "Battle for the Bosporus"
+	}
+	set_technology = { camelry = 1 }
+}
+if = {
+	limit = { not = { has_dlc = "Man the Guns" } }
+		set_technology = {
+		transport = 1
+	}
+}
+
+
+set_convoys = 30
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1934.3.26"
+	election_frequency = 60
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 70
+	fascism = 15
+	communism = 15
+	neutrality = 0
+}
+
+recruit_character = AOF_Jules_Brevie 
+recruit_character = AOF_Amadou_Hampate_Ba 
+recruit_character = AOF_Modibo_Keita 
+recruit_character = AOF_Leopold_Sedar_Senghar 
+recruit_character = AOF_Sekon_Toure 
+recruit_character = AOF_Lamine_Gueye 
+recruit_character = AOF_Felix_Houplet_Boigny 
+recruit_character = AOF_Honeron_de_Pepe 
+recruit_character = AOF_Amadou_Sissoko 
+recruit_character = AOF_Edgard_de_Larminat 
+recruit_character = AOF_Pierre_Boisson 
+recruit_character = AOF_Mamadou_Diallo 
+recruit_character = AOF_Louis_Marchand 
+recruit_character = AOF_Issa_Konate 
+

@@ -397,7 +397,6 @@ ai_will_do = { factor = 1 }
 				id = YAK_balance_of_power
 				value = -0.05
 			}
-			add_research_slot = 1
 		}
 ai_will_do = { factor = 1 }
 	}

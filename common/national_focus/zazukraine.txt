@@ -1,0 +1,2344 @@
+﻿focus_tree = {
+	id = zazu_ukraine_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 2
+			tag = ZAZ
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 6000 y = -222 }
+
+
+
+
+
+
+
+
+	focus = {
+		id = ZAZ_new_order
+		icon = GFX_focus_ZAZ_new_ukraine_order
+		x = 10
+		y = 1
+		
+		cost = 2
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.24 }
+			hidden_effect = {
+				country_event = {
+					id = zazu_event.33
+					days = 100
+				}
+				country_event = {
+					id = zazu_event.25
+					days = 55
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_repair_west
+		icon = GFX_focus_DEN_no_regulations
+		x = -3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_order }
+		relative_position_id = ZAZ_new_order
+
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			89 = {
+				increase_state_category = yes
+			}
+			91 = {
+				increase_state_category = yes
+			}
+			93 = {
+				increase_state_category = yes
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_destroyed_economy_fake
+					add_idea = ZAZ_tiny_output_recov_ukraine
+				}
+			}
+			add_to_variable = {ZAZ_re_industrial_capacity_factory = 0.05}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_deport_russians
+		icon = GFX_focus_ZAZ_next_challenge
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_order }
+		relative_position_id = ZAZ_new_order
+		
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			set_province_name = {
+				id = 11405
+				name = "Zaporizhzhia"
+				}
+			set_province_name = {
+				id = 11561
+				name = "Kryvyi Rih"
+				}
+			set_province_name = {
+				id = 11437
+				name = "Dnipro"
+				}
+			set_province_name = {
+				id = 11683
+				name = "Mykolaiv"
+				}
+			set_province_name = {
+				id = 418
+				name = "Kharkiv"
+				}
+			set_province_name = {
+				id = 9461
+				name = "Luhansk"
+				}
+			200 = {
+				set_state_name = "Zaporizhzhia"
+				add_manpower = -68312
+			}
+			196 = {
+				add_manpower = -15784
+			}
+			197 = {
+				set_state_name = "Mykolaiv"
+				add_manpower = -11210
+			}
+			221 = {
+				set_state_name = "Kharkiv"
+				add_manpower = -91841
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_kharkov_tractors
+		icon = GFX_focus_ZAZ_kharkiv_tractors
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_order }
+		relative_position_id = ZAZ_new_order
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			221 = {
+				add_extra_state_shared_building_slots = 1
+					add_state_modifier = {
+						modifier = {
+						local_resources = 0.05
+					}
+				}
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_destroyed_economy_fake
+					add_idea = ZAZ_tiny_resource_recov_ukraine
+				}
+			}
+			add_to_variable = {ZAZ_re_production_lack_of_resource_penalty_factor = -0.05}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_continue_riga
+		icon = GFX_focus_ZAZ_invest_riga
+		x = 3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_order }
+		relative_position_id = ZAZ_new_order
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			EST = {
+				swap_ideas = {
+					remove_idea = EST_city
+					add_idea = EST_city1
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_deport_poles
+		icon = GFX_focus_POL_riot_of_37
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_repair_west focus = ZAZ_deport_russians }
+		relative_position_id = ZAZ_repair_west
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			set_province_name = {
+				id = 11479
+				name = "Lviv"
+				}
+			set_province_name = {
+				id = 11411
+				name = "Ivano-Frankivsk"
+				}
+			set_province_name = {
+				id = 422
+				name = "Volodymyr"
+				}
+			set_province_name = {
+				id = 6557
+				name = "Rivne"
+				}
+			89 = {
+				set_state_name = "Ivano-Frankivsk"
+				add_manpower = -23185
+			}
+			91 = {
+				set_state_name = "Lviv"
+				add_manpower = -48942
+			}
+			93 = {
+				set_state_name = "Volyn"
+				add_manpower = -17368
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_fate_belgorod
+		icon = GFX_focus_ZAZ_belgorod_question
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_kharkov_tractors }
+		prerequisite = { focus = ZAZ_deport_russians }
+		relative_position_id = ZAZ_deport_russians
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = { id = zazukraine_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_assist_muscovy
+		icon = GFX_focus_ZAZ_small_businesses
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_kharkov_tractors  focus = ZAZ_continue_riga }
+		relative_position_id = ZAZ_kharkov_tractors
+	available = {	
+		}		
+		bypass = {
+		}
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			KBK = {
+				swap_ideas = {
+					remove_idea = KBK_after_end
+					add_idea = KBK_after_end1
+					}
+				}
+			}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_deport_germans
+		icon = GFX_focus_ZAZ_mobilize_police
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_deport_poles }
+		relative_position_id = ZAZ_deport_poles
+
+
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			137 = {
+				add_manpower = -17034
+			}
+			200 = {
+				add_manpower = -9764
+			}
+			192 = {
+				add_manpower = -12480
+			}
+			93 = {
+				add_manpower = -13551
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_assist_baltics
+		icon = GFX_focus_ZAZ_counter_forest
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_deport_poles focus = ZAZ_fate_belgorod }
+		relative_position_id = ZAZ_fate_belgorod
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			damage_building = {
+				type = infrastructure
+				state = 191
+				damage = 0.3
+			}
+			damage_building = {
+				type = infrastructure
+				state = 810
+				damage = 0.3
+			}
+			damage_building = {
+				type = arms_factory
+				state = 191
+				damage = 0.8
+			}
+			LAT = {
+				swap_ideas = {
+					remove_idea = LAT_forest
+					add_idea = LAT_forest1
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_status_report
+		icon = GFX_focus_ZAZ_statusreport
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_assist_muscovy focus = ZAZ_fate_belgorod }
+		relative_position_id = ZAZ_assist_muscovy
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+				country_event = {
+					id = zazu_event.27
+					days = 0
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_fate_crimea
+		icon = GFX_focus_ZAZ_crimean_question
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_assist_muscovy }
+		relative_position_id = ZAZ_assist_muscovy
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+			}
+		}
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+ai_will_do = {			
+		}
+	}
+	focus = {
+		id = ZAZ_mother_ukraine_statue
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_deport_germans }
+		prerequisite = { focus = ZAZ_assist_baltics }
+		prerequisite = { focus = ZAZ_status_report }
+		prerequisite = { focus = ZAZ_fate_crimea }
+		relative_position_id = ZAZ_assist_baltics
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_new_military
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -8
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mother_ukraine_statue }
+		relative_position_id = ZAZ_mother_ukraine_statue
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_skies
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 3
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_military }
+		relative_position_id = ZAZ_new_military
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_seas
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 3
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_military }
+		relative_position_id = ZAZ_new_military
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_newgen_soldiers
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_military }
+		relative_position_id = ZAZ_new_military
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_professsionalism
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_newgen_soldiers }
+		relative_position_id = ZAZ_newgen_soldiers
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_elite_soldiers
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_military }
+		relative_position_id = ZAZ_new_military
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_ukrainian_hussars
+		icon = GFX_focus_ZAZ_ukraine_hussars
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_elite_soldiers }
+		relative_position_id = ZAZ_elite_soldiers
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_paramilitary
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_military }
+		relative_position_id = ZAZ_new_military
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			add_to_variable = {ZAZ_re_core_att = 0.05}
+			add_to_variable = {ZAZ_re_core_def = 0.05}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_fortress_ukraine
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_paramilitary }
+		relative_position_id = ZAZ_paramilitary
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_new_econ_policy
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mother_ukraine_statue }
+		relative_position_id = ZAZ_mother_ukraine_statue
+		mutually_exclusive = { focus = ZAZ_post_war_elections }	
+		mutually_exclusive = { focus = ZAZ_maintaining_reins }	
+		mutually_exclusive = { focus = ZAZ_new_era_strength }	
+
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_commie_rev
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_post_war_elections
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mother_ukraine_statue }
+		relative_position_id = ZAZ_mother_ukraine_statue
+		mutually_exclusive = { focus = ZAZ_new_econ_policy }	
+		mutually_exclusive = { focus = ZAZ_maintaining_reins }	
+		mutually_exclusive = { focus = ZAZ_new_era_strength }	
+		mutually_exclusive = { focus = ZAZ_maintaining_reins }	
+		mutually_exclusive = { focus = ZAZ_new_era_strength }	
+
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_wholesum_democracy
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_maintaining_reins
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mother_ukraine_statue }
+		relative_position_id = ZAZ_mother_ukraine_statue
+		mutually_exclusive = { focus = ZAZ_post_war_elections }	
+		mutually_exclusive = { focus = ZAZ_new_econ_policy }	
+		mutually_exclusive = { focus = ZAZ_new_era_strength }	
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_new_era_strength
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mother_ukraine_statue }
+		relative_position_id = ZAZ_mother_ukraine_statue
+		mutually_exclusive = { focus = ZAZ_post_war_elections }	
+		mutually_exclusive = { focus = ZAZ_maintaining_reins }	
+		mutually_exclusive = { focus = ZAZ_new_econ_policy }	
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_all_eyes_on_zazu
+				add_idea = ZAZ_all_eyes_on_zazu1
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_promote_orthodox
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_solidify_loyalty focus = ZAZ_patriotic_education }
+		relative_position_id = ZAZ_solidify_loyalty
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_police_state
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 4
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_technocracy }
+		prerequisite = {  focus = ZAZ_defend_against_immigration }
+		relative_position_id = ZAZ_new_era_strength
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			add_ideas = ZAZ_ramp_up_security
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_solidify_loyalty
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_era_strength }
+		relative_position_id = ZAZ_new_era_strength
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_all_eyes_on_zazu1
+				add_idea = ZAZ_all_eyes_on_zazu2
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_ukrainian_meritocracy
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_solidify_loyalty }
+		relative_position_id = ZAZ_solidify_loyalty
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			add_ideas = ZAZ_ukraine_meritocracy
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_economic_patriotism
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_ukrainian_meritocracy }
+		relative_position_id = ZAZ_ukrainian_meritocracy
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_ukraine_meritocracy
+				add_idea = ZAZ_ukraine_meritocracy1
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_technocracy
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_ukrainian_meritocracy }
+		relative_position_id = ZAZ_ukrainian_meritocracy
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			add_ideas = ZAZ_technocrats_in_government
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_patriotic_education
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_new_era_strength }
+		relative_position_id = ZAZ_new_era_strength
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			add_ideas = ZAZ_patriotic_education_idea
+			add_research_slot = 1
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_revive_ukraine_culture
+		icon = GFX_focus_ZAZ_revive_ukraine_culture
+		x = 1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_patriotic_education }
+		relative_position_id = ZAZ_patriotic_education
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			add_ideas = ZAZ_revived_ukraine_culture
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_bolster_patriotism
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_revive_ukraine_culture }
+		relative_position_id = ZAZ_revive_ukraine_culture
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_revived_ukraine_culture
+				add_idea = ZAZ_revived_ukraine_culture1
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_defender_of_ukrainian_values
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_bolster_patriotism }
+		relative_position_id = ZAZ_bolster_patriotism
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_this_eternal_land
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_defender_of_ukrainian_values }
+		prerequisite = { focus = ZAZ_pride_in_our_nation }
+		relative_position_id = ZAZ_defender_of_ukrainian_values
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_pride_in_our_nation
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_bolster_patriotism }
+		prerequisite = { focus = ZAZ_defend_against_immigration }
+		relative_position_id = ZAZ_bolster_patriotism
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_revived_ukraine_culture1
+				add_idea = ZAZ_revived_ukraine_culture2
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_final_blow_against_opposition
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_pride_in_our_nation }
+		prerequisite = { focus = ZAZ_police_state }
+		relative_position_id = ZAZ_pride_in_our_nation
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_all_eyes_on_zazu2
+				add_idea = ZAZ_all_eyes_on_zazu3
+			}
+			swap_ideas = {
+				remove_idea = ZAZ_ramp_up_security
+				add_idea = ZAZ_ramp_up_security1
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+		focus = {
+			id = ZAZ_strengthen_complex
+			icon = GFX_focus_ZAZ_begin_statue
+			x = 1	
+			y = 1
+			
+			cost = 4
+			prerequisite = { focus = ZAZ_economic_patriotism }
+			prerequisite = { focus = ZAZ_technocracy }
+			relative_position_id = ZAZ_economic_patriotism
+			available = {	
+				has_completed_focus = ZAZ_powerhouse_of_production
+			}		
+			bypass = {
+			}
+			allow_branch = {
+				has_country_flag = ZAZ_chvddie_save_evrasia
+			}
+
+
+			cancel_if_invalid = yes
+			continue_if_invalid = no
+			available_if_capitulated = no
+
+
+
+
+			completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_ukraine_meritocracy2
+				add_idea = ZAZ_ukraine_meritocracy3
+			}
+			}
+			ai_will_do = { factor = 1 }
+		}
+	focus = {
+		id = ZAZ_nationalized_banking
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_strengthen_complex }
+		prerequisite = { focus = ZAZ_police_state }
+		relative_position_id = ZAZ_strengthen_complex
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_powerhouse_of_production
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_economic_patriotism }
+		relative_position_id = ZAZ_economic_patriotism
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_ukraine_meritocracy1
+				add_idea = ZAZ_ukraine_meritocracy2
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_roaring_war_economy
+		icon = GFX_focus_ZAZ_restart_production
+		x = 1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_powerhouse_of_production }
+		prerequisite = { focus = ZAZ_strengthen_complex }
+		relative_position_id = ZAZ_powerhouse_of_production
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_ukraine_meritocracy3
+				add_idea = ZAZ_ukraine_meritocracy4
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_mind_and_skills
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_roaring_war_economy }
+		prerequisite = { focus = ZAZ_nationalized_banking }
+		relative_position_id = ZAZ_roaring_war_economy
+		mutually_exclusive = { focus = ZAZ_ascension }	
+		mutually_exclusive = { focus = ZAZ_future_is_fascism }	
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			custom_effect_tooltip = ZAZ_unimpeded_progress_tt
+			hidden_effect = {
+			add_country_leader_role = {
+				character = ZAZ_business
+                country_leader = {
+                    expire = "1965.1.1"
+                    ideology = technocratic
+                    traits = {
+						}
+                    }
+					promote_leader = yes
+                }
+			}
+			swap_ideas = {
+				remove_idea = ZAZ_all_eyes_on_zazu3
+				add_idea = ZAZ_all_eyes_on_zazu4
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_future_is_fascism
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_final_blow_against_opposition }
+		prerequisite = { focus = ZAZ_nationalized_banking }
+		relative_position_id = ZAZ_nationalized_banking
+		mutually_exclusive = { focus = ZAZ_mind_and_skills }	
+		mutually_exclusive = { focus = ZAZ_ascension }	
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			custom_effect_tooltip = ZAZ_future_tt
+			hidden_effect = {
+			add_country_leader_role = {
+				character = ZAZ_business
+                country_leader = {
+                    expire = "1965.1.1"
+                    ideology = futurism
+                    traits = {
+						}
+                    }
+					promote_leader = yes
+                }
+			}
+			swap_ideas = {
+				remove_idea = ZAZ_all_eyes_on_zazu3
+				add_idea = ZAZ_all_eyes_on_zazu4
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_ascension
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1	
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_final_blow_against_opposition }
+		prerequisite = { focus = ZAZ_this_eternal_land }
+		relative_position_id = ZAZ_final_blow_against_opposition
+		mutually_exclusive = { focus = ZAZ_mind_and_skills }	
+		mutually_exclusive = { focus = ZAZ_future_is_fascism }	
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			custom_effect_tooltip = ZAZ_ubermensch_tt
+			hidden_effect = {
+			add_country_leader_role = {
+				character = ZAZ_business
+                country_leader = {
+                    expire = "1965.1.1"
+                    ideology = ukrainian_ultranationalism
+                    traits = {
+						}
+                    }
+					promote_leader = yes
+                }
+			}
+			swap_ideas = {
+				remove_idea = ZAZ_all_eyes_on_zazu3
+				add_idea = ZAZ_all_eyes_on_zazu4
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_defend_against_immigration
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_revive_ukraine_culture }
+		relative_position_id = ZAZ_revive_ukraine_culture
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_european_immigration
+				add_idea = ZAZ_european_immigration1
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_rebuild_ukraine
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 8
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mother_ukraine_statue }
+		relative_position_id = ZAZ_mother_ukraine_statue
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_transitioning_economy_fake
+					add_idea = ZAZ_transitioning_economy_fake1
+				}
+			}
+			add_to_variable = {ZAZ_re_consumer_goods_factor = -0.1}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_establish_ukrzaliznytsia
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_rebuild_ukraine }
+		relative_position_id = ZAZ_rebuild_ukraine
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			add_ideas = ZAZ_ukrzaliznytsia_idea
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_new_railway_projects
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_establish_ukrzaliznytsia }
+		relative_position_id = ZAZ_establish_ukrzaliznytsia
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_urbanize_sumy
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_revitalize_northern_oblasts }
+		prerequisite = { focus = ZAZ_new_railway_projects }
+		relative_position_id = ZAZ_new_railway_projects
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_transitioning_economy_fake5
+					add_idea = ZAZ_transitioning_economy_fake6
+				}
+			}
+			add_to_variable = {ZAZ_re_production_factory_start_efficiency_factor = 0.075}
+			225 = {
+				increase_state_category = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_lviv_oil_expeditions
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_rebuild_ukraine }
+		relative_position_id = ZAZ_rebuild_ukraine
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_transitioning_economy_fake1
+					add_idea = ZAZ_transitioning_economy_fake2
+				}
+			}
+			add_to_variable = {ZAZ_re_production_lack_of_resource_penalty_factor = -0.1}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_invest_in_central_ukraine
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_lviv_oil_expeditions }
+		relative_position_id = ZAZ_lviv_oil_expeditions
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_revitalize_northern_oblasts
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_lviv_oil_expeditions }
+		mutually_exclusive = { focus = ZAZ_rebuild_southern_oblasts }	
+		relative_position_id = ZAZ_lviv_oil_expeditions
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			225 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			193 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_rebuild_southern_oblasts
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_lviv_oil_expeditions }
+		mutually_exclusive = { focus = ZAZ_revitalize_northern_oblasts }	
+		relative_position_id = ZAZ_lviv_oil_expeditions
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			196 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			200 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_odessa_shipyards
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_rebuild_southern_oblasts }	
+		prerequisite = { focus = ZAZ_spur_domestic_production }	
+		relative_position_id = ZAZ_rebuild_southern_oblasts
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_transitioning_economy_fake4
+					add_idea = ZAZ_transitioning_economy_fake5
+				}
+			}
+			add_to_variable = {ZAZ_re_industrial_capacity_dockyard = 0.15}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_economic_reorganization
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_odessa_shipyards focus = ZAZ_urbanize_sumy }	
+		relative_position_id = ZAZ_urbanize_sumy
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_transitioning_economy_fake6
+					add_idea = ZAZ_transitioning_economy_fake7
+				}
+			}
+			add_to_variable = {ZAZ_re_consumer_goods_factor = -0.2}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_bolster_the_service_economy
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_odessa_shipyards focus = ZAZ_urbanize_sumy }	
+		relative_position_id = ZAZ_odessa_shipyards
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_transitioning_economy_fake7
+					add_idea = ZAZ_transitioning_economy_fake8
+				}
+			}
+			add_to_variable = {ZAZ_re_production_factory_max_efficiency_factor = 0.05}
+			add_to_variable = {ZAZ_re_production_factory_start_efficiency_factor = 0.05}
+			add_to_variable = {ZAZ_re_production_factory_efficiency_gain_factor = 0.05}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_reopening_factories
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_rebuild_ukraine }
+		relative_position_id = ZAZ_rebuild_ukraine
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_transitioning_economy_fake2
+					add_idea = ZAZ_transitioning_economy_fake3
+				}
+			}
+			add_to_variable = {ZAZ_re_industrial_capacity_factory = 0.05}
+			add_to_variable = {ZAZ_re_production_factory_start_efficiency_factor = 0.05}
+			add_to_variable = {ZAZ_re_production_factory_efficiency_gain_factor = 0.05}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_spur_domestic_production
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_reopening_factories }
+		relative_position_id = ZAZ_reopening_factories
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_transitioning_economy_fake3
+					add_idea = ZAZ_transitioning_economy_fake4
+				}
+			}
+			add_to_variable = {ZAZ_re_consumer_goods_factor = -0.1}
+			add_to_variable = {ZAZ_re_production_factory_max_efficiency_factor = 0.075}
+			add_to_variable = {ZAZ_re_line_change_production_efficiency_factor = 0.075}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_land_of_bread_and_butter
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_invest_in_central_ukraine }	
+		prerequisite = { focus = ZAZ_economic_reorganization }	
+		prerequisite = { focus = ZAZ_bolster_the_service_economy }	
+		relative_position_id = ZAZ_invest_in_central_ukraine
+
+		available = {	
+		}			
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_zazukrnomics_fake
+					add_idea = ZAZ_zazukrnomics_fake1
+				}
+			}
+			remove_dynamic_modifier = { modifier = ZAZ_transitioning_economy }
+			add_timed_idea = {
+				idea = ZAZ_transitioning_economy_timed
+				days = 100
+			}
+			add_to_variable = {ZAZ_typ_facout = 0.1}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_empire
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 16
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mother_ukraine_statue }
+		relative_position_id = ZAZ_mother_ukraine_statue
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_azerbaijan
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_empire }
+		relative_position_id = ZAZ_empire
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_caucasus
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_azerbaijan }
+		relative_position_id = ZAZ_azerbaijan
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_karelia
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_empire }
+		relative_position_id = ZAZ_empire
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_arkhangelsk_docks
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_karelia }
+		relative_position_id = ZAZ_karelia
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_intensify_baltic_operations
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 3
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_empire }
+		relative_position_id = ZAZ_empire
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_assist_belarus
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_intensify_baltic_operations }
+		relative_position_id = ZAZ_intensify_baltic_operations
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

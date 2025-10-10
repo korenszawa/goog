@@ -2621,6 +2621,38 @@ country_event = {
 	}
 }
 country_event = {
+	id = zazu_event.100
+	title = zazu_event.100.t
+	desc = zazu_event.100.d
+	picture = GFX_report_event_ZAZ_new_rvzzia
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "We can't miss out on this opportunity."
+		custom_effect_tooltip = poortvormer_decisions_tt
+		hidden_effect = {
+			
+		}
+	}
+}
+country_event = {
+	id = zazu_event.101
+	title = zazu_event.101.t
+	desc = zazu_event.101.d
+	picture = GFX_report_event_ZAZ_new_rvzzia
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Forwards!"
+		custom_effect_tooltip = reality_decisions_tt
+		hidden_effect = {
+			
+		}
+	}
+}
+country_event = {
 	id = zazu_event.10000
 	title = zazu_event.10000.t
 	desc = zazu_event.10000.d

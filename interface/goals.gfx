@@ -20,6 +20,41 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
+	name = "GFX_focus_ZAZ_oohhhh_fuckkkk_keynesianismmmm"
+	texturefile = "gfx/interface/goals/focus_ZAZ_oohhhh_fuckkkk_keynesianismmmm.png"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_equal_wealth_o_algo"
+	texturefile = "gfx/interface/goals/focus_ZAZ_equal_wealth_o_algo.png"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_distinct_rigan_culture"
+	texturefile = "gfx/interface/goals/focus_ZAZ_distinct_rigan_culture.png"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_saving_the_less_fortunate"
+	texturefile = "gfx/interface/goals/focus_ZAZ_saving_the_less_fortunate.png"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_average_agarthan_male"
+	texturefile = "gfx/interface/goals/focus_ZAZ_average_agarthan_male.png"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_67"
+	texturefile = "gfx/interface/goals/focus_ZAZ_67.png"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_god_zazu_country"
+	texturefile = "gfx/interface/goals/focus_ZAZ_god_zazu_country.png"			
+	}
+	
+	SpriteType = {
 	name = "GFX_focus_TAT_tatar_free"
 	texturefile = "gfx/interface/goals/focus_TAT_tatar_free.png"			
 	}

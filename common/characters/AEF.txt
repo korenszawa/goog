@@ -1,0 +1,302 @@
+characters = {
+	AEF_Joseph_Reste = {
+		name = "Joseph-François Reste" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Joseph_Reste
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1968.1.1.1"
+			id = -1
+		}
+	}
+	AEF_Simon_Kimbangu = {
+		name = "Simon Kimbangu" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Simon_Kimbangu
+			}
+		}
+		country_leader = {
+			ideology = falangism
+			expire = "1968.1.1.1"
+			id = -1
+		}
+	}
+	AEF_Andre_Matsoua = {
+		name = "André Matsoua" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Andre_Matsoua
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "1968.1.1.1"
+			id = -1
+		}
+	}
+
+	###advisors###
+
+	AEF_Berthelemy_Bogonda={
+		advisor={
+			slot = political_advisor
+			idea_token = Berthelemy_Bogonda
+			allowed  = {
+
+				}
+				traits  = {
+					popular_figurehead 
+				}
+		}
+
+		name="Berthelemy Bogonda"
+		portraits={
+			army={
+				small=GFX_AEF_Berthelemy_Bogonda
+			}
+		}
+	}
+	AEF_Fulbert_Youlou={
+		advisor={
+			slot = political_advisor
+			idea_token = Fulbert_Youlou
+			allowed  = {
+
+				}
+				traits  = {
+					fascist_demagogue
+				}
+		}
+		name="Fulbert Youlou"
+		portraits={
+			army={
+				small=GFX_AEF_Fulbert_Youlou
+			}
+		}
+	}
+	AEF_Jeane_Hilaire_Aubame={
+		advisor={
+			slot = political_advisor
+			idea_token = Jeane_Hilaire_Aubame
+			allowed  = {
+
+				}
+				traits  = {
+					compassionate_gentleman
+				}
+		}
+		name="Jeane Hilaire Aubame"
+		portraits={
+			army={
+				small=GFX_AEF_Jeane_Hilaire_Aubame
+			}
+		}
+	}
+	AEF_Gabriel_Lisette={
+		advisor={
+			slot = political_advisor
+			idea_token = Gabriel_Lisette
+			allowed  = {
+	
+				}
+				traits  = {
+					communist_revolutionary
+				}
+		}
+		name="Gabriel Lisette"
+		portraits={
+			army={
+				small="GFX_AEF_Gabriel_Lisette"
+			}
+		}
+	}
+
+	### MILITARY ###
+	AEF_Emile_Oamba={
+		advisor={
+			
+			
+			slot = navy_chief
+			idea_token = Emile_Oamba
+			allowed = {
+
+				}
+				traits = {
+					navy_chief_commerce_raiding_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Emile Oamba"
+		portraits={
+			army={
+				small=GFX_AEF_Emile_Oamba
+			}
+		}
+	}
+	AEF_Bernard_Lacombe={
+		advisor={
+			
+			
+			slot = army_chief
+			idea_token = Bernard_Lacombe
+			allowed = {
+
+				}
+				traits = {
+					army_chief_reform_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Bernard Lacombe"
+		portraits={
+			army={
+				small=GFX_AEF_Bernard_Lacombe
+			}
+		}
+	}
+	AEF_Jean_Marchand={
+		advisor={
+			
+			
+			slot = air_chief
+			idea_token = Jean_Marchand
+			allowed = {
+
+				}
+				traits = {
+					air_chief_reform_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Jean Marchand"
+		portraits={
+			army={
+				small=GFX_AEF_Jean_Marchand
+			}
+		}
+	}
+
+	### HIGH COMMAND ###
+
+	AEF_Charles_Regis={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = Charles_Regis
+			ledger = army
+				allowed = {
+					original_tag = AEF
+				}
+				traits = {
+					army_entrenchment_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Charles Régis"
+		portraits={
+			army={
+				small=GFX_AEF_Charles_Regis
+			}
+		}
+	}
+	AEF_Jean_Baptiste_Matouba ={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = Jean_Baptiste_Matouba
+			ledger = army
+				allowed = {
+					original_tag = AEF
+				}
+				traits = {
+					army_infantry_1
+				}
+				cost = 50
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Jean-Baptiste Matouba"
+		portraits={
+			army={
+				small=GFX_AEF_Jean_Baptiste_Matouba
+			}
+		}
+	}
+	AEF_Michel_Dongo ={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = Michel_Dongo
+			ledger = air
+				allowed = {
+					original_tag = AEF
+				}
+				traits = {
+					air_naval_strike_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Michel Dongo"
+		portraits={
+			army={
+				small=GFX_AEF_Michel_Dongo
+			}
+		}
+	}
+
+
+	###General###
+
+	AEF_Felix_Eboue = {
+		name = "Félix Éboué" 
+		portraits = {
+			army = {
+				large=GFX_portrait_Felix_Eboue
+			}
+		}
+		corps_commander={
+			traits={ jungle_rat }
+			skill=2
+			attack_skill=3
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=4
+			legacy_id=-1
+		}
+		available = {
+			NOT = {
+				has_government = fascism
+			}
+		}
+	}
+}
+	

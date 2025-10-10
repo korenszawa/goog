@@ -2,8 +2,12 @@ state={
 	id=539
 	name="STATE_539"
 
+	resources = {
+		rubber=21
+	}
+
 	history={
-		owner = FRA
+		owner = AEF
 		add_core_of = GAB
 		victory_points = {
 			5139 1 

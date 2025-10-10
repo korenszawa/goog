@@ -6,7 +6,7 @@ ZAZ_zazu_economics = {
 		icon = GFX_decision_category_infiltration
 		
 		fire_only_once = no
-		days_mission_timeout = 20
+		days_mission_timeout = 30
 		available = {
 			has_country_flag = ZAZ_econ_stabilize
 		}
@@ -134,7 +134,7 @@ ZAZ_zazu_economics = {
 		fire_only_once = yes
 		days_remove = 30
 		available = {
-			has_completed_focus = ZAZ_under_the_earth
+			 
 			NOT = {
 				has_idea = ZAZ_ongoing_project
 			}
@@ -164,7 +164,7 @@ ZAZ_zazu_economics = {
 		fire_only_once = yes
 		days_remove = 30
 		available = {
-			has_completed_focus = ZAZ_under_the_earth
+			 
 			NOT = {
 				has_idea = ZAZ_ongoing_project
 			}
@@ -197,7 +197,7 @@ ZAZ_zazu_economics = {
 		fire_only_once = yes
 		days_remove = 30
 		available = {
-			has_completed_focus = ZAZ_under_the_earth
+			 
 			NOT = {
 				has_idea = ZAZ_ongoing_project
 			}
@@ -226,7 +226,7 @@ ZAZ_zazu_economics = {
 		fire_only_once = yes
 		days_remove = 30
 		available = {
-			has_completed_focus = ZAZ_under_the_earth
+			 
 			NOT = {
 				has_idea = ZAZ_ongoing_project
 			}
@@ -255,7 +255,7 @@ ZAZ_zazu_economics = {
 		fire_only_once = yes
 		days_remove = 30
 		available = {
-			has_completed_focus = ZAZ_under_the_earth
+			 
 			NOT = {
 				has_idea = ZAZ_ongoing_project
 			}
@@ -289,7 +289,7 @@ ZAZ_zazu_economics = {
 		fire_only_once = yes
 		days_remove = 30
 		available = {
-			has_completed_focus = ZAZ_under_the_earth
+			 
 			NOT = {
 				has_idea = ZAZ_ongoing_project
 			}
@@ -477,7 +477,7 @@ ZAZ_zazu_defense_force = {
 	ZAZ_issue_draft = {
 	
 
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_category_military_operation
 		
 		fire_only_once = no
 		days_remove = 30
@@ -500,10 +500,36 @@ ZAZ_zazu_defense_force = {
 			add_stability = -0.02
 		}
 	}
+	ZAZ_overclock_production = {
+	
+
+		icon = GFX_decision_category_NOR_fascist_deploy_prep
+		
+		fire_only_once = no
+		days_remove = 30
+		available = {
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+		}
+		days_re_enable = 75
+		priority = 10
+		complete_effect = {
+			add_command_power = -5
+		}
+		modifier = {
+			consumer_goods_factor = 0.30
+			military_factory_donations = 2
+			production_factory_max_efficiency_factor = 0.15
+		}	
+	}
 	ZAZ_gooberreform_1 = {
 	
 
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_eng_support_imperialist_coup
 		
 		fire_only_once = yes
 		days_remove = 25
@@ -536,7 +562,7 @@ ZAZ_zazu_defense_force = {
 	ZAZ_gooberreform_2 = {
 	
 
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_eng_support_imperialist_coup
 		
 		fire_only_once = yes
 		days_remove = 25
@@ -572,7 +598,7 @@ ZAZ_zazu_defense_force = {
 	ZAZ_gooberreform_3 = {
 	
 
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_eng_support_imperialist_coup
 		
 		fire_only_once = yes
 		days_remove = 25
@@ -608,7 +634,7 @@ ZAZ_zazu_defense_force = {
 	ZAZ_jasperreform_1 = {
 	
 
-		icon = GFX_decision_category_infiltration
+		icon = GFX_decision_eng_support_imperialist_coup
 		
 		fire_only_once = yes
 		days_remove = 25

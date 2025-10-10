@@ -1,0 +1,289 @@
+characters = {
+	AOF_Jules_Brevie = {
+		name = "Jules Brévié" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Jules_Brevie
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1968.1.1.1"
+			id = -1
+		}
+	}
+	AOF_Amadou_Hampate_Ba = {
+		name = "Amadou Hampate Ba" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Amadou_Hampate_Ba
+			}
+		}
+		country_leader = {
+			ideology = rexism
+			expire = "1968.1.1.1"
+			id = -1
+		}
+	}
+	AOF_Modibo_Keita = {
+		name = "Modibo Keïta" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Modibo_Keita
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			expire = "1968.1.1.1"
+			id = -1
+		}
+	}
+
+	### ADVISORS ###
+
+	AOF_Leopold_Sedar_Senghar={
+		advisor={
+			slot = political_advisor
+			idea_token = Leopold_Sedar_Senghar
+			allowed  = {
+
+				}
+				traits  = {
+					silent_workhorse 
+				}
+		}
+		name="Léopold Sédar Senghar"
+		portraits={
+			army={
+				small=GFX_AOF_Leopold_Sedar_Senghar
+			}
+		}
+	}
+	AOF_Sekon_Toure={
+		advisor={
+			slot = political_advisor
+			idea_token = AOF_Sekon_Toure
+			allowed  = {
+
+				}
+				traits  = {
+					communist_revolutionary
+				}
+		}
+		name="Sékon Touré"
+		portraits={
+			army={
+				small=GFX_AOF_Sekon_Toure
+			}
+		}
+	}
+	AOF_Lamine_Gueye={
+		advisor={
+			slot = political_advisor
+			idea_token = Lamine_Gueye
+			allowed  = {
+
+				}
+				traits  = {
+					popular_figurehead
+				}
+		}
+		name="Lamine Gueye"
+		portraits={
+			army={
+				small=GFX_AOF_Lamine_Gueye
+			}
+		}
+	}
+	AOF_Felix_Houplet_Boigny={
+		advisor={
+			slot = political_advisor
+			idea_token = Felix_Houplet_Boigny
+			allowed  = {
+
+				}
+				traits  = {
+					captain_of_industry
+				}
+		}
+		name="Félix Houplet Boigny"
+		portraits={
+			army={
+				small=GFX_AOF_Felix_Houplet_Boigny
+			}
+		}
+	}
+	AOF_Honeron_de_Pepe={
+		advisor={
+			slot = political_advisor
+			idea_token = Honeron_de_Pepe
+			allowed  = {
+
+				}
+				traits  = {
+					fascist_demagogue
+				}
+		}
+		name="Honeron de Pepe"
+		portraits={
+			army={
+				small=GFX_AOF_Honeron_de_Pepe
+			}
+		}
+	}
+
+	### MILITARY ###
+	AOF_Amadou_Sissoko={
+		advisor={
+			
+			
+			slot = navy_chief
+			idea_token = Amadou_Sissoko
+			allowed = {
+
+				}
+				traits = {
+					navy_chief_decisive_battle_1
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name="Amadou Sissoko"
+		portraits={
+			army={
+				small=GFX_AOF_Amadou_Sissoko
+			}
+		}
+	}
+	AOF_Edgard_de_Larminat={
+		advisor={
+			
+			
+			slot = air_chief
+			idea_token = Edgard_de_Larminat
+			allowed = {
+
+				}
+				traits = {
+					air_chief_ground_support_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name="Edgard de Larminat"
+		portraits={
+			army={
+				small=GFX_AOF_Edgard_de_Larminat
+			}
+		}
+	}
+	AOF_Pierre_Boisson={
+		advisor={
+			
+			
+			slot = army_chief
+			idea_token = Pierre_Boisson
+			allowed = {
+
+				}
+				traits = {
+					army_chief_defensive_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name="Pierre Boisson"
+		portraits={
+			army={
+				small=GFX_AOF_Pierre_Boisson
+			}
+		}
+	}
+
+	### HIGH COMMAND ###
+	AOF_Mamadou_Diallo ={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = Mamadou_Diallo
+			ledger = army
+				allowed = {
+					original_tag = AOF
+				}
+				traits = {
+					army_infantry_1
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Mamadou Diallo"
+		portraits={
+			army={
+				small=GFX_AOF_Mamadou_Diallo
+			}
+		}
+	}
+	AOF_Louis_Marchand ={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = Louis_Marchand
+			ledger = army
+				allowed = {
+					original_tag = AOF
+				}
+				traits = {
+					army_entrenchment_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Louis Marchand"
+		portraits={
+			army={
+				small=GFX_AOF_Louis_Marchand
+			}
+		}
+	}
+	AOF_Issa_Konate ={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = Issa_Konate
+			ledger = army
+				allowed = {
+					original_tag = AOF
+				}
+				traits = {
+					army_cavalry_1
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Issa Konaté"
+		portraits={
+			army={
+				small=GFX_AOF_Issa_Konate
+			}
+		}
+	}
+}
+	

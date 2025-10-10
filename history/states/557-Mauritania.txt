@@ -4,10 +4,14 @@ state={
 	name="STATE_557" # Mauritania
 	manpower = 225000
 	
+	resources={ 
+		steel=15 # was: 17
+	}
+	
 	state_category = pastoral
 
 	history={
-		owner = FRA
+		owner = AOF
 		add_core_of = MRT
 		victory_points = {
 			5034 1

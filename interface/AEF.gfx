@@ -1,0 +1,128 @@
+spriteTypes = {
+
+	### AEF ###
+	spriteType = {
+		name = "GFX_AEF_Charles_Regis"
+		textureFile = "gfx/interface/ideas/idea_generic_army_africa_3.dds"
+	}	
+	spriteType = {
+		name = "GFX_AEF_Jean_Baptiste_Matouba"
+		textureFile = "gfx/interface/ideas/idea_generic_army_africa_2.dds"
+	}	
+	spriteType = {
+		name = "GFX_AEF_Michel_Dongo"
+		textureFile = "gfx/interface/ideas/idea_generic_air_africa_2.dds"
+	}	
+	spriteType = {
+		name = "GFX_AEF_Emile_Oamba"
+		textureFile = "gfx/interface/ideas/idea_generic_navy_africa_3.dds"
+	}	
+	spriteType = {
+		name = "GFX_AEF_Bernard_Lacombe"
+		textureFile = "gfx/interface/ideas/idea_generic_army_africa_1.dds"
+	}	
+	spriteType = {
+		name = "GFX_AEF_Jean_Marchand"
+		textureFile = "gfx/interface/ideas/idea_generic_air_africa_2.dds"
+	}	
+	spriteType = {
+		name = "GFX_AEF_Gabriel_Lisette"
+		textureFile = "gfx/interface/ideas/idea_generic_political_advisor_africa_2.dds"
+	}	
+	spriteType = {
+		name = "GFX_AEF_Jeane_Hilaire_Aubame"
+		textureFile = "gfx/interface/ideas/idea_generic_political_advisor_africa_3.dds"
+	}	
+	spriteType = {
+		name = "GFX_AEF_Fulbert_Youlou"
+		textureFile = "gfx/interface/ideas/idea_generic_political_advisor_africa_3.dds"
+	}	
+	spriteType = {
+		name = "GFX_AEF_Berthelemy_Bogonda"
+		textureFile = "gfx/interface/ideas/idea_generic_political_advisor_africa_2.dds"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Andre_Matsoua"
+		textureFile = "gfx/leaders/AEF/Portrait_AEF_Andre_Matsoua.dds"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Simon_Kimbangu"
+		textureFile = "gfx/leaders/Africa/Portrait_Africa_Generic_3.dds"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Joseph_Reste"
+		textureFile = "gfx/leaders/AEF/Portrait_AEF_Joseph_Reste.dds"
+	}
+		spriteType = {
+		name = "GFX_portrait_Felix_Eboue"
+		textureFile = "gfx/leaders/AEF/Portrait_AEF_Felix_Eboue.dds"
+	}
+
+	### AOF ###
+
+	spriteType = {
+		name = "GFX_portrait_Jules_Brevie"
+		textureFile = "gfx/leaders/AOF/Portrait_AOF_Jules_Brevie.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Amadou_Hampate_Ba"
+		textureFile = "gfx/leaders/AOF/Portrait_AOF_Amadou_Hampate_Ba.dds"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Modibo_Keita"
+		textureFile = "gfx/leaders/AOF/Portrait_AOF_Modibo_Keita.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Modibo_Keita"
+		textureFile = "gfx/leaders/AOF/Portrait_AOF_Modibo_Keita.dds"
+	}		
+	spriteType = {
+		name = "GFX_AOF_Leopold_Sedar_Senghar"
+		textureFile = "gfx/interface/ideas/idea_generic_political_advisor_africa_2.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Sekon_Toure"
+		textureFile = "gfx/interface/ideas/idea_generic_political_advisor_africa_3.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Lamine_Gueye"
+		textureFile = "gfx/interface/ideas/idea_generic_political_advisor_africa_1.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Felix_Houplet_Boigny"
+		textureFile = "gfx/interface/ideas/idea_generic_political_advisor_africa_2.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Honeron_de_Pepe"
+		textureFile = "gfx/interface/ideas/idea_generic_political_advisor_africa_1.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Amadou_Sissoko"
+		textureFile = "gfx/interface/ideas/idea_generic_navy_africa_3.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Edgard_de_Larminat"
+		textureFile = "gfx/interface/ideas/idea_generic_air_europe_2.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Pierre_Boisson"
+		textureFile = "gfx/interface/ideas/idea_generic_army_europe_3.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Mamadou_Diallo"
+		textureFile = "gfx/interface/ideas/idea_generic_army_africa_2.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Mamadou_Diallo"
+		textureFile = "gfx/interface/ideas/idea_generic_army_africa_2.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Issa_Konate"
+		textureFile = "gfx/interface/ideas/idea_generic_army_africa_1.dds"
+	}
+	spriteType = {
+		name = "GFX_AOF_Louis_Marchand"
+		textureFile = "gfx/interface/ideas/idea_generic_army_africa_3.dds"
+	}
+}
+
