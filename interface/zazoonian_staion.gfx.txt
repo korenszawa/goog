@@ -1,0 +1,7 @@
+SpriteTypes = {
+	spriteType = {
+		name = "GFX_my_radio_station_album_art"
+		texturefile = "gfx/interface/topbar/musicplayer/zazu_radio_station_art.dds"
+		noOfFrames = 2
+	}
+}

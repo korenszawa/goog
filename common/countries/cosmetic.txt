@@ -12,7 +12,14 @@ ZAZ_REPUBLIC = {
     color = rgb { 46 206 163 }
     color_ui = rgb { 46 206 163 }
 }
-
+ZAZ_POPULIST = {
+	color = rgb { 62 101 139 }
+	color_ui = rgb { 62 101 139 }
+}
+ZAZ_POPULIST_latvia = {
+	color = rgb { 68 104 184 }
+	color_ui = rgb { 68 104 184 }
+}
 ZAZ_NATIONALIST = {
     color = rgb { 22 59 52 }
     color_ui = rgb { 22 59 52 }

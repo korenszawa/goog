@@ -1,0 +1,44 @@
+ZAZ_poverty_effects = {
+	icon = GFX_modifiers_stability_factor
+	
+	enable = { always = yes }
+	
+	remove_trigger = {
+		NOT = { has_country_flag = ZAZ_economic_crisis_active }
+	}
+	
+	stability_factor = -0.01
+	consumer_goods_factor = 0.01
+	political_power_gain = -0.01
+}
+
+ZAZ_unemployment_effects = {
+	icon = GFX_modifiers_production_speed
+	
+	enable = { always = yes }
+	
+	remove_trigger = {
+		NOT = { has_country_flag = ZAZ_economic_crisis_active }
+	}
+	
+	political_power_gain = -0.02
+	conscription_factor = 0.01
+	consumer_goods_factor = 0.01
+	industrial_capacity_factory = -0.02
+	industrial_capacity_dockyard = -0.02
+}
+
+ZAZ_inflation_effects = {
+	icon = GFX_modifiers_consumer_goods_factor
+	
+	enable = { always = yes }
+	
+	remove_trigger = {
+		NOT = { has_country_flag = ZAZ_economic_crisis_active }
+	}
+	
+	production_factory_max_efficiency_factor = -0.003333
+	war_support_factor = -0.003333
+	production_factory_efficiency_gain_factor = -0.003333
+	trade_laws_cost_factor = 0.01
+}

@@ -1,0 +1,27 @@
+state={
+	id=1049
+	name="Limburg"
+
+	history={
+		owner = HOL
+		add_core_of = HOL
+		buildings = {
+			infrastructure = 3
+			synthetic_refinery = 1
+
+		}
+		victory_points = {
+			11562 2
+		}
+
+	}
+
+	provinces={
+		11562 13487 13488
+	}
+	manpower=550840
+	buildings_max_level_factor=1.000
+	state_category=large_town
+
+	local_supplies=0.0 
+}

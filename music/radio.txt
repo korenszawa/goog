@@ -1,0 +1,6 @@
+music_station = "zazoonian_music"
+
+music = {
+	song = "Guren no Yumiya"
+	}
+	

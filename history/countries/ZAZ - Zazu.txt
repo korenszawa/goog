@@ -23,7 +23,6 @@ set_technology = {
 
 load_focus_tree = zazu_focus
 recruit_character = ZAZ_zazu
-set_country_flag = ZAZ_chvddie_save_evrasia ###REMOVE THIS LATER
 
 set_oob = "ZAZ_1936"
 

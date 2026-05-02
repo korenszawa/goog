@@ -25,7 +25,7 @@ ideas = {
 				research_speed_factor = 0.05
 			}
 		}
-		ZAZ_excavation_idea = {
+		ZAZ_facout_fake = {
 			picture = generic_constitutional_guarantees
 			
 			allowed = {
@@ -47,15 +47,66 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
+				industrial_capacity_factory = 0.05
+			}
+		}
+		ZAZ_excavation_idea = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
 				local_resources_factor = 0.1
 			}
 		}
 
+		ZAZ_temp_construction = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_industrial_complex_factor = 0.1 
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
 		ZAZ_smite_the_elite = {
 			picture = generic_constitutional_guarantees
 			
 			allowed = {
-				tag = LAT
+				tag = ZAZ
 			}
 
 
@@ -78,6 +129,116 @@ ideas = {
 				production_oil_factor = 0.1
 			}
 		}	
+		ZAZ_knows_best = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.2
+			}
+		}
+		ZAZ_knows_best1 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.2
+				drift_defence_factor = 0.2
+				consumer_goods_factor = 0.05
+				neutrality_drift = 0.01
+			}
+		}
+		ZAZ_knows_best2 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.2
+				drift_defence_factor = 0.2
+				consumer_goods_factor = 0.05
+				neutrality_drift = 0.1
+				resistance_activity = -0.1
+				resistance_target = -0.1
+			}
+		}
+		ZAZ_factorymaxxing = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				monthly_population = -0.1
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
 		ZAZ_rigan_culture_separate_latvia_idea = {
 			picture = generic_constitutional_guarantees
 			
@@ -245,6 +406,32 @@ ideas = {
 			modifier = {
 			}
 		}	
+		zaznomics_natcap = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = 0.075
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
 		zaznomics_heighten_industrial_output = {
 			picture = generic_constitutional_guarantees
 			
@@ -295,6 +482,582 @@ ideas = {
 				local_building_slots_factor  = 0.2
 			}
 		}
+		ZAZ_revolutionary_resistance = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				communism_drift = 0.1
+				democratic_drift = 0.1
+				industry_repair_factor = -0.2
+				industry_free_repair_factor = -0.5
+				production_oil_factor = -0.1
+				decryption_factor = -0.3
+				encryption_factor = -0.3
+				weekly_manpower = -5
+				stability_weekly = -0.001
+			}
+		}
+		ZAZ_revolutionary_resistance1 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				communism_drift = 0.08
+				democratic_drift = 0.08
+				industry_repair_factor = -0.2
+				industry_free_repair_factor = -0.5
+				production_oil_factor = -0.1
+				decryption_factor = -0.2
+				encryption_factor = -0.2
+				weekly_manpower = -5
+				stability_weekly = -0.001
+			}
+		}
+		ZAZ_revolutionary_resistance2 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				communism_drift = 0.06
+				democratic_drift = 0.06
+				industry_repair_factor = -0.15
+				industry_free_repair_factor = -0.3
+				production_oil_factor = -0.1
+				decryption_factor = -0.05
+				encryption_factor = -0.2
+				stability_weekly = -0.001
+			}
+		}
+		ZAZ_revolutionary_resistance3 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				local_factory_sabotage = 0.001
+				stability_factor = -0.01
+			}
+		}
+		ZAZ_labor_discipline_act = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+						production_speed_buildings_factor = 0.05
+				industrial_capacity_factory = 0.03
+				stability_weekly = 0.001         
+				consumer_goods_factor = -0.03    
+			}
+		}
+ZAZ_corporatist_council = {
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    picture = generic_fascism_drift_bonus
+
+    modifier = {
+        production_factory_efficiency_gain_factor = 0.04
+        production_factory_start_efficiency_factor = 0.04
+        trade_opinion_factor = 0.10
+        political_power_gain_factor = 0.08
+    }
+}
+ZAZ_god_work_fatherland_spirit = {
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    picture = generic_pp_unity_bonus  # Replace with custom cross/eagle GFX
+
+    modifier = {
+        # GOD — faith pillar
+        stability_factor = 0.10
+        compliance_gain = 0.10
+        drift_defence_factor = 0.2
+        
+        # WORK — labor pillar
+        production_factory_efficiency_gain_factor = 0.08
+        production_factory_max_efficiency_factor = 0.06
+        industrial_capacity_factory = 0.05
+        
+        # FATHERLAND — nation pillar
+        war_support_factor = 0.05
+        army_org_factor = 0.04
+        conscription_factor = 0.05
+        weekly_manpower = 100
+        
+        # Unified spirit
+        political_power_gain = 0.05
+        fascism_drift = 0.001
+    }
+}
+		ZAZ_organic_transformation = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				fascism_drift = 0.01
+				war_support_factor = 0.02
+				political_power_factor = 0.1
+				consumer_goods_factor = 0.1
+				stability_factor = -0.08
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		ZAZ_organic_transformation1 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				fascism_drift = 0.01
+				war_support_factor = 0.02
+				political_power_factor = 0.1
+				consumer_goods_factor = 0.1
+				stability_factor = -0.05
+				party_popularity_stability_factor = 0.1
+			}
+		}
+		ZAZ_organic_transformation2 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				fascism_drift = 0.01
+				war_support_factor = 0.02
+				political_power_factor = 0.15
+				consumer_goods_factor = 0.1
+				production_factory_start_efficiency_factor = 0.05
+				party_popularity_stability_factor = 0.1
+			}
+		}
+		ZAZ_organic_transformation3 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				fascism_drift = 0.01
+				war_support_factor = 0.02
+				political_power_factor = 0.15
+				production_factory_start_efficiency_factor = 0.05
+				party_popularity_stability_factor = 0.1
+				cic_construction_boost_factor = 0.1
+				equipment_upgrade_xp_cost = -0.2
+				equipment_conversion_speed = 0.2
+				monthly_population = -0.05
+			}
+		}
+		ZAZ_organic_transformation4 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				fascism_drift = 0.02
+				war_support_factor = 0.05
+				political_power_factor = 0.15
+				production_factory_start_efficiency_factor = 0.05
+				party_popularity_stability_factor = 0.15
+				cic_construction_boost_factor = 0.1
+				equipment_upgrade_xp_cost = -0.2
+				equipment_conversion_speed = 0.2
+				monthly_population = -0.05
+				command_power_gain_mult = 0.05
+				weekly_manpower = 50
+				training_time_factor =  -0.1
+			}
+		}
+		ZAZ_organic_transformation5 = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				fascism_drift = 0.04
+				war_support_factor = 0.08
+				political_power_factor = 0.15
+				production_factory_start_efficiency_factor = 0.05
+				party_popularity_stability_factor = 0.2
+				coordination_bonus = 0.02
+				cic_construction_boost_factor = 0.15
+				equipment_upgrade_xp_cost = -0.2
+				equipment_conversion_speed = 0.25
+				monthly_population = -0.05
+				command_power_gain_mult = 0.05
+				weekly_manpower = 50
+				training_time_factor =  -0.15
+				min_export = -0.1
+				production_lack_of_resource_penalty_factor = -0.05
+			}
+		}
+		ZAZ_ministry_of_culture = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.05
+				war_support_weekly = 0.001
+				stability_factor = 0.05
+				
+				resistance_target = -0.08
+				compliance_gain = 0.08
+				production_factory_efficiency_gain_factor = 0.03
+			}
+		}
+ZAZ_poster_1_idea = {  # For God and Fatherland
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    picture = generic_pp_unity_bonus
+
+    modifier = {
+        war_support_weekly = 0.002
+        stability_factor = 0.05
+        fascism_drift = 0.015
+        drift_defence_factor = 0.15
+    }
+}
+
+ZAZ_poster_2_idea = {  # The Bolshevist Menace
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    picture = generic_communism_drift_bonus
+
+    modifier = {
+        communism_drift = -0.02
+        war_support_factor = 0.05
+        justify_war_goal_time = -0.10      # Easier to justify war on communist states
+        resistance_target = -0.05
+    }
+}
+
+ZAZ_poster_3_idea = {  # Workers of Zazoonia
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    picture = generic_manpower_bonus
+
+    modifier = {
+        production_factory_efficiency_gain_factor = 0.08
+        consumer_goods_factor = -0.03
+        stability_weekly = 0.001
+        industrial_capacity_factory = 0.04
+    }
+}
+
+ZAZ_poster_4_idea = {  # Zazoonia Awakens
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    picture = generic_fascism_drift_bonus
+
+    modifier = {
+        fascism_drift = 0.02
+        resistance_target = -0.08
+        compliance_gain = 0.08
+        drift_defence_factor = 0.20
+    }
+}
+
+ZAZ_poster_5_idea = {  # The Iron Vanguard
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    picture = generic_army_bonus
+
+    modifier = {
+        weekly_manpower = 200
+        conscription_factor = 0.05
+        army_org_factor = 0.04
+        training_time_factor = -0.05
+    }
+}
+
+ZAZ_poster_6_idea = {  # Enemies Within
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    picture = generic_secret_police
+
+    modifier = {
+        resistance_target = -0.10
+        stability_factor = 0.04
+        counter_intelligence_network_strength = 0.20
+        enemy_operative_detection_chance_factor = 0.15
+    }
+}
+		ZAZ_indoctrinate_army = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				land_doctrine_cost_factor  = 0.2
+				air_doctrine_cost_factor = 0.2
+				naval_doctrine_cost_factor = 0.2
+				army_org_factor = 0.1
+				party_popularity_stability_factor = 0.05
+				org_loss_at_low_org_factor = -0.05
+				weekly_casualties_war_support = 0.002
+			}
+		}
+		ZAZ_thunderyouth = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				drift_defence_factor = 0.05
+				army_core_defence_factor = 0.05
+				war_support_weekly_factor = 0.001
+				training_time_factor = -0.05
+			}
+		}
+		ZAZ_central_planning_board = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				conversion_cost_civ_to_mil_factor  = -0.2
+				industrial_capacity_factory = 0.05
+			}
+		}
 		LAT_legitimate = {
 			picture = generic_constitutional_guarantees
 			
@@ -321,7 +1084,91 @@ ideas = {
 				army_org_factor = 0.05
 				conscription_factor = 0.05
 			}
-		}		
+		}	
+
+		LAT_polish_advisors = {
+			picture = tur_kemalist_officers_loyalty_effect
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = 0.05
+				army_org_factor = 0.05
+				army_morale_factor = 0.05
+			}
+		}
+		
+		LPR_soviet_advisors = {
+			picture = SOV_soviet_hegemony
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				army_core_defence_factor = 0.05
+				attrition = -0.08
+				supply_combat_penalties_on_core_factor = -0.05
+			}
+		}
+		
+		LAT_daugavaincursion = {
+			picture = FRA_scw_intervention_nationalists_focus
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				breakthrough_factor = 0.3
+				terrain_penalty_reduction = 0.3
+				army_morale_factor = 0.1
+			}
+		}				
 	
 		LAT_remnants = {
 			picture = FRA_army_of_aggression_focus
@@ -3862,12 +4709,6 @@ ideas = {
 			}
 
 
-
-
-
-
-
-
 			removal_cost = -1
 			
 			modifier = {
@@ -3896,11 +4737,6 @@ ideas = {
 
 
 
-
-
-
-
-
 			available = {
 			}
 			
@@ -3910,17 +4746,9 @@ ideas = {
 
 
 
-
-
-
-
 			allowed_civil_war = {
 				always = yes
 			}
-
-
-
-
 
 
 
@@ -3964,17 +4792,9 @@ ideas = {
 
 
 
-
-
-
-
 			allowed_civil_war = {
 				always = no
 			}
-
-
-
-
 
 
 
@@ -3997,19 +4817,9 @@ ideas = {
 
 
 
-
-
-
-
-
 			allowed_civil_war = {
 				always = no
 			}
-
-
-
-
-
 
 
 
@@ -4064,10 +4874,6 @@ ideas = {
 
 
 
-
-
-
-
 			available = {
 			}
 			
@@ -4077,18 +4883,9 @@ ideas = {
 
 
 
-
-
-
-
 			allowed_civil_war = {
 				always = yes
 			}
-
-
-
-
-
 
 
 
@@ -4114,9 +4911,6 @@ ideas = {
 
 
 
-
-
-
 			available = {
 			}
 			
@@ -4125,20 +4919,9 @@ ideas = {
 
 
 
-
-
-
-
-
 			allowed_civil_war = {
 				always = yes
 			}
-
-
-
-
-
-
 
 
 			removal_cost = -1
@@ -4208,12 +4991,6 @@ ideas = {
 			}
 
 
-
-
-
-
-
-
 			available = {
 			}
 			
@@ -4225,14 +5002,9 @@ ideas = {
 
 
 
-
-
 			allowed_civil_war = {
 				always = yes
 			}
-
-
-
 
 
 
@@ -4259,12 +5031,6 @@ ideas = {
 			}
 
 
-
-
-
-
-
-
 			available = {
 			}
 			
@@ -4273,20 +5039,9 @@ ideas = {
 
 
 
-
-
-
-
-
 			allowed_civil_war = {
 				always = yes
 			}
-
-
-
-
-
-
 
 
 			removal_cost = -1
@@ -4307,10 +5062,6 @@ ideas = {
 
 
 
-
-
-
-
 			available = {
 			}
 			
@@ -4320,18 +5071,9 @@ ideas = {
 
 
 
-
-
-
-
 			allowed_civil_war = {
 				always = yes
 			}
-
-
-
-
-
 
 
 
@@ -4355,11 +5097,6 @@ ideas = {
 
 
 
-
-
-
-
-
 			available = {
 			}
 			
@@ -4367,21 +5104,9 @@ ideas = {
 			}
 
 
-
-
-
-
-
-
 			allowed_civil_war = {
 				always = yes
 			}
-
-
-
-
-
-
 
 
 			removal_cost = -1
@@ -4403,11 +5128,6 @@ ideas = {
 
 
 
-
-
-
-
-
 			available = {
 			}
 			
@@ -4415,22 +5135,9 @@ ideas = {
 			}
 
 
-
-
-
-
-
-
 			allowed_civil_war = {
 				always = yes
 			}
-
-
-
-
-
-
-
 
 			removal_cost = -1
 			
@@ -4452,13 +5159,6 @@ ideas = {
 				tag = ZAZ
 			}
 
-
-
-
-
-
-
-
 			available = {
 			}
 			
@@ -4468,17 +5168,9 @@ ideas = {
 
 
 
-
-
-
-
 			allowed_civil_war = {
 				always = yes
 			}
-
-
-
-
 
 
 
@@ -4506,19 +5198,11 @@ ideas = {
 
 
 
-
-
-
-
 			available = {
 			}
 			
 			cancel = {				
 			}
-
-
-
-
 
 
 
@@ -4529,15 +5213,15 @@ ideas = {
 
 
 
-
-
-
-
-
 			removal_cost = -1			
 			
 			targeted_modifier = {
 				tag = LAT
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.07
+				}
+			targeted_modifier = {
+				tag = LPR
 				attack_bonus_against = 0.07
 				defense_bonus_against = 0.07
 				}
@@ -4553,20 +5237,11 @@ ideas = {
 
 
 
-
-
-
-
-
 			available = {
 			}
 			
 			cancel = {				
 			}
-
-
-
-
 
 
 
@@ -4577,11 +5252,6 @@ ideas = {
 
 
 
-
-
-
-
-
 			removal_cost = -1			
 			
 			targeted_modifier = {
@@ -4589,7 +5259,11 @@ ideas = {
 				attack_bonus_against = 0.07
 				defense_bonus_against = 0.07
 				}
-			
+			targeted_modifier = {
+				tag = LPR
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.07
+				}
 			modifier = {
 				attrition = -0.025
 				acclimatization_cold_climate_gain_factor = 0.025

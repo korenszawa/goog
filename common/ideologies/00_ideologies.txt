@@ -15,6 +15,9 @@ ideologies = {
 
 			populism = { color = { 49 212 165 }
 			}
+			
+			social_nationalism = { color = {233 185 93}
+			}
 		}
 
 		dynamic_faction_names = {
@@ -88,7 +91,16 @@ ideologies = {
 			anarchist_communism = { color = { 234 81 83 }
 			}
 			
+			the_peoples_tutelage = { color = { 111 16 22 }
+				can_be_randomly_selected = no
+			}
+			
 			national_communism = { color = { 88 32 25 }
+				can_be_randomly_selected = no
+			}
+			
+			buddhist_socialism = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
 			}
 		}
 
@@ -154,15 +166,23 @@ ideologies = {
 			}
 			
 			futurism = { color = { 35 28 61 }
+				can_be_randomly_selected = no
 			}
 		
 			technocratic = { color = { 102 138 141 }
+				can_be_randomly_selected = no
 			}
 			
 			supremacism = { color = { 66 56 19 }
+				can_be_randomly_selected = no
 			}
 
 			ukrainian_ultranationalism = { color = { 22 32 69 }
+				can_be_randomly_selected = no
+			}
+			
+			emperor_fascism = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
 			}
 		}
 
@@ -223,6 +243,22 @@ ideologies = {
 			}
 
 			centrism = { color = { 104 104 150 }
+			}
+			
+			japan_militarism_ideology = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
+			}
+			
+			absolute_monarchism = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
+			}
+			
+			constitutional_monarchy = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
+			}
+			
+			corporatism = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
 			}
 		}
 

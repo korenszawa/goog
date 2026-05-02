@@ -247,10 +247,1007 @@ ai_will_do = { factor = 1 }
 
 		completion_reward = {
 			country_event = { id = zazu_event.10000 }
+			remove_ideas = political_nightmare
 		}
 ai_will_do = { factor = 1 }
 	}
+		focus = {
+		id = ZAZ_thunder_crosses_over_riga
+		icon = GFX_focus_LAT_latvia_for_latvians
+		x = 0
+		y = 4
+		
+		cost = 2
+		relative_position_id = ZAZ_dusk_latvia
+		
+		ai_will_do = { factor = 1 }
 
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+				set_politics = {
+					ruling_party = fascism
+					elections_allowed = no
+					name = NR
+					long_name = "National Rally"
+				}
+		add_dynamic_modifier = {modifier = ZAZ_zazunomics}
+		set_country_flag = ZAZ_very_ready
+		country_event = zazu_event.200
+			
+		}		
+	}
+		focus = {
+		id = ZAZ_destroy_leftist_influence
+		icon = GFX_focus_AFG_sinkang_intervention
+		x = -2
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_thunder_crosses_over_riga
+		prerequisite = { focus = ZAZ_thunder_crosses_over_riga }
+		ai_will_do = { factor = 1 }
+	
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			custom_effect_tooltip = destroyleftist_tt
+			add_stability = 0.03
+           add_popularity = {
+                ideology = democratic
+                popularity = -0.04
+            }
+			swap_ideas = {
+				remove_idea = ZAZ_revolutionary_resistance
+				add_idea = ZAZ_revolutionary_resistance1
+			}
+			808 = {
+				add_manpower = -192
+			}
+			1019 = {
+				add_manpower = -715
+				remove_dynamic_modifier = { modifier = ZAZ_revolutionary_riots_state_modifier }
+			}
+		}		
+	}
+		focus = {
+		id = ZAZ_thunder_youth_organization
+		icon = GFX_focus_ARG_fascist_researchers
+		x = -3
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_destroy_leftist_influence
+		prerequisite = { focus = ZAZ_destroy_leftist_influence }
+		ai_will_do = { factor = 1 }
+	
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			add_manpower = 1000
+			army_experience = 10
+			add_political_power = -25
+           add_popularity = {
+                ideology = fascism
+                popularity = 0.02
+            }
+           add_popularity = {
+                ideology = democratic
+                popularity = -0.02
+            }
+           add_popularity = {
+                ideology = communism
+                popularity = -0.02
+            }
+           add_popularity = {
+                ideology = neutrality
+                popularity = -0.02
+            }
+			
+			add_ideas = ZAZ_thunderyouth
+		}		
+	}
+		focus = {
+		id = ZAZ_defend_zazoonian_labor
+		icon = GFX_focus_GER_liberate_exploited_colonial_workers
+		x = -1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_destroy_leftist_influence
+		prerequisite = { focus = ZAZ_destroy_leftist_influence }
+		ai_will_do = { factor = 1 }
+	
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+		    add_popularity = {
+				ideology = communism
+				popularity = -0.05
+			}
+			random_owned_controlled_state = {
+            limit = {
+                is_core_of = ZAZ
+                free_building_slots = {
+                    building = industrial_complex
+                    size > 0
+                    include_locked = yes
+                }
+            }
+            add_building_construction = {
+                type = industrial_complex
+                level = 1
+                instant_build = yes
+				}
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake4
+				}
+			}
+			add_ideas = generic_industrial_concern
+			add_to_variable = {ZAZ_mal_line_effchange = 0.04}
+			add_to_variable = {ZAZ_mal_facout = 0.04}
+			add_to_variable = {ZAZ_mal_starteff = 0.04}
+			add_to_variable = {ZAZ_mal_maxeff = 0.04}
+		}		
+	}
+		focus = {
+		id = ZAZ_workforce_discipline
+		icon = GFX_focus_YAK_russian_refugees
+		x = 1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_defend_zazoonian_labor
+		prerequisite = { focus = ZAZ_defend_zazoonian_labor }
+		prerequisite = { focus = ZAZ_fundamental_laws }
+		ai_will_do = { factor = 1 }
+
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+        add_ideas = ZAZ_labor_discipline_act
+        
+        add_political_power = 50
+        
+        add_stability = 0.03
+        
+        add_tech_bonus = {
+            name = ZAZ_discipline_construction
+            bonus = 0.35
+            uses = 1
+            category = construction_tech
+        }
+        
+    }
+}	
+
+		focus = {
+		id = ZAZ_expand_technocrat_influence
+		icon = GFX_focus_SWE_institute_of_technology
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_workforce_discipline
+		prerequisite = { focus = ZAZ_workforce_discipline }
+		ai_will_do = { factor = 1 }
+
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			add_research_slot = 1
+			add_tech_bonus = {
+				bonus = 0.33
+				uses = 2
+				category = engineers_tech
+			}			
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake4
+				}
+			}
+			add_to_variable = {ZAZ_mal_line_effchange = 0.04}
+			add_to_variable = {ZAZ_mal_facout = 0.04}
+			add_to_variable = {ZAZ_mal_starteff = 0.04}
+			add_to_variable = {ZAZ_mal_maxeff = 0.04}
+		}		
+	}
+		focus = {
+		id = ZAZ_new_ministry_of_culture
+		icon = GFX_focus_LAT_aizsargi
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_expand_technocrat_influence
+		prerequisite = { focus = ZAZ_expand_technocrat_influence }
+		prerequisite = { focus = ZAZ_national_council_of_corporations }
+		ai_will_do = { factor = 1 }
+
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+   completion_reward = {
+        # Cultural ministry idea
+        add_ideas = ZAZ_ministry_of_culture
+        
+        # Propaganda machine = war support + PP
+        add_war_support = 0.04
+        add_political_power = 40
+        
+        # Fascist cultural dominance
+        add_popularity = {
+            ideology = fascism
+            popularity = 0.03
+        }
+        add_popularity = {
+            ideology = democratic
+            popularity = -0.03
+        }
+        
+ # Initialize propaganda system
+set_variable = { ZAZ_active_posters = 0 }
+activate_dynamic_modifier = {
+    modifier = ZAZ_poster_drain_modifier
+}       
+        
+        hidden_effect = {
+            set_country_flag = ZAZ_ministry_culture_active
+        }
+    }
+}
+		focus = {
+		id = ZAZ_national_council_of_corporations
+		icon = GFX_focus_ZAZ_restore_banks
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_defend_zazoonian_labor
+		prerequisite = { focus = ZAZ_defend_zazoonian_labor }
+		prerequisite = { focus = ZAZ_thunder_youth_organization }
+		ai_will_do = { factor = 1 }
+
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+        add_ideas = ZAZ_corporatist_council
+        
+        add_political_power = 20
+        
+        add_tech_bonus = {
+            name = ZAZ_corporatist_industry
+            bonus = 0.5
+            uses = 1
+            category = industry
+        }
+        
+        add_popularity = {
+            ideology = fascism
+            popularity = 0.03
+        }
+        add_popularity = {
+            ideology = communism
+            popularity = -0.03
+        }
+        
+        # One factory from coordinated investment
+        random_owned_controlled_state = {
+            limit = {
+                is_core_of = ZAZ
+                free_building_slots = {
+                    building = industrial_complex
+                    size > 0
+                    include_locked = yes
+                }
+            }
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = industrial_complex
+                level = 1
+                instant_build = yes
+            }
+        }
+        
+    }
+}
+	
+
+		focus = {
+		id = ZAZ_the_golden_throne
+		icon = GFX_focus_generic_urban_training
+		x = 0
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_thunder_crosses_over_riga
+		prerequisite = { focus = ZAZ_thunder_crosses_over_riga }
+		ai_will_do = { factor = 1 }
+	
+		available = {
+			has_completed_focus = ZAZ_destroy_leftist_influence
+			has_completed_focus = ZAZ_work_and_bread
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			add_victory_points = {
+				province = 9340
+				value = 10
+			}
+			808 = {
+				add_extra_state_shared_building_slots = 1
+				set_building_level = {
+					type = infrastructure
+					level = 10
+					instant_build = yes
+				}
+				set_building_level = {
+					type = naval_base
+					level = 10
+					instant_build = yes
+				}
+			}
+			808 = {
+				add_building_construction = {
+					type = dam
+					level = 1
+					instant_build = yes
+					province = {
+						id = 9340
+					}
+				}
+			}
+		}		
+	}
+		focus = {
+		id = ZAZ_fundamental_laws
+		icon = GFX_focus_POL_complete_april_constitution
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_the_golden_throne
+		prerequisite = { focus = ZAZ_the_golden_throne }
+		ai_will_do = { factor = 1 }	
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_organic_transformation1
+				add_idea = ZAZ_organic_transformation2
+			}
+			add_country_leader_trait = autocratic_imperialist
+			
+		}		
+	}
+		focus = {
+		id = ZAZ_state_controlled_syndicates
+		icon = GFX_focus_PRC_rebuild_28_bolshevik
+		x = 0
+		y = 2
+		
+		cost = 3
+		relative_position_id = ZAZ_the_golden_throne
+		prerequisite = { focus = ZAZ_overtures_to_rome }
+		prerequisite = { focus = ZAZ_fundamental_laws }
+		prerequisite = { focus = ZAZ_begin_the_industrial_reconstruction }
+		prerequisite = { focus = ZAZ_defend_zazoonian_labor }
+		ai_will_do = { factor = 1 }
+		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_organic_transformation2
+				add_idea = ZAZ_organic_transformation3
+			}
+		}		
+	}
+		focus = {
+		id = ZAZ_eye_of_zazu
+		icon = GFX_focus_GER_end_european_communism
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_state_controlled_syndicates
+		prerequisite = { focus = ZAZ_state_controlled_syndicates }
+		ai_will_do = { factor = 1 }
+		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_revolutionary_resistance1
+				add_idea = ZAZ_revolutionary_resistance2
+			}
+           add_popularity = {
+                ideology = democratic
+                popularity = -0.1
+            }
+			808 = {
+				add_manpower = -893
+			}
+		}		
+	}
+		focus = {
+		id = ZAZ_establish_the_national_afterwork_club
+		icon = GFX_focus_ITA_liberation_or_death
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_eye_of_zazu
+		prerequisite = { focus = ZAZ_eye_of_zazu }
+		ai_will_do = { factor = 1 }
+		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+		}		
+	}
+		focus = {
+		id = ZAZ_icon_of_victory
+		icon = GFX_focus_LAT_latvia_for_latvians
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_state_controlled_syndicates
+		prerequisite = { focus = ZAZ_state_controlled_syndicates }
+		ai_will_do = { factor = 1 }
+		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_organic_transformation3
+				add_idea = ZAZ_organic_transformation4
+			}
+		}
+	}
+		focus = {
+		id = ZAZ_central_planning_board
+		icon = GFX_focus_AUS_lawmaking_leniency
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_icon_of_victory
+		prerequisite = { focus = ZAZ_icon_of_victory }
+		ai_will_do = { factor = 1 }
+		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			add_ideas = ZAZ_central_planning_board
+		}		
+	}
+		focus = {
+		id = ZAZ_army_indoctrination
+		icon = GFX_focus_generic_advanced_military_studies
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = ZAZ_state_controlled_syndicates
+		prerequisite = { focus = ZAZ_state_controlled_syndicates }
+		ai_will_do = { factor = 1 }
+		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			add_ideas = ZAZ_indoctrinate_army
+		}		
+	}
+		focus = {
+		id = ZAZ_overtures_to_rome
+		icon = GFX_focus_generic_pope
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_the_golden_throne
+		prerequisite = { focus = ZAZ_the_golden_throne }
+		ai_will_do = { factor = 1 }
+	
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+		}		
+	}
+		focus = {
+		id = ZAZ_militant_catholicism
+		icon = GFX_focus_generic_catholic_dominion
+		x = 1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_overtures_to_rome
+		prerequisite = { focus = ZAZ_overtures_to_rome }
+		prerequisite = { focus = ZAZ_begin_the_industrial_reconstruction }
+		ai_will_do = { factor = 1 }
+	
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+		}		
+	}
+		focus = {
+		id = ZAZ_teutons_of_old
+		icon = GFX_focus_mex_restore_the_army_of_christ
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_militant_catholicism
+		prerequisite = { focus = ZAZ_militant_catholicism }
+		ai_will_do = { factor = 1 }
+	
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+		}		
+	}
+		focus = {
+		id = ZAZ_god_work_fatherland
+		icon = GFX_focus_BEL_christian_corporatism
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_teutons_of_old
+		prerequisite = { focus = ZAZ_teutons_of_old }
+		prerequisite = { focus = ZAZ_construct_the_reihsautobans }
+		ai_will_do = { factor = 1 }
+	
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = ZAZ_god_work_fatherland_spirit
+				days = 100
+			}
+		}		
+	}
+		focus = {
+		id = ZAZ_work_and_bread
+		icon = GFX_focus_ZAZ_fixing_food_prices
+		x = 2
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_thunder_crosses_over_riga
+		prerequisite = { focus = ZAZ_thunder_crosses_over_riga }
+		ai_will_do = { factor = 1 }
+
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_food_shortages
+				add_idea = ZAZ_food_shortages1
+			}
+			swap_ideas = {
+				remove_idea = ZAZ_organic_transformation
+				add_idea = ZAZ_organic_transformation1
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = zaznomics_fake
+					add_idea = ZAZ_facout_fake
+				}
+			}
+			add_to_variable = {ZAZ_typ_facout = 0.05}
+           add_popularity = {
+                ideology = fascism
+                popularity = 0.04
+            }
+		}		
+	}
+		focus = {
+		id = ZAZ_begin_the_industrial_reconstruction
+		icon = GFX_focus_LAT_latvia_for_latvians
+		x = 1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_work_and_bread
+		prerequisite = { focus = ZAZ_work_and_bread }
+		ai_will_do = { factor = 1 }
+
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			custom_effect_tooltip = new_decisions_tooltip
+			set_country_flag = ZAZ_heavy_indus
+			add_timed_idea = {
+				idea = ZAZ_temp_construction
+				days = 120
+			}
+		}		
+	}
+		focus = {
+		id = ZAZ_the_battle_for_autarky
+		icon = GFX_focus_LAT_latvia_for_latvians
+		x = 3
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_work_and_bread
+		prerequisite = { focus = ZAZ_work_and_bread }
+		ai_will_do = { factor = 1 }
+
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = zaznomics_fake
+					add_idea = ZAZ_excavation_idea
+					}	
+				}
+			set_country_flag = ZAZ_resourceexcav
+			
+			custom_effect_tooltip = new_decisions_tooltip
+			add_to_variable = {ZAZ_typ_resourcegain = 0.1}
+		}		
+	}
+		focus = {
+		id = ZAZ_construct_the_reihsautobans
+		icon = GFX_focus_generic_road_investment
+		x = -1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_the_battle_for_autarky
+		prerequisite = { focus = ZAZ_the_battle_for_autarky }
+		prerequisite = { focus = ZAZ_begin_the_industrial_reconstruction }
+		ai_will_do = { factor = 1 }
+
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			set_country_flag = ZAZ_ROADS_ROADS_ROADS
+			custom_effect_tooltip = new_decisions_tooltip
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = zaznomics_fake
+					add_idea = rival_the_autobahn
+					}	
+				}
+			add_to_variable = {ZAZ_typ_roadbuild = 0.1}
+			add_to_variable = {ZAZ_typ_construct = 0.05}
+		}	
+	}
+		focus = {
+		id = ZAZ_heroes_of_the_nation
+		icon = GFX_focus_LAT_latvia_for_latvians
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_army_indoctrination
+		prerequisite = { focus = ZAZ_new_ministry_of_culture }
+		prerequisite = { focus = ZAZ_central_planning_board }
+		prerequisite = { focus = ZAZ_army_indoctrination }
+		prerequisite = { focus = ZAZ_establish_the_national_afterwork_club }
+		prerequisite = { focus = ZAZ_god_work_fatherland }
+		ai_will_do = { factor = 1 }
+		mutually_exclusive = { focus = ZAZ_volkisch_revival }
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_organic_transformation4
+				add_idea = ZAZ_organic_transformation5
+			}
+			remove_country_leader_trait = autocratic_imperialist
+			add_country_leader_trait = hero_of_the_nation
+			hidden_effect = {
+				LAT = {
+				country_event = zazu_event.511
+				}
+			}
+		}		
+	}
+		focus = {
+		id = ZAZ_volkisch_revival
+		icon = GFX_focus_GER_the_eastern_border
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_army_indoctrination
+		prerequisite = { focus = ZAZ_new_ministry_of_culture }
+		prerequisite = { focus = ZAZ_central_planning_board }
+		prerequisite = { focus = ZAZ_army_indoctrination }
+		prerequisite = { focus = ZAZ_establish_the_national_afterwork_club }
+		prerequisite = { focus = ZAZ_god_work_fatherland }
+		ai_will_do = { factor = 1 }
+		mutually_exclusive = { focus = ZAZ_heroes_of_the_nation }
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			custom_effect_tooltip = volkrevival_tt
+		}		
+	}
+		focus = {
+		id = ZAZ_the_organic_state
+		icon = GFX_focus_AUS_bring_phonix_insurance_from_the_ashes
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = ZAZ_army_indoctrination
+		prerequisite = { focus = ZAZ_heroes_of_the_nation}
+		ai_will_do = { factor = 1 }
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ZAZ_revolutionary_resistance2
+				add_idea = ZAZ_revolutionary_resistance3
+			}
+           add_popularity = {
+                ideology = democratic
+                popularity = -0.1
+            }
+	       add_popularity = {
+                ideology = communism
+                popularity = -0.1
+            }
+			custom_effect_tooltip = endrevresistance_tt
+			remove_dynamic_modifier = { modifier = ZAZ_economic_malaise }
+			remove_ideas = ZAZ_food_shortages2
+			add_stability = 0.05
+		}		
+	}
 focus = {
 		id = ZAZ_the_results
 		icon = GFX_focus_rom_parties_end	
@@ -4208,7 +5205,7 @@ ai_will_do = {
 	}
 		focus = {
 		id = ZAZ_the_strongman
-		icon = GFX_focus_ZAZ_the_rigan_revolution
+		icon = GFX_focus_AFG_against_kabul
 		x = 2
 		y = 5
 		
@@ -4229,13 +5226,25 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+		set_politics = {
+			ruling_party = neutrality
+			}			
+			set_country_leader_ideology = corporatism
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}
+		add_dynamic_modifier = {modifier = ZAZ_zazunomics}
+		#set_cosmetic_tag = ZAZ_POPULIST
+		set_country_flag = ZAZ_oligarchz
+		set_country_flag = ZAZ_very_ready
 		}
 ai_will_do = {			
 		}			
 	}
 		focus = {
 		id = ZAZ_war_on_opposition
-		icon = GFX_focus_ZAZ_the_rigan_revolution
+		icon = GFX_focus_ZAZ_LIBERATOR
 		x = 1
 		y = 1
 		
@@ -4257,13 +5266,23 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			add_ideas = ZAZ_knows_best
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}
+			add_manpower = -391
+			add_popularity = {
+				ideology = communism
+				popularity = -0.03
+			}
 		}
 ai_will_do = {			
 		}			
 	}
 		focus = {
 		id = ZAZ_our_friends_at_the_top
-		icon = GFX_focus_ZAZ_the_rigan_revolution
+		icon = GFX_focus_PER_national_bank
 		x = 1
 		y = 1
 		
@@ -4285,13 +5304,24 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake4
+				}
+			}
+			add_ideas = generic_industrial_concern
+			add_to_variable = {ZAZ_mal_line_effchange = 0.04}
+			add_to_variable = {ZAZ_mal_facout = 0.04}
+			add_to_variable = {ZAZ_mal_starteff = 0.04}
+			add_to_variable = {ZAZ_mal_maxeff = 0.04}
 		}
 ai_will_do = {			
 		}			
 	}
 		focus = {
 		id = ZAZ_invest_in_riga
-		icon = GFX_focus_ZAZ_the_rigan_revolution
+		icon = GFX_focus_TAT_domestic
 		x = 1
 		y = 1
 		
@@ -4313,13 +5343,24 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake4
+				}
+			}
+			add_political_power = -30
+			add_to_variable = {ZAZ_mal_line_effchange = 0.04}
+			add_to_variable = {ZAZ_mal_facout = 0.04}
+			add_to_variable = {ZAZ_mal_starteff = 0.04}
+			add_to_variable = {ZAZ_mal_maxeff = 0.04}
 		}
 ai_will_do = {			
 		}			
 	}
 		focus = {
 		id = ZAZ_freedom_security_peace
-		icon = GFX_focus_ZAZ_the_rigan_revolution
+		icon = GFX_focus_IRQ_attempted_assasination_of_sidqi
 		x = -1
 		y = 1
 		
@@ -4341,13 +5382,21 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+				swap_ideas = {
+					remove_idea = ZAZ_knows_best
+					add_idea = ZAZ_knows_best1
+				}
+				add_stability = 0.2
+			808 = {
+				add_manpower = -5823
+			}      				
 		}
 ai_will_do = {			
 		}			
 	}
 		focus = {
 		id = ZAZ_total_authority
-		icon = GFX_focus_ZAZ_the_rigan_revolution
+		icon = GFX_focus_AFG_royal_guard
 		x = 1
 		y = 1
 		
@@ -4370,13 +5419,27 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			add_ideas = partial_economic_mobilisation
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.04
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = -0.04
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = -0.04
+			}
+			add_political_power = 50
 		}
 ai_will_do = {			
 		}			
 	}
 		focus = {
 		id = ZAZ_efficiency_drive
-		icon = GFX_focus_ZAZ_the_rigan_revolution
+		icon = GFX_focus_ZAZ_endless_production_shine
 		x = 1
 		y = 1
 		
@@ -4399,11 +5462,25 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			808 = {
+				add_extra_state_shared_building_slots = 1
+				add_ideas = ZAZ_factorymaxxing
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake3
+				}
+			}
+			add_to_variable = {ZAZ_mal_line_effchange = 0.02}
+			add_to_variable = {ZAZ_mal_facout = 0.02}
+			add_to_variable = {ZAZ_mal_starteff = 0.02}
+			add_to_variable = {ZAZ_mal_maxeff = 0.02}
+			}
 		}		
-	}
 		focus = {
 		id = ZAZ_a_perfect_oligarchy
-		icon = GFX_focus_ZAZ_the_rigan_revolution
+		icon = GFX_focus_AUS_disregard_the_treaties
 		x = 1
 		y = 1
 		
@@ -4426,17 +5503,26 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			add_popularity = {
+                ideology = neutrality
+                popularity = 1
+            }
+				swap_ideas = {
+					remove_idea = ZAZ_knows_best1
+					add_idea = ZAZ_knows_best2
+				}
 		}		
 	}
 		focus = {
 		id = ZAZ_unitedriga
-		icon = GFX_focus_ZAZ_the_rigan_revolution
-		x = 0
+		icon = GFX_focus_ZAZ_united_riga
+		x = -1
 		y = 1
 		
 		cost = 4
 		relative_position_id = ZAZ_a_perfect_oligarchy
 		prerequisite = { focus = ZAZ_a_perfect_oligarchy }
+		prerequisite = { focus = ZAZ_rural_rehabilitation }
 
 		available = {		
 		}		
@@ -4452,11 +5538,15 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			add_popularity = {
+				ideology = neutrality
+				popularity = 1
+			}		
 		}		
 	}
 		focus = {
 		id = ZAZ_a_new_nationalist_capitalism
-		icon = GFX_focus_ZAZ_the_rigan_revolution
+		icon = GFX_focus_ZAZ_restore_banks
 		x = -1
 		y = 1
 		
@@ -4479,7 +5569,27 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
-		}		
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = zaznomics_fake
+					add_idea = zaznomics_natcap
+				}
+			}
+			add_to_variable = {ZAZ_typ_ws = 0.075}
+			add_to_variable = {ZAZ_typ_maxeff = 0.05}
+			add_war_support = 0.2
+		
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake4
+				}
+			}
+			add_to_variable = {ZAZ_mal_line_effchange = 0.04}
+			add_to_variable = {ZAZ_mal_facout = 0.04}
+			add_to_variable = {ZAZ_mal_starteff = 0.04}
+			add_to_variable = {ZAZ_mal_maxeff = 0.04}
+		}
 	}
 		focus = {
 		id = ZAZ_the_national_revolution
@@ -4516,7 +5626,7 @@ ai_will_do = {
 				popularity = 0.05
 			}
 		add_dynamic_modifier = {modifier = ZAZ_zazunomics}
-		#set_cosmetic_tag = ZAZ_POPULIST
+		set_cosmetic_tag = ZAZ_POPULIST
 		set_country_flag = ZAZ_oligarchz
 		set_country_flag = ZAZ_very_ready
 		}		
@@ -4635,6 +5745,12 @@ ai_will_do = {
 					add_idea = zaznomics_land_clearing
 				}
 			}
+		808 = {
+			add_resource = {
+				type = coal
+				amount = 4
+			}
+		}
 			add_to_variable = {ZAZ_typ_buildslot = 0.2}
 			add_stability = 0.05
 		}
@@ -4775,10 +5891,15 @@ ai_will_do = {
 		relative_position_id = ZAZ_national_infrastructure_program
 		prerequisite = { focus = ZAZ_national_infrastructure_program }
 
-		available = {		
-		}		
+		available = {	
+			NOT = {
+				has_idea = eastern_troubles
+			}
+		}
+		cancelable = no		
 		bypass = {
 		}
+
 		allow_branch = {
 		}
 		cancel_if_invalid = yes
@@ -4786,7 +5907,11 @@ ai_will_do = {
 		available_if_capitulated = no
 
 		ai_will_do = { factor = 1 }
-
+		select_effect = {
+			LAT = {
+				country_event = zazu_event.511
+				}
+		}
 		completion_reward = {
 			effect_tooltip = {
 				swap_ideas = {
@@ -4798,9 +5923,8 @@ ai_will_do = {
 			add_to_variable = {ZAZ_mal_facout = 0.04}
 			add_to_variable = {ZAZ_mal_starteff = 0.04}
 			add_to_variable = {ZAZ_mal_maxeff = 0.04}
-		}
-ai_will_do = {			
-		}			
+		
+		}		
 	}
 		focus = {
 		id = ZAZ_fight_the_food_crisis
@@ -5122,9 +6246,12 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
+			add_trait = {
+				character = ZAZ_zazu	
+				ideology = moderatism
+				trait = peoples_president
+			}
 		}
-ai_will_do = {			
-		}			
 	}
 		focus = {
 		id = ZAZ_liberty_equality_fraternity
@@ -5150,8 +6277,14 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
-		}
-ai_will_do = {			
+			remove_dynamic_modifier = { modifier = ZAZ_economic_malaise }
+			add_war_support = 0.1
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.25			
+			}
+			remove_ideas = ZAZ_food_shortages2
+			
 		}			
 	}
 	focus = {
@@ -8713,40 +9846,20 @@ ai_will_do = {
 
 
 
-
-
-
-
 		available = {
-			NOT = {
-				has_idea = eastern_troubles
-			}
-			NOT = {
-				has_idea = the_port_of_riga2
-			}
 			date > 1937.06.01
 		}		
 			
 		bypass = {
 		}
-
-
-
-
-
-
+		allow_branch = {
+			has_country_flag = ZAZ_latvia_warplans
+		}
 
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
-
-
-
-
-
-
-
 
 		completion_reward = {
 			add_manpower = 15000
@@ -8755,12 +9868,6 @@ ai_will_do = {
 					name = "Zazuan Infantry Corps"
 					division_names_group = LAT_INF_01
 					force_allow_recruiting = yes
-
-
-
-
-
-
 
 
 					regiments = {
@@ -8791,9 +9898,9 @@ ai_will_do = {
 		}			
 	}	
 		focus = {
-		id = ZAZ_collaborators_in_vidzeme
-		icon = GFX_goal_generic_dangerous_deal
-		x = 0
+		id = ZAZ_collaborators_intel
+		icon = GFX_focus_ETH_sway_the_warlords
+		x = -3
 		y = 1
 		relative_position_id = ZAZ_prepare_daugava
 		
@@ -8803,74 +9910,8 @@ ai_will_do = {
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				#JAP = { has_government = communism }
-				factor = 0
 			}
 		}
-
-
-
-
-
-
-
-
-		available = {
-		}		
-		
-		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {
-			12 = {
-				set_demilitarized_zone = yes
-				}
-			ZAZ = {
-				add_state_core = 12
-				}
-			}						
-ai_will_do = {			
-		}			
-	}
-		focus = {
-		id = ZAZ_collaborators_intel
-		icon = GFX_focus_ETH_sway_the_warlords
-		x = -3
-		y = 1
-		relative_position_id = ZAZ_collaborators_in_vidzeme
-		
-		cost = 3
-		prerequisite = { focus = ZAZ_collaborators_in_vidzeme }
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-			}
-		}
-
-
-
-
-
 
 
 
@@ -8885,31 +9926,25 @@ ai_will_do = {
 		}
 
 
-
-
-
-
-
-
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 
-
-
-
-
-
-
-
 		completion_reward = {
 			add_intel = {
 				target = LAT
-				civilian_intel = 25
-				army_intel = 30
-				navy_intel = 20
-				airforce_intel = 25
-			}
+				civilian_intel = 50
+				army_intel = 50
+				navy_intel = 50
+				airforce_intel = 50
+				}
+			add_intel = {
+				target = LPR
+				civilian_intel = 50
+				army_intel = 50
+				navy_intel = 50
+				airforce_intel = 50
+				}
 			}						
 ai_will_do = {			
 		}			
@@ -8919,10 +9954,10 @@ ai_will_do = {
 		icon = GFX_focus_ZAZ_latvian_battleplan
 		x = -1
 		y = 1
-		relative_position_id = ZAZ_collaborators_in_vidzeme
+		relative_position_id = ZAZ_prepare_daugava
 		
 		cost = 3
-		prerequisite = { focus = ZAZ_collaborators_in_vidzeme }
+		prerequisite = { focus = ZAZ_prepare_daugava }
 		
 		ai_will_do = {
 			factor = 1
@@ -9096,25 +10131,11 @@ ai_will_do = {
 		icon = GFX_focus_generic_annex_country
 		x = 3
 		y = 1
-		relative_position_id = ZAZ_collaborators_in_vidzeme
+		relative_position_id = ZAZ_prepare_daugava
 		
 		cost = 3
-		prerequisite = { focus = ZAZ_collaborators_in_vidzeme }
+		prerequisite = { focus = ZAZ_prepare_daugava }
 		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				#JAP = { has_government = communism }
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
 
 		available = {
 			NOT = {
@@ -9128,28 +10149,23 @@ ai_will_do = {
 
 
 
-
-
-
-
-
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 
 
 
-
-
-
-
-
 		completion_reward = {
 			LAT = {
-				add_war_support = -0.05
+				add_war_support = -0.1
 				add_stability = -0.05
 				add_political_power = -75
 			}	
+			LPR = {
+				add_war_support = -0.1
+				add_stability = -0.05
+				add_political_power = -75
+			}
 		}
 ai_will_do = {			
 		}			
@@ -9157,27 +10173,13 @@ ai_will_do = {
 		focus = {
 		id = ZAZ_latvian_defections
 		icon = GFX_focus_generic_manpower
-		prerequisite = { focus = ZAZ_cross_into_vidzeme focus = ZAZ_collaborators_in_vidzeme }
+		prerequisite = { focus = ZAZ_cross_into_vidzeme focus = ZAZ_prepare_daugava }
 		
 		x = 1
 		y = 1
-		relative_position_id = ZAZ_collaborators_in_vidzeme		
+		relative_position_id = ZAZ_prepare_daugava		
 		cost = 3		
 		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				#JAP = { has_government = communism }
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
 
 		available = {
 			NOT = {
@@ -9188,11 +10190,6 @@ ai_will_do = {
 		
 		bypass = {
 		}
-
-
-
-
-
 
 
 
@@ -9208,12 +10205,17 @@ ai_will_do = {
 
 
 		completion_reward = {
-			add_manpower = 2500
-			add_command_power = 30
+			add_manpower = 4000
+			add_command_power = 60
 			LAT = {
-				add_manpower = -2500
-				add_stability = -0.08
-				add_command_power = -55
+				add_manpower = -2000
+				add_stability = -0.05
+				add_command_power = -30
+			}	
+			LPR = {
+				add_manpower = -2000
+				add_stability = -0.05
+				add_command_power = -30
 			}	
 		}
 ai_will_do = {			
@@ -9274,10 +10276,20 @@ ai_will_do = {
 				target = LAT
 				type = annex_everything
 			}
+			declare_war_on = {
+				target = LPR
+				type = annex_everything
+			}
 		LAT = {
 			add_timed_idea = {
 				idea = SOV_the_rapture
-				days = 100
+				days = 30
+				}
+			}
+		LPR = {
+			add_timed_idea = {
+				idea = SOV_the_rapture
+				days = 30
 				}
 			}
 		808 = {

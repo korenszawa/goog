@@ -212,8 +212,8 @@ IRQ = {
 	color_ui = rgb { 231 148 129 }
 }
 JAP = {
-	color = rgb { 300 220 175 }
-	color_ui = rgb { 300 220 175 }
+	color = rgb {235 187 193}
+	color_ui = rgb {235 187 193}
 }
 LIB = {
 	color = rgb { 152 130 191 }

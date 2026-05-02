@@ -32,6 +32,14 @@ ZAZ_eastern_resistance1_state_modifier = { #state modifier
 	local_factory_sabotage = 0.05
 	local_org_regain = -0.05
 }
+ZAZ_revolutionary_riots_state_modifier = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	local_factory_sabotage = 0.1
+	attrition = 0.2
+	communism_drift = 0.02
+	democratic_drift = 0.02
+}
 ZAZ_kleptocracy = {
 	enable = { always = yes }
 
@@ -93,6 +101,8 @@ ZAZ_zazunomics ={
 		local_building_slots_factor = ZAZ_typ_buildslot
 		research_speed_factor = ZAZ_typ_research
 		local_resources_factor = ZAZ_typ_resourcegain
+		war_support_factor = ZAZ_typ_ws
+		conversion_cost_civ_to_mil_factor = ZAZ_typ_cvmil
 }
 ZAZ_army_spirit = {
 	enable = { always = yes }

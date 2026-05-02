@@ -1,0 +1,5 @@
+music = {
+	name = "Guren no Yumiya"
+	file = "gurennoyumiya.ogg"
+	volume = 0.85
+}

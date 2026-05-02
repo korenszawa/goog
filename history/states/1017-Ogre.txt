@@ -11,9 +11,7 @@ state = {
 		victory_points = { 13380 5 }
 		victory_points = { 13384 4 }
 		victory_points = { 10323 3 }
-		1017 = {
-			add_dynamic_modifier = { modifier = ZAZ_eastern_resistance5_state_modifier }
-		}
+		add_dynamic_modifier = { modifier = ZAZ_eastern_resistance5_state_modifier }
 		buildings = {
 			infrastructure = 1 
 

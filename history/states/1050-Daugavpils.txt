@@ -1,0 +1,29 @@
+state={
+	id=1050
+	name="Daugavpils"
+
+	history={
+		owner = LPR
+		add_core_of = LPR
+		buildings = {
+			infrastructure = 3
+			310 = {
+				bunker = 2
+
+			}
+		}
+		victory_points = {
+			310 12
+		}
+
+	}
+
+	provinces={
+		310
+	}
+	manpower=58126
+	buildings_max_level_factor=1.000
+	state_category=large_town
+
+	local_supplies=0.0 
+}

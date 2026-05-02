@@ -35,6 +35,11 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
+	name = "GFX_focus_ZAZ_united_riga"
+	texturefile = "gfx/interface/goals/focus_ZAZ_united_riga.png"			
+	}
+	
+	SpriteType = {
 	name = "GFX_focus_ZAZ_saving_the_less_fortunate"
 	texturefile = "gfx/interface/goals/focus_ZAZ_saving_the_less_fortunate.png"			
 	}

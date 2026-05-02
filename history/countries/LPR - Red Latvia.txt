@@ -1,4 +1,4 @@
-﻿capital = 810
+﻿capital = 1050
 
 oob = "LPR_1936"
 if = {
@@ -29,6 +29,7 @@ add_ideas = {
 	LPR_soviet_backing
 	LPR_rural
 	LAT_civilwar
+	LPR_soviet_advisors
 }
 
 recruit_character = LAT_augusts_kirhensteins

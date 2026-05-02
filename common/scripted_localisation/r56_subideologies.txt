@@ -62,33 +62,9 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_country_leader_ideology = centrism_democratic
-		}
-		localization_key = centrism_democratic
-	}
-	text = {
-		trigger = {
 			has_country_leader_ideology = anarcho_capitalism
 		}
 		localization_key = anarcho_capitalism
-	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = islamic_democracy
-		}
-		localization_key = islamic_democracy
-	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = labour_zionism
-		}
-		localization_key = labour_zionism
-	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = general_zionism
-		}
-		localization_key = general_zionism
 	}
 	text = {
 		localization_key = democratic
@@ -102,18 +78,6 @@ defined_text = {
 		}
 		localization_key = despotism
 		
-	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = conservatism_n
-		}
-		localization_key = conservatism_n
-	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = controlled_democracy
-		}
-		localization_key = controlled_democracy
 	}
 	text = {
 		trigger = {
@@ -201,28 +165,11 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_country_leader_ideology = revisionist_zionism
-		}
-		localization_key = revisionist_zionism
-	}
-	text = {
-		trigger = {
 			has_country_leader_ideology = colonial_government
 		}
 		localization_key = colonial_government
 	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = moderate_islamism
-		}
-		localization_key = moderate_islamism
-	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = islamic_nationalism
-		}
-		localization_key = islamic_nationalism
-	}
+	
 	text = {
 		trigger = {
 			has_country_leader_ideology = military_junta
@@ -284,12 +231,7 @@ defined_text = {
 		}
 		localization_key = marhaenism_f
 	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = islamism
-		}
-		localization_key = islamism
-	}
+	
 	text = {
 		trigger = {
 			has_country_leader_ideology = ultranationalism
@@ -372,12 +314,6 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_country_leader_ideology = soviet_labour_zionism
-		}
-		localization_key = soviet_labour_zionism
-	}
-	text = {
-		trigger = {
 			has_country_leader_ideology = arab_communism
 		}
 		localization_key = arab_communism
@@ -405,12 +341,6 @@ defined_text = {
 			has_country_leader_ideology = national_bolshevism
 		}
 		localization_key = national_bolshevism
-	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = islamic_socialism
-		}
-		localization_key = islamic_socialism
 	}
 	text = {
 		trigger = {

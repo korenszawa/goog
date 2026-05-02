@@ -215,7 +215,7 @@ country_event = {
 	id = zazu_event.9
 	title = zazu_event.9.t
 	desc = zazu_event.9.d
-	picture = GFX_report_event_degaulle_inspect_troops
+	picture = GFX_report_event_military_planning
 	
 	is_triggered_only = yes
 		
@@ -226,44 +226,14 @@ country_event = {
 	fire_only_once = no
 	
 	option = {
-		name = "Place every division on high alert."
+		name = "Prepare the army and mobilize the economy."
+		custom_effect_tooltip = new_focus_tooltip
+		add_ideas = war_economy
+		add_ideas = extensive_conscription
+		set_country_flag = ZAZ_latvia_warplans
 		}
 }
 
-country_event = {
-	id = zazu_event.10
-	title = zazu_event.10.t
-	desc = zazu_event.10.d
-	picture = GFX_report_event_degaulle_inspect_troops
-	
-	is_triggered_only = yes
-		
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = no
-	
-	option = {
-		name = "Crush these reactionaries!"
-		hidden_effect = {
-			news_event = zazu_event.11
-			}
-		}
-}
-news_event = {
-	id = zazu_event.11
-	title = zazu_event.11.t
-	desc = zazu_event.11.d
-	picture = GFX_news_event_generic_focus_chaco_war
-	
-	major = yes
-	
-	is_triggered_only = yes
-	option = {
-		name = "Thunder crosses over Riga."
-	}
-}
 country_event = {
 	id = zazu_event.15
 	title = zazu_event.15.t
@@ -1153,27 +1123,27 @@ country_event = {
 		SOV = {
 			dismantle_faction = yes
 		}
-			release_on_controlled = BLR
-			release_on_controlled = UKR
-			release_on_controlled = TAT
-			release_on_controlled = ARM
-			release_on_controlled = BYA
-			release_on_controlled = BSK
-			release_on_controlled = ALT
-			release_on_controlled = KAR
-			release_on_controlled = MEL
-			release_on_controlled = CHU	
-			release_on_controlled = KOM
-			release_on_controlled = UDM
-			release_on_controlled = DAG
-			release_on_controlled = YAK
-			release_on_controlled = FER
-			release_on_controlled = KHA
-			release_on_controlled = GEO
-			release_on_controlled = ARM
-			release_on_controlled = AZR
-			release_on_controlled = FIN
-			release_on_controlled = ROM
+			release  = BLR
+			release  = UKR
+			release  = TAT
+			release  = ARM
+			release  = BYA
+			release  = BSK
+			release  = ALT
+			release  = KAR
+			release  = MEL
+			release  = CHU	
+			release  = KOM
+			release  = UDM
+			release  = DAG
+			release  = YAK
+			release  = FER
+			release  = KHA
+			release  = GEO
+			release  = ARM
+			release  = AZR
+			release  = FIN
+			release  = ROM
 			DAG = {
 				add_ideas = DAG_emirate
 				add_popularity = {
@@ -1617,7 +1587,7 @@ country_event = {
 			set_popularities = {
 				democratic = 12
 				neutrality = 49
-				commnunism = 36
+				communism = 36
 				fascism = 3
 			}
 			set_party_name = {
@@ -2653,6 +2623,27 @@ country_event = {
 	}
 }
 country_event = {
+	id = zazu_event.200
+	title = zazu_event.200.t
+	desc = zazu_event.200.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Towards an organic state!"
+		add_political_power = 50
+		add_stability = -0.2
+		1019 = {
+			add_dynamic_modifier = { modifier = ZAZ_revolutionary_riots_state_modifier }
+		}
+		add_ideas = ZAZ_revolutionary_resistance
+		add_ideas = ZAZ_organic_transformation
+		custom_effect_tooltip = revwatch_decisions_tt
+		
+	}
+}
+country_event = {
 	id = zazu_event.10000
 	title = zazu_event.10000.t
 	desc = zazu_event.10000.d
@@ -2681,7 +2672,9 @@ country_event = {
 					name = NR
 					long_name = "National Rally"
 				}
+				complete_national_focus = ZAZ_thunder_crosses_over_riga
 				set_cosmetic_tag = ZAZ_NATIONALIST_fascism
+				set_country_flag = ZAZ_chvddie_save_evrasia
 			}
 			else_if = {
 			limit = {
@@ -2754,4 +2747,108 @@ country_event = {
 			}
 				}
 		}
+}
+country_event = {
+	id = zazu_event.511
+	title = zazu_event.511.t
+	desc = zazu_event.511.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Daugavpils time"
+		ai_chance = {
+			base = 1
+		}
+		country_event = {
+			id = zazu_event.512
+			hours = 12
+			days = 19
+		}
+add_equipment_to_stockpile = {
+    type = infantry_equipment
+    amount = 1000
+    producer = GER
+}
+	}
+}
+country_event = {
+	id = zazu_event.512
+	title = zazu_event.512.t
+	desc = zazu_event.512.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Daugavpils time 2"
+		news_event = news.1100
+		ai_chance = {
+			base = 1
+		}
+		add_timed_idea = {
+			idea = LAT_daugavaincursion
+			days = 70
+		}
+
+		start_border_war = {
+			change_state_after_war = no
+			attacker = {
+				state = 809
+				num_provinces = 1
+				on_win = news.1102
+				on_cancel = japan_border_conflict.4
+				modifier = 0.1
+				dig_in_factor = 0
+				terrain_factor = 0
+			}	
+			defender = {
+				state = 1050
+				num_provinces = 1
+				on_win = news.1101
+				on_lose = news.1102
+				on_cancel = japan_border_conflict.4
+				}
+			}		
+	}
+}
+country_event = {
+    id = zazu_event.800
+    title = zazu_event.800.t
+    desc = zazu_event.800.d
+    picture = GFX_report_event_generic_ruins
+    
+    fire_only_once = yes
+    
+    trigger = {
+        tag = ZAZ
+    }
+    
+    mean_time_to_happen = {
+        days = 1
+    }
+    
+    option = {
+        name = zazu_event.800.a
+        
+        set_country_flag = ZAZ_economic_crisis_active
+        
+        # Store as WHOLE NUMBERS: 30 = 30%, 11 = 11%, 1200 = 1200%
+        set_variable = { ZAZ_poverty = 30 }
+        set_variable = { ZAZ_unemployment = 11 }
+        set_variable = { ZAZ_inflation = 1200 }
+        
+        add_dynamic_modifier = { modifier = ZAZ_poverty_effects }
+        add_dynamic_modifier = { modifier = ZAZ_unemployment_effects }
+        add_dynamic_modifier = { modifier = ZAZ_inflation_effects }
+        
+        custom_effect_tooltip = ZAZ_economic_crisis_tooltip
+    }
 }

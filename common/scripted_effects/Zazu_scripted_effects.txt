@@ -55,3 +55,88 @@ ZAZ_strength_of_UIA = {
 		}
 	}
 }
+# POVERTY EFFECTS (0-100% limits)
+
+ZAZ_reduce_poverty = {
+    if = {
+        limit = { check_variable = { ZAZ_poverty > 0 } }
+        subtract_from_variable = { ZAZ_poverty = 0.01 }  # Reduce by 1%
+        
+        # Enforce minimum 0%
+        if = {
+            limit = { check_variable = { ZAZ_poverty < 0 } }
+            set_variable = { ZAZ_poverty = 0 }
+        }
+        
+        custom_effect_tooltip = ZAZ_poverty_reduced_tooltip
+    }
+}
+
+ZAZ_increase_poverty = {
+    if = {
+        limit = { check_variable = { ZAZ_poverty < 1.00 } }
+        add_to_variable = { ZAZ_poverty = 0.01 }  # Increase by 1%
+        
+        # Enforce maximum 100%
+        if = {
+            limit = { check_variable = { ZAZ_poverty > 1.00 } }
+            set_variable = { ZAZ_poverty = 1.00 }
+        }
+        
+        custom_effect_tooltip = ZAZ_poverty_increased_tooltip
+    }
+}
+
+# UNEMPLOYMENT EFFECTS (0-100% limits)
+
+ZAZ_reduce_unemployment = {
+    if = {
+        limit = { check_variable = { ZAZ_unemployment > 0 } }
+        subtract_from_variable = { ZAZ_unemployment = 0.005 }  # Reduce by 0.5%
+        
+        # Enforce minimum 0%
+        if = {
+            limit = { check_variable = { ZAZ_unemployment < 0 } }
+            set_variable = { ZAZ_unemployment = 0 }
+        }
+        
+        custom_effect_tooltip = ZAZ_unemployment_reduced_tooltip
+    }
+}
+
+ZAZ_increase_unemployment = {
+    if = {
+        limit = { check_variable = { ZAZ_unemployment < 1.00 } }
+        add_to_variable = { ZAZ_unemployment = 0.005 }  # Increase by 0.5%
+        
+        # Enforce maximum 100%
+        if = {
+            limit = { check_variable = { ZAZ_unemployment > 1.00 } }
+            set_variable = { ZAZ_unemployment = 1.00 }
+        }
+        
+        custom_effect_tooltip = ZAZ_unemployment_increased_tooltip
+    }
+}
+
+# INFLATION EFFECTS (no maximum limit)
+
+ZAZ_reduce_inflation = {
+    if = {
+        limit = { check_variable = { ZAZ_inflation > 0 } }
+        subtract_from_variable = { ZAZ_inflation = 0.10 }  # Reduce by 10%
+        
+        # Enforce minimum 0%
+        if = {
+            limit = { check_variable = { ZAZ_inflation < 0 } }
+            set_variable = { ZAZ_inflation = 0 }
+        }
+        
+        custom_effect_tooltip = ZAZ_inflation_reduced_tooltip
+    }
+}
+
+ZAZ_increase_inflation = {
+    add_to_variable = { ZAZ_inflation = 0.10 }  # Increase by 10%
+    custom_effect_tooltip = ZAZ_inflation_increased_tooltip
+}

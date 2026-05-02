@@ -30,6 +30,7 @@ add_ideas = {
 	LAT_remnants
 	LAT_legitimate
 	LAT_civilwar
+	LAT_polish_advisors
 }
 
 recruit_character = LAT_gustavs_celminsh

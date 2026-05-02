@@ -1,0 +1,5 @@
+opinion_modifiers = {
+	diplomatic_ties_done = {
+		value = 35
+	}
+}

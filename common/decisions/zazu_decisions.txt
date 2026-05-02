@@ -1,3 +1,1645 @@
+ZAZ_diplomacy_category = {
+
+
+    ZAZ_establish_ties_POL = {
+        icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            POL = { exists = yes }
+        }
+
+        available = {
+            POL = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        POL = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        POL = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        POL = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        POL = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        POL = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        POL = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        POL = { has_government = fascism }
+                    }
+                    POL = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = POL 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_ROM = {
+        icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            ROM = { exists = yes }
+        }
+
+        available = {
+            ROM = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        ROM = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        ROM = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        ROM = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        ROM = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        ROM = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        ROM = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        ROM = { has_government = fascism }
+                    }
+                    ROM = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = ROM 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+    
+
+
+    ZAZ_establish_ties_HUN = {
+        icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            HUN = { exists = yes }
+        }
+
+        available = {
+            HUN = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        HUN = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        HUN = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        HUN = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        HUN = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        HUN = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        HUN = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        HUN = { has_government = fascism }
+                    }
+                    HUN = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = HUN 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_YUG = {
+        icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            YUG = { exists = yes }
+        }
+
+        available = {
+            YUG = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        YUG = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        YUG = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        YUG = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        YUG = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        YUG = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        YUG = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        YUG = { has_government = fascism }
+                    }
+                    YUG = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = YUG 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_GER = {
+         icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            GER = { exists = yes }
+        }
+
+        available = {
+            GER = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        GER = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        GER = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        GER = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        GER = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        GER = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        GER = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        GER = { has_government = fascism }
+                    }
+                    GER = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = GER 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_BUL = {
+         icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            BUL = { exists = yes }
+        }
+
+        available = {
+            BUL = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        BUL = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        BUL = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        BUL = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        BUL = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        BUL = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        BUL = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        BUL = { has_government = fascism }
+                    }
+                    BUL = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = BUL 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_GRE = {
+          icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            GRE = { exists = yes }
+        }
+
+        available = {
+            GRE = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        GRE = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        GRE = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        GRE = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        GRE = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        GRE = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        GRE = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        GRE = { has_government = fascism }
+                    }
+                    GRE = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = GRE 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_TUR = {
+           icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            TUR = { exists = yes }
+        }
+
+        available = {
+            TUR = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        TUR = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        TUR = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        TUR = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        TUR = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        TUR = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        TUR = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        TUR = { has_government = fascism }
+                    }
+                    TUR = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = TUR 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_AUS = {
+           icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            AUS = { exists = yes }
+        }
+
+        available = {
+            AUS = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        AUS = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        AUS = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        AUS = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        AUS = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        AUS = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        AUS = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        AUS = { has_government = fascism }
+                    }
+                    AUS = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = AUS 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_establish_ties_EGY = {
+          icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            EGY = { exists = yes }
+        }
+
+        available = {
+            EGY = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        EGY = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        EGY = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        EGY = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        EGY = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        EGY = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        EGY = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        EGY = { has_government = fascism }
+                    }
+                    EGY = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = EGY 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_establish_ties_POR = {
+          icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            POR = { exists = yes }
+        }
+
+        available = {
+            POR = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                30 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        POR = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        POR = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        POR = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        POR = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        POR = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        POR = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        POR = { has_government = fascism }
+                    }
+                    POR = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+                    }
+                    add_opinion_modifier = { 
+						target = POR 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                70 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+ZAZ_production_license = {
+    icon = GFX_decision_generic_industry
+
+    targets = { POL ROM HUN YUG GER BUL GRE TUR AUS EGY POR }
+    target_root_trigger = { tag = ZAZ }
+
+    visible = {
+        FROM = {
+            exists = yes
+            has_opinion_modifier = { target = ZAZ modifier = pact_of_steel_opinion }
+        }
+    }
+
+    target_trigger = {
+        FROM = {
+            has_opinion_modifier = { target = ZAZ modifier = pact_of_steel_opinion }
+        }
+    }
+
+    available = {
+        FROM = {
+            NOT = { has_war_with = ZAZ }
+            has_opinion_modifier = { target = ZAZ modifier = pact_of_steel_opinion }
+        }
+    }
+
+    cost = 50
+    days_remove = 30
+    days_re_enable = 60
+    fire_only_once = no
+
+    # Active for 30 days while running
+    modifier = {
+        production_factory_efficiency_gain_factor = 0.05
+        production_speed_industrial_complex_factor = 0.05
+    }
+
+    # Fires after 30 days when timer expires
+    remove_effect = {
+        add_tech_bonus = {
+            name = ZAZ_production_license_bonus
+            bonus = 0.5
+            uses = 1
+            category = industry
+        }
+    }
+
+    ai_will_do = { factor = 1 }
+}
+
+ZAZ_mutual_army_exercises = {
+    icon = GFX_decision_generic_army
+
+    targets = { POL ROM HUN YUG GER BUL GRE TUR AUS EGY POR }
+    target_root_trigger = { tag = ZAZ }
+
+    visible = {
+        FROM = {
+            exists = yes
+            has_opinion_modifier = { target = ZAZ modifier = pact_of_steel_opinion }
+        }
+    }
+
+    target_trigger = {
+        FROM = {
+            has_opinion_modifier = { target = ZAZ modifier = pact_of_steel_opinion }
+        }
+    }
+
+    available = {
+        FROM = {
+            NOT = { has_war_with = ZAZ }
+            has_opinion_modifier = { target = ZAZ modifier = pact_of_steel_opinion }
+        }
+    }
+
+    cost = 50
+    days_remove = 30
+    days_re_enable = 60
+    fire_only_once = no
+
+    modifier = {
+        army_org_factor = 0.04
+        army_morale_factor = 0.04
+        training_time_factor = -0.05
+        experience_gain_army = 0.05
+    }
+
+    remove_effect = {
+        army_experience = 15
+    }
+
+    ai_will_do = { factor = 1 }
+}
+
+ZAZ_research_cooperation = {
+    icon = GFX_decision_generic_research
+
+    targets = { POL ROM HUN YUG GER BUL GRE TUR AUS EGY POR }
+    target_root_trigger = { tag = ZAZ }
+
+    visible = {
+        FROM = {
+            exists = yes
+            has_opinion_modifier = { target = ZAZ modifier = pact_of_steel_opinion }
+        }
+    }
+
+    target_trigger = {
+        FROM = {
+            has_opinion_modifier = { target = ZAZ modifier = pact_of_steel_opinion }
+        }
+    }
+
+    available = {
+        FROM = {
+            NOT = { has_war_with = ZAZ }
+            has_opinion_modifier = { target = ZAZ modifier = pact_of_steel_opinion }
+        }
+    }
+
+    cost = 50
+    days_remove = 30
+    days_re_enable = 60
+    fire_only_once = no
+
+    modifier = {
+        research_speed_factor = 0.05
+    }
+
+    remove_effect = {
+        random_list = {
+            25 = {
+                add_tech_bonus = {
+                    name = ZAZ_research_cooperation_bonus
+                    bonus = 0.4
+                    uses = 1
+                    category = electronics
+                }
+            }
+            25 = {
+                add_tech_bonus = {
+                    name = ZAZ_research_cooperation_bonus
+                    bonus = 0.4
+                    uses = 1
+                    category = artillery
+                }
+            }
+            25 = {
+                add_tech_bonus = {
+                    name = ZAZ_research_cooperation_bonus
+                    bonus = 0.4
+                    uses = 1
+                    category = land_doctrine
+                }
+            }
+            25 = {
+                add_tech_bonus = {
+                    name = ZAZ_research_cooperation_bonus
+                    bonus = 0.4
+                    uses = 1
+                    category = construction_tech
+                }
+            }
+        }
+    }
+
+    ai_will_do = { factor = 1 }
+}
+
+}
+ZAZ_propaganda_posters_category = {
+
+
+    ZAZ_poster_god_fatherland = {
+        icon = GFX_decision_generic_fascism_icon
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+        modifier = {
+            political_power_gain = -0.1
+            war_support_weekly = 0.002
+            stability_factor = 0.05
+            fascism_drift = 0.015
+            drift_defence_factor = 0.15
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+        
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── POSTER 2: THE BOLSHEVIST MENACE ───────────────────────────────────
+
+    ZAZ_poster_bolshevist_menace = {
+        icon = GFX_decision_generic_communism_icon
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+        modifier = {
+            political_power_gain = -0.1
+            communism_drift = -0.02
+            war_support_factor = 0.05
+            justify_war_goal_time = -0.10
+            resistance_target = -0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── POSTER 3: WORKERS OF ZAZOONIA ─────────────────────────────────────
+
+    ZAZ_poster_workers_zazoonia = {
+        icon = GFX_decision_generic_industry
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+        modifier = {
+            political_power_gain = -0.1
+            production_factory_efficiency_gain_factor = 0.08
+            consumer_goods_factor = -0.03
+            stability_weekly = 0.001
+            industrial_capacity_factory = 0.04
+        }
+
+         complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── POSTER 4: ZAZOONIA AWAKENS ────────────────────────────────────────
+
+    ZAZ_poster_zazoonia_awakens = {
+        icon = GFX_decision_generic_fascism_icon
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+
+        modifier = {
+            political_power_gain = -0.1
+            fascism_drift = 0.02
+            resistance_target = -0.08
+            compliance_gain = 0.08
+            drift_defence_factor = 0.20
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── POSTER 5: THE IRON VANGUARD ───────────────────────────────────────
+
+    ZAZ_poster_iron_vanguard = {
+        icon = GFX_decision_generic_army
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+
+        modifier = {
+            political_power_gain = -0.1
+            weekly_manpower = 200
+            conscription_factor = 0.05
+            army_org_factor = 0.04
+            training_time_factor = -0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── POSTER 6: ENEMIES WITHIN ──────────────────────────────────────────
+
+    ZAZ_poster_enemies_within = {
+        icon = GFX_decision_generic_spy_intel
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+        modifier = {
+            political_power_gain = -0.1
+            resistance_target = -0.10
+            stability_factor = 0.04
+            counter_intelligence_network_strength = 0.20
+            enemy_operative_detection_chance_factor = 0.15
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+}
+ZAZ_counter_communist_category = {
+
+    # ── 1. RAID THE TRADE UNION HALL ──────────────────────────────────────
+
+    ZAZ_raid_trade_union_hall = {
+        icon = GFX_decision_generic_industry
+
+        days_re_enable = 120
+        cost = 45
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { has_country_flag = ZAZ_trade_union_raided }
+            communism > 0.05
+        }
+
+        complete_effect = {
+            # Union broken up
+            add_popularity = {
+                ideology = communism
+                popularity = -0.03
+            }
+            add_popularity = {
+                ideology = socialism
+                popularity = -0.02
+            }
+
+            # Workers cowed into compliance
+            add_stability = 0.02
+
+            # Sweep nets some resistors
+            every_owned_state = {
+                limit = { is_core_of = ZAZ }
+                add_compliance = 5
+                add_resistance = -3
+            }
+
+            # Occasional troublemaker rounded up
+            add_political_power = 15
+
+            set_country_flag = {
+                flag = ZAZ_trade_union_raided
+                days = 120
+            }
+
+            # Risk: random worker unrest
+            random_list = {
+                70 = {
+                    custom_effect_tooltip = ZAZ_raid_success_tooltip
+                }
+                30 = {
+                    custom_effect_tooltip = ZAZ_raid_unrest_tooltip
+                    add_stability = -0.02
+                    add_war_support = -0.01
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 2. INVESTIGATE UNIVERSITY RADICALS ────────────────────────────────
+
+    ZAZ_investigate_university_radicals = {
+        icon = GFX_decision_generic_research
+
+        days_re_enable = 150
+        cost = 40
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { has_country_flag = ZAZ_university_investigated }
+        }
+
+        complete_effect = {
+            # Purge of leftist academics
+            add_popularity = {
+                ideology = communism
+                popularity = -0.02
+            }
+            add_popularity = {
+                ideology = democracy
+                popularity = -0.01
+            }
+
+            # Ideological conformity restored
+            add_stability = 0.03
+            add_political_power = 25
+
+            # Research disruption from purged academics
+            add_tech_bonus = {
+                name = ZAZ_purged_academics_penalty
+                bonus = -0.10
+                uses = 1
+                category = electronics
+            }
+
+            set_country_flag = {
+                flag = ZAZ_university_investigated
+                days = 150
+            }
+
+            random_list = {
+                65 = {
+                    custom_effect_tooltip = ZAZ_university_purge_success_tooltip
+                }
+                35 = {
+                    custom_effect_tooltip = ZAZ_university_network_tooltip
+                    # Discovered deeper network
+                    add_popularity = {
+                        ideology = communism
+                        popularity = -0.01
+                    }
+                    add_political_power = 15
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 3. RAID THE UNDERGROUND PRESS ─────────────────────────────────────
+
+    ZAZ_raid_underground_press = {
+        icon = GFX_decision_generic_spy_intel
+
+        days_re_enable = 100
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { has_country_flag = ZAZ_underground_press_raided }
+        }
+
+        complete_effect = {
+            # Pamphlets and publications destroyed
+            add_popularity = {
+                ideology = communism
+                popularity = -0.03
+            }
+
+            # Propaganda vacuum filled by state media
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.02
+            }
+
+            # Enemy agitprop silenced
+            every_owned_state = {
+                limit = { is_core_of = ZAZ }
+                add_resistance = -4
+            }
+
+            add_political_power = 20
+
+            set_country_flag = {
+                flag = ZAZ_underground_press_raided
+                days = 100
+            }
+
+            random_list = {
+                60 = {
+                    custom_effect_tooltip = ZAZ_press_destroyed_tooltip
+                }
+                40 = {
+                    # Found distribution network, leads to wider arrests
+                    custom_effect_tooltip = ZAZ_press_network_found_tooltip
+                    every_owned_state = {
+                        limit = { is_core_of = ZAZ }
+                        add_compliance = 4
+                        add_resistance = -2
+                    }
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 4. INTERROGATE SUSPECTED AGITATORS ────────────────────────────────
+
+    ZAZ_interrogate_agitators = {
+        icon = GFX_decision_generic_secret_police
+
+        days_re_enable = 60
+        cost = 35
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { has_country_flag = ZAZ_agitators_interrogated }
+        }
+
+        complete_effect = {
+            # Intelligence gained
+            add_political_power = 30
+            add_stability = 0.01
+
+            # Chilling effect on communist organizing
+            add_popularity = {
+                ideology = communism
+                popularity = -0.01
+            }
+
+            # Counter-intel improved from extracted information
+            add_ideas = ZAZ_agitator_intel_temp
+
+            every_owned_state = {
+                limit = { is_core_of = ZAZ }
+                add_resistance = -2
+            }
+
+            set_country_flag = {
+                flag = ZAZ_agitators_interrogated
+                days = 60
+            }
+
+            random_list = {
+                55 = {
+                    custom_effect_tooltip = ZAZ_interrogation_clean_tooltip
+                }
+                30 = {
+                    # Informant recruited
+                    custom_effect_tooltip = ZAZ_informant_recruited_tooltip
+                    add_political_power = 20
+                    every_owned_state = {
+                        limit = { is_core_of = ZAZ }
+                        add_resistance = -3
+                    }
+                }
+                15 = {
+                    # Suspect dies in custody — international attention
+                    custom_effect_tooltip = ZAZ_died_in_custody_tooltip
+                    add_stability = -0.01
+                    add_named_threat = {
+                        threat = 0.5
+                        name = ZAZ_political_prisoner_threat
+                    }
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 5. PURGE COMMUNIST CIVIL SERVANTS ─────────────────────────────────
+
+    ZAZ_purge_civil_servants = {
+        icon = GFX_decision_generic_political_discourse
+
+        days_re_enable = 180
+        cost = 60
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { has_country_flag = ZAZ_civil_servants_purged }
+            stability > 0.40
+        }
+
+        complete_effect = {
+            # Deep state infiltrators removed
+            add_popularity = {
+                ideology = communism
+                popularity = -0.04
+            }
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.02
+            }
+
+            # Administration disrupted during purge
+            add_stability = -0.03
+            add_political_power = 50
+
+            # Loyal replacements take time to settle in
+            every_owned_state = {
+                limit = { is_core_of = ZAZ }
+                add_compliance = 8
+                add_resistance = -5
+            }
+
+            set_country_flag = {
+                flag = ZAZ_civil_servants_purged
+                days = 180
+            }
+
+            random_list = {
+                60 = {
+                    custom_effect_tooltip = ZAZ_purge_clean_tooltip
+                }
+                25 = {
+                    # Some loyal officials wrongly dismissed
+                    custom_effect_tooltip = ZAZ_purge_overzealous_tooltip
+                    add_stability = -0.02
+                    add_political_power = -20
+                }
+                15 = {
+                    # Mole discovered, serious network uncovered
+                    custom_effect_tooltip = ZAZ_mole_discovered_tooltip
+                    add_popularity = {
+                        ideology = communism
+                        popularity = -0.03
+                    }
+                    add_political_power = 30
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 6. RAID THE WORKERS' SOCIAL CLUB ──────────────────────────────────
+
+    ZAZ_raid_workers_social_club = {
+        icon = GFX_decision_generic_army
+
+        days_re_enable = 90
+        cost = 35
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { has_country_flag = ZAZ_social_club_raided }
+        }
+
+        complete_effect = {
+            # Meeting places shuttered
+            add_popularity = {
+                ideology = communism
+                popularity = -0.02
+            }
+            add_popularity = {
+                ideology = socialism
+                popularity = -0.01
+            }
+
+            # Disrupting organizing networks
+            every_owned_state = {
+                limit = { is_core_of = ZAZ }
+                add_resistance = -4
+                add_compliance = 3
+            }
+
+            # Some attendees conscripted or redirected to labor
+            add_manpower = 1500
+
+            set_country_flag = {
+                flag = ZAZ_social_club_raided
+                days = 90
+            }
+
+            random_list = {
+                65 = {
+                    custom_effect_tooltip = ZAZ_club_raid_success_tooltip
+                }
+                35 = {
+                    # Raid backfires — sympathy among workers
+                    custom_effect_tooltip = ZAZ_club_raid_sympathy_tooltip
+                    add_stability = -0.01
+                    add_popularity = {
+                        ideology = communism
+                        popularity = 0.01
+                    }
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 7. INVESTIGATE FOREIGN COMMUNIST CONTACTS ─────────────────────────
+
+    ZAZ_investigate_foreign_communist_contacts = {
+        icon = GFX_decision_generic_diplomacy
+
+        days_re_enable = 200
+        cost = 55
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { has_country_flag = ZAZ_foreign_contacts_investigated }
+        }
+
+        complete_effect = {
+            # Soviet-linked cells exposed
+            add_popularity = {
+                ideology = communism
+                popularity = -0.04
+            }
+
+            add_stability = 0.03
+            add_political_power = 40
+
+            # Deteriorating relations with USSR from accusations
+            if = {
+                limit = { SOV = { exists = yes } }
+                SOV = {
+                    add_opinion_modifier = {
+                        target = ZAZ
+                        modifier = ZAZ_foreign_agitator_accusation
+                    }
+                }
+            }
+
+            # All states benefit from broken foreign network
+            every_owned_state = {
+                limit = { is_core_of = ZAZ }
+                add_resistance = -6
+                add_compliance = 5
+            }
+
+            set_country_flag = {
+                flag = ZAZ_foreign_contacts_investigated
+                days = 200
+            }
+
+            random_list = {
+                50 = {
+                    custom_effect_tooltip = ZAZ_foreign_network_broken_tooltip
+                }
+                30 = {
+                    # Evidence of Soviet funding found
+                    custom_effect_tooltip = ZAZ_soviet_funding_tooltip
+                    add_war_support = 0.04
+                    add_popularity = {
+                        ideology = fascism
+                        popularity = 0.02
+                    }
+                }
+                20 = {
+                    # Trail goes cold — cell already fled
+                    custom_effect_tooltip = ZAZ_trail_cold_tooltip
+                    add_political_power = -15
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+}
 ZAZ_zazu_economics = {
 
 	ZAZ_the_malaise_worsens = {
@@ -2073,4 +3715,7 @@ ZAZ_ukraine_rising = {
 				}
 		}	
 	}
+}
+ZAZ_economic_indicators = {
+ZAZ_view_poverty = { }
 }
