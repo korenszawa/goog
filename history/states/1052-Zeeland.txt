@@ -1,0 +1,36 @@
+state = {
+	id = 1052
+	name = "Zeeland"
+	manpower = 191125
+	resources={
+	}
+	
+	state_category = rural
+
+	history = {
+
+		owner = HOL
+		add_core_of = HOL
+		victory_points = {
+			480 7
+		}
+		victory_points = {
+			13509 5
+		}
+		victory_points = {
+			13510 2
+		}
+
+		buildings = {
+			infrastructure = 1
+			
+		}
+		
+	}
+
+	provinces = {
+		480 13509 13510
+	}
+
+	local_supplies = 14.0 
+}

@@ -1,0 +1,39 @@
+capital = 35    # Frisia region — VERIFY against your mod's state files
+
+oob = "FRS_1936"
+
+set_research_slots = 2
+set_stability = 0.55
+set_war_support = 0.35
+
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1933.4.26"
+    election_frequency = 48
+    elections_allowed = no
+}
+
+set_popularities = {
+    democratic = 35
+    neutrality = 50
+    fascism = 10
+    communism = 5
+}
+
+# recruit_character = FRS_leader_name
+
+1939.1.1 = {
+    set_politics = {
+        ruling_party = neutrality
+        last_election = "1937.5.26"
+        election_frequency = 48
+        elections_allowed = no
+    }
+
+    set_popularities = {
+        democratic = 32
+        neutrality = 48
+        fascism = 15
+        communism = 5
+    }
+}

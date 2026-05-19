@@ -1,0 +1,33 @@
+state={
+	id=1058
+	name="Overijssel"
+	resources={
+	}
+
+	history={
+		owner = HOL
+		add_core_of = HOL
+		victory_points = {
+			13519 3
+		}
+		victory_points = {
+			13523 3
+		}
+		victory_points = {
+			13522 10
+		}
+		buildings = {
+			infrastructure = 2
+		}
+
+	}
+
+	provinces={
+		6286 9403 13519 13520 13522 13523 13524
+	}
+	manpower=553480
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=0.0 
+}

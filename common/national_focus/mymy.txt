@@ -1,0 +1,42 @@
+﻿focus_tree = {
+	id = TFA_holland_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = HLA
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 6000 y = -222 }
+
+	focus = {
+		id = HLA_welcome_to_holland
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 10
+		y = 1
+		
+		cost = 4
+		
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = TFA_medieval_state
+					add_idea = HLA_welcome_to_holland_idea
+				}
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+}

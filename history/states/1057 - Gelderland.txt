@@ -1,0 +1,36 @@
+state={
+	id=1057
+	name="Gelderland"
+	resources={
+	}
+
+	history={
+		owner = HOL
+		add_core_of = HOL
+		victory_points = {
+			13514 7
+		}
+		victory_points = {
+			9363 8
+		}
+		victory_points = {
+			13517 4
+		}
+		victory_points = {
+			11456 10
+		}
+		buildings = {
+			infrastructure = 2
+		}
+
+	}
+
+	provinces={
+		9363 13514 11456 13515 13516 13517 13518 13521
+	}
+	manpower=1473908
+	buildings_max_level_factor=1.000
+	state_category=town
+
+	local_supplies=0.0 
+}

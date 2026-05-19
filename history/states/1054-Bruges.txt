@@ -1,0 +1,41 @@
+state = {
+	id = 1054
+	name = "Bruges"
+	manpower = 872196
+	resources={
+	}
+
+	
+	state_category = city
+
+	history = {
+		owner = BEL
+		add_core_of = BEL
+		victory_points = {
+			13496 3
+		}
+		victory_points = {
+			6446 3
+		}
+		victory_points = {
+			13500 4
+		}
+		victory_points = {
+			13501 10
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			13500 = {
+				naval_base = 3
+			}
+		}
+		
+	}
+
+	provinces = {
+		13496 6446 13500 13501
+	}
+
+	local_supplies = 14.0 
+}

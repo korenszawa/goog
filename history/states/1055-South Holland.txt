@@ -1,0 +1,49 @@
+state={
+	id=1055
+	name="Zuid-Holland"
+	resources={
+		steel=4.000
+	}
+
+	history={
+		owner = HOL
+		add_core_of = HOL
+		victory_points = {
+			3211 10 
+		}
+		victory_points = {
+			9498 20 
+		}
+		victory_points = {
+			13506 7 
+		}
+		victory_points = {
+			13508 4 
+		}
+		victory_points = {
+			3314 5 
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 2
+			industrial_complex = 2
+			dockyard = 1
+			
+			9498 = {
+				naval_base = 10
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		3211 9498 13506 13507 13508
+	}
+	manpower=2100000
+	buildings_max_level_factor=1.000
+	state_category=metropolis
+
+	local_supplies=0.0 
+}

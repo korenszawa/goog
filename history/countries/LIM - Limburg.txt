@@ -1,0 +1,39 @@
+capital = 6     # Limburg region — VERIFY against your mod's state files
+
+oob = "LIM_1936"
+
+set_research_slots = 2
+set_stability = 0.50
+set_war_support = 0.35
+
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1932.11.27"
+    election_frequency = 48
+    elections_allowed = no
+}
+
+set_popularities = {
+    democratic = 30
+    neutrality = 45
+    fascism = 10
+    communism = 15
+}
+
+# recruit_character = LIM_leader_name
+
+1939.1.1 = {
+    set_politics = {
+        ruling_party = neutrality
+        last_election = "1936.5.24"
+        election_frequency = 48
+        elections_allowed = no
+    }
+
+    set_popularities = {
+        democratic = 28
+        neutrality = 42
+        fascism = 17
+        communism = 13
+    }
+}

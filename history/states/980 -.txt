@@ -1,0 +1,29 @@
+state = {
+	id = 980
+	name = "Ostfriesland"
+	manpower = 263819
+	resources={
+		steel=2 
+	}
+	
+	state_category = rural
+
+	history = {
+
+		owner = GER
+		add_core_of = GER
+
+
+		buildings = {
+			infrastructure = 1
+
+		}
+		
+	}
+
+	provinces = {
+		11360 13561 
+	}
+
+	local_supplies = 14.0 
+}

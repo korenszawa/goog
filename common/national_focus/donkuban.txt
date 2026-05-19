@@ -1,0 +1,37 @@
+focus_tree = {
+	id = donkuban_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = DON
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 6000 y = -222 }
+
+	focus = {
+		id = DON_the_three_heads
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 10
+		y = 1
+		
+		cost = 4
+		
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_war_support = 0.1
+		}
+ai_will_do = {	factor = 1	}
+	}
+}

@@ -1,0 +1,36 @@
+state = {
+	id = 1051
+	name = "West Luxembourg"
+	manpower = 219566
+	resources={
+		steel=2 # was: 0
+	}
+	
+	state_category = rural
+
+	history = {
+
+		owner = BEL
+		add_core_of = BEL
+
+		victory_points = { 13491 2 }
+		victory_points = { 13492 1 }
+		victory_points = { 13493 4 }
+		victory_points = { 9418 3 }
+		victory_points = { 13494 2 }
+		victory_points = { 11407 2 }
+		victory_points = { 13495 3 }
+
+		buildings = {
+			infrastructure = 1
+			
+		}
+		
+	}
+
+	provinces = {
+		9418 11407 13491 13492 13493 13494 13495
+	}
+
+	local_supplies = 14.0 
+}

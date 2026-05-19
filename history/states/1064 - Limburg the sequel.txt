@@ -1,0 +1,26 @@
+state={
+	id=1064
+	name="Wes-Limburg"
+	resources={
+	}
+
+	history={
+		owner = BEL
+		add_core_of = BEL
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			13549 7
+		}
+	}
+
+	provinces={
+		9574 13548 13549
+	}
+	manpower=416547
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=0.0 
+}

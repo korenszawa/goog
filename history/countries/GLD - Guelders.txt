@@ -1,0 +1,26 @@
+capital = 6     # Adjust to your Flanders capital state ID
+
+oob = "FLA_1936"
+
+set_research_slots = 3
+
+set_stability = 0.78
+set_war_support = 0.23
+add_ideas = {
+       GLD_robber_baron_tolls  
+       GLD_feuding_nobles  
+       GLD_martial_tradition  
+   }
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1932.5.27"
+    election_frequency = 48
+    elections_allowed = no
+}
+
+set_popularities = {
+    democratic = 0
+    neutrality = 100
+    fascism = 0
+    communism = 0
+}

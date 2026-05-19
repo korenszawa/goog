@@ -1,0 +1,36 @@
+state={
+	id=1061
+	name="Hainaut"
+	resources={
+	}
+
+	history={
+		owner = BEL
+		add_core_of = BEL
+		victory_points = {
+			9536 10
+		}
+		victory_points = { 
+			13532 5 
+		}
+		victory_points = { 
+			13533 5 
+		}
+		victory_points = { 
+			13534 7 
+		}
+		buildings = {
+			infrastructure = 3
+		}
+
+	}
+
+	provinces={
+		3576 9536 13531 13532 13533 13534 13535
+	}
+	manpower=1238457
+	buildings_max_level_factor=1.000
+	state_category=town
+
+	local_supplies=0.0 
+}

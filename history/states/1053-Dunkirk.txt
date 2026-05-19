@@ -1,0 +1,44 @@
+state = {
+	id = 1053
+	name = "Dunkirk"
+	manpower = 116263
+	resources={
+		steel=3 
+		aluminium=3
+	}
+
+	
+	state_category = town
+
+	history = {
+		owner = FRA
+		add_core_of = FRA
+		victory_points = {
+			575 5
+		}
+		victory_points = {
+			11483 10
+		}
+		victory_points = {
+			13498 2
+		}
+		victory_points = {
+			13499 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			air_base = 10
+			575 = {
+				naval_base = 6
+			}
+		}
+		
+	}
+
+	provinces = {
+		575 11483 13498 13499
+	}
+
+	local_supplies = 14.0 
+}
