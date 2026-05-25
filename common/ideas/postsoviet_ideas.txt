@@ -33,7 +33,2011 @@ ideas = {
 				surrender_limit = -0.5
 			}
 		}	
-	
+		DON_tripartite_deadlock = {
+			picture = GFX_idea_generic_dysfunctional_government
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.25
+				stability_factor = -0.15
+				war_support_factor = -0.15
+				consumer_goods_factor = 0.10
+				research_speed = -0.10
+				surrender_limit = -0.3
+			}
+		}
+		DON_postwar_devastation = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.40
+				production_factory_start_efficiency_factor = -0.30
+				production_factory_efficiency_gain_factor = -0.15
+				local_resources = -0.35
+				monthly_population = -0.25
+				build_cost_ic = 0.25
+				supply_consumption_factor = 0.20
+			}
+		}
+		DON_postwar_devastation1 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.3
+				production_factory_start_efficiency_factor = -0.30
+				production_factory_efficiency_gain_factor = -0.15
+				local_resources = -0.35
+				monthly_population = -0.25
+				build_cost_ic = 0.25
+				supply_consumption_factor = 0.20
+			}
+		}
+		DON_postwar_devastation2 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.3
+				production_factory_start_efficiency_factor = -0.15
+				production_factory_efficiency_gain_factor = -0.15
+				local_resources = -0.35
+				monthly_population = -0.25
+				build_cost_ic = 0.25
+				supply_consumption_factor = 0.20
+			}
+		}		
+		DON_postwar_devastation3 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.3
+				production_factory_start_efficiency_factor = -0.15
+				production_factory_efficiency_gain_factor = -0.05
+				local_resources = -0.35
+				monthly_population = -0.25
+				build_cost_ic = 0.25
+				supply_consumption_factor = 0.20
+			}
+		}
+		DON_postwar_devastation4 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.3
+				production_factory_start_efficiency_factor = -0.15
+				production_factory_efficiency_gain_factor = -0.05
+				local_resources = -0.15
+				monthly_population = -0.25
+				build_cost_ic = 0.25
+				supply_consumption_factor = 0.20
+			}
+		}
+		DON_postwar_devastation5 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.3
+				production_factory_start_efficiency_factor = -0.15
+				production_factory_efficiency_gain_factor = -0.05
+				local_resources = -0.15
+				monthly_population = -0.25
+				build_cost_ic = 0.1
+				supply_consumption_factor = 0.20
+			}
+		}
+		DON_postwar_devastation6 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.3
+				production_factory_start_efficiency_factor = -0.15
+				production_factory_efficiency_gain_factor = -0.05
+				local_resources = -0.15
+				monthly_population = -0.25
+				build_cost_ic = 0.1
+				supply_consumption_factor = 0.1
+			}
+		}
+		DON_postwar_devastation7 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.2
+				production_factory_start_efficiency_factor = -0.15
+				production_factory_efficiency_gain_factor = -0.05
+				local_resources = -0.15
+				monthly_population = -0.2
+				build_cost_ic = 0.1
+				supply_consumption_factor = 0.05
+			}
+		}
+		DON_postwar_devastation8 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.16
+				production_factory_start_efficiency_factor = -0.12
+				production_factory_efficiency_gain_factor = -0.04
+				local_resources = -0.13
+				monthly_population = -0.16
+				build_cost_ic = 0.08
+				supply_consumption_factor = 0.03
+			}
+		}
+		DON_postwar_devastation9 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.13
+				production_factory_start_efficiency_factor = -0.1
+				production_factory_efficiency_gain_factor = -0.03
+				local_resources = -0.1
+				monthly_population = -0.12
+				build_cost_ic = 0.06
+			}
+		}
+		DON_postwar_devastation10 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.1
+				production_factory_start_efficiency_factor = -0.08
+				local_resources = -0.05
+				monthly_population = -0.1
+				build_cost_ic = 0.04
+			}
+		}
+		DON_postwar_devastation11 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = -0.05
+				production_factory_start_efficiency_factor = -0.05
+				monthly_population = -0.05
+			}
+		}
+		DON_cossack_host_reformed  = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_defence_factor = 0.05
+				cavalry_attack_factor = 0.10
+				cavalry_defence_factor = 0.10
+				mobilization_speed = 0.10
+				conscription_factor = 0.15
+				training_time_army_factor = -0.10
+			}
+		}
+		DON_zazu_oversight  = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.20
+				autonomy_gain = -0.15
+				research_speed = 0.08
+				production_factory_efficiency_gain_factor = 0.08
+				industrial_capacity_factory = 0.10
+				generate_wargoal_tension = 0.20
+			}
+		}
+		DON_zazu_oversight1  = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.24
+				autonomy_gain = -0.15
+				research_speed = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				industrial_capacity_factory = 0.13
+				generate_wargoal_tension = 0.20
+			}
+		}
+		DON_blood_debt = {
+			picture = GFX_idea_generic_war_merit
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = -0.20
+				army_morale_factor = -0.15
+				army_org_factor = -0.10
+				training_time_army_factor = 0.20
+				mobilization_laws_cost_factor = 0.25
+				stability_weekly = -0.002
+			}
+		}
+		DON_blood_debt1 = {
+			picture = GFX_idea_generic_war_merit
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = -0.15
+				army_morale_factor = -0.1
+				army_org_factor = -0.10
+				training_time_army_factor = 0.15
+				mobilization_laws_cost_factor = 0.2
+				stability_weekly = -0.001
+			}
+		}
+		DON_ukrainian_wave = {
+			picture = GFX_idea_generic_war_merit
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.20
+				stability_factor = -0.10
+				resistance_target = 0.15
+				resistance_activity = 0.10
+				required_garrison_factor = 0.15
+				political_power_gain = -0.10
+			}
+		}
+		DON_donnomics_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+			}
+		}
+		DON_donnomics_army_fake1 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+			production_factory_start_efficiency_factor = 0.03
+			production_factory_max_efficiency_factor = 0.03
+			production_factory_efficiency_gain_factor = 0.03
+			industrial_capacity_factory = 0.03
+			}
+		}
+		DON_donnomics1_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				supply_consumption_factor = -0.05
+				production_lack_of_resource_penalty_factor = -0.05
+			}
+		}
+		DON_donnomics2_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_factory_start_efficiency_factor = 0.05
+			}
+		}
+		DON_donnomics3_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_lack_of_resource_penalty_factor = -0.05
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		DON_donnomics4_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				fuel_gain_factor = 0.05
+				fuel_gain_factor_from_states = 0.05
+			}
+		}
+		DON_donnomics5_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_infrastructure_factor = 0.05
+				army_speed_factor = 0.05
+			}
+		}
+		DON_donnomics6_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_industrial_complex_factor = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		DON_donnomics7_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				factory_energy_consumption  = -0.05
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}		
+		DON_donnomics8_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				line_change_production_efficiency_factor  = 0.05
+				industrial_capacity_factory = 0.05
+			}
+		}
+		DON_donnomics9_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_infrastructure_factor  = 0.05
+				cic_construction_boost_factor = 0.05
+			}
+		}		
+		DON_donnomics10_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				local_resources_factor  = 0.05
+				conversion_cost_civ_to_mil_factor = -0.05
+			}
+		}
+		DON_donnomics11_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_infrastructure_factor  = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		DON_donnomics12_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor  = 0.05
+				trade_opinion_factor = 0.05
+			}
+		}
+		DON_donnomics13_fake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory  = 0.05
+				line_change_production_efficiency_factor = 0.05
+			}
+		}
+		DON_beginning_land_reformfake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+				production_factory_start_efficiency_factor = -0.05
+				local_resources_factor = -0.1
+				monthly_population = -0.15	
+				stability_factor = -0.05
+				political_power_factor = -0.2
+				production_factory_efficiency_gain_factor  = -0.05
+			}
+		}
+		DON_beginning_land_reformfake1 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_factory_start_efficiency_factor = -0.05
+				local_resources_factor = -0.05
+				monthly_population = -0.2	
+				stability_factor = -0.08
+				political_power_factor = -0.2
+			}
+		}		
+		DON_beginning_land_reformfake2 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+				local_resources_factor = -0.1
+				monthly_population = -0.05	
+				stability_factor = -0.02
+				political_power_factor = -0.1
+				production_factory_efficiency_gain_factor  = -0.05
+				production_factory_start_efficiency_factor = -0.05
+			}
+		}
+		DON_beginning_land_reformfake3 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+				production_factory_start_efficiency_factor = -0.05
+				local_resources_factor = -0.05
+				monthly_population = -0.1
+				stability_factor = -0.05
+				political_power_factor = -0.2
+				production_factory_efficiency_gain_factor  = -0.05
+				industrial_capacity_factory = 0.05
+				local_resource_gain_efficiency_per_infrastructure = 0.05
+			}
+		}
+		DON_beginning_land_reformfake4 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.2
+				production_factory_start_efficiency_factor = -0.05
+				local_resources_factor = -0.1
+				monthly_population = -0.15	
+				stability_factor = -0.02
+				resistance_target = -0.1
+				political_power_factor = -0.2
+				production_factory_efficiency_gain_factor  = -0.05
+			}
+		}
+		DON_beginning_land_reformfake5 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_start_efficiency_factor = -0.05
+				local_resources_factor = -0.1
+				monthly_population = -0.15	
+				stability_factor = -0.04
+				political_power_factor = -0.275
+				production_factory_efficiency_gain_factor  = -0.05
+			}
+		}
+		DON_beginning_land_reformfake6 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+				production_factory_start_efficiency_factor = -0.05
+				local_resources_factor = -0.1
+				monthly_population = -0.15	
+				stability_factor = -0.05
+				political_power_factor = -0.15
+			}
+		}
+		DON_fruits_of_land_reform_idea = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.10
+				political_power_gain = 0.20
+				monthly_population = 0.4
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.15
+				consumer_goods_factor = -0.1
+				research_speed = 0.05
+				trade_opinion_factor = 0.20
+				resistance_target = -0.15
+				drift_defence_factor = 0.1
+				war_support_factor = -0.1
+			}
+		}
+		DON_armyfake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+			}
+		}
+		DON_armyfake1 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				max_dig_in_factor = 0.05
+				army_org_factor = 0.05
+			}   
+		}
+		DON_armyfake2 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				coordination_bonus = 0.05
+				conscription_factor = 0.1
+			}   
+		}
+		DON_armyfake3 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				cavalry_attack_factor = 0.05
+				cavalry_defence_factor = 0.05
+			}   
+		}
+		DON_armyfake4 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				org_loss_when_moving = -0.05
+				army_fuel_consumption_factor = -0.05
+			}   
+		}
+		DON_armyfake5 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				motorized_attack_factor = 0.05
+				motorized_defence_factor = 0.05
+			}
+		}		
+		DON_armyfake6 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				army_artillery_defence_factor = 0.05
+				army_artillery_attack_factor = 0.05
+		}
+	}
+		DON_armyfake7 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				conscription_factor = 0.15
+				experience_gain_army_unit_factor = 0.05
+			}
+		}		
+		DON_armyfake8 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				army_speed_factor = 0.05
+				planning_speed = 0.05
+			}
+		}		
+		DON_armyfake9 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				army_strength_factor = 0.05
+				equipment_capture_factor = 0.05
+			}
+		}
+		DON_armyfake10 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				grant_medal_cost_factor = -0.15
+				unit_artillery_brigade_design_cost_factor = -0.1
+				unit_infantry_design_cost_factor = -0.1
+			}
+		}		
+		DON_armyfake11 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				breakthrough_factor = 0.05
+				terrain_penalty_reduction = 0.05
+			}
+		}
+		DON_armyfake12 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				breakthrough_factor = 0.05
+				army_artillery_attack_factor = 0.05
+			}
+		}
+		DON_armyfake13 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				army_org_factor = 0.05
+				army_org_regain = 0.05
+			}
+		}		
+		DON_armyfake14 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				mechanized_defence_factor = 0.05
+				mechanized_attack_factor = 0.05
+			}
+		}
+		DON_armyfake15 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				org_loss_at_low_org_factor = -0.05
+				dig_in_speed_factor = 0.05
+			}
+		}
+		DON_armyfake16 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				initiative_factor = 0.05
+				intel_from_combat_factor = 0.1
+			}
+		}
+		DON_armyfake17 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				experience_gain_army_factor = 0.05
+			}
+		}
+		DON_armyfake18 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				recon_factor = 0.1
+				land_reinforce_rate = 0.05
+			}
+		}
+		DON_armyfake19 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				training_time_factor = 0.2
+				max_planning = 0.05
+				planning_speed = 0.05
+			}   
+		}		
+		DON_armyfake20 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				army_armor_attack_factor = 0.05
+			}   
+		}		
+		DON_armyfake21 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				supply_factor = 0.05
+				out_of_supply_factor = -0.05
+			}   
+		}	
+		DON_armyfake22 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				experience_gain_army_factor = 0.05
+				acclimatization_cold_climate_gain_factor = 0.05
+				acclimatization_hot_climate_gain_factor = 0.05
+			}   
+		}	
+		DON_armyfake23 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.05
+			}   
+		}	
+		DON_armyfake24 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				experience_gain_army_unit_factor = 0.05
+				pocket_penalty = -0.05
+			}   
+		}			
+		DON_armyfake25 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				coordination_bonus = 0.025
+				land_reinforce_rate = 0.05
+			}   
+		}	
+		DON_armyfake26 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.1
+				experience_gain_army_unit_factor = 0.05
+			}   
+		}
+		DON_armyfake27 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				army_core_defence_factor = 0.15
+				conscription_factor = 0.05
+			}   
+		}		
+		DON_armyfake28 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				army_core_defence_factor = 0.1
+				army_defence_factor = 0.05
+				cas_damage_reduction = 0.1
+			}   
+		}		
+		DON_armyfake29 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				army_core_defence_factor = 0.1
+				org_loss_when_moving = -0.05
+				army_armor_attack_factor = 0.05
+			}   
+		}	
+		DON_armyfake30 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				army_core_defence_factor = 0.1
+				army_defence_factor = 0.05
+				army_attack_factor = 0.05
+			}   
+		}	
+		DON_armyfake31 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				experience_gain_army_factor = 0.05
+				army_core_defence_factor = 0.1
+				coordination_bonus = 0.025
+				max_planning = 0.05
+			}   
+		}	
+		DON_armyfake32 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				mobilization_speed = 0.1
+				command_abilities_cost_factor = -0.05
+				dig_in_speed = 1
+			}   
+		}	
+		DON_armyfake33 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				resistance_growth_on_our_occupied_states = 0.15
+				resistance_damage_to_garrison_on_our_occupied_states = 0.15
+				resistance_decay_on_our_occupied_states   = -0.15
+			}   
+		}
+		DON_armyfake200 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.05
+				army_core_defence_factor = 0.1
+				experience_loss_factor = -0.1
+				attrition = 0.05
+				experience_gain_army_factor = 0.05
+				production_speed_rail_way_factor = 0.15
+			}   
+		}
+		DON_small_arms_acquisition_idea = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}			
+			modifier = {
+				land_equipment_upgrade_xp_cost  = -0.1
+				command_abilities_cost_factor  = -0.1
+			}
+		}
+		DON_military_structuresfake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				supply_factor = 0.05
+			}   
+		}
+		DON_military_structuresfake1 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				supply_factor = 0.05
+				wounded_chance_factor = -0.05
+				skill_bonus_factor = 0.05
+				sickness_chance	= -0.05
+			}    
+		}		
+		DON_military_structuresfake2 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				supply_factor = 0.05
+				reassignment_duration_factor = -0.05
+				land_night_attack = 0.05
+			}    
+		}
+		DON_military_structuresfake3 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				supply_factor = 0.075
+				supply_consumption_factor = -0.025
+				out_of_supply_factor = -0.025
+			}    
+		}
+		DON_military_structuresfake4 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				supply_factor = 0.05
+				max_command_power = 20
+				command_power_gain_mult = 0.1
+				required_garrison_factor = -0.05
+			}    
+		}
+		DON_airforcefake = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				air_attack_factor = 0.05
+				air_defence_factor = 0.05
+				air_agility_factor = 0.05
+			}   
+		}
+		DON_airforcefake1 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				air_attack_factor = 0.05
+				air_defence_factor = 0.05
+				air_agility_factor = 0.05
+				air_range_factor = 0.05
+				air_cas_present_factor = 0.05
+				air_mission_efficiency = 0.05
+			}   
+		}
 		ZAZ_european_immigration = {
 			picture = the_war_to_end_all_wars
 		

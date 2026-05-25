@@ -25,6 +25,486 @@ ideas = {
 				research_speed_factor = 0.05
 			}
 		}
+	TFA_medieval_state = {
+    picture = generic_disjointed_gov
+
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+
+    modifier = {
+        conscription = -0.015
+        conscription_factor = -0.30
+        training_time_army_factor = 0.30
+        army_morale_factor = -0.10
+        army_speed_factor = -0.20
+        army_org_factor = -0.15
+        max_planning = -0.20
+        attrition = 0.20
+        out_of_supply_factor = 0.30
+        no_supply_grace = -12
+        special_forces_cap = -0.50
+        production_speed_industrial_complex_factor = -0.40
+        production_speed_arms_factory_factor = -0.50
+        production_speed_infrastructure_factor = -0.30
+        production_factory_efficiency_gain_factor = -0.25
+        production_factory_max_efficiency_factor = -0.20
+        consumer_goods_factor = 0.15
+        line_change_production_efficiency_factor = -0.30
+        local_resources_factor = -0.10
+        industry_repair_factor = -0.20
+        political_power_gain = -0.25
+        stability_factor = -0.05
+        research_speed_factor = -0.40
+        research_sharing_per_country_bonus_factor = -0.50
+        justify_war_goal_time = 1.00
+        improve_relations_maintain_cost_factor = 0.30
+        opinion_gain_monthly_factor = -0.20
+        defense_bonus_against = 0.10
+        army_core_defence_factor = 0.15
+        cavalry_attack_factor = 0.10
+        cavalry_defence_factor = 0.10
+        coordination_bonus = 0.05
+        drift_defence_factor = 0.20
+    }
+}
+FLA_wool_dependency = {
+    picture = generic_pp_unity_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        production_speed_industrial_complex_factor = 0.10
+        consumer_goods_factor = -0.05
+        industrial_capacity_factory = 0.05
+        political_power_gain = -0.10
+        trade_opinion_factor = 0.20
+    }
+}
+
+FLA_guild_militias = {
+    picture = generic_morale_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        army_core_defence_factor = 0.15
+        army_morale_factor = 0.05
+        conscription = 0.01
+        army_attack_factor = -0.05
+        max_planning = -0.10
+    }
+}
+
+FLA_urban_rebellion = {
+    picture = generic_communism_drift_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        stability_factor = -0.10
+        political_power_gain = -0.10
+        communism_drift = 0.01
+        democratic_drift = 0.01
+        resistance_target = 0.05
+    }
+}
+BRB_joyous_entry = {
+    picture = generic_disjointed_gov
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        political_power_gain = -0.15
+        stability_factor = 0.05
+        democratic_drift = 0.02
+        drift_defence_factor = 0.20
+        war_support_factor = -0.05
+    }
+}
+
+BRB_brussels_fairs = {
+    picture = generic_pp_unity_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        consumer_goods_factor = -0.08
+        production_factory_efficiency_gain_factor = 0.10
+        trade_opinion_factor = 0.15
+        political_power_gain = 0.05
+    }
+}
+
+BRB_imperial_ambiguity = {
+    picture = generic_intel_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        army_core_defence_factor = 0.05
+        improve_relations_maintain_cost_factor = -0.20
+        opinion_gain_monthly_factor = 0.15
+        justify_war_goal_time = 0.25
+    }
+}
+GLD_robber_baron_tolls = {
+    picture = generic_pp_unity_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        political_power_gain = 0.10
+        consumer_goods_factor = -0.06
+        improve_relations_maintain_cost_factor = 0.30
+        opinion_gain_monthly_factor = -0.10
+        trade_opinion_factor = -0.15
+    }
+}
+
+GLD_feuding_nobles = {
+    picture = generic_disjointed_gov
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        stability_factor = -0.15
+        army_core_attack_factor = 0.10
+        cavalry_attack_factor = 0.10
+        political_power_gain = -0.20
+        production_speed_buildings_factor = -0.10
+    }
+}
+
+GLD_martial_tradition = {
+    picture = generic_morale_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        army_attack_factor = 0.05
+        army_morale_factor = 0.10
+        experience_gain_army_factor = 0.10
+        cavalry_defence_factor = 0.15
+        training_time_army_factor = -0.10
+    }
+}
+HNT_french_orientation = {
+    picture = generic_pp_unity_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        improve_relations_maintain_cost_factor = -0.15
+        opinion_gain_monthly_same_ideology_factor = 0.20
+        political_power_gain = 0.05
+        stability_weekly = -0.001
+        democratic_drift = 0.01
+    }
+}
+
+HNT_plague_scarred = {
+    picture = generic_constitutional_guarantees
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        MONTHLY_POPULATION = -0.15
+        consumer_goods_factor = 0.05
+        army_core_defence_factor = 0.05
+        stability_factor = -0.05
+        production_speed_buildings_factor = -0.05
+    }
+}
+
+HNT_bishopric_borderland = {
+    picture = generic_intel_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        defense_bonus_against = 0.05
+        army_core_defence_factor = 0.10
+        production_speed_bunker_factor = 0.15
+        political_power_gain = -0.05
+        opinion_gain_monthly_factor = 0.10
+    }
+}
+LIE_prince_bishopric = {
+    picture = generic_disjointed_gov
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        political_power_gain = -0.20
+        stability_factor = 0.05
+        consumer_goods_factor = -0.03
+        drift_defence_factor = 0.15
+        improve_relations_maintain_cost_factor = -0.10
+    }
+}
+
+LIE_meuse_iron = {
+    picture = generic_pp_unity_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        local_resources_factor = 0.15
+        production_speed_arms_factory_factor = 0.10
+        production_factory_efficiency_gain_factor = 0.05
+        consumer_goods_factor = -0.03
+    }
+}
+
+LIE_chronic_revolts = {
+    picture = generic_communism_drift_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        stability_factor = -0.15
+        political_power_gain = -0.10
+        communism_drift = 0.02
+        resistance_target = 0.10
+        compliance_growth = -0.05
+        political_advisor_cost_factor = 0.20
+    }
+}
+ZEE_dike_economy = {
+    picture = generic_constitutional_guarantees
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        production_speed_dockyard_factor = 0.10
+        production_speed_naval_base_factor = 0.20
+        production_speed_coastal_bunker_factor = 0.30
+        consumer_goods_factor = 0.05
+        production_speed_industrial_complex_factor = -0.05
+    }
+}
+
+ZEE_sea_salt_trade = {
+    picture = generic_pp_unity_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        navy_max_range_factor = 0.10
+        convoy_retreat_speed = 0.15
+        naval_speed_factor = 0.05
+        trade_opinion_factor = 0.10
+        local_resources_factor = 0.05
+    }
+}
+
+ZEE_hook_and_cod = {
+    picture = generic_disjointed_gov
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        stability_factor = -0.10
+        political_power_gain = -0.15
+        army_core_defence_factor = 0.05
+        opinion_gain_monthly_same_ideology_factor = 0.10
+        democratic_drift = 0.01
+    }
+}
+UTR_prince_bishopric = {
+    picture = generic_disjointed_gov
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        political_power_gain = -0.15
+        stability_factor = 0.05
+        drift_defence_factor = 0.15
+        opinion_gain_monthly_same_ideology_factor = 0.10
+        consumer_goods_factor = -0.02
+    }
+}
+
+UTR_oversticht_overlord = {
+    picture = generic_intel_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        subjects_autonomy_gain = -0.15
+        autonomy_gain = -0.10
+        political_power_gain = -0.05
+        improve_relations_maintain_cost_factor = -0.10
+        opinion_gain_monthly_factor = 0.05
+    }
+}
+
+UTR_holland_pressure = {
+    picture = generic_neutrality_drift_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        army_core_defence_factor = 0.15
+        production_speed_bunker_factor = 0.20
+        war_support_factor = -0.05
+        justify_war_goal_time = 0.20
+        defensive_war_stability_factor = 0.10
+    }
+}
+DRN_etstoel_assembly = {
+    picture = generic_constitutional_guarantees
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        democratic_drift = 0.02
+        drift_defence_factor = 0.20
+        political_power_gain = -0.10
+        stability_factor = 0.05
+        autonomy_gain = 0.10
+    }
+}
+
+DRN_heath_subsistence = {
+    picture = generic_pp_unity_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        consumer_goods_factor = 0.10
+        production_speed_industrial_complex_factor = -0.20
+        production_speed_arms_factory_factor = -0.20
+        production_speed_buildings_factor = -0.10
+        local_resources_factor = -0.10
+    }
+}
+
+DRN_peasant_freemen = {
+    picture = generic_morale_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        army_core_defence_factor = 0.15
+        army_morale_factor = 0.05
+        conscription = 0.005
+        army_attack_factor = -0.05
+        production_speed_infrastructure_factor = -0.10
+    }
+}
+FRS_frisian_freedom = {
+    picture = generic_constitutional_guarantees
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        democratic_drift = 0.03
+        drift_defence_factor = 0.30
+        political_power_gain = -0.30
+        stability_factor = -0.10
+        improve_relations_maintain_cost_factor = 0.20
+    }
+}
+
+FRS_clan_warfare = {
+    picture = generic_disjointed_gov
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        stability_factor = -0.15
+        political_power_gain = -0.15
+        army_core_defence_factor = 0.10
+        cavalry_defence_factor = 0.20
+        production_speed_buildings_factor = -0.10
+    }
+}
+
+FRS_terps_and_dikes = {
+    picture = generic_pp_unity_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        production_speed_coastal_bunker_factor = 0.30
+        production_speed_naval_base_factor = 0.10
+        local_resources_factor = 0.05
+        consumer_goods_factor = 0.03
+        army_core_defence_factor = 0.05
+    }
+}
+LIM_crossroads_duchy = {
+    picture = generic_neutrality_drift_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        improve_relations_maintain_cost_factor = -0.20
+        opinion_gain_monthly_factor = 0.10
+        political_power_gain = -0.10
+        stability_factor = -0.05
+        justify_war_goal_time = 0.30
+    }
+}
+
+LIM_kerkrade_coal = {
+    picture = generic_pp_unity_bonus
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        local_resources_factor = 0.10
+        production_factory_efficiency_gain_factor = 0.05
+        consumer_goods_factor = -0.03
+        industrial_capacity_factory = 0.05
+    }
+}
+
+LIM_battlefield_of_lords = {
+    picture = generic_disjointed_gov
+    allowed = { always = no }
+    allowed_civil_war = { always = yes }
+    removal_cost = -1
+    
+    modifier = {
+        army_core_defence_factor = 0.10
+        production_speed_bunker_factor = 0.20
+        stability_factor = -0.10
+        consumer_goods_factor = 0.05
+        MONTHLY_POPULATION = -0.05
+    }
+}
 		ZAZ_facout_fake = {
 			picture = generic_constitutional_guarantees
 			
@@ -637,26 +1117,19 @@ ZAZ_god_work_fatherland_spirit = {
     allowed = { always = no }
     allowed_civil_war = { always = yes }
     removal_cost = -1
-    picture = generic_pp_unity_bonus  # Replace with custom cross/eagle GFX
+    picture = generic_pp_unity_bonus  
 
     modifier = {
-        # GOD — faith pillar
         stability_factor = 0.10
         compliance_gain = 0.10
         drift_defence_factor = 0.2
-        
-        # WORK — labor pillar
         production_factory_efficiency_gain_factor = 0.08
         production_factory_max_efficiency_factor = 0.06
         industrial_capacity_factory = 0.05
-        
-        # FATHERLAND — nation pillar
         war_support_factor = 0.05
         army_org_factor = 0.04
         conscription_factor = 0.05
         weekly_manpower = 100
-        
-        # Unified spirit
         political_power_gain = 0.05
         fascism_drift = 0.001
     }
@@ -890,87 +1363,231 @@ ZAZ_god_work_fatherland_spirit = {
 				production_factory_efficiency_gain_factor = 0.03
 			}
 		}
-ZAZ_poster_1_idea = {  # For God and Fatherland
-    allowed = { always = no }
-    allowed_civil_war = { always = yes }
-    removal_cost = -1
-    picture = generic_pp_unity_bonus
+		ZAZ_italian_trade_deal = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
 
-    modifier = {
-        war_support_weekly = 0.002
-        stability_factor = 0.05
-        fascism_drift = 0.015
-        drift_defence_factor = 0.15
-    }
-}
 
-ZAZ_poster_2_idea = {  # The Bolshevist Menace
-    allowed = { always = no }
-    allowed_civil_war = { always = yes }
-    removal_cost = -1
-    picture = generic_communism_drift_bonus
 
-    modifier = {
-        communism_drift = -0.02
-        war_support_factor = 0.05
-        justify_war_goal_time = -0.10      # Easier to justify war on communist states
-        resistance_target = -0.05
-    }
-}
+			available = {
+			}
+			
+			cancel = {
+			}
 
-ZAZ_poster_3_idea = {  # Workers of Zazoonia
-    allowed = { always = no }
-    allowed_civil_war = { always = yes }
-    removal_cost = -1
-    picture = generic_manpower_bonus
+			allowed_civil_war = {
+				always = yes
+			}
 
-    modifier = {
-        production_factory_efficiency_gain_factor = 0.08
-        consumer_goods_factor = -0.03
-        stability_weekly = 0.001
-        industrial_capacity_factory = 0.04
-    }
-}
+			removal_cost = -1
+			research_bonus = {
+				armor = 0.05
+				infantry_weapons = 0.05
+				artillery = 0.05
+			}
+			modifier = {
+				research_speed_factor = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				monthly_population = 0.1
+			}
+		}
+		ZAZ_strength_through_joy = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
 
-ZAZ_poster_4_idea = {  # Zazoonia Awakens
-    allowed = { always = no }
-    allowed_civil_war = { always = yes }
-    removal_cost = -1
-    picture = generic_fascism_drift_bonus
 
-    modifier = {
-        fascism_drift = 0.02
-        resistance_target = -0.08
-        compliance_gain = 0.08
-        drift_defence_factor = 0.20
-    }
-}
 
-ZAZ_poster_5_idea = {  # The Iron Vanguard
-    allowed = { always = no }
-    allowed_civil_war = { always = yes }
-    removal_cost = -1
-    picture = generic_army_bonus
+			available = {
+			}
+			
+			cancel = {
+			}
 
-    modifier = {
-        weekly_manpower = 200
-        conscription_factor = 0.05
-        army_org_factor = 0.04
-        training_time_factor = -0.05
-    }
-}
+			allowed_civil_war = {
+				always = yes
+			}
 
-ZAZ_poster_6_idea = {  # Enemies Within
-    allowed = { always = no }
-    allowed_civil_war = { always = yes }
-    removal_cost = -1
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.05
+				stability_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				industry_air_damage_factor = -0.05
+			}
+		}
+		ZAZ_teutonic_spirit = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			modifier = {
+				army_org = 2
+				recon_factor = 0.1
+				initiative_factor = 0.1
+			}
+		}
+		ZAZ_austrian_research = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.1
+			}
+		}
+ZAZ_cpz_informant_network = {
+			allowed = {
+				tag = ZAZ
+			}
     picture = generic_secret_police
 
     modifier = {
-        resistance_target = -0.10
-        stability_factor = 0.04
-        counter_intelligence_network_strength = 0.20
-        enemy_operative_detection_chance_factor = 0.15
+        enemy_operative_detection_chance_factor = 0.1
+        operative_slot = 1
+        resistance_target = -0.05
+        communism_drift = -0.01
+    }
+}
+ZAZ_cpz_information = {
+			allowed = {
+				tag = ZAZ
+			}
+    picture = generic_secret_police
+
+    modifier = {
+        enemy_operative_detection_chance_factor = 0.2
+        operative_slot = 1
+        resistance_target = -0.1
+        communism_drift = -0.01
+		encryption_factor = 0.1
+		decryption_factor = 0.1
+    }
+}
+ZAZ_labor_wiretap_program = {
+			allowed = {
+				tag = ZAZ
+			}
+    picture = generic_pp_unity_bonus
+
+    modifier = {
+        political_advisor_cost_factor = -0.05
+        production_factory_efficiency_gain_factor = 0.03
+        resistance_target = -0.03
+        stability_factor = 0.02
+    }
+}
+ZAZ_labortap = {
+			allowed = {
+				tag = ZAZ
+			}
+    picture = generic_pp_unity_bonus
+
+    modifier = {
+        political_advisor_cost_factor = -0.1
+        production_factory_efficiency_gain_factor = 0.03
+        resistance_target = -0.05
+        stability_factor = 0.03
+    }
+}
+ZAZ_prepareforraid = {
+			allowed = {
+				tag = ZAZ
+			}
+    picture = generic_pp_unity_bonus
+
+    modifier = {
+        consumer_goods_factor= 0.025
+		army_org_factor = 0.025
+		encryption_factor = 0.1
+		decryption_factor = 0.1
+    }
+}
+ZAZ_commieintel = {
+			allowed = {
+				tag = ZAZ
+			}
+    picture = generic_pp_unity_bonus
+
+    modifier = {
+        drift_defence_factor = 0.02
+    }
+}
+ZAZ_morecommieintel = {
+			allowed = {
+				tag = ZAZ
+			}
+    picture = generic_pp_unity_bonus
+
+    modifier = {
+        drift_defence_factor = 0.04
+    }
+}
+ZAZ_research_slowed = {
+			allowed = {
+				tag = ZAZ
+			}
+    picture = generic_pp_unity_bonus
+
+    modifier = {
+        research_speed_factor = -0.075
+    }
+}
+ZAZ_sovietpapertrail = {
+			allowed = {
+				tag = ZAZ
+			}
+    picture = generic_pp_unity_bonus
+
+    modifier = {
+        enemy_operative_detection_chance_factor = 0.2
+    }
+}
+ZAZ_ecstatic_inner_circle = {
+			allowed = {
+				tag = ZAZ
+			}
+    picture = generic_pp_unity_bonus
+
+    modifier = {
+        party_popularity_stability_factor = 0.05
+		enemy_operative_detection_chance_factor = 0.05
     }
 }
 		ZAZ_indoctrinate_army = {
@@ -1233,17 +1850,17 @@ ZAZ_poster_6_idea = {  # Enemies Within
 			removal_cost = -1
 			targeted_modifier = {
 				tag = LPR
-				attack_bonus_against = 0.3
+				attack_bonus_against = 0.4
 				defense_bonus_against = 0.05
 			}
 			targeted_modifier = {
 				tag = LAT
-				attack_bonus_against = 0.3
+				attack_bonus_against = 0.4
 				defense_bonus_against = 0.05
 			}
 			modifier = {
-				ai_focus_aggressive_factor  = 0.5
-				river_crossing_factor  = -0.3
+				ai_focus_aggressive_factor  = 0.85
+				river_crossing_factor  = -0.5
 				weekly_manpower = 100
 				stability_factor = -0.1
 				war_support_factor = 0.1
@@ -9061,54 +9678,7 @@ ZAZ_poster_6_idea = {  # Enemies Within
 			}
 		}	
 	
-         
-		DON_economy = {
-			picture = ARG_economic_reactivation
-		
-			allowed = {
-			}
-
-
-
-
-
-
-
-
-			available = {
-			}
-			
-			cancel = {		
-			}
-
-
-
-
-
-
-
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-
-
-
-
-
-
-
-			removal_cost = -1
-			
-			modifier = {
-				consumer_goods_factor = 0.15
-				industrial_capacity_factory = 0.05
-				production_factory_efficiency_gain_factor = 0.05
-				stability_factor = 0.05
-				monthly_population = 0.1
-			}
-		}	
+         	
 	
 		 
 		KAL_volga = {

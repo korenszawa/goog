@@ -12,10 +12,10 @@ focus_tree = {
 	
 	default = no
 	
-	continuous_focus_position = { x = 6000 y = -222 }
+	continuous_focus_position = { x = 20 y = -8 }
 
 	focus = {
-		id = DON_the_three_heads
+		id = DON_land_of_three_nations
 		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
 		x = 10
 		y = 1
@@ -31,6 +31,3428 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_war_support = 0.1
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_ending_the_endless
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 19
+		y = 1
+		
+		cost = 3
+		
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_war_support = 0.1
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_tax_hike
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_ending_the_endless }
+		relative_position_id = DON_ending_the_endless	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_cooperation_sphere
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_tax_hike }
+		relative_position_id = DON_tax_hike	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_force_peasants_relief_act
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_cooperation_sphere }
+		relative_position_id = DON_cooperation_sphere	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_steel_shield_for_individual_business
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_ending_the_endless }
+		relative_position_id = DON_ending_the_endless	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_bank_of_the_union
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = DON_steel_shield_for_individual_business }
+		relative_position_id = DON_steel_shield_for_individual_business	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_war_support = 0.1
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_utilize_kyiv_aid
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_ending_the_endless }
+		relative_position_id = DON_ending_the_endless	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_state_sponsored_construction_works
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_utilize_kyiv_aid }
+		relative_position_id = DON_utilize_kyiv_aid	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_economic_stimulus
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_state_sponsored_construction_works }
+		relative_position_id = DON_state_sponsored_construction_works	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_alcohol_to_ease_your_fears
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_force_peasants_relief_act }
+		prerequisite = { focus = DON_bank_of_the_union }
+		prerequisite = { focus = DON_economic_stimulus }
+		relative_position_id = DON_bank_of_the_union	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_economic_potential
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 4
+		
+		cost = 4
+		relative_position_id = DON_alcohol_to_ease_your_fears	
+		available = {	
+			has_completed_focus = DON_alcohol_to_ease_your_fears
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_dynamic_modifier = {modifier = DON_donnomics}
+			add_to_variable = {DON_stab = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_gold_standard
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_economic_potential }
+		relative_position_id = DON_economic_potential	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics2_fake
+				}
+			}
+			add_to_variable = {DON_consumergoods = -0.05}
+			add_to_variable = {DON_starteff = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_kuban_cornucopia
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -4
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_economic_potential }
+		relative_position_id = DON_economic_potential	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics1_fake
+				}
+			}
+			add_to_variable = {DON_supplyconsump = -0.05}
+			add_to_variable = {DON_resourcelackpenalty = -0.05}
+			234 = {
+				add_dynamic_modifier = { modifier = DON_kuban_cornucopia_modifier }
+			}
+			235 = {
+				add_dynamic_modifier = { modifier = DON_kuban_cornucopia_modifier }
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_krasnodar_oil
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_kuban_cornucopia }
+		relative_position_id = DON_kuban_cornucopia	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_resource = {
+				type = oil
+				amount = 6
+				state = 234
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics4_fake
+				}
+			}
+			add_to_variable = {DON_fuelgain = 0.05}
+			add_to_variable = {DON_statefuelgain = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_mining_innovations
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_krasnodar_oil }
+		relative_position_id = DON_krasnodar_oil	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_resource = {
+				type = steel
+				amount = 8
+				state = 235
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics10_fake
+				}
+			}
+			add_to_variable = {DON_resourcegain = 0.05}
+			add_to_variable = {DON_cvmil = -0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_new_age_tourism
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_humane_conditions }
+		relative_position_id = DON_humane_conditions	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_textile_silk_industries
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_new_age_tourism }
+		relative_position_id = DON_new_age_tourism	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_industrial_parks
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_textile_silk_industries }
+		prerequisite = { focus = DON_north_caucasus_railway }
+		relative_position_id = DON_textile_silk_industries	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_end_tech_backwardness
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_industrial_parks }
+		relative_position_id = DON_industrial_parks	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_humane_conditions
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_mining_innovations }
+		relative_position_id = DON_mining_innovations	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_connect_kuban
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_kuban_cornucopia }
+		relative_position_id = DON_kuban_cornucopia	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics5_fake
+				}
+			}
+			add_to_variable = {DON_roadbuild = 0.05}
+			add_to_variable = {DON_infrastructure_speed = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_connect_country
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_connect_kuban }
+		prerequisite = { focus = DON_industry_rostov }
+		relative_position_id = DON_connect_kuban	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics11_fake
+				}
+			}
+			add_to_variable = {DON_roadbuild = 0.05}
+			add_to_variable = {DON_construct = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_automobiles
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_connect_country }
+		relative_position_id = DON_connect_country	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_domestic_automobiles
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_automobiles }
+		prerequisite = { focus = DON_humane_conditions }
+		relative_position_id = DON_automobiles	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_north_caucasus_railway
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_domestic_automobiles }
+		relative_position_id = DON_domestic_automobiles	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_industry_rostov
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_gold_standard }
+		relative_position_id = DON_gold_standard	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			218 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics6_fake
+				}
+			}
+			add_to_variable = {DON_civfac_buildspeed = 0.05}
+			add_to_variable = {DON_construct = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_taganrog_coal
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_gold_standard }
+		relative_position_id = DON_gold_standard	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_resource = {
+				type = coal
+				amount = 4
+				state = 1048
+			}
+			1048 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics7_fake
+				}
+			}
+			add_to_variable = {DON_somuchcoal = -0.05}
+			add_to_variable = {DON_maxeff = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_vineyards
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_taganrog_coal}
+		prerequisite = { focus = DON_industry_rostov }
+		relative_position_id = DON_industry_rostov	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			234 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			235 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics12_fake
+				}
+			}
+			add_to_variable = {DON_ws = 0.05}
+			add_to_variable = {DON_tradeopinion = 0.05}
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_walk_the_old_russian_roads
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_connect_country}
+		prerequisite = { focus = DON_steelworks }
+		prerequisite = { focus = DON_vineyards }
+		relative_position_id = DON_vineyards	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_markets_abroad
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_walk_the_old_russian_roads }
+		relative_position_id = DON_walk_the_old_russian_roads	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_great_stavropol_canal
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_walk_the_old_russian_roads }
+		relative_position_id = DON_walk_the_old_russian_roads	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_port_novorossiysk
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_markets_abroad }
+		prerequisite = { focus = DON_great_stavropol_canal }
+		relative_position_id = DON_markets_abroad	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_housing_expansion
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_port_novorossiysk }
+		relative_position_id = DON_port_novorossiysk	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_haussmanization
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_port_novorossiysk }
+		relative_position_id = DON_port_novorossiysk	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_peasants_defended_toil
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_haussmanization }
+		prerequisite = { focus = DON_housing_expansion }
+		relative_position_id = DON_housing_expansion	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+			DON_econ_recovery = yes
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_steel_mines_kumshatskaya
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 4
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_economic_potential }
+		relative_position_id = DON_economic_potential	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_resource = {
+				type = steel
+				amount = 6
+				state = 245
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics3_fake
+				}
+			}
+			add_to_variable = {DON_resourcelackpenalty = -0.05}
+			add_to_variable = {DON_effgain = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_shiny_wealth_rostov
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_steel_mines_kumshatskaya }
+		relative_position_id = DON_steel_mines_kumshatskaya	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics8_fake
+				}
+			}
+			add_to_variable = {DON_facout = 0.05}
+			add_to_variable = {DON_line_effchange = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_steelworks
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_shiny_wealth_rostov }
+		prerequisite = { focus = DON_taganrog_coal }
+		relative_position_id = DON_shiny_wealth_rostov	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics13_fake
+				}
+			}
+			add_to_variable = {DON_facout = 0.05}
+			add_to_variable = {DON_line_effchange = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_synthetic_rubber
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_steelworks }
+		relative_position_id = DON_steelworks	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_electrify_cossack_countryside
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_steel_mines_kumshatskaya }
+		relative_position_id = DON_steel_mines_kumshatskaya	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			245 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			238 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics9_fake
+				}
+			}
+			add_to_variable = {DON_roadbuild = 0.05}
+			add_to_variable = {DON_civbuildspeed = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_electrical_infrastructure
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_electrify_cossack_countryside }
+		relative_position_id = DON_electrify_cossack_countryside	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+focus = {
+		id = DON_yekaterinodar_dam
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_electrical_infrastructure }
+		relative_position_id = DON_electrical_infrastructure	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_chemical_industry
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_yekaterinodar_dam }
+		prerequisite = { focus = DON_synthetic_rubber }
+		relative_position_id = DON_yekaterinodar_dam	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_sadinskaya_coal_mine
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_chemical_industry }
+		relative_position_id = DON_chemical_industry	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_foreign_medicine
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_yekaterinodar_dam }
+		relative_position_id = DON_yekaterinodar_dam	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_banking_incentives
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_foreign_medicine }
+		relative_position_id = DON_foreign_medicine	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_environmental_protection_efforts
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_banking_incentives }
+		prerequisite = { focus = DON_sadinskaya_coal_mine }
+		relative_position_id = DON_banking_incentives	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_to_shatter_the_fourth_seal
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 3
+		prerequisite = { focus = DON_environmental_protection_efforts }
+		relative_position_id = DON_environmental_protection_efforts	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_economic_miracle
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_end_tech_backwardness }
+		prerequisite = { focus = DON_peasants_defended_toil }
+		prerequisite = { focus = DON_to_shatter_the_fourth_seal }
+		relative_position_id = DON_to_shatter_the_fourth_seal	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+			remove_ideas = DON_postwar_devastation11
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_agrarian_reform
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 14
+		y = -4
+		
+		cost = 4
+		relative_position_id = DON_alcohol_to_ease_your_fears	
+		available = {	
+			has_completed_focus = DON_alcohol_to_ease_your_fears
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				add_ideas = DON_beginning_land_reformfake
+			}
+			add_dynamic_modifier = {modifier = DON_agrarian_reform_idea}
+			add_to_variable = {DON_ar_political_power_factor = -0.2}
+			add_to_variable = {DON_ar_local_resources_factor = -0.1}
+			add_to_variable = {DON_ar_monthly_population = -0.15}
+			add_to_variable = {DON_ar_consumer_goods_factor = 0.1}
+			add_to_variable = {DON_stab = -0.05}
+			add_to_variable = {DON_ar_production_factory_efficiency_gain_factor = -0.05}
+			add_to_variable = {DON_ar_production_factory_start_efficiency_factor = -0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_twelve_hour
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -5
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_agrarian_reform	
+		mutually_exclusive = { focus = DON_new_schedule }
+		prerequisite = { focus = DON_agrarian_reform }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_beginning_land_reformfake
+					add_idea = DON_beginning_land_reformfake1
+				}
+			}
+			add_to_variable = {DON_ar_consumer_goods_factor = -0.05}
+			add_to_variable = {DON_ar_local_resources_factor = 0.05}
+			add_to_variable = {DON_ar_production_factory_efficiency_gain_factor = 0.05}
+			add_to_variable = {DON_ar_monthly_population = -0.05}
+			add_to_variable = {DON_ar_stability_factor = -0.03}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_cake
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_twelve_hour	
+		prerequisite = { focus = DON_twelve_hour }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_beginning_land_reformfake
+					add_idea = DON_beginning_land_reformfake6
+				}
+			}
+			add_to_variable = {DON_ar_consumer_goods_factor = -0.05}
+			add_to_variable = {DON_ar_local_resources_factor = 0.05}
+			add_to_variable = {DON_ar_production_factory_efficiency_gain_factor = 0.05}
+			add_to_variable = {DON_ar_monthly_population = -0.05}
+			add_to_variable = {DON_ar_stability_factor = -0.03}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_fulltime_work
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_twelve_hour	
+		prerequisite = { focus = DON_twelve_hour focus = DON_new_schedule }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_beginning_land_reformfake
+					add_idea = DON_beginning_land_reformfake6
+				}
+			}
+			add_to_variable = {DON_ar_consumer_goods_factor = -0.05}
+			add_to_variable = {DON_ar_local_resources_factor = 0.05}
+			add_to_variable = {DON_ar_production_factory_efficiency_gain_factor = 0.05}
+			add_to_variable = {DON_ar_monthly_population = -0.05}
+			add_to_variable = {DON_ar_stability_factor = -0.03}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_new_schedule
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -3
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_agrarian_reform	
+		prerequisite = { focus = DON_agrarian_reform }
+		mutually_exclusive = { focus = DON_twelve_hour }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_beginning_land_reformfake
+					add_idea = DON_beginning_land_reformfake2
+				}
+			}
+			add_to_variable = {DON_ar_political_power_factor = 0.1}
+			add_to_variable = {DON_ar_monthly_population = 0.1}
+			add_to_variable = {DON_ar_stability_factor = 0.03}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_cossack_expertise
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_agrarian_reform	
+		prerequisite = { focus = DON_agrarian_reform }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_beginning_land_reformfake
+					add_idea = DON_beginning_land_reformfake3
+				}
+			}
+			add_to_variable = {DON_ar_monthly_population = 0.05}
+			add_to_variable = {DON_ar_local_resource_gain_efficiency_per_infrastructure = 0.05}
+			add_to_variable = {DON_ar_local_resources_factor = 0.05}
+			add_to_variable = {DON_ar_industrial_capacity_factory = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_local_agricultural_planning
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_cossack_expertise	
+		prerequisite = { focus = DON_cossack_expertise }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_state_monopolies_crops
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_cossack_expertise	
+		prerequisite = { focus = DON_cossack_expertise }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_chernozem_soil	
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 3
+		relative_position_id = DON_cossack_expertise	
+		prerequisite = { focus = DON_local_agricultural_planning }
+		prerequisite = { focus = DON_state_monopolies_crops }
+		bypass = {
+		}
+		available = {
+			has_completed_focus = DON_agricultural_science
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_relieve_high_taxes
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 3
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_agrarian_reform	
+		prerequisite = { focus = DON_agrarian_reform }
+		mutually_exclusive = { focus = DON_tax_compromise }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_beginning_land_reformfake
+					add_idea = DON_beginning_land_reformfake4
+				}
+			}
+			add_to_variable = {DON_ar_stability_factor = 0.03}
+			add_to_variable = {DON_ar_resistance_target = -0.1}
+			add_to_variable = {DON_ar_consumer_goods_factor = 0.1}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_tax_compromise
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 5
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_agrarian_reform	
+		prerequisite = { focus = DON_agrarian_reform }
+		mutually_exclusive = { focus = DON_relieve_high_taxes }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_beginning_land_reformfake
+					add_idea = DON_beginning_land_reformfake5
+				}
+			}
+			add_to_variable = {consumer_goods_factor = -0.1}
+			add_to_variable = {DON_ar_political_power_factor = -0.075}
+			add_to_variable = {DON_ar_stability_factor = 0.01}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_modernization
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 14
+		y = 4
+		
+		cost = 4
+		relative_position_id = DON_alcohol_to_ease_your_fears	
+		available = {	
+			has_completed_focus = DON_alcohol_to_ease_your_fears
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_modern_curriculum
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_modernization }
+		relative_position_id = DON_modernization	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_teach_unions_identity
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_modern_curriculum }
+		relative_position_id = DON_modern_curriculum	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_blood_debt
+				add_idea = DON_blood_debt1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_expand_access_education
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_teach_unions_identity }
+		relative_position_id = DON_teach_unions_identity	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_intellgentsia
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_expand_access_education }
+		relative_position_id = DON_expand_access_education	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_science_cooperation
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_intellgentsia }
+		relative_position_id = DON_intellgentsia	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_institution_science
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_modernization }
+		relative_position_id = DON_modernization	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_new_sources
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_institution_science }
+		relative_position_id = DON_institution_science	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_great_universities
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_new_sources }
+		relative_position_id = DON_new_sources	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_literacy
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_great_universities }
+		relative_position_id = DON_great_universities	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_voice_in_print
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_literacy }
+		relative_position_id = DON_literacy	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_science_in_service
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_modernization }
+		relative_position_id = DON_modernization	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_steppe_science
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_science_in_service }
+		relative_position_id = DON_science_in_service	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_agricultural_science
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_steppe_science }
+		relative_position_id = DON_steppe_science	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_like_antennas_to_heaven
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_agricultural_science }
+		prerequisite = { focus = DON_thinking_machines }
+		relative_position_id = DON_agricultural_science	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_rostov_institute
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_science_in_service }
+		relative_position_id = DON_science_in_service	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_thinking_machines
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = DON_rostov_institute }
+		relative_position_id = DON_rostov_institute	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_unleash_new_minds
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = DON_voice_in_print }
+		prerequisite = { focus = DON_like_antennas_to_heaven }
+		prerequisite = { focus = DON_science_cooperation }
+		relative_position_id = DON_like_antennas_to_heaven	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = DON_zazu_oversight
+				add_idea = DON_zazu_oversight1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_defence_force
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 30
+		y = -4
+		
+		cost = 4
+		relative_position_id = DON_alcohol_to_ease_your_fears	
+		available = {	
+			has_completed_focus = DON_alcohol_to_ease_your_fears
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				add_ideas = DON_armyfake
+			}
+			hidden_effect = {
+				add_dynamic_modifier = {modifier = DON_army}
+				}
+			add_to_variable = {DON_morale = -0.05}
+			add_to_variable = {DON_coredefence = 0.1}
+			add_to_variable = {DON_attrition2 = 0.05}
+			add_to_variable = {DON_expgain = 0.05}
+			add_to_variable = {DON_exploss = -0.1}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_odesa_lessons
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -5
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_defence_force	
+		prerequisite = { focus = DON_defence_force }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake1
+				}
+			}
+			add_to_variable = {DON_org = 0.05}
+			add_to_variable = {DON_diginfactor = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_centralize_military_railway_service
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -3
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_odesa_lessons	
+		prerequisite = { focus = DON_odesa_lessons }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake4
+				}
+			}
+			add_to_variable = {DON_fuelconsump = -0.05}
+			add_to_variable = {DON_orgloss = -0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_motorization
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_odesa_lessons	
+		prerequisite = { focus = DON_odesa_lessons }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake5
+				}
+			}
+			add_to_variable = {DON_motorattack = 0.05}
+			add_to_variable = {DON_motordefence = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_yeysk_design_bureau
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_centralize_military_railway_service	
+		prerequisite = { focus = DON_centralize_military_railway_service }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake10
+				}
+			}
+			add_to_variable = {DON_medalslop = -0.15}
+			add_to_variable = {DON_artycost = -0.1}
+			add_to_variable = {DON_infcost = -0.1}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_great_training_standards
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_yeysk_design_bureau	
+		prerequisite = { focus = DON_yeysk_design_bureau }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake19
+				}
+			}
+			add_to_variable = {DON_traintime = 0.2}
+			add_to_variable = {DON_maxplanning = 0.05}
+			add_to_variable = {DON_planningspeed = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_improved_communications
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_great_training_standards	
+		prerequisite = { focus = DON_great_training_standards }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake25
+				}
+			}
+			add_to_variable = {DON_cords = 0.025 }
+			add_to_variable = {DON_reinforce = 0.05 }
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_military_academies
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_yeysk_design_bureau	
+		prerequisite = { focus = DON_yeysk_design_bureau }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake13
+				}
+			}
+			add_to_variable = {DON_orgregain = 0.05}
+			add_to_variable = {DON_org = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_manoeuvre_warfare_books
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_motorization	
+		prerequisite = { focus = DON_motorization }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake11
+				}
+			}
+			add_to_variable = {DON_breakthrough = 0.05}
+			add_to_variable = {DON_terrains = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_study_mechanization
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_manoeuvre_warfare_books	
+		prerequisite = { focus = DON_manoeuvre_warfare_books }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = cat_mechanized_equipment
+			}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake14
+				}
+			}
+			add_to_variable = {DON_mech_at = 0.05}
+			add_to_variable = {DON_mech_df = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_heavy_armored_vehicle
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_manoeuvre_warfare_books	
+		prerequisite = { focus = DON_manoeuvre_warfare_books }
+		prerequisite = { focus = DON_military_academies }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake20
+				}
+			}
+			add_to_variable = {DON_tankattack = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_railway_artillery
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_heavy_armored_vehicle	
+		prerequisite = { focus = DON_heavy_armored_vehicle }
+		prerequisite = { focus = DON_study_mechanization focus = DON_strong_supply_lines }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+				set_technology = {
+					railway_gun = 1
+				}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake200
+				}
+			}
+			training_time_factor = {DON_railbuild = 0.15}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_combine_speed_and_steel
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_railway_artillery	
+		prerequisite = { focus = DON_railway_artillery }
+		prerequisite = { focus = DON_improved_communications }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake29
+				}
+			}
+			add_to_variable = {DON_orgloss = -0.05}
+			add_to_variable = {DON_tankattack = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_advanced_weapons
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_railway_artillery	
+		prerequisite = { focus = DON_railway_artillery }
+		prerequisite = { focus = DON_various_environments }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake30
+				}
+			}
+			add_to_variable = {DON_attack = 0.05}
+			add_to_variable = {DON_defence = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_firepower
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_odesa_lessons	
+		prerequisite = { focus = DON_odesa_lessons focus = DON_mass_assaults }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake6
+				}
+			}
+			add_to_variable = {DON_artyattack = 0.05}
+			add_to_variable = {DON_artydefence = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_breakthrough_artillery
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_firepower	
+		prerequisite = { focus = DON_firepower }
+		prerequisite = { focus = DON_expand_the_reserves }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake12
+				}
+			}
+			add_to_variable = {DON_artyattack = 0.05}
+			add_to_variable = {DON_breakthrough = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_assembly_line
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_motorization	
+		prerequisite = { focus = DON_motorization focus = DON_firepower }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_donnomics_fake
+					add_idea = DON_donnomics_army_fake1
+				}
+			}
+			add_to_variable = {DON_starteff = 0.03 }
+			add_to_variable = {DON_maxeff = 0.03 }
+			add_to_variable = {DON_effgain = 0.03 }
+			218 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_to_variable = {DON_facout = 0.03 }
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_defence_in_depth
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_assembly_line	
+		prerequisite = { focus = DON_assembly_line  }
+		prerequisite = { focus = DON_breakthrough_artillery }  
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake15
+				}
+			}
+			add_to_variable = {DON_orgloss2 = -0.05 }
+			add_to_variable = {DON_diginspeedfactor = 0.05 }
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_strong_supply_lines
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_defence_in_depth	
+		prerequisite = { focus = DON_defence_in_depth focus = DON_study_mechanization }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake21
+				}
+			}
+			add_to_variable = {DON_maxsupply = -0.05 }
+			add_to_variable = {DON_supplyfactor = 0.05 }
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_mass_assaults
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_defence_force	
+		prerequisite = { focus = DON_defence_force }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake2
+				}
+			}
+			add_to_variable = {DON_cords = 0.05}
+			add_to_variable = {DON_men = 0.1}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_expand_the_reserves
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_mass_assaults	
+		prerequisite = { focus = DON_mass_assaults }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake7
+				}
+			}
+			add_to_variable = {DON_unitexpgain = 0.05}
+			add_to_variable = {DON_men = 0.15}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_hijack_communications
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_expand_the_reserves	
+		prerequisite = { focus = DON_expand_the_reserves }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake16
+				}
+			}
+			add_to_variable = {DON_intelcombat = 0.1 }
+			add_to_variable = {DON_initiative = 0.05 }
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_adaptable_army
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_hijack_communications	
+		prerequisite = { focus = DON_hijack_communications }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake22
+				}
+			}
+			add_to_variable = {DON_attrition2 = -0.05 }
+			add_to_variable = {DON_coldgain = 0.05 }
+			add_to_variable = {DON_hotgain = 0.05 }
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_various_environments
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_adaptable_army	
+		prerequisite = { focus = DON_adaptable_army }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake26
+				}
+			}
+			add_to_variable = {DON_unitexpgain = 0.05 }
+			add_to_variable = {DON_expgain = 0.05 }
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_peasant_militia
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_adaptable_army	
+		prerequisite = { focus = DON_adaptable_army }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake27
+				}
+			}
+			add_to_variable = {DON_coredefence = 0.05}
+			add_to_variable = {DON_men = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_interservice_cooperation
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_adaptable_army	
+		prerequisite = { focus = DON_peasant_militia }
+		prerequisite = { focus = DON_various_environments }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake31
+				}
+			}
+			add_to_variable = {DON_cords = 0.025}
+			add_to_variable = {DON_attrition2 = -0.05}
+			add_to_variable = {DON_maxplanning = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_small_arms_acquisition
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_expand_the_reserves	
+		prerequisite = { focus = DON_expand_the_reserves focus = DON_rapid_infantry }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = DON_small_arms_acquisition_idea
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_engineering_university
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_small_arms_acquisition	
+		prerequisite = { focus = DON_small_arms_acquisition }
+		prerequisite = { focus = DON_cossack_will }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake17
+				}
+			}
+			add_to_variable = {DON_morale = 0.05}
+			add_to_variable = {DON_attrition2 = -0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_infantry_vests
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_small_arms_acquisition	
+		prerequisite = { focus = DON_small_arms_acquisition }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake23
+				}
+			}
+			add_to_variable = {DON_infattack = 0.05 }
+			add_to_variable = {DON_infdefence = 0.05 }
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_refresher_exercises
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_infantry_vests	
+		prerequisite = { focus = DON_infantry_vests }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake32
+				}
+			}
+			add_to_variable = {DON_ability_cost = -0.05}
+			add_to_variable = {DON_diginspeed = 1}
+			add_to_variable = {DON_mob = 0.1}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_rapid_infantry
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_mass_assaults	
+		prerequisite = { focus = DON_mass_assaults focus = DON_cavalry_new }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake8
+				}
+			}
+			add_to_variable = {DON_planningspeed = 0.05}
+			add_to_variable = {DON_speed = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_cavalry_new
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_defence_force	
+		prerequisite = { focus = DON_defence_force }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake3
+				}
+			}
+			add_to_variable = {DON_cavattack = 0.05}
+			add_to_variable = {DON_cavdefence = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_supply_horses
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_cavalry_new	
+		prerequisite = { focus = DON_cavalry_new }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake9
+				}
+			}
+			add_to_variable = {DON_equipcapture = 0.05}
+			add_to_variable = {DON_strength = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_cossack_will
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_supply_horses	
+		prerequisite = { focus = DON_supply_horses }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake3
+				}
+			}
+			add_to_variable = {DON_cavattack = 0.05}
+			add_to_variable = {DON_cavdefence = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_modern_cavalry_tactics
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_cossack_will	
+		prerequisite = { focus = DON_cossack_will }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake24
+				}
+			}
+			add_to_variable = {DON_unitexpgain = 0.05 }
+			add_to_variable = {DON_pocket = -0.05 }
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_camo
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_modern_cavalry_tactics	
+		prerequisite = { focus = DON_modern_cavalry_tactics focus = DON_infantry_vests }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake28
+				}
+			}
+			add_to_variable = {DON_cas_resist = 0.1}
+			add_to_variable = {DON_defence = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_recon_experts
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_supply_horses	
+		prerequisite = { focus = DON_supply_horses }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake18
+				}
+			}
+			add_to_variable = {DON_recon = 0.05}
+			add_to_variable = {DON_reinforce = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_good_horses
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_recon_experts	
+		prerequisite = { focus = DON_recon_experts }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake3
+				}
+			}
+			add_to_variable = {DON_cavattack = 0.05}
+			add_to_variable = {DON_cavdefence = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_horsemen_partisans
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_good_horses	
+		prerequisite = { focus = DON_good_horses }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_armyfake
+					add_idea = DON_armyfake33
+				}
+			}
+			add_to_variable = {DON_resist1 = 0.15}
+			add_to_variable = {DON_resist2 = 0.15}
+			add_to_variable = {DON_resist3 = -0.15}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_union_defence_act
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 4
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_defence_force	
+		prerequisite = { focus = DON_defence_force }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				add_ideas = DON_military_structuresfake
+			}
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = DON_military_structures }
+				}
+			add_to_variable = {DON_supplyfactor = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_foreign_equipment
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_union_defence_act	
+		prerequisite = { focus = DON_union_defence_act }
+		prerequisite = { focus = DON_pilot_training }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_military_structuresfake
+					add_idea = DON_military_structuresfake3
+				}
+			}
+			add_to_variable = {DON_supplyuse = -0.025}
+			add_to_variable = {DON_outofsupply = -0.025}
+			add_to_variable = {DON_supplyfactor = 0.025}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_defence_production_act
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_foreign_equipment	
+		prerequisite = { focus = DON_foreign_equipment }
+		prerequisite = { focus = DON_reorganize_command }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_military_structuresfake
+					add_idea = DON_military_structuresfake4
+				}
+			}
+			add_to_variable = {DON_garrisonsize = -0.05}
+			add_to_variable = {DON_commandgain = 0.1}
+			add_to_variable = {DON_maxcommand = 20}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_rocket_artillery
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_defence_production_act	
+		prerequisite = { focus = DON_defence_production_act }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				add_ideas = DON_military_structuresfake
+			}
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = DON_military_structures }
+				}
+			add_to_variable = {DON_supplyfactor = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_fortifications
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_rocket_artillery	
+		prerequisite = { focus = DON_rocket_artillery }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				add_ideas = DON_military_structuresfake
+			}
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = DON_military_structures }
+				}
+			add_to_variable = {DON_supplyfactor = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_annihilation
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_fortifications	
+		prerequisite = { focus = DON_fortifications }
+		prerequisite = { focus = DON_aircraft_industry }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				add_ideas = DON_military_structuresfake
+			}
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = DON_military_structures }
+				}
+			add_to_variable = {DON_supplyfactor = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_reorganize_command
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_union_defence_act	
+		prerequisite = { focus = DON_union_defence_act }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_military_structuresfake
+					add_idea = DON_military_structuresfake1
+				}
+			}
+			add_to_variable = {DON_wounded_chance_factor = -0.05}
+			add_to_variable = {DON_skill_bonus_factor = 0.05}
+			add_to_variable = {DON_sickness_chance = -0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_pilot_training
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_union_defence_act	
+		prerequisite = { focus = DON_union_defence_act }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				add_ideas = DON_airforcefake
+			}
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = DON_airforce }
+				}
+			add_to_variable = {DON_airattack = 0.05}
+			add_to_variable = {DON_airdefence = 0.05}
+			add_to_variable = {DON_airagility = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_aviation_academies
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_pilot_training	
+		prerequisite = { focus = DON_pilot_training }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_airforcefake
+					add_idea = DON_airforcefake1
+				}
+			}
+			add_to_variable = {DON_airmissioneff = 0.05}
+			add_to_variable = {DON_cascoverage = 0.05}
+			add_to_variable = {DON_airrange = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_aircraft_industry
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_aviation_academies	
+		prerequisite = { focus = DON_aviation_academies }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				add_ideas = DON_airforcefake
+			}
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = DON_airforce }
+				}
+			add_to_variable = {DON_airattack = 0.05}
+			add_to_variable = {DON_airdefence = 0.05}
+			add_to_variable = {DON_airagility = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_military_academy
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = DON_pilot_training	
+		prerequisite = { focus = DON_pilot_training }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_military_structuresfake
+					add_idea = DON_military_structuresfake2
+				}
+			}
+			add_to_variable = {DON_reassignment_duration_factor = -0.05}
+			add_to_variable = {DON_nightattack = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_tanks
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_military_academy	
+		prerequisite = { focus = DON_military_academy }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				add_ideas = DON_airforcefake
+			}
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = DON_airforce }
+				}
+			add_to_variable = {DON_airattack = 0.05}
+			add_to_variable = {DON_airdefence = 0.05}
+			add_to_variable = {DON_airagility = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_expand_war_industry
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_tanks	
+		prerequisite = { focus = DON_tanks }
+		prerequisite = { focus = DON_aircraft_industry }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				add_ideas = DON_airforcefake
+			}
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = DON_airforce }
+				}
+			add_to_variable = {DON_airattack = 0.05}
+			add_to_variable = {DON_airdefence = 0.05}
+			add_to_variable = {DON_airagility = 0.05}
 		}
 ai_will_do = {	factor = 1	}
 	}

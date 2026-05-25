@@ -282,783 +282,819 @@ country_event = {
 	}
 }
 country_event = {
-	id = zazu_event.20
-	title = zazu_event.20.t
-	desc = zazu_event.20.d
-	picture = GFX_report_event_finnish_soldiers_snow
-	
-	is_triggered_only = yes
-	
-	mean_time_to_happen = {
-		days = 0
-	}
-	
-	fire_only_once = yes
-	
-	option = {
-		name = zazu_event.20.a
-		ZAZ = {
-			declare_war_on = { 
-				target = SOV 
-				type = annex_everything 
-			}
-			division_template = {
-					name = "Zazuan Infantry Corps"
-					division_names_group = LAT_INF_01
-					force_allow_recruiting = yes
+    id = zazu_event.20
+    title = zazu_event.20.t
+    desc = zazu_event.20.d
+    picture = GFX_report_event_finnish_soldiers_snow
+    
+    is_triggered_only = yes
+    
+    mean_time_to_happen = {
+        days = 0
+    }
+    
+    fire_only_once = yes
+    
+    option = {
+        name = zazu_event.20.a
+        
+        # ═════════════════════════════════════════════════════════════════
+        # ZAZ declares war and sets up its division template
+        # ═════════════════════════════════════════════════════════════════
+        ZAZ = {
+            declare_war_on = { 
+                target = SOV 
+                type = annex_everything 
+            }
+            division_template = {
+                name = "Zazuan Infantry Corps"
+                division_names_group = LAT_INF_01
+                force_allow_recruiting = yes
+                regiments = {
+                    infantry = { x = 0 y = 0 }
+                    infantry = { x = 0 y = 1 }
+                    infantry = { x = 0 y = 2 }
+                    infantry = { x = 1 y = 0 }
+                    infantry = { x = 1 y = 1 }
+                    infantry = { x = 1 y = 2 }
+                    infantry = { x = 2 y = 0 }
+                    artillery = { x = 2 y = 1 }
+                }
+                support = {
+                    artillery = { x = 0 y = 0 }
+                }
+            }
+        }
+        
+        complete_national_focus = ZAZ_our_time
+        
+        hidden_effect = {
+            # ═════════════════════════════════════════════════════════════
+            # SOV setup
+            # ═════════════════════════════════════════════════════════════
+            SOV = {
+                add_timed_idea = {
+                    idea = SOV_the_rapture
+                    days = 100
+                }
+                add_ideas = UKR_to_the_last
+            }
+            
+            # ═════════════════════════════════════════════════════════════
+            # ZAZ takes state 784
+            # ═════════════════════════════════════════════════════════════
+            ZAZ = {
+                set_state_controller = 784
+                set_state_owner = 784
+            }
+            
+            784 = {
+                add_core_of = ZAZ
+            }
+            
+            # ═════════════════════════════════════════════════════════════
+            # UKR setup - takes core states, declares war, creates template
+            # ═════════════════════════════════════════════════════════════
+            UKR = {
+                set_state_owner = 192
+                set_state_controller = 192
+                set_state_owner = 197
+                set_state_controller = 197
+                add_ideas = UKR_to_the_last
+                declare_war_on = { 
+                    target = SOV 
+                    type = annex_everything 
+                }
+                division_template = {
+                    name = "Insurgent Army"
+                    division_names_group = UKR_INF_01
+                    force_allow_recruiting = yes
+                    regiments = {
+                        infantry = { x = 0 y = 0 }
+                        infantry = { x = 0 y = 1 }
+                        infantry = { x = 0 y = 2 }
+                        infantry = { x = 1 y = 0 }
+                        infantry = { x = 1 y = 1 }
+                        infantry = { x = 1 y = 2 }
+                        infantry = { x = 2 y = 0 }
+                        artillery = { x = 2 y = 1 }
+                    }
+                    support = {
+                        artillery = { x = 0 y = 0 }
+                    }
+                }
+            }
+            
+            # Spawn initial UKR units in core states
+            192 = {
+                create_unit = {
+                    division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                    owner = UKR
+                    count = 7
+                }
+            }
+            
+            197 = {
+                create_unit = {
+                    division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                    owner = UKR
+                    count = 7
+                }
+            }
+            
+            # ═════════════════════════════════════════════════════════════
+            # BLR sets up its division template
+            # ═════════════════════════════════════════════════════════════
+            BLR = {
+                division_template = {
+                    name = "Liberation Army"
+                    division_names_group = BLR_INF_01
+                    force_allow_recruiting = yes
+                    regiments = {
+                        infantry = { x = 0 y = 0 }
+                        infantry = { x = 0 y = 1 }
+                        infantry = { x = 0 y = 2 }
+                        infantry = { x = 1 y = 0 }
+                        infantry = { x = 1 y = 1 }
+                        infantry = { x = 1 y = 2 }
+                        infantry = { x = 2 y = 1 }
+                        artillery = { x = 2 y = 2 }
+                    }
+                    support = {
+                        artillery = { x = 0 y = 0 }
+                    }
+                }
+            }
+            
+            # ═════════════════════════════════════════════════════════════
+            # UKR conditional state captures (each with insurgent units)
+            # ═════════════════════════════════════════════════════════════
+            
+            # State 834
+            if = {
+                limit = {
+                    834 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 834
+                    set_state_controller = 834
+                }
+                834 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 196
+            if = {
+                limit = {
+                    196 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 196
+                    set_state_controller = 196
+                }
+                196 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 226
+            if = {
+                limit = {
+                    226 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 226
+                    set_state_controller = 226
+                }
+                226 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 203
+            if = {
+                limit = {
+                    203 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 203
+                    set_state_controller = 203
+                }
+                203 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 198
+            if = {
+                limit = {
+                    198 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 198
+                    set_state_controller = 198
+                }
+                198 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 199
+            if = {
+                limit = {
+                    199 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 199
+                    set_state_controller = 199
+                }
+                199 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 201
+            if = {
+                limit = {
+                    201 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 201
+                    set_state_controller = 201
+                }
+                201 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 93
+            if = {
+                limit = {
+                    93 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 93
+                    set_state_controller = 93
+                }
+                93 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 91
+            if = {
+                limit = {
+                    91 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 91
+                    set_state_controller = 91
+                }
+                91 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 89
+            if = {
+                limit = {
+                    89 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 89
+                    set_state_controller = 89
+                }
+                89 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 200
+            if = {
+                limit = {
+                    200 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 200
+                    set_state_controller = 200
+                }
+                200 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 137
+            if = {
+                limit = {
+                    137 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 137
+                    set_state_controller = 137
+                }
+                137 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 227
+            if = {
+                limit = {
+                    227 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 227
+                    set_state_controller = 227
+                }
+                227 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 228
+            if = {
+                limit = {
+                    228 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 228
+                    set_state_controller = 228
+                }
+                228 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 221
+            if = {
+                limit = {
+                    221 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 221
+                    set_state_controller = 221
+                }
+                221 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 259
+            if = {
+                limit = {
+                    259 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 259
+                    set_state_controller = 259
+                }
+                259 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 202
+            if = {
+                limit = {
+                    202 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 202
+                    set_state_controller = 202
+                }
+                202 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 193
+            if = {
+                limit = {
+                    193 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 193
+                    set_state_controller = 193
+                }
+                193 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # State 225
+            if = {
+                limit = {
+                    225 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 225
+                    set_state_controller = 225
+                }
+                225 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            # ═════════════════════════════════════════════════════════════
+            # BLR conditional state captures (each with liberation units)
+            # ═════════════════════════════════════════════════════════════
+            
+            # State 206
+            if = {
+                limit = {
+                    206 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 206
+                    set_state_controller = 206
+                }
+                206 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            # State 207
+            if = {
+                limit = {
+                    207 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 207
+                    set_state_controller = 207
+                }
+                207 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            # State 204
+            if = {
+                limit = {
+                    204 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 204
+                    set_state_controller = 204
+                }
+                204 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            # State 241
+            if = {
+                limit = {
+                    241 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 241
+                    set_state_controller = 241
+                }
+                241 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            # State 194
+            if = {
+                limit = {
+                    194 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 194
+                    set_state_controller = 194
+                }
+                194 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            # State 94
+            if = {
+                limit = {
+                    94 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 94
+                    set_state_controller = 94
+                }
+                94 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            # State 95
+            if = {
+                limit = {
+                    95 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 95
+                    set_state_controller = 95
+                }
+                95 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            # State 96
+            if = {
+                limit = {
+                    96 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 96
+                    set_state_controller = 96
+                }
+                96 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            # State 97
+            if = {
+                limit = {
+                    97 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 97
+                    set_state_controller = 97
+                }
+                97 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            # ═════════════════════════════════════════════════════════════
+            # BLR declares war and adds ideas
+            # ═════════════════════════════════════════════════════════════
+            BLR = {
+                declare_war_on = { 
+                    target = SOV 
+                    type = annex_everything 
+                }
+                add_ideas = UKR_for_freedom2
+                add_ideas = UKR_to_the_last
+            }
+            
+            # ═════════════════════════════════════════════════════════════
+            # ZAZ puppets BLR
+            # ═════════════════════════════════════════════════════════════
+            ZAZ = {
+                puppet = {
+                    target = BLR
+                    end_wars = no
+                }
+            }
+            set_autonomy = {
+                target = BLR
+                autonomous_state = autonomy_dominion
+                end_wars = no
+                end_civil_wars = no
+            }
+            
+            # ═════════════════════════════════════════════════════════════
+            # ZAZ puppets UKR
+            # ═════════════════════════════════════════════════════════════
+            ZAZ = {
+                puppet = {
+                    target = UKR
+                    end_wars = no
+                }
+            }
+            set_autonomy = {
+                target = UKR
+                autonomous_state = autonomy_dominion
+                end_wars = no
+                end_civil_wars = no
+            }
+            
+            # ═════════════════════════════════════════════════════════════
+            # Final unit cleanup and ZAZ corps spawn
+            # ═════════════════════════════════════════════════════════════
+            delete_unit = {
+                state = 219
+                disband = no
+            }
+            
+            191 = {
+                create_unit = {
+                    division = "name = \"Infantry Division\" division_template = \"Zazuan Infantry Corps\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                    allow_spawning_on_enemy_provs = yes
+                    owner = ZAZ
+                    count = 11
+                }
+            }
+        }
+    }
+}
 
-
-
-
-					regiments = {
-						infantry = { x = 0 y = 0 }
-						infantry = { x = 0 y = 1 }
-						infantry = { x = 0 y = 2 }
-						infantry = { x = 1 y = 0 }
-						infantry = { x = 1 y = 1 }
-						infantry = { x = 1 y = 2 }
-						infantry = { x = 2 y = 0 }
-						artillery_battalion = { x = 2 y = 1 }
-					}
-					support = {
-						artillery = { x = 0 y = 0 }
-					}
-				}
-			}
-		complete_national_focus = ZAZ_our_time
-		hidden_effect = {
-			SOV = {
-				add_timed_idea = {
-					idea = SOV_the_rapture
-					days = 100
-				}
-				add_ideas = UKR_to_the_last
-			}
-		ZAZ = {
-				set_state_controller = 784
-				set_state_owner = 784
-			}
-			784 = {
-				add_core_of = ZAZ
-				}
-			UKR = {	
-				set_state_owner = 192
-				set_state_controller = 192
-				set_state_owner = 197
-				set_state_controller = 197
-				add_ideas = UKR_to_the_last
-				UKR = {
-				declare_war_on = { 
-					target = SOV 
-					type = annex_everything 
-					}
-				}				
-				division_template = {
-					name = "Insurgent Army"
-					division_names_group = UKR_INF_01
-					force_allow_recruiting = yes
-
-
-
-
-					regiments = {
-						infantry = { x = 0 y = 0 }
-						infantry = { x = 0 y = 1 }
-						infantry = { x = 0 y = 2 }
-						infantry = { x = 1 y = 0 }
-						infantry = { x = 1 y = 1 }
-						infantry = { x = 1 y = 2 }
-						infantry = { x = 2 y = 0 }
-						artillery_battalion = { x = 2 y = 1 }
-					}
-					support = {
-						artillery = { x = 0 y = 0 }
-					}
-				}
-				192 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 7
-					}
-				}
-				197 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 7
-					}
-				}
-			}
-			BLR = {
-				division_template = {
-					name = "Liberation Army"
-					division_names_group = BLR_INF_01
-					force_allow_recruiting = yes
-
-
-
-
-					regiments = {
-						infantry = { x = 0 y = 0 }
-						infantry = { x = 0 y = 1 }
-						infantry = { x = 0 y = 2 }
-						infantry = { x = 1 y = 0 }
-						infantry = { x = 1 y = 1 }
-						infantry = { x = 1 y = 2 }
-						infantry = { x = 2 y = 1 }
-						artillery_battalion = { x = 2 y = 2 }
-					}
-					support = {
-						artillery = { x = 0 y = 0 }
-					}
-				}
-			}
-			if = {
-				limit = {
-					834 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 834
-				set_state_controller = 834
-				}	
-			834 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}
-			if = {
-				limit = {
-					196 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 196
-				set_state_controller = 196
-				}	
-			196 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}
-			if = {
-				limit = {
-					226 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 226
-				set_state_controller = 226
-			226 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					203 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 203
-				set_state_controller = 203
-			203 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					198 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 198
-				set_state_controller = 198
-			198 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					199 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 199
-				set_state_controller = 199
-			199 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					201 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 201
-				set_state_controller = 201
-			201 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					93 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 93
-				set_state_controller = 93
-			93 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					91 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 91
-				set_state_controller = 91
-			91 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					89 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 89
-				set_state_controller = 89
-			89 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					200 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 200
-				set_state_controller = 200
-			200 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					137 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 137
-				set_state_controller = 137
-			137 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					227 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 227
-				set_state_controller = 227
-			227 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					228 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 228
-				set_state_controller = 228
-			228 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					221 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 221
-				set_state_controller = 221
-			221 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					259 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 259
-				set_state_controller = 259
-			259 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					202 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 202
-				set_state_controller = 202
-			202 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					193 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 193
-				set_state_controller = 193
-			193  = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					225 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			UKR = {
-				set_state_owner = 225
-				set_state_controller = 225
-			225 = {
-					create_unit = {
-						division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
-						owner = UKR
-						count = 4
-					}
-				}
-			}	
-			}
-			if = {
-				limit = {
-					206 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			BLR = {
-				set_state_owner = 206
-				set_state_controller = 206
-				}	
-			206 = {
-					create_unit = {
-						division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						allow_spawning_on_enemy_provs = yes
-						owner = BLR
-						count = 3
-					}
-				}
-			}
-			if = {
-				limit = {
-					207 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			BLR = {
-				set_state_owner = 207
-				set_state_controller = 207
-			207 = {
-					create_unit = {
-						division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						allow_spawning_on_enemy_provs = yes
-						owner = BLR
-						count = 3
-					}
-				}
-				}	
-			}
-			if = {
-				limit = {
-					204 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			BLR = {
-				set_state_owner = 204
-				set_state_controller = 204
-			204 = {
-					create_unit = {
-						division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						allow_spawning_on_enemy_provs = yes
-						owner = BLR
-						count = 3
-					}
-				}
-				}	
-			}
-			if = {
-				limit = {
-					241 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			BLR = {
-				set_state_owner = 241
-				set_state_controller = 241
-			241 = {
-					create_unit = {
-						division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						allow_spawning_on_enemy_provs = yes
-						owner = BLR
-						count = 3
-					}
-				}
-				}	
-			}
-			if = {
-				limit = {
-					194 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			BLR = {
-				set_state_owner = 194
-				set_state_controller = 194
-			194 = {
-					create_unit = {
-						division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						allow_spawning_on_enemy_provs = yes
-						owner = BLR
-						count = 3
-					}
-				}
-				}	
-			}
-			if = {
-				limit = {
-					94 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			BLR = {
-				set_state_owner = 94
-				set_state_controller = 94
-			94 = {
-					create_unit = {
-						division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						allow_spawning_on_enemy_provs = yes
-						owner = BLR
-						count = 3
-					}
-				}
-				}	
-			}
-			if = {
-				limit = {
-					95 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			BLR = {
-				set_state_owner = 95
-				set_state_controller = 95
-			95 = {
-					create_unit = {
-						division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						allow_spawning_on_enemy_provs = yes
-						owner = BLR
-						count = 3
-					}
-				}
-				}	
-			}
-			if = {
-				limit = {
-					96 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			BLR = {
-				set_state_owner = 96
-				set_state_controller = 96
-			}
-			96 = {
-					create_unit = {
-						division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						allow_spawning_on_enemy_provs = yes
-						owner = BLR
-						count = 3
-					}
-				}
-			}
-			if = {
-				limit = {
-					97 = {
-						is_owned_by = SOV
-						NOT = {
-							is_core_of = SOV
-						}
-					}
-				}
-			BLR = {
-				set_state_owner = 97
-				set_state_controller = 97
-			}
-			97 = {
-					create_unit = {
-						division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						allow_spawning_on_enemy_provs = yes
-						owner = BLR
-						count = 3
-					}
-				}
-			}
-			BLR = {
-				declare_war_on = { 
-					target = SOV 
-					type = annex_everything 
-				}
-				add_ideas = UKR_for_freedom2
-				add_ideas = UKR_to_the_last
-			}
-			ZAZ = {
-				puppet = {
-					target = BLR
-					end_wars = no
-					}
-				}
-				set_autonomy = {
-					target = BLR
-					autonomous_state = dominion
-					end_wars = no
-					end_civil_wars = no
-					}
-			ZAZ = {
-				puppet = {
-					target = UKR
-					end_wars = no
-					}
-				}
-				set_autonomy = {
-					target = UKR
-					autonomous_state = dominion
-					end_wars = no
-					end_civil_wars = no
-					}
-			delete_unit = {	
-				state = 219
-				disband = no
-					}
-				191 = {
-					create_unit = {
-						division = "name = \"Infantry Division\" division_template = \"Zazuan Infantry Corps\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						allow_spawning_on_enemy_provs = yes
-						owner = ZAZ
-						count = 11
-					}
-				}
-				}
-			}
-		}
-	
 country_event = {
 	id = zazu_event.21
 	title = zazu_event.21.t
@@ -1333,7 +1369,7 @@ country_event = {
 			}
 			set_autonomy = {
 				target = CHU
-				autonomous_state = dominion
+				autonomous_state = autonomy_dominion
 				end_wars = no
 				end_civil_wars = no
 				}
@@ -1349,7 +1385,7 @@ country_event = {
 			}
 			set_autonomy = {
 				target = UDM
-				autonomous_state = dominion
+				autonomous_state = autonomy_dominion
 				end_wars = no
 				end_civil_wars = no
 				}
@@ -1365,7 +1401,7 @@ country_event = {
 			}
 			set_autonomy = {
 				target = MEL
-				autonomous_state = dominion
+				autonomous_state = autonomy_dominion
 				end_wars = no
 				end_civil_wars = no
 				}
@@ -1381,7 +1417,7 @@ country_event = {
 			}
 			set_autonomy = {
 				target = TAT
-				autonomous_state = dominion
+				autonomous_state = autonomy_dominion
 				end_wars = no
 				end_civil_wars = no
 				}
@@ -1398,7 +1434,7 @@ country_event = {
 			}
 			set_autonomy = {
 				target = BSK
-				autonomous_state = dominion
+				autonomous_state = autonomy_dominion
 				end_wars = no
 				end_civil_wars = no
 				}
@@ -1408,13 +1444,17 @@ country_event = {
 				}
 			}																										
 		ZAZ = {
-			annex_country = {
-				target = UKR
-				transfer_troops = yes
-			}			
-			set_capital = {
-				state = 202
-				remember_old_capital = no
+			annex_country = { target = UKR transfer_troops = yes }
+		}
+		if = {
+			limit = {
+				ZAZ = { owns_state = 202 }
+			}
+		}
+		ZAZ = {
+				set_capital = {
+					state = 202
+					remember_old_capital = no
 				}
 			}
 		
@@ -1479,15 +1519,23 @@ country_event = {
 			set_state_controller = 238
 			set_state_owner = 245
 			set_state_controller = 245
+			transfer_state = 1048
 			set_cosmetic_tag = DON_pink
-			add_ideas = DON_economy
-			load_focus_tree = generic_focus
+			add_ideas = DON_tripartite_deadlock
+			add_ideas = DON_postwar_devastation
+			add_ideas = DON_zazu_oversight
+			add_ideas = DON_blood_debt
+			add_ideas = DON_ukrainian_wave
+			add_ideas = DON_cossack_host_reformed
+			add_ideas = disarmed_nation
+			add_ideas = limited_exports
+			load_focus_tree = donkuban_focus
 			every_owned_state = {
 				add_core_of = DON
 				}
 				add_popularity = {
 					ideology = neutrality
-					popularity = 0.4
+					popularity = 0.55
 				}
 				set_politics = {
 					ruling_party = neutrality
@@ -1527,6 +1575,7 @@ country_event = {
 			transfer_state  = 253
 			transfer_state  = 257
 			transfer_state  = 258
+			transfer_state = 1025
 			set_cosmetic_tag = KBK_moscow
 					add_country_leader_role = {
 						character = KBK_rigby2
@@ -1541,7 +1590,7 @@ country_event = {
 					}
 			every_owned_state = {
 				remove_building = {
-					tag = infrastructure
+					type = infrastructure
 					level = 1
 				}
 				add_dynamic_modifier = {
@@ -1713,6 +1762,9 @@ country_event = {
 				set_state_controller = 827
 				set_state_owner = 233
 				set_state_controller = 233
+				transfer_state = 1043
+				transfer_state = 232
+				transfer_state = 1023
 				set_cosmetic_tag = CIN_district
 				add_ideas = CIN_melting
 				every_owned_state = {
@@ -1927,7 +1979,7 @@ country_event = {
 			}
 		###BALTIC UNION###
 			LAT = {
-				remove_ideas = all
+				remove_all_ideas = yes
 				set_state_owner = 810
 				set_state_controller = 810
 				set_state_owner = 12
@@ -2290,7 +2342,7 @@ country_event = {
 					}
 				set_autonomy = {
 					target = KKP
-					autonomous_state = dominion
+					autonomous_state = autonomy_dominion
 					end_wars = no
 					end_civil_wars = no
 				}
@@ -2302,7 +2354,7 @@ country_event = {
 					}
 				set_autonomy = {
 					target = KHI
-					autonomous_state = dominion
+					autonomous_state = autonomy_dominion
 					end_wars = no
 					end_civil_wars = no
 				}
@@ -2640,7 +2692,84 @@ country_event = {
 		add_ideas = ZAZ_revolutionary_resistance
 		add_ideas = ZAZ_organic_transformation
 		custom_effect_tooltip = revwatch_decisions_tt
+		set_country_flag = ZAZ_dissent_active
+		set_variable = { ZAZ_dissent_value = 0 }
+		set_variable = { ZAZ_dissent_penalty = 0 }
+        add_dynamic_modifier = { modifier = ZAZ_political_dissent_modifier  }
 		
+	}
+}
+country_event = {
+	id = zazu_event.201
+	title = zazu_event.201.t
+	desc = zazu_event.201.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Towards an organic state!"
+	}
+}
+country_event = {
+	id = zazu_event.202
+	title = zazu_event.202.t
+	desc = zazu_event.202.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Towards an organic state!"
+	}
+}
+country_event = {
+	id = zazu_event.203
+	title = zazu_event.203.t
+	desc = zazu_event.203.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Towards an organic state!"
+		add_manpower = 1000
+	}
+}
+country_event = {
+	id = zazu_event.222
+	title = zazu_event.222.t
+	desc = zazu_event.222.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "We will find them."
+	}
+}
+country_event = {
+	id = zazu_event.223
+	title = zazu_event.223.t
+	desc = zazu_event.223.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "They asked her questions until they arrived at Riga."
+	}
+}
+country_event = {
+	id = zazu_event.224
+	title = zazu_event.224.t
+	desc = zazu_event.224.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Time to begin emptying those prisons!"
 	}
 }
 country_event = {
@@ -2672,9 +2801,24 @@ country_event = {
 					name = NR
 					long_name = "National Rally"
 				}
+				set_party_name = {
+					ideology = communism
+					long_name = "Rigan Revolutionary Front - Radicals"
+					name = "RRF-R"
+				}
+				set_party_name = {
+					ideology = democratic
+					long_name = "Rigan Revolutionary Front - Moderates"
+					name = "RRF-M"
+				}
+				set_party_name = {
+					ideology = neutrality
+					long_name = "United Riga"
+					name = "UR"
+				}
 				complete_national_focus = ZAZ_thunder_crosses_over_riga
-				set_cosmetic_tag = ZAZ_NATIONALIST_fascism
 				set_country_flag = ZAZ_chvddie_save_evrasia
+				mark_focus_tree_layout_dirty = yes
 			}
 			else_if = {
 			limit = {
@@ -2797,7 +2941,11 @@ country_event = {
 			idea = LAT_daugavaincursion
 			days = 70
 		}
-
+		ZAZ = {
+		country_event = {
+			id = zazu_event.514
+			}			
+		}	
 		start_border_war = {
 			change_state_after_war = no
 			attacker = {
@@ -2817,6 +2965,49 @@ country_event = {
 				on_cancel = japan_border_conflict.4
 				}
 			}		
+		ZAZ = {
+		
+		}
+	}
+}
+country_event = {
+	id = zazu_event.513
+	title = zazu_event.513.t
+	desc = zazu_event.513.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Peenar"
+		LPR = {
+		declare_war_on = {
+			target = LAT
+			type = annex_everything
+			}
+		}			
+		news_event = news.1103
+	}
+}
+country_event = {
+	id = zazu_event.514
+	title = zazu_event.514.t
+	desc = zazu_event.514.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "t"
+		custom_effect_tooltip = new_focus_tooltip			
+		set_country_flag = ZAZ_latvia_warplans
+		mark_focus_tree_layout_dirty = yes
 	}
 }
 country_event = {
@@ -2832,7 +3023,7 @@ country_event = {
     }
     
     mean_time_to_happen = {
-        days = 1
+        days = 1000
     }
     
     option = {

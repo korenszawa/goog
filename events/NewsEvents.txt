@@ -11193,6 +11193,14 @@ news_event = {
 	
 	option = {
 		name = news.1101.a
+		hidden_effect = {
+			LPR = {
+			country_event = {
+				id = zazu_event.513
+				days = 22
+				}
+			}
+		}		
 	}
 }
 news_event = {
@@ -11209,6 +11217,14 @@ news_event = {
 		name = news.1102.a
 		LAT = {
 			transfer_state = 1050
+		}
+		hidden_effect = {
+			LPR = {
+			country_event = {
+				id = zazu_event.513
+				days = 22
+				}
+			}
 		}
 	}
 }
@@ -11280,5 +11296,44 @@ news_event = {
 	
 	option = {
 		name = news.1107.a
+	}
+}
+news_event = {
+	id = news.1108
+	title = news.1108.t
+	desc = news.1108.desc
+	picture = GFX_news_event_050
+	
+	major = yes
+		trigger = {
+        LAT = {
+            owns_state = 12
+            owns_state = 810
+            owns_state = 1050
+			}
+		}
+	
+	option = {
+		name = news.1108.a
+	}
+}
+news_event = {
+	id = news.1109
+	title = news.1109.t
+	desc = news.1109.desc
+	picture = GFX_news_event_050
+	
+	major = yes
+	
+    trigger = {
+        LPR = {
+            owns_state = 190
+            owns_state = 809
+            owns_state = 1050
+        }
+    }
+	
+	option = {
+		name = news.1109.a
 	}
 }

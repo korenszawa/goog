@@ -1,12 +1,12 @@
 state = {
 	id = 34
-	name = "STATE_34"
-	manpower = 3043170 # was 3381300, 10% was split off to the Ardennes (980)
+	name = "Namur"
+	manpower = 355965 
 	resources={
-		steel=22 # was: 14
+		steel=22
 	}
 
-	state_category = large_city
+	state_category = city
 
 	history = {
 
@@ -14,15 +14,7 @@ state = {
 		add_core_of = BEL
 
 		victory_points = {
-			3516 5 # Namur
-		}
-
-		victory_points = {
-			11519 10 # Liege
-		}
-
-		victory_points = {
-			9536 3 # Charleroi
+			3516 10
 		}
 
 		buildings = {
@@ -35,7 +27,7 @@ state = {
 	}
 
 	provinces = {
-		3516 9536 11519 13081 
+		3516 9444 13081 13558 13559 13560 13562 13563
 	}
 
 	local_supplies = 14.0 

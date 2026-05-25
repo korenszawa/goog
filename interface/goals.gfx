@@ -22,6 +22,11 @@ spriteTypes = {
 	SpriteType = {
 	name = "GFX_focus_ZAZ_oohhhh_fuckkkk_keynesianismmmm"
 	texturefile = "gfx/interface/goals/focus_ZAZ_oohhhh_fuckkkk_keynesianismmmm.png"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_into_fire"
+	texturefile = "gfx/interface/goals/focus_ZAZ_into_fire.png"			
 	}
 	
 	SpriteType = {

@@ -146,13 +146,13 @@ bookmarks = {
 			ideology = neutrality
 			ideas = {
 				zero_army
-				the_port_of_riga
+				eastern_troubles
 				political_nightmare
 			}	
 			focuses = {
-				ZAZ_the_riches_of_riga
-				ZAZ_prepare_daugava
-				ZAZ_the_results
+				ZAZ_begin_the_reforms
+				ZAZ_thunder_crosses_over_riga
+				ZAZ_rise_of_the_banderites
 			}			
 		}
 		"SOV"={

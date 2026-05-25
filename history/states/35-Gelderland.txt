@@ -1,6 +1,6 @@
 state={
 	id=35
-	name="STATE_35"
+	name="Noord-Brabant"
 
 	history={
 		owner = HOL
@@ -11,21 +11,26 @@ state={
 
 		}
 		victory_points = {
-			3262 5 
+			3262 12 
 		}
 		victory_points = {
 			13489 6 
 		}
 		victory_points = {
-			6496 3 
+			6496 15 
 		}
-
+		victory_points = {
+			9431 5 
+		}
+		victory_points = {
+			13511 13
+		}
 	}
 
 	provinces={
-		480 3262 6496 6500 9431 13489
+		3262 6496 6500 9431 13489 13511
 	}
-	manpower=898386
+	manpower=975598
 	buildings_max_level_factor=1.000
 	state_category=city
 

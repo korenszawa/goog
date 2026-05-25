@@ -1,6 +1,6 @@
 ZAZ_diplomacy_category = {
     icon = GFX_decision_cat_generic_diplomacy
-    priority = 9
+    priority = 10
 
     allowed = { tag = ZAZ }
 
@@ -9,9 +9,10 @@ ZAZ_diplomacy_category = {
 			has_idea = political_nightmare
 		}
     }
-}ZAZ_propaganda_posters_category = {
+}
+ZAZ_propaganda_posters_category = {
     icon = GFX_decision_cat_generic_propaganda
-    priority = 8
+    priority = 9
 
     allowed = { tag = ZAZ }
 
@@ -21,16 +22,37 @@ ZAZ_diplomacy_category = {
 }
 ZAZ_counter_communist_category = {
     icon = GFX_decision_cat_generic_secret_police
+    priority = 8
+
+    allowed = { tag = ZAZ }
+
+    visible = {
+         has_completed_focus = ZAZ_destroy_leftist_influence
+		 has_government = fascism
+	NOT = {
+		 has_country_flag = ZAZ_commie_manhunt
+		}
+    }
+
+
+    available = {
+        has_government = fascism
+	NOT = {
+		 has_country_flag = ZAZ_commie_manhunt
+		}
+    }
+}
+ZAZ_communist_manhunt_category = {
+    icon = GFX_decision_cat_generic_secret_police
     priority = 7
 
     allowed = { tag = ZAZ }
 
     visible = {
-         has_completed_focus = ZAZ_thunder_crosses_over_riga
+           has_country_flag = ZAZ_commie_manhunt
     }
-
     available = {
-        has_government = fascism
+           has_country_flag = ZAZ_commie_manhunt
     }
 }
 ZAZ_economic_indicators = {

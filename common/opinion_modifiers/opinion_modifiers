@@ -2,4 +2,32 @@ opinion_modifiers = {
 	diplomatic_ties_done = {
 		value = 35
 	}
+ZAZ_industrial_partnership = {
+    value = 10
+}
+
+ZAZ_military_partnership = {
+    value = 10
+}
+
+ZAZ_research_partnership = {
+    value = 10
+}
+
+ZAZ_foreign_agitator_accusation = {
+    value = -25
+}
+
+ZAZ_diplomatic_failure = {
+    value = -10
+	decay = 1
+}
+ZAZ_comintern_funding_exposed = {
+    value = -40
+}
+
+ZAZ_show_trial_condemnation = {
+    value = -25
+	decay = 1
+}
 }

@@ -55,6 +55,90 @@ ZAZ_strength_of_UIA = {
 		}
 	}
 }
+DON_econ_recovery = {
+	add_to_variable = {
+		var = DON_econrecovery
+		value = 1
+	}
+if = {
+    limit = { has_idea = DON_postwar_devastation }
+    swap_ideas = {
+        remove_idea = DON_postwar_devastation
+        add_idea = DON_postwar_devastation1
+    }
+}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation1 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation1
+			add_idea = DON_postwar_devastation2
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation2 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation2
+			add_idea = DON_postwar_devastation3
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation3 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation3
+			add_idea = DON_postwar_devastation4
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation4 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation4
+			add_idea = DON_postwar_devastation5
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation5 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation5
+			add_idea = DON_postwar_devastation6
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation6 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation6
+			add_idea = DON_postwar_devastation7
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation7 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation7
+			add_idea = DON_postwar_devastation8
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation8 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation8
+			add_idea = DON_postwar_devastation9
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation9 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation9
+			add_idea = DON_postwar_devastation10
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation10 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation10
+			add_idea = DON_postwar_devastation11
+		}
+	}
+	
+}
 # POVERTY EFFECTS (0-100% limits)
 
 ZAZ_reduce_poverty = {

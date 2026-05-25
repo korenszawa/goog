@@ -1,3 +1,47 @@
+TFA_medieval_state_idea = {
+	enable = { always = yes }
+
+	icon = generic_disjointed_gov
+	
+        conscription = TFA_conscription
+        conscription_factor = TFA_conscription_factor
+        training_time_army_factor = TFA_training_time_army_factor
+        army_morale_factor = TFA_army_morale_factor
+        army_speed_factor = TFA_army_speed_factor
+        army_org_factor = TFA_army_org_factor
+        max_planning = TFA_max_planning
+        attrition = TFA_attrition
+        out_of_supply_factor = TFA_out_of_supply_factor
+        no_supply_grace = TFA_no_supply_grace
+        special_forces_cap  = TFA_special_forces_cap
+        production_speed_industrial_complex_factor  = TFA_production_speed_industrial_complex_factor
+        production_speed_arms_factory_factor = TFA_production_speed_arms_factory_factor
+        production_speed_infrastructure_factor = TFA_production_speed_infrastructure_factor
+        production_factory_efficiency_gain_factor = TFA_production_factory_efficiency_gain_factor
+        production_factory_max_efficiency_factor = TFA_production_factory_max_efficiency_factor
+        consumer_goods_factor = TFA_consumer_goods_factor
+        line_change_production_efficiency_factor = TFA_line_change_production_efficiency_factor
+        local_resources_factor = TFA_local_resources_factor
+        industry_repair_factor = TFA_industry_repair_factor
+        political_power_gain = TFA_political_power_gain
+        stability_factor  = TFA_stability_factor
+        research_speed_factor  = TFA_research_speed_factor
+        research_sharing_per_country_bonus_factor  = TFA_research_sharing_per_country_bonus_factor
+        justify_war_goal_time = TFA_justify_war_goal_time
+        improve_relations_maintain_cost_factor = TFA_improve_relations_maintain_cost_factor
+        opinion_gain_monthly_factor = TFA_opinion_gain_monthly_factor
+        defense_bonus_against  = TFA_defense_bonus_against
+        army_core_defence_factor = TFA_army_core_defence_factor
+        cavalry_attack_factor  = TFA_cavalry_attack_factor
+        cavalry_defence_factor  = TFA_cavalry_defence_factor
+        coordination_bonus  = TFA_coordination_bonus
+        drift_defence_factor  = TFA_drift_defence_factor
+}
+ZAZ_balticgerman_resurgence = { #state modifier
+	enable = { always = yes}
+	icon = GFX_modifiers_GER_socialist_movement
+	monthly_population = 2
+}
 ZAZ_eastern_resistance5_state_modifier = { #state modifier
 	enable = { always = yes}
 	icon = GFX_modifiers_GER_socialist_movement
@@ -39,6 +83,15 @@ ZAZ_revolutionary_riots_state_modifier = { #state modifier
 	attrition = 0.2
 	communism_drift = 0.02
 	democratic_drift = 0.02
+}
+ZAZ_political_dissent_modifier = {
+    enable = {
+        always = yes
+    }
+    
+    picture = anti_soviet_pact
+    
+    stability_factor = ZAZ_dissent_penalty
 }
 ZAZ_kleptocracy = {
 	enable = { always = yes }
@@ -554,4 +607,210 @@ KBK_the_ruin_state_modifier = { #STATE MODIFIER
 	local_building_slots_factor = -0.3
 	local_resources = -0.3
 	state_production_speed_buildings_factor = -0.3
+}
+DON_donnomics ={
+	enable = { always = yes }
+	
+	icon = GFX_idea_SOV_fourth_five_year_plan
+		
+		stability_factor = DON_stab
+		consumer_goods_factor = DON_consumergoods
+		production_lack_of_resource_penalty_factor = DON_resourcelackpenalty	
+		industrial_capacity_factory = DON_facout
+		industrial_capacity_dockyard = DON_dockout
+		production_factory_efficiency_gain_factor = DON_effgain
+		production_factory_max_efficiency_factor = DON_maxeff
+		production_factory_start_efficiency_factor = DON_starteff
+		line_change_production_efficiency_factor = DON_line_effchange
+		production_speed_buildings_factor = DON_construct
+		production_speed_arms_factory_factor = DON_milfac_buildspeed
+		production_speed_industrial_complex_factor = DON_civfac_buildspeed
+		production_speed_infrastructure_factor = DON_roadbuild
+		monthly_population = DON_monpop
+		local_building_slots_factor = DON_buildslot
+		research_speed_factor = DON_research
+		local_resources_factor = DON_resourcegain
+		war_support_factor = DON_ws
+		conversion_cost_civ_to_mil_factor = DON_cvmil
+		license_purchase_cost_factor = DON_licensecost
+		global_building_slots = DON_buildslots
+		equipment_conversion_speed = DON_equipconvert
+		air_equipment_upgrade_xp_cost = DON_airxp
+		land_equipment_upgrade_xp_cost = DON_landxp
+		naval_equipment_upgrade_xp_cost = DON_navalxp
+		production_speed_naval_base_factor = DON_navalbuild
+		production_speed_air_base_factor = DON_airbuild
+		production_speed_anti_air_building_factor = DON_aabuild
+		production_speed_bunker_factor = DON_bunkerbuild
+		production_speed_coastal_bunker_factor = DON_coastbuild
+		production_speed_radar_station_factor = DON_radarbuild
+		production_speed_rocket_site_factor = DON_rocketbuild
+		production_speed_nuclear_reactor_factor = DON_nuclearbuild
+		trade_opinion_factor = DON_tradeopinion
+		civilian_intel_to_others_factor = DON_civintel
+		min_export = DON_resmarket
+		fuel_gain_factor = DON_fuelgain
+		fuel_gain_factor_from_states = DON_statefuelgain
+		attrition = DON_attrition
+		supply_consumption_factor = DON_supplyconsump
+		max_fuel_factor = DON_maxfuel
+		army_speed_factor = DON_infrastructure_speed
+		factory_energy_consumption = DON_somuchcoal
+		cic_construction_boost_factor = DON_civbuildspeed
+}
+DON_agrarian_reform_idea ={
+	enable = { always = yes }
+	
+	icon = GFX_idea_SOV_fourth_five_year_plan
+		
+		consumer_goods_factor =  DON_ar_consumer_goods_factor
+		production_factory_start_efficiency_factor = DON_ar_production_factory_start_efficiency_factor
+		local_resources_factor = DON_ar_local_resources_factor
+		monthly_population = DON_ar_monthly_population
+		stability_factor = DON_ar_stability_factor
+		war_support_factor = DON_ar_war_support_factor
+		political_power_factor  = DON_ar_political_power_factor
+		industrial_capacity_factory = DON_ar_industrial_capacity_factory
+		resistance_target = DON_ar_resistance_target
+		production_factory_efficiency_gain_factor = DON_ar_production_factory_efficiency_gain_factor
+		research_speed = DON_ar_research_speed
+		local_resource_gain_efficiency_per_infrastructure = DON_ar_local_resource_gain_efficiency_per_infrastructure
+		trade_opinion_factor = DON_ar_trade_opinion_factor
+}
+DON_army ={
+	enable = { always = yes }
+	
+	icon = GFX_idea_SOV_fourth_five_year_plan
+		
+		army_attack_factor = DON_attack
+		army_defence_factor = DON_defence
+		army_morale_factor = DON_morale
+		army_org_factor = DON_org
+		army_org_regain = DON_orgregain
+		army_morale_recovery_factor = DON_moralerecovery
+		army_strength_factor = DON_strength
+		army_speed_factor = DON_speed
+		army_fuel_consumption_factor = DON_fuelconsump
+		army_fuel_capacity_factor = DON_fuelcap
+		attrition = DON_attrition2
+		max_dig_in = DON_digin
+		max_dig_in_factor = DON_diginfactor
+		dig_in_speed = DON_diginspeed
+		acclimatization_cold_climate_gain_factor = DON_hotgain
+		acclimatization_hot_climate_gain_factor = DON_coldgain
+		dig_in_speed_factor = DON_diginspeedfactor
+		land_reinforce_rate = DON_reinforce
+		breakthrough_factor = DON_breakthrough
+		army_core_attack_factor = DON_coreattack
+		army_core_defence_factor = DON_coredefence
+		pocket_penalty = DON_pocket
+		org_loss_at_low_org_factor = DON_orgloss2
+		max_planning = DON_maxplanning
+		planning_speed = DON_planningspeed
+		experience_loss_factor = DON_exploss
+		experience_gain_army_factor = DON_expgain
+		experience_gain_army_unit_factor = DON_unitexpgain
+		training_time_factor = DON_traintime
+		training_time_army_factor = DON_armytraintime
+		org_loss_when_moving  = DON_orgloss
+		recon_factor = DON_recon
+		cas_damage_reduction = DON_cas_resist
+		intel_from_combat_factor  = DON_intelcombat
+		supply_consumption_factor = DON_supplyconsump1
+		equipment_capture_factor = DON_equipcapture
+		army_infantry_attack_factor = DON_infattack
+		army_infantry_defence_factor = DON_infdefence
+		cavalry_attack_factor = DON_cavattack
+		cavalry_defence_factor = DON_cavdefence
+		motorized_attack_factor = DON_motorattack
+		motorized_defence_factor = DON_motordefence
+		conscription_factor = DON_men
+		coordination_bonus = DON_cords
+		conscription = DON_men2
+		anti_tank_attack_factor = DON_atattack
+		army_artillery_attack_factor = DON_artyattack
+		army_artillery_defence_factor = DON_artydefence
+		army_armor_attack_factor = DON_tankattack
+		army_armor_defence_factor = DON_tankdefence
+		special_forces_attack_factor = DON_sfattack
+		special_forces_defence_factor = DON_sfdefence
+		special_forces_cap = DON_sfcap
+		special_forces_cap_flat = DON_sfcapflat
+		special_forces_training_time_factor = DON_sftraintime
+		terrain_penalty_reduction = DON_terrains
+		grant_medal_cost_factor = DON_medalslop
+		unit_artillery_brigade_design_cost_factor = DON_artycost
+		unit_infantry_design_cost_factor = DON_infcost
+		command_abilities_cost_factor = DON_ability_cost
+		promote_cost_factor = DON_promote_cost
+		mechanized_attack_factor = DON_mech_at
+		mechanized_defence_factor = DON_mech_df
+		initiative_factor = DON_initiative
+		production_speed_rail_way_factor = DON_railbuild
+		mobilization_speed = DON_mob
+		resistance_growth_on_our_occupied_states = DON_resist1
+		resistance_damage_to_garrison_on_our_occupied_states = DON_resist2
+		resistance_decay_on_our_occupied_states   = DON_resist3
+}
+DON_airforce ={
+	enable = { always = yes }
+	
+	icon = GFX_idea_SOV_fourth_five_year_plan
+		
+		air_attack_factor = DON_airattack
+		air_defence_factor = DON_airdefence
+		air_agility_factor = DON_airagility
+		air_range_factor = DON_airrange
+		air_bombing_factor = DON_airbombing
+		air_cas_present_factor = DON_cascoverage
+		air_mission_efficiency = DON_airmissioneff
+		air_interception_detect_factor = DON_airdetect
+		air_superiority_detect_factor = DON_supdetect
+		air_accidents_factor = DON_accidents
+		air_doctrine_cost_factor = DON_airdoctrine
+		air_home_defence_factor = DON_homedefence
+		air_strategic_bomber_night_penalty_factor = DON_nightbombing
+		experience_gain_air_factor = DON_airexpgain
+		experience_gain_air_unit_factor = DON_airunitexp
+		air_training_xp_gain_factor = DON_airtrainingxp
+		ace_generation_chance_factor = DON_acegen
+		air_ace_generation_chance_factor = DON_airacegenmod
+}
+DON_military_structures ={
+	enable = { always = yes }
+	
+	icon = GFX_idea_SOV_fourth_five_year_plan
+		
+		supply_consumption_factor = DON_supplyuse
+		out_of_supply_factor = DON_outofsupply
+		supply_factor = DON_supplyfactor
+		naval_invasion_capacity = DON_invasioncap
+		naval_invasion_penalty = DON_invasionpenalty
+		org_loss_when_moving = DON_moveorgloss
+		combat_width_factor = DON_combatwidth
+		no_supply_grace = DON_nosupplygrace
+		land_night_attack = DON_nightattack
+		fort_attack_factor = DON_fortattack
+		fort_defence_factor = DON_fortdefence
+		required_garrison_factor = DON_garrisonsize
+		resistance_damage_to_garrison_on_our_occupied_states = DON_garrisondamage
+		reassignment_duration_factor  = DON_reassignment_duration_factor
+		river_crossing_factor = DON_river_crossing_factor
+		sickness_chance = DON_sickness_chance
+		skill_bonus_factor = DON_skill_bonus_factor
+		wounded_chance_factor  = DON_wounded_chance_factor
+		command_power_gain_mult = DON_commandgain
+		max_command_power = DON_maxcommand
+		army_attack_factor = DON_armyatt
+		army_defence_factor = DON_armydef
+}
+DON_kuban_cornucopia_modifier = { #STATE MODIFIER
+	enable = { always = yes }
+
+	icon = GFX_modifiers_SOV_armored_battery
+	
+	local_supplies = 0.1
+	local_resources_factor = 0.1
+	monthly_population = 0.15
+	production_speed_infrastructure_factor = 0.03
 }

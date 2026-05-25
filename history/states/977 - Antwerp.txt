@@ -1,7 +1,7 @@
 state = {
 	id = 977
 	name = "STATE_977" # Antwerpen
-	manpower = 1800000
+	manpower = 1254242
 
 	#resources = {
 	#	steel = 10 # was: 48 then 10
@@ -17,9 +17,14 @@ state = {
 		victory_points = { 
 			6598 30 
 		}
-
-		victory_points = { 
-			13068 1 
+		victory_points = {
+			13553 6
+		}
+		victory_points = {
+			13556 5
+		}
+		victory_points = {
+			13557 6
 		}
 
 		buildings = {
@@ -35,7 +40,7 @@ state = {
 	}
 
 	provinces = {
-		6598 9574 13068 11419
+		6598 13068 11419 13551 13552 13553 13554 13555 13556 13557
 	}
 
 	local_supplies = 0.0 

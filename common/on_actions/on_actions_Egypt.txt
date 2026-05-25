@@ -17,4 +17,23 @@ on_actions = {
 			}
 		}
 	}
+on_daily = {
+        effect = {
+            if = {
+                limit = {
+                    tag = ZAZ
+                    has_country_flag = ZAZ_dissent_active
+                }
+                # Calculate combined opposition support
+                set_variable = { ZAZ_dissent_value = party_popularity@communism }
+                add_to_variable = { ZAZ_dissent_value = party_popularity@democratic }
+                
+                # Multiply by -0.5 to get the stability penalty (negative number)
+                set_variable = { ZAZ_dissent_penalty = ZAZ_dissent_value }
+                multiply_variable = { ZAZ_dissent_penalty = -0.5 }
+            }
+        }
+    }
 }
+
+
