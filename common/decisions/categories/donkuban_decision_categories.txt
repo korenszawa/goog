@@ -1,0 +1,16 @@
+DON_tripartite_council_category = {
+	icon = generic_political
+
+	picture = GFX_decision_cat_picture_DON_tripartite_council
+
+	allowed = {
+		original_tag = DON
+	}
+
+	visible = {
+		original_tag = DON
+		NOT = { has_country_flag = DON_council_collapsed }
+	}
+
+	priority = 1000
+}

@@ -1150,7 +1150,7 @@ DON = {
 }
 KUB = {
 	color = rgb { 102 102 153 }
-	color_ui = rgb { 61 61 92 }
+	color_ui = rgb { 102 102 153 }
 }
 DIP = {
 	color = rgb { 125 41 49 }

@@ -1,0 +1,172 @@
+DON_tripartite_council_category = {
+
+
+	DON_address_ukrainian_grievances = {
+		icon = generic_political
+
+		allowed = {
+			original_tag = DON
+		}
+
+		available = {
+			has_political_power > 40
+		}
+
+		visible = {
+			original_tag = DON
+		}
+
+		days_remove = 60
+
+		cost = 40
+
+		complete_effect = {
+			add_to_variable = { var = DON_ukrainian_loyalty value = 5 }
+			add_to_variable = { var = DON_ukrainian_hawkishness value = -3 }
+			add_to_variable = { var = DON_russian_hawkishness value = 2 }
+			add_to_variable = { var = DON_cossack_hawkishness value = 2 }
+		}
+	}
+
+	DON_address_russian_grievances = {
+		icon = generic_political
+
+		allowed = {
+			original_tag = DON
+		}
+
+		available = {
+			has_political_power > 40
+		}
+
+		visible = {
+			original_tag = DON
+		}
+
+		days_remove = 60
+
+		cost = 40
+
+		complete_effect = {
+			add_to_variable = { var = DON_russian_loyalty value = 5 }
+			add_to_variable = { var = DON_russian_hawkishness value = -3 }
+			add_to_variable = { var = DON_ukrainian_hawkishness value = 2 }
+			add_to_variable = { var = DON_cossack_hawkishness value = 2 }
+		}
+	}
+
+	DON_address_cossack_grievances = {
+		icon = generic_political
+
+		allowed = {
+			original_tag = DON
+		}
+
+		available = {
+			has_political_power > 40
+		}
+
+		visible = {
+			original_tag = DON
+		}
+
+		days_remove = 60
+
+		cost = 40
+
+		complete_effect = {
+			add_to_variable = { var = DON_cossack_loyalty value = 5 }
+			add_to_variable = { var = DON_cossack_hawkishness value = -3 }
+			add_to_variable = { var = DON_ukrainian_hawkishness value = 2 }
+			add_to_variable = { var = DON_russian_hawkishness value = 2 }
+		}
+	}
+
+	DON_calm_the_hawkish_voices = {
+		icon = generic_political
+
+		allowed = {
+			original_tag = DON
+		}
+
+		available = {
+			has_political_power > 60
+			has_stability > 0.40
+		}
+
+		visible = {
+			original_tag = DON
+		}
+
+		days_remove = 120
+
+		cost = 60
+
+		complete_effect = {
+			add_to_variable = { var = DON_ukrainian_hawkishness value = -5 }
+			add_to_variable = { var = DON_russian_hawkishness value = -5 }
+			add_to_variable = { var = DON_cossack_hawkishness value = -5 }
+			add_stability = -0.03
+		}
+	}
+
+	DON_tripartite_diplomatic_mission = {
+		icon = generic_political
+
+		allowed = {
+			original_tag = DON
+		}
+
+		available = {
+			has_political_power > 75
+		}
+
+		visible = {
+			original_tag = DON
+		}
+
+		days_remove = 180
+
+		cost = 75
+
+		complete_effect = {
+			add_to_variable = { var = DON_ukrainian_loyalty value = 3 }
+			add_to_variable = { var = DON_russian_loyalty value = 3 }
+			add_to_variable = { var = DON_cossack_loyalty value = 3 }
+			add_stability = 0.02
+		}
+	}
+
+	DON_equalize_the_three_powers = {
+		icon = generic_political
+
+		allowed = {
+			original_tag = DON
+		}
+
+		available = {
+			has_political_power > 100
+		}
+
+		visible = {
+			original_tag = DON
+			OR = {
+				check_variable = { var = DON_ukrainian_influence value = 45 compare = greater_than }
+				check_variable = { var = DON_russian_influence value = 45 compare = greater_than }
+				check_variable = { var = DON_cossack_influence value = 45 compare = greater_than }
+			}
+		}
+
+		days_remove = 180
+
+		cost = 100
+
+		complete_effect = {
+			set_variable = { DON_ukrainian_influence = 33 }
+			set_variable = { DON_russian_influence = 33 }
+			set_variable = { DON_cossack_influence = 34 }
+			add_stability = -0.05
+			add_political_power = -50
+		}
+	}
+}

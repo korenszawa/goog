@@ -2038,6 +2038,140 @@ ideas = {
 				air_mission_efficiency = 0.05
 			}   
 		}
+		DON_airforcefake2 = {
+			picture = GFX_idea_generic_devastated_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				air_attack_factor = 0.05
+				air_defence_factor = 0.05
+				air_agility_factor = 0.05
+				experience_gain_air_factor = 0.05
+				air_ace_generation_chance_factor = 0.05
+				air_training_xp_gain_factor = 0.05
+			}   
+		}
+		KUB_the_second_republic = {
+			picture = GFX_idea_generic_political_support
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain_factor = 0.10
+				party_popularity_stability_factor = 0.1
+			}
+		}
+
+		KUB_black_earth_prosperity = {
+			picture = GFX_idea_generic_agrarian_society
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = -0.05
+				trade_opinion_factor = 0.1
+				monthly_population = 0.25
+				industrial_capacity_factory = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				fuel_gain_factor = 0.05
+			}
+		}
+
+		KUB_shadow_of_kyiv = {
+			picture = GFX_idea_generic_foreign_capital
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_gain = -0.15
+				stability_factor = -0.05
+				war_support_factor = -0.05
+				resistance_target = 0.05
+				ideology_drift_defence_factor = -0.10
+			}
+		}
+
+		KUB_ukrainian_vanguard = {
+			picture = GFX_idea_generic_nationalism
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				resistance_target = -0.05
+				weekly_manpower = 50
+				political_power_gain_factor = 0.05
+				monthly_population = 0.1
+			}
+		}
+		KUB_sons_of_the_black_land = {
+			picture = GFX_idea_generic_army_problem
+ 
+			allowed = {
+				always = no
+			}
+ 
+			allowed_civil_war = {
+				always = yes
+			}
+ 
+			removal_cost = -1
+ 
+			modifier = {
+				army_defence_factor = 0.05
+				max_dig_in = 2
+				dig_in_speed_factor = 0.1
+				resistance_damage_to_garrison_on_our_occupied_states  = 0.1
+				resistance_target_on_our_occupied_states  = 0.1
+				attrition = -0.05
+				supply_consumption_factor = -0.1
+				war_support_factor = 0.06
+				mobilization_speed = 0.10
+			}
+		}
 		ZAZ_european_immigration = {
 			picture = the_war_to_end_all_wars
 		

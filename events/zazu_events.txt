@@ -1529,6 +1529,17 @@ country_event = {
 			add_ideas = DON_cossack_host_reformed
 			add_ideas = disarmed_nation
 			add_ideas = limited_exports
+				set_variable = { var = DON_ukrainian_influence = 33 }
+				set_variable = { var = DON_russian_influence = 33 }
+				set_variable = { var = DON_cossack_influence = 33 }
+				set_variable = { var = DON_ukrainian_loyalty = 33 }
+				set_variable = { var = DON_russian_loyalty = 33 }
+				set_variable = { var = DON_cossack_loyalty = 33 }
+				set_variable = { var = DON_ukrainian_hawkishness = 33 }
+				set_variable = { var = DON_russian_hawkishness = 33 }
+				set_variable = { var = DON_cossack_hawkishness = 33 }
+				set_variable = { var = DON_council_power = 75 }
+				add_dynamic_modifier = { modifier = DON_tripartite_status }
 			load_focus_tree = donkuban_focus
 			every_owned_state = {
 				add_core_of = DON

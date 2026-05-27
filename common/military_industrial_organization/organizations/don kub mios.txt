@@ -1,0 +1,641 @@
+DON_taganrog_aviation_plant = {
+	include = generic_naval_aircraft_organization
+	icon = GFX_idea_DON_taganrog_aviation_plant
+
+	allowed = {
+		original_tag = DON
+	}
+
+	add_trait = {
+		token = DON_mio_trait_maritime_specialist
+		name = DON_mio_trait_maritime_specialist
+		icon = GFX_generic_mio_trait_icon_engineering
+		special_trait_background = yes
+		position = { x = 0 y = 1 }
+
+		visible = {
+			FROM = { original_tag = DON }
+		}
+
+		available = {
+			FROM = {
+				mio:DON_taganrog_aviation_plant = {
+					has_mio_size > 1
+				}
+			}
+		}
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			production_cost_factor = -0.05
+			reliability_factor = 0.05
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+
+	add_trait = {
+		token = DON_mio_trait_seaplane_pioneers
+		name = DON_mio_trait_seaplane_pioneers
+		icon = GFX_generic_mio_trait_icon_aircraft_naval
+		special_trait_background = yes
+		relative_position_id = DON_mio_trait_maritime_specialist
+		position = { x = -1 y = 1 }
+
+		visible = {
+			FROM = { original_tag = DON }
+		}
+
+		available = {
+			FROM = {
+				mio:DON_taganrog_aviation_plant = {
+					has_mio_size > 2
+				}
+				NOT = { has_country_flag = DON_taganrog_naval_strike_path_chosen }
+			}
+		}
+
+		on_complete = {
+			custom_effect_tooltip = generic_trait_will_not_be_available_in_other_organizations
+			FROM = {
+				set_country_flag = DON_taganrog_seaplane_path_chosen
+			}
+		}
+
+		production_bonus = {
+			air_range_factor = 0.10
+			reliability_factor = 0.06
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	add_trait = {
+		token = DON_mio_trait_naval_strike_doctrine
+		name = DON_mio_trait_naval_strike_doctrine
+		icon = GFX_generic_mio_trait_icon_aircraft_strike
+		special_trait_background = yes
+		relative_position_id = DON_mio_trait_maritime_specialist
+		position = { x = 1 y = 1 }
+
+		visible = {
+			FROM = { original_tag = DON }
+		}
+
+		available = {
+			FROM = {
+				mio:DON_taganrog_aviation_plant = {
+					has_mio_size > 2
+				}
+				NOT = { has_country_flag = DON_taganrog_seaplane_path_chosen }
+			}
+		}
+
+		on_complete = {
+			custom_effect_tooltip = generic_trait_will_not_be_available_in_other_organizations
+			FROM = {
+				set_country_flag = DON_taganrog_naval_strike_path_chosen
+			}
+		}
+
+		production_bonus = {
+			naval_strike_attack_factor = 0.08
+			naval_strike_targetting_factor = 0.06
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	add_trait = {
+		token = DON_mio_trait_hull_innovation
+		name = DON_mio_trait_hull_innovation
+		icon = GFX_generic_mio_department_icon_facilities
+		special_trait_background = yes
+		relative_position_id = DON_mio_trait_seaplane_pioneers
+		position = { x = 0 y = 1 }
+
+		visible = {
+			FROM = { original_tag = DON }
+		}
+
+		available = {
+			FROM = {
+				has_country_flag = DON_taganrog_seaplane_path_chosen
+				mio:DON_taganrog_aviation_plant = {
+					has_mio_size > 4
+				}
+			}
+		}
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			reliability_factor = 0.10
+			maximum_speed_factor = 0.05
+			air_range_factor = 0.05
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+
+	add_trait = {
+		token = DON_mio_trait_anti_ship_warfare
+		name = DON_mio_trait_anti_ship_warfare
+		icon = GFX_generic_mio_trait_icon_naval
+		special_trait_background = yes
+		relative_position_id = DON_mio_trait_naval_strike_doctrine
+		position = { x = 0 y = 1 }
+
+		visible = {
+			FROM = { original_tag = DON }
+		}
+
+		available = {
+			FROM = {
+				has_country_flag = DON_taganrog_naval_strike_path_chosen
+				mio:DON_taganrog_aviation_plant = {
+					has_mio_size > 4
+				}
+			}
+		}
+
+		production_bonus = {
+			naval_strike_attack_factor = 0.12
+			air_attack_factor = 0.05
+			reliability_factor = 0.05
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+}
+
+DON_rostselmash = {
+	icon = GFX_idea_DON_rostselmash
+
+	allowed = {
+		original_tag = DON
+	}
+
+	equipment_type = {
+		motorized_equipment
+		support_equipment
+	}
+
+	research_categories = {
+		mio_cat_unit_type_motorized
+		mio_cat_unit_type_support
+	}
+
+	add_trait = {
+		token = DON_mio_trait_agricultural_heritage
+		name = DON_mio_trait_agricultural_heritage
+		icon = GFX_generic_mio_trait_icon_engineering
+		special_trait_background = yes
+		position = { x = 0 y = 1 }
+
+		visible = {
+			FROM = { original_tag = DON }
+		}
+
+		available = {
+			FROM = {
+				mio:DON_rostselmash = {
+					has_mio_size > 1
+				}
+			}
+		}
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			production_cost_factor = -0.05
+			reliability_factor = 0.05
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+
+	add_trait = {
+		token = DON_mio_trait_mass_production_lines
+		name = DON_mio_trait_mass_production_lines
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		special_trait_background = yes
+		relative_position_id = DON_mio_trait_agricultural_heritage
+		position = { x = -1 y = 1 }
+
+		visible = {
+			FROM = { original_tag = DON }
+		}
+
+		available = {
+			FROM = {
+				mio:DON_rostselmash = {
+					has_mio_size > 2
+				}
+				NOT = { has_country_flag = DON_rostselmash_rugged_design_path_chosen }
+			}
+		}
+
+		on_complete = {
+			custom_effect_tooltip = generic_trait_will_not_be_available_in_other_organizations
+			FROM = {
+				set_country_flag = DON_rostselmash_mass_production_path_chosen
+			}
+		}
+
+		production_bonus = {
+			production_cost_factor = -0.08
+			production_resource_need_factor = -0.05
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	add_trait = {
+		token = DON_mio_trait_rugged_design
+		name = DON_mio_trait_rugged_design
+		icon = GFX_generic_mio_trait_icon_armored
+		special_trait_background = yes
+		relative_position_id = DON_mio_trait_agricultural_heritage
+		position = { x = 1 y = 1 }
+
+		visible = {
+			FROM = { original_tag = DON }
+		}
+
+		available = {
+			FROM = {
+				mio:DON_rostselmash = {
+					has_mio_size > 2
+				}
+				NOT = { has_country_flag = DON_rostselmash_mass_production_path_chosen }
+			}
+		}
+
+		on_complete = {
+			custom_effect_tooltip = generic_trait_will_not_be_available_in_other_organizations
+			FROM = {
+				set_country_flag = DON_rostselmash_rugged_design_path_chosen
+			}
+		}
+
+		production_bonus = {
+			reliability_factor = 0.10
+			production_cost_factor = -0.03
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	add_trait = {
+		token = DON_mio_trait_continental_logistics
+		name = DON_mio_trait_continental_logistics
+		icon = GFX_generic_mio_department_icon_facilities
+		special_trait_background = yes
+		relative_position_id = DON_mio_trait_mass_production_lines
+		position = { x = 0 y = 1 }
+
+		visible = {
+			FROM = { original_tag = DON }
+		}
+
+		available = {
+			FROM = {
+				has_country_flag = DON_rostselmash_mass_production_path_chosen
+				mio:DON_rostselmash = {
+					has_mio_size > 4
+				}
+			}
+		}
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			production_cost_factor = -0.08
+			production_resource_need_factor = -0.08
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+
+	add_trait = {
+		token = DON_mio_trait_steppe_tested
+		name = DON_mio_trait_steppe_tested
+		icon = GFX_generic_mio_trait_icon_motorized
+		special_trait_background = yes
+		relative_position_id = DON_mio_trait_rugged_design
+		position = { x = 0 y = 1 }
+
+		visible = {
+			FROM = { original_tag = DON }
+		}
+
+		available = {
+			FROM = {
+				has_country_flag = DON_rostselmash_rugged_design_path_chosen
+				mio:DON_rostselmash = {
+					has_mio_size > 4
+				}
+			}
+		}
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			reliability_factor = 0.12
+			production_cost_factor = -0.05
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+}
+
+DON_don_cossack_armsmiths = {
+	icon = GFX_idea_DON_don_cossack_armsmiths
+
+	allowed = {
+		original_tag = DON
+	}
+
+	equipment_type = {
+		infantry_weapons
+	}
+
+	research_categories = {
+		mio_cat_unit_type_infantry
+	}
+
+	initial_trait = {
+		name = DON_don_cossack_armsmiths_cossack_craft
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			reliability_factor = 0.08
+			production_cost_factor = -0.05
+		}
+	}
+
+	trait = {
+		name = DON_don_cossack_armsmiths_cavalry_arms
+
+		position = { x = 0 y = 1 }
+
+		relative_position_id = DON_don_cossack_armsmiths_cossack_craft
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+
+		production_bonus = {
+			soft_attack_factor = 0.05
+			reliability_factor = 0.05
+		}
+	}
+
+	trait = {
+		name = DON_don_cossack_armsmiths_partisan_weapons
+
+		position = { x = 0 y = 1 }
+
+		relative_position_id = DON_don_cossack_armsmiths_cavalry_arms
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			production_cost_factor = -0.10
+			reliability_factor = 0.05
+			soft_attack_factor = 0.05
+		}
+	}
+}
+KUB_yeysk_aviation_school = {
+	icon = GFX_idea_KUB_yeysk_aviation_school
+
+	allowed = {
+		original_tag = KUB
+	}
+
+	equipment_type = {
+		fighter
+		cas_airframe
+	}
+
+	research_categories = {
+		mio_cat_unit_type_fighter
+		mio_cat_unit_type_cas
+	}
+
+	initial_trait = {
+		name = KUB_yeysk_aviation_school_pilot_academy
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			reliability_factor = 0.06
+			production_cost_factor = -0.05
+		}
+	}
+
+	trait = {
+		name = KUB_yeysk_aviation_school_light_aircraft_design
+
+		position = { x = 0 y = 1 }
+
+		relative_position_id = KUB_yeysk_aviation_school_pilot_academy
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+
+		production_bonus = {
+			maximum_speed_factor = 0.05
+			production_cost_factor = -0.06
+			air_agility_factor = 0.05
+		}
+	}
+
+	trait = {
+		name = KUB_yeysk_aviation_school_ground_support_doctrine
+
+		position = { x = 0 y = 1 }
+
+		relative_position_id = KUB_yeysk_aviation_school_light_aircraft_design
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			air_ground_attack_factor = 0.08
+			reliability_factor = 0.05
+			production_cost_factor = -0.05
+		}
+	}
+}
+
+KUB_krasnodar_machinery_cooperative = {
+	icon = GFX_idea_KUB_krasnodar_machinery_cooperative
+
+	allowed = {
+		original_tag = KUB
+	}
+
+	equipment_type = {
+		motorized_equipment
+	}
+
+	research_categories = {
+		mio_cat_unit_type_motorized
+	}
+
+	initial_trait = {
+		name = KUB_krasnodar_machinery_cooperative_agricultural_base
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			reliability_factor = 0.08
+			production_cost_factor = -0.06
+		}
+	}
+
+	trait = {
+		name = KUB_krasnodar_machinery_cooperative_rural_networks
+
+		position = { x = 0 y = 1 }
+
+		relative_position_id = KUB_krasnodar_machinery_cooperative_agricultural_base
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+
+		production_bonus = {
+			production_resource_need_factor = -0.08
+			reliability_factor = 0.05
+		}
+	}
+
+	trait = {
+		name = KUB_krasnodar_machinery_cooperative_kuban_engineering
+
+		position = { x = 0 y = 1 }
+
+		relative_position_id = KUB_krasnodar_machinery_cooperative_rural_networks
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+			military_industrial_organization_design_team_change_penalty_factor = -0.10
+		}
+
+		production_bonus = {
+			production_cost_factor = -0.10
+			production_resource_need_factor = -0.05
+		}
+	}
+}
+
+KUB_kuban_peoples_arsenal = {
+	icon = GFX_idea_KUB_kuban_peoples_arsenal
+
+	allowed = {
+		original_tag = KUB
+	}
+
+	equipment_type = {
+		infantry_weapons
+	}
+
+	research_categories = {
+		mio_cat_unit_type_infantry
+	}
+
+	initial_trait = {
+		name = KUB_kuban_peoples_arsenal_peoples_armory
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			production_cost_factor = -0.08
+			reliability_factor = 0.05
+		}
+	}
+
+	trait = {
+		name = KUB_kuban_peoples_arsenal_defenders_of_the_black_earth
+
+		position = { x = 0 y = 1 }
+
+		relative_position_id = KUB_kuban_peoples_arsenal_peoples_armory
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+
+		production_bonus = {
+			defense_factor = 0.06
+			reliability_factor = 0.05
+			production_cost_factor = -0.05
+		}
+	}
+
+	trait = {
+		name = KUB_kuban_peoples_arsenal_partisan_foundry
+
+		position = { x = 0 y = 1 }
+
+		relative_position_id = KUB_kuban_peoples_arsenal_defenders_of_the_black_earth
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			production_cost_factor = -0.10
+			soft_attack_factor = 0.06
+			reliability_factor = 0.05
+		}
+	}
+}

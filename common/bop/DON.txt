@@ -1,0 +1,139 @@
+DON_balance_of_power = {
+	initial_value = 15.0
+	left_side = DON_positive_public_support	
+	right_side = DON_negative_public_support
+	decision_category = YAK_balance_of_power_category
+
+#### POSITIVE SUPPORT ####
+	side = {
+		id = DON_positive_public_support	
+		icon = GFX_bop_DEN_welfare_side
+
+		range = {
+			id = DON_pos_support_low_range
+			min = -0.25
+			max = -0
+			modifier = {
+				stability_factor = 0.02
+			}
+			on_activate = {
+				power_balance_weekly = -0.002
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = DON_pos_support_medium_range
+			min = -0.5
+			max = -0.25
+			modifier = {
+				stability_factor = 0.04
+			}
+			on_activate = {
+				power_balance_weekly = -0.004
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = DON_pos_support_high_range
+			min = -0.85
+			max = -0.5
+			modifier = {
+				stability_factor = 0.06
+			}
+			on_activate = {
+				power_balance_weekly = -0.008
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = DON_pos_support_veryhigh_range
+			min = -1
+			max = -0.85
+			modifier = {
+				stability_factor = 0.08
+			}
+			on_activate = {
+				power_balance_weekly = -0.01
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+	}
+
+#### POSITIVE SUPPORT ####
+	side = {
+		id = DON_negative_public_support	
+		icon = GFX_bop_DEN_warfare_side
+
+		range = {
+			id = DON_neg_support_low_range
+			min = 0
+			max = 0.25
+			modifier = {
+				stability_factor = -0.02
+				}
+			on_activate = {
+				power_balance_weekly = -0.002
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = DON_neg_support_medium_range
+			min = 0.25
+			max = 0.5
+			modifier = {
+				stability_factor = -0.04
+				}
+			on_activate = {
+				power_balance_weekly = -0.004
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = DON_neg_support_high_range
+			min = 0.5
+			max = 0.85
+			modifier = {
+				stability_factor = -0.06
+				}
+			on_activate = {
+				power_balance_weekly = -0.008
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+		range = {
+			id = DON_neg_support_veryhigh_range
+			min = 0.85
+			max = 1
+			modifier = {
+				stability_factor = -0.1
+				}
+			on_activate = {
+				power_balance_weekly = -0.01
+			}
+			on_deactivate = {
+			
+			}
+
+		}
+}

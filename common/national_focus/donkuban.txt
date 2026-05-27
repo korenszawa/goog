@@ -12,7 +12,7 @@ focus_tree = {
 	
 	default = no
 	
-	continuous_focus_position = { x = 20 y = -8 }
+	continuous_focus_position = { x = 1575 y = 880	}
 
 	focus = {
 		id = DON_land_of_three_nations
@@ -20,8 +20,8 @@ focus_tree = {
 		x = 10
 		y = 1
 		
-		cost = 4
-		
+		cost = 20
+		cancelable = no
 		available = {	
 		}		
 		bypass = {
@@ -29,6 +29,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		select_effect = {
+			country_event = don_event.2
+		}
 		completion_reward = {
 			add_war_support = 0.1
 		}
@@ -2803,8 +2806,7 @@ ai_will_do = {	factor = 1	}
 		
 		cost = 4
 		relative_position_id = DON_small_arms_acquisition	
-		prerequisite = { focus = DON_small_arms_acquisition }
-		prerequisite = { focus = DON_cossack_will }
+		prerequisite = { focus = DON_small_arms_acquisition focus = DON_cossack_will }
 		bypass = {
 		}
 		cancel_if_invalid = yes
@@ -3364,14 +3366,14 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			effect_tooltip = {
-				add_ideas = DON_airforcefake
-			}
-			hidden_effect = {
-				add_dynamic_modifier = { modifier = DON_airforce }
+				swap_ideas = {
+					remove_idea = DON_airforcefake
+					add_idea = DON_airforcefake2
 				}
-			add_to_variable = {DON_airattack = 0.05}
-			add_to_variable = {DON_airdefence = 0.05}
-			add_to_variable = {DON_airagility = 0.05}
+			}
+			add_to_variable = {DON_airtrainingxp = 0.05}
+			add_to_variable = {DON_airexpgain = 0.05}
+			add_to_variable = {DON_acegenmod = 0.05}
 		}
 ai_will_do = {	factor = 1	}
 	}

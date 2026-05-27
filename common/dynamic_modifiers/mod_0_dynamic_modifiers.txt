@@ -771,10 +771,8 @@ DON_airforce ={
 		air_home_defence_factor = DON_homedefence
 		air_strategic_bomber_night_penalty_factor = DON_nightbombing
 		experience_gain_air_factor = DON_airexpgain
-		experience_gain_air_unit_factor = DON_airunitexp
 		air_training_xp_gain_factor = DON_airtrainingxp
-		ace_generation_chance_factor = DON_acegen
-		air_ace_generation_chance_factor = DON_airacegenmod
+		air_ace_generation_chance_factor = DON_acegenmod
 }
 DON_military_structures ={
 	enable = { always = yes }
@@ -784,8 +782,6 @@ DON_military_structures ={
 		supply_consumption_factor = DON_supplyuse
 		out_of_supply_factor = DON_outofsupply
 		supply_factor = DON_supplyfactor
-		naval_invasion_capacity = DON_invasioncap
-		naval_invasion_penalty = DON_invasionpenalty
 		org_loss_when_moving = DON_moveorgloss
 		combat_width_factor = DON_combatwidth
 		no_supply_grace = DON_nosupplygrace
@@ -803,6 +799,13 @@ DON_military_structures ={
 		max_command_power = DON_maxcommand
 		army_attack_factor = DON_armyatt
 		army_defence_factor = DON_armydef
+}
+DON_tripartite_status ={
+	enable = { always = yes }
+	
+	icon = GFX_idea_SOV_fourth_five_year_plan
+		
+		stability_factor = DON_tp_stability
 }
 DON_kuban_cornucopia_modifier = { #STATE MODIFIER
 	enable = { always = yes }
