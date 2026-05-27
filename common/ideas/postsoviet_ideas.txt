@@ -57,6 +57,53 @@ ideas = {
 				surrender_limit = -0.3
 			}
 		}
+		DON_tripartite_strains = {
+			picture = GFX_idea_generic_dysfunctional_government
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.2
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				consumer_goods_factor = 0.05
+				research_speed = -0.05
+				surrender_limit = -0.2
+			}
+		}
+		DON_tripartite_issues = {
+			picture = GFX_idea_generic_dysfunctional_government
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.1
+				stability_factor = -0.05
+				war_support_factor = -0.05
+				research_speed = -0.05
+				surrender_limit = -0.1
+			}
+		}
 		DON_postwar_devastation = {
 			picture = GFX_idea_generic_devastated_industry
 		

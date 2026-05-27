@@ -800,12 +800,20 @@ DON_military_structures ={
 		army_attack_factor = DON_armyatt
 		army_defence_factor = DON_armydef
 }
-DON_tripartite_status ={
+DON_tripartite_status = {
+    icon = GFX_idea_generic_political_support
+    
+    stability_factor                  = var:DON_hawkishness_stability_penalty
+    party_popularity_stability_factor = var:DON_council_power_stability_bonus
+}
+DON_constitution_idea ={
 	enable = { always = yes }
 	
 	icon = GFX_idea_SOV_fourth_five_year_plan
 		
-		stability_factor = DON_tp_stability
+		stability_factor = DON_cons_stability
+		political_power_gain = DON_cons_ppgain
+		consumer_goods_factor = DON_cons_cg
 }
 DON_kuban_cornucopia_modifier = { #STATE MODIFIER
 	enable = { always = yes }
@@ -816,4 +824,42 @@ DON_kuban_cornucopia_modifier = { #STATE MODIFIER
 	local_resources_factor = 0.1
 	monthly_population = 0.15
 	production_speed_infrastructure_factor = 0.03
+}
+
+DON_ukrainian_unrest = {
+    icon = GFX_idea_generic_political_support
+    
+    local_recruitable_population_factor    = -0.15
+    local_factories                        = -0.10
+    local_supplies                         = -0.15
+    state_production_speed_buildings_factor = -0.20
+}
+
+DON_russian_unrest = {
+    icon = GFX_idea_generic_political_support
+    
+    local_recruitable_population_factor    = -0.15
+    local_factories                        = -0.10
+    local_supplies                         = -0.15
+    state_production_speed_buildings_factor = -0.20
+}
+
+DON_cossack_unrest = {
+    icon = GFX_idea_generic_political_support
+    
+    local_recruitable_population_factor    = -0.20
+    local_factories                        = -0.05
+    local_supplies                         = -0.20
+    state_production_speed_buildings_factor = -0.15
+}
+
+DON_demilitarized_zone = {
+    icon = GFX_idea_generic_political_support
+    
+    local_factories = -0.50
+    local_supplies = -0.50
+	local_manpower = -0.95
+    state_resources_factor = -0.30
+    state_production_speed_buildings_factor = -1.00
+    local_org_loss_when_moving = 1.00
 }

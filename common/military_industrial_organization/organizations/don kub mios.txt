@@ -183,7 +183,6 @@ DON_taganrog_aviation_plant = {
 		}
 	}
 }
-
 DON_rostselmash = {
 	icon = GFX_idea_DON_rostselmash
 
@@ -226,7 +225,6 @@ DON_rostselmash = {
 
 		production_bonus = {
 			production_cost_factor = -0.05
-			reliability_factor = 0.05
 		}
 
 		ai_will_do = {
@@ -263,8 +261,8 @@ DON_rostselmash = {
 		}
 
 		production_bonus = {
-			production_cost_factor = -0.08
-			production_resource_need_factor = -0.05
+			production_capacity_factor = 0.08
+			production_cost_factor = -0.03
 		}
 
 		ai_will_do = {
@@ -301,8 +299,8 @@ DON_rostselmash = {
 		}
 
 		production_bonus = {
-			reliability_factor = 0.10
-			production_cost_factor = -0.03
+			production_resource_need_factor = -0.08
+			production_cost_factor = -0.02
 		}
 
 		ai_will_do = {
@@ -336,8 +334,8 @@ DON_rostselmash = {
 		}
 
 		production_bonus = {
-			production_cost_factor = -0.08
-			production_resource_need_factor = -0.08
+			production_capacity_factor = 0.12
+			production_cost_factor = -0.05
 		}
 
 		ai_will_do = {
@@ -371,7 +369,7 @@ DON_rostselmash = {
 		}
 
 		production_bonus = {
-			reliability_factor = 0.12
+			production_resource_need_factor = -0.12
 			production_cost_factor = -0.05
 		}
 

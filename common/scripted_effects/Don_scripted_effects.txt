@@ -1,0 +1,11 @@
+DON_clamp_tripartite_vars = {
+    clamp_variable = { var = DON_ukrainian_influence    min = 0 max = 100 }
+    clamp_variable = { var = DON_russian_influence      min = 0 max = 100 }
+    clamp_variable = { var = DON_cossack_influence      min = 0 max = 100 }
+    clamp_variable = { var = DON_ukrainian_loyalty      min = 0 max = 100 }
+    clamp_variable = { var = DON_russian_loyalty        min = 0 max = 100 }
+    clamp_variable = { var = DON_cossack_loyalty        min = 0 max = 100 }
+    clamp_variable = { var = DON_ukrainian_hawkishness  min = 0 max = 100 }
+    clamp_variable = { var = DON_russian_hawkishness    min = 0 max = 100 }
+    clamp_variable = { var = DON_cossack_hawkishness    min = 0 max = 100 }
+}

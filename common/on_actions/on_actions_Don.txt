@@ -1,17 +1,256 @@
 on_actions = {
 	on_startup = {
 		effect = {
-				set_variable = { var = DON_ukrainian_influence = 33 }
-				set_variable = { var = DON_russian_influence = 33 }
-				set_variable = { var = DON_cossack_influence = 33 }
-				set_variable = { var = DON_ukrainian_loyalty = 33 }
-				set_variable = { var = DON_russian_loyalty = 33 }
-				set_variable = { var = DON_cossack_loyalty = 33 }
-				set_variable = { var = DON_ukrainian_hawkishness = 33 }
-				set_variable = { var = DON_russian_hawkishness = 33 }
-				set_variable = { var = DON_cossack_hawkishness = 33 }
-				set_variable = { var = DON_council_power = 75 }
+			DON = {
+				set_variable = { DON_ukrainian_influence = 33 }
+				set_variable = { DON_russian_influence = 33 }
+				set_variable = { DON_cossack_influence = 34 }
+				set_variable = { DON_ukrainian_loyalty = 50 }
+				set_variable = { DON_russian_loyalty = 45 }
+				set_variable = { DON_cossack_loyalty = 55 }
+				set_variable = { DON_ukrainian_hawkishness = 30 }
+				set_variable = { DON_russian_hawkishness = 40 }
+				set_variable = { DON_cossack_hawkishness = 45 }
+				set_variable = { DON_council_power = 75 }
 				add_dynamic_modifier = { modifier = DON_tripartite_status }
+			}
+        
+				235 = { set_state_flag = DON_ukrainian_region }
+				234 = { set_state_flag = DON_ukrainian_region }
+				1048 = { set_state_flag = DON_russian_region }
+				218 = { set_state_flag = DON_russian_region }
+				245 = { set_state_flag = DON_cossack_region }
+				238 = { set_state_flag = DON_cossack_region }
+
 		}
 	}
+	on_daily = {
+		DON = {
+	    clamp_variable = { var = DON_ukrainian_influence    min = 0 max = 100 }
+		clamp_variable = { var = DON_russian_influence      min = 0 max = 100 }
+		clamp_variable = { var = DON_cossack_influence      min = 0 max = 100 }
+		clamp_variable = { var = DON_ukrainian_loyalty      min = 0 max = 100 }
+		clamp_variable = { var = DON_russian_loyalty        min = 0 max = 100 }
+		clamp_variable = { var = DON_cossack_loyalty        min = 0 max = 100 }
+		clamp_variable = { var = DON_ukrainian_hawkishness  min = 0 max = 100 }
+		clamp_variable = { var = DON_russian_hawkishness    min = 0 max = 100 }
+		clamp_variable = { var = DON_cossack_hawkishness    min = 0 max = 100 }
+		}
+    effect = {
+        every_country = {
+            limit = { original_tag = DON }
+            
+            set_variable = { DON_total_hawkishness = DON_ukrainian_hawkishness }
+            add_to_variable = { DON_total_hawkishness = DON_russian_hawkishness }
+            add_to_variable = { DON_total_hawkishness = DON_cossack_hawkishness }
+            
+            set_variable = { DON_hawkishness_stability_penalty = DON_total_hawkishness }
+            multiply_variable = { DON_hawkishness_stability_penalty = -0.01 }
+            
+           
+			}
+		}	
+    effect = {
+        every_country = {
+            limit = { original_tag = DON }
+            
+            # Total hawkishness
+            set_variable = { DON_total_hawkishness = DON_ukrainian_hawkishness }
+            add_to_variable = { DON_total_hawkishness = DON_russian_hawkishness }
+            add_to_variable = { DON_total_hawkishness = DON_cossack_hawkishness }
+            
+            # Hawkishness → stability penalty
+            set_variable = { DON_hawkishness_stability_penalty = DON_total_hawkishness }
+            multiply_variable = { DON_hawkishness_stability_penalty = -0.001 }
+            
+            # Council Power → party popularity stability bonus
+            set_variable = { DON_council_power_stability_bonus = DON_council_power }
+            multiply_variable = { DON_council_power_stability_bonus = 0.003 }
+            
+            # (clamp call, unrest check, decore check, etc.)
+			}
+		}
+	}
+on_weekly = {
+    effect = {
+        every_country = {
+            limit = { original_tag = DON }
+            
+            # UNREST MODIFIERS (55+ hawkishness)
+            
+            # Ukrainian unrest
+            if = {
+                limit = { check_variable = { DON_ukrainian_hawkishness > 55 } }
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_ukrainian_region
+                        NOT = { has_dynamic_modifier = { modifier = DON_ukrainian_unrest } }
+                    }
+                    add_dynamic_modifier = { modifier = DON_ukrainian_unrest }
+                }
+            }
+            if = {
+                limit = { check_variable = { DON_ukrainian_hawkishness < 45 } }
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_ukrainian_region
+                        has_dynamic_modifier = { modifier = DON_ukrainian_unrest }
+                    }
+                    remove_dynamic_modifier = { modifier = DON_ukrainian_unrest }
+                }
+            }
+            
+            # Russian unrest
+            if = {
+                limit = { check_variable = { DON_russian_hawkishness > 55 } }
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_russian_region
+                        NOT = { has_dynamic_modifier = { modifier = DON_russian_unrest } }
+                    }
+                    add_dynamic_modifier = { modifier = DON_russian_unrest }
+                }
+            }
+            if = {
+                limit = { check_variable = { DON_russian_hawkishness < 45 } }
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_russian_region
+                        has_dynamic_modifier = { modifier = DON_russian_unrest }
+                    }
+                    remove_dynamic_modifier = { modifier = DON_russian_unrest }
+                }
+            }
+            
+            # Cossack unrest
+            if = {
+                limit = { check_variable = { DON_cossack_hawkishness > 55 } }
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_cossack_region
+                        NOT = { has_dynamic_modifier = { modifier = DON_cossack_unrest } }
+                    }
+                    add_dynamic_modifier = { modifier = DON_cossack_unrest }
+                }
+            }
+            if = {
+                limit = { check_variable = { DON_cossack_hawkishness < 45 } }
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_cossack_region
+                        has_dynamic_modifier = { modifier = DON_cossack_unrest }
+                    }
+                    remove_dynamic_modifier = { modifier = DON_cossack_unrest }
+                }
+            }
+            
+            # DECORING + DEMILITARIZATION (85+ hawkishness)
+            
+            # Ukrainian decoring
+            if = {
+                limit = {
+                    check_variable = { DON_ukrainian_hawkishness > 85 }
+                    NOT = { has_country_flag = DON_ukrainian_decored }
+                }
+                set_country_flag = DON_ukrainian_decored
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_ukrainian_region
+                        is_core_of = DON
+                    }
+                    remove_core_of = DON
+                    add_dynamic_modifier = { modifier = DON_demilitarized_zone }
+                    set_demilitarized_zone = yes
+                }
+            }
+            # Ukrainian recoring (under 70)
+            if = {
+                limit = {
+                    check_variable = { DON_ukrainian_hawkishness < 70 }
+                    has_country_flag = DON_ukrainian_decored
+                }
+                clr_country_flag = DON_ukrainian_decored
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_ukrainian_region
+                        NOT = { is_core_of = DON }
+                    }
+                    add_core_of = DON
+                    remove_dynamic_modifier = { modifier = DON_demilitarized_zone }
+                    set_demilitarized_zone = no
+                }
+            }
+            
+            # Russian decoring
+            if = {
+                limit = {
+                    check_variable = { DON_russian_hawkishness > 85 }
+                    NOT = { has_country_flag = DON_russian_decored }
+                }
+                set_country_flag = DON_russian_decored
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_russian_region
+                        is_core_of = DON
+                    }
+                    remove_core_of = DON
+                    add_dynamic_modifier = { modifier = DON_demilitarized_zone }
+                    set_demilitarized_zone = yes
+                }
+            }
+            # Russian recoring (under 70)
+            if = {
+                limit = {
+                    check_variable = { DON_russian_hawkishness < 70 }
+                    has_country_flag = DON_russian_decored
+                }
+                clr_country_flag = DON_russian_decored
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_russian_region
+                        NOT = { is_core_of = DON }
+                    }
+                    add_core_of = DON
+                    remove_dynamic_modifier = { modifier = DON_demilitarized_zone }
+                    set_demilitarized_zone = no
+                }
+            }
+            
+            # Cossack decoring
+            if = {
+                limit = {
+                    check_variable = { DON_cossack_hawkishness > 85 }
+                    NOT = { has_country_flag = DON_cossack_decored }
+                }
+                set_country_flag = DON_cossack_decored
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_cossack_region
+                        is_core_of = DON
+                    }
+                    remove_core_of = DON
+                    add_dynamic_modifier = { modifier = DON_demilitarized_zone }
+                    set_demilitarized_zone = yes
+                }
+            }
+            # Cossack recoring (under 70)
+            if = {
+                limit = {
+                    check_variable = { DON_cossack_hawkishness < 70 }
+                    has_country_flag = DON_cossack_decored
+                }
+                clr_country_flag = DON_cossack_decored
+                every_owned_state = {
+                    limit = {
+                        has_state_flag = DON_cossack_region
+                        NOT = { is_core_of = DON }
+                    }
+                    add_core_of = DON
+                    remove_dynamic_modifier = { modifier = DON_demilitarized_zone }
+                    set_demilitarized_zone = no
+                }
+            }
+        }
+    }
+}
 }

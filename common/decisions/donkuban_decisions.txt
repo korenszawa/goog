@@ -21,10 +21,41 @@ DON_tripartite_council_category = {
 		cost = 40
 
 		complete_effect = {
-			add_to_variable = { var = DON_ukrainian_loyalty value = 5 }
-			add_to_variable = { var = DON_ukrainian_hawkishness value = -3 }
-			add_to_variable = { var = DON_russian_hawkishness value = 2 }
-			add_to_variable = { var = DON_cossack_hawkishness value = 2 }
+			add_to_variable = {
+				var = DON_ukrainian_influence
+				value = 1
+				tooltip = UKR_add_1_to_I_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_loyalty
+				value = 3
+				tooltip = UKR_add_3_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness
+				value = -2
+				tooltip = UKR_subtract_2_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_loyalty
+				value = -2
+				tooltip = RUS_subtract_2_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness
+				value = 1
+				tooltip = RUS_add_1_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = -2
+				tooltip = CSK_subtract_2_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness
+				value = 1
+				tooltip = CSK_add_1_to_H_tt
+			}
 		}
 	}
 

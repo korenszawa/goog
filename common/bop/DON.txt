@@ -2,7 +2,7 @@ DON_balance_of_power = {
 	initial_value = 15.0
 	left_side = DON_positive_public_support	
 	right_side = DON_negative_public_support
-	decision_category = YAK_balance_of_power_category
+	decision_category = DON_balance_of_power_category
 
 #### POSITIVE SUPPORT ####
 	side = {
