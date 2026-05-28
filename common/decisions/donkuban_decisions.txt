@@ -246,42 +246,43 @@ DON_hold_peoples_assembly = {
     
     cost = 35
     days_re_enable = 45
+	fire_only_once = no
     
     complete_effect = {
         add_power_balance_value = {
 			id = DON_balance_of_power
-			value = -0.05
+			value = -0.04
 		}
         add_stability = 0.02
 			add_to_variable = {
 				var = DON_ukrainian_loyalty
-				value = 4
-				tooltip = UKR_add_4_to_L_tt
+				value = 3
+				tooltip = UKR_add_3_to_L_tt
 			}
 			add_to_variable = {
 				var = DON_ukrainian_hawkishness
-				value = -4
-				tooltip = UKR_subtract_4_to_H_tt
+				value = -2
+				tooltip = UKR_subtract_2_to_H_tt
 			}
 			add_to_variable = {
 				var = DON_russian_loyalty
-				value = 4
-				tooltip = RUS_add_4_to_L_tt
+				value = 3
+				tooltip = RUS_add_3_to_L_tt
 			}
 			add_to_variable = {
 				var = DON_russian_hawkishness
-				value = -4
-				tooltip = RUS_subtract_4_to_H_tt
+				value = -2
+				tooltip = RUS_subtract_2_to_H_tt
 			}
 			add_to_variable = {
 				var = DON_cossack_loyalty
-				value = 4
-				tooltip = CSK_add_4_to_L_tt
+				value = 3
+				tooltip = CSK_add_3_to_L_tt
 			}
 			add_to_variable = {
 				var = DON_cossack_hawkishness
-				value = -4
-				tooltip = CSK_subtract_4_to_H_tt
+				value = -2
+				tooltip = CSK_subtract_2_to_H_tt
 			}
     }
 }
@@ -294,20 +295,53 @@ DON_emergency_grain_distribution = {
         has_country_flag = DON_reconstruction_active
     }
     available = {
-        has_political_power > 20
+        has_political_power > 45
     }
     
-    cost = 20
+    cost = 45
     days_re_enable = 30
+	days_remove = 21
+	fire_only_once = no
+	modifier = {
+		consumer_goods_factor = 0.2
+		political_power_gain = -0.1
+	}
     
-    complete_effect = {
+    remove_effect = {
         add_power_balance_value = {
 			id = DON_balance_of_power
-			value = -0.03
+			value = -0.06
 		}
-        add_to_variable = { DON_ukrainian_loyalty = 2 }
-        add_to_variable = { DON_russian_loyalty = 2 }
-        add_to_variable = { DON_cossack_loyalty = 2 }
+			add_to_variable = {
+				var = DON_ukrainian_loyalty
+				value = 5
+				tooltip = UKR_add_5_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness
+				value = -5
+				tooltip = UKR_subtract_5_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_loyalty
+				value = 5
+				tooltip = RUS_add_5_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness
+				value = -5
+				tooltip = RUS_subtract_5_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = 5
+				tooltip = CSK_add_5_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness
+				value = -3
+				tooltip = CSK_subtract_5_to_H_tt
+			}
         DON_clamp_tripartite_vars = yes
     }
 }
@@ -324,18 +358,93 @@ DON_censor_the_pamphleteers = {
     }
     
     cost = 25
-    days_re_enable = 60
-    
-    complete_effect = {
-        add_dynamic_modifier = {
-            modifier = DON_censorship_active
-            days = 60
-        }
-        add_to_variable = { DON_ukrainian_hawkishness = 3 }
-        add_to_variable = { DON_russian_hawkishness = 3 }
-        add_to_variable = { DON_cossack_hawkishness = 3 }
-        DON_clamp_tripartite_vars = yes
-    }
+    days_re_enable = 30
+	days_remove = 25
+	fire_only_once = no
+    modifier = {
+		stability_factor = 0.03
+		political_power_gain = 0.05			
+		}
+    remove_effect = {
+		random_list = {
+		65 = {
+				add_stability = 0.02
+				add_to_variable = {
+					var = DON_ukrainian_loyalty
+					value = 3
+					tooltip = UKR_add_3_to_L_tt
+				}
+				add_to_variable = {
+					var = DON_russian_loyalty
+					value = 3
+					tooltip = RUS_add_3_to_L_tt
+				}	
+				add_to_variable = {
+					var = DON_cossack_loyalty
+					value = 3
+					tooltip = CSK_add_3_to_L_tt
+				}	
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = -0.08
+		}
+			}
+		20 = {
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness
+				value = 3
+				tooltip = UKR_add_3_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness
+				value = 3
+				tooltip = RUS_add_3_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness
+				value = 3
+				tooltip = CSK_add_3_to_H_tt
+			}
+		}
+		15 = {
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness
+				value = 4
+				tooltip = UKR_add_4_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness
+				value = 4
+				tooltip = RUS_add_4_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness
+				value = 4
+				tooltip = CSK_add_4_to_H_tt
+			}
+				add_to_variable = {
+					var = DON_ukrainian_loyalty
+					value = -3
+					tooltip = UKR_subtract_3_to_L_tt
+				}
+				add_to_variable = {
+					var = DON_russian_loyalty
+					value = -3
+					tooltip = RUS_subtract_3_to_L_tt
+				}	
+				add_to_variable = {
+					var = DON_cossack_loyalty
+					value = -3
+					tooltip = CSK_subtract_3_to_L_tt
+				}
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = 0.06
+				}
+			}
+		}
+			DON_clamp_tripartite_vars = yes
+	}
 }
 
 DON_patriotic_work_brigades = {
@@ -346,18 +455,27 @@ DON_patriotic_work_brigades = {
         has_country_flag = DON_reconstruction_active
     }
     available = {
-        has_political_power > 15
+        has_political_power > 20
     }
     
-    cost = 15
-    days_re_enable = 35
-    
+    cost = 20
+	days_remove = 20
+	fire_only_once = no  
+    days_re_enable = 30
+    modifier = {
+		industry_free_repair_factor = 0.15
+		industry_repair_factor = 0.15
+	}
     complete_effect = {
         add_power_balance_value = {
 			id = DON_balance_of_power
 			value = -0.06
 		}
-        add_to_variable = { DON_council_power = 3 }
+			add_to_variable = {
+				var = DON_council_power
+				value = 2
+				tooltip = CPR_add_2_to_P_tt
+			}
         add_manpower = 500
     }
 }

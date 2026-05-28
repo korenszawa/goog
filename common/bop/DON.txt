@@ -9,21 +9,19 @@ DON_balance_of_power = {
 		id = DON_positive_public_support	
 		icon = GFX_bop_DEN_welfare_side
 
-		range = {
-			id = DON_pos_support_low_range
-			min = -0.25
-			max = -0
-			modifier = {
-				stability_factor = 0.02
-			}
-			on_activate = {
-				power_balance_weekly = -0.002
-			}
-			on_deactivate = {
-			
-			}
-
-		}
+range = {
+    id = DON_pos_support_low_range
+    min = -0.25
+    max = 0
+    modifier = {
+        stability_factor = 0.02
+    }
+    on_activate = {
+       power_balance_daily = 0.01
+    }
+    on_deactivate = {
+    }
+}
 		range = {
 			id = DON_pos_support_medium_range
 			min = -0.5
