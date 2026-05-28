@@ -202,6 +202,37 @@ DON_tripartite_council_category = {
 	}
 }
 DON_balance_of_power_category = {
+DON_security_situation_report = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = DON
+        has_country_flag = DON_reconstruction_active
+    }
+    
+    available = {
+        always = no
+    }
+    
+    activation = {
+        original_tag = DON
+        has_country_flag = DON_reconstruction_active
+    }
+    
+	fire_only_once = no
+	days_mission_timeout = 18
+    days_re_enable = 0
+	priority = 16
+    
+    timeout_effect = {
+        random_list = {
+            25 = { country_event = { id = DON_attacks.1 } }
+            25 = { country_event = { id = DON_attacks.2 } }
+            25 = { country_event = { id = DON_attacks.3 } }
+            25 = { country_event = { id = DON_attacks.4 } }
+        }
+    }
+}
 DON_hold_peoples_assembly = {
     icon = generic_political_rally
     
@@ -222,6 +253,36 @@ DON_hold_peoples_assembly = {
 			value = -0.05
 		}
         add_stability = 0.02
+			add_to_variable = {
+				var = DON_ukrainian_loyalty
+				value = 4
+				tooltip = UKR_add_4_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness
+				value = -4
+				tooltip = UKR_subtract_4_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_loyalty
+				value = 4
+				tooltip = RUS_add_4_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness
+				value = -4
+				tooltip = RUS_subtract_4_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = 4
+				tooltip = CSK_add_4_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness
+				value = -4
+				tooltip = CSK_subtract_4_to_H_tt
+			}
     }
 }
 

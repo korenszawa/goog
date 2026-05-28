@@ -802,6 +802,8 @@
  DON_neg_support_veryhigh_range:0 "The End"
  DON_positive_public_support:0 "Positive Public Support"
  DON_negative_public_support:0 "Negative Public Support"
+ DON_security_situation_report:0 "Radicals Make Their Move..."
+ DON_hold_peoples_assembly:0 "Address Peoples' Concerns"
  DON_address_ukrainian_grievances:0 "Address Ukrainian Grievances"
  DON_address_ukrainian_grievances_desc:0 "Convene a session of the Tripartite Council specifically to hear Ukrainian community concerns. Will improve Ukrainian loyalty and reduce their hawkishness, but the other two peoples will notice the special attention and respond with their own resentment."
 
