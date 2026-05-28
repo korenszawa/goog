@@ -14,3 +14,15 @@ DON_tripartite_council_category = {
 
 	priority = 1000
 }
+DON_balance_of_power_category = {
+    icon = generic_economy
+    
+    allowed = {
+        original_tag = DON
+    }
+    
+    visible = {
+        original_tag = DON
+        has_country_flag = DON_reconstruction_active
+    }
+}

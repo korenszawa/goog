@@ -251,6 +251,28 @@ on_weekly = {
                 }
             }
         }
-    }
-}
+
+			if = {
+				limit = { has_country_flag = DON_reconstruction_active }
+				
+				if = {
+					limit = {
+						NOT = { has_dynamic_modifier = { modifier = DON_censorship_active } }
+					}
+					shift_power_balance = {
+						power_balance_id = DON_public_balance
+						value = 2
+					}
+				}
+				
+				if = {
+					limit = { check_variable = { DON_total_hawkishness > 150 } }
+					shift_power_balance = {
+						power_balance_id = DON_public_balance
+						value = 1    # extra point if total hawkishness is high
+					}
+				}
+			}
+		}
+	}
 }

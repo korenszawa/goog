@@ -856,10 +856,8 @@ DON_cossack_unrest = {
 DON_demilitarized_zone = {
     icon = GFX_idea_generic_political_support
     
-    local_factories = -0.50
-    local_supplies = -0.50
-	local_manpower = -0.95
-    state_resources_factor = -0.30
+    local_factories                         = -0.50
+    local_supplies                          = -0.50
+    state_resources_factor                  = -0.30
     state_production_speed_buildings_factor = -1.00
-    local_org_loss_when_moving = 1.00
 }

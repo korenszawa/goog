@@ -1,4 +1,25 @@
 defined_text = {
+    name = GetDONExecLabel
+    
+    text = {
+        trigger = { has_country_flag = DON_exec_presidency }
+        localization_key = DON_exec_label_presidency
+    }
+    text = {
+        trigger = { has_country_flag = DON_exec_chancellor }
+        localization_key = DON_exec_label_chancellor
+    }
+    text = {
+        trigger = { has_country_flag = DON_exec_commission }
+        localization_key = DON_exec_label_commission
+    }
+    text = {
+        trigger = { always = yes }
+        localization_key = DON_exec_label_council
+    }
+}
+
+defined_text = {
     name = GetDONUkrainianLoyaltyColored
     text = {
         trigger = { check_variable = { DON_ukrainian_loyalty < 30 } }
@@ -43,25 +64,5 @@ defined_text = {
     text = {
         trigger = { always = yes }
         localization_key = DON_cossack_loyalty_green
-    }
-}
-defined_text = {
-    name = GetDONExecLabel
-    
-    text = {
-        trigger = { has_country_flag = DON_exec_presidency }
-        localization_key = DON_exec_label_presidency
-    }
-    text = {
-        trigger = { has_country_flag = DON_exec_chancellor }
-        localization_key = DON_exec_label_chancellor
-    }
-    text = {
-        trigger = { has_country_flag = DON_exec_commission }
-        localization_key = DON_exec_label_commission
-    }
-    text = {
-        trigger = { always = yes }
-        localization_key = DON_exec_label_council
     }
 }

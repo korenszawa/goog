@@ -201,3 +201,248 @@ DON_tripartite_council_category = {
 		}
 	}
 }
+DON_balance_of_power_category = {
+DON_hold_peoples_assembly = {
+    icon = generic_political_rally
+    
+    visible = {
+        original_tag = DON
+        has_country_flag = DON_reconstruction_active
+    }
+    available = {
+        has_political_power > 35
+    }
+    
+    cost = 35
+    days_re_enable = 45
+    
+    complete_effect = {
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = -0.05
+		}
+        add_stability = 0.02
+    }
+}
+
+DON_emergency_grain_distribution = {
+    icon = generic_agrarian_reform
+    
+    visible = {
+        original_tag = DON
+        has_country_flag = DON_reconstruction_active
+    }
+    available = {
+        has_political_power > 20
+    }
+    
+    cost = 20
+    days_re_enable = 30
+    
+    complete_effect = {
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = -0.03
+		}
+        add_to_variable = { DON_ukrainian_loyalty = 2 }
+        add_to_variable = { DON_russian_loyalty = 2 }
+        add_to_variable = { DON_cossack_loyalty = 2 }
+        DON_clamp_tripartite_vars = yes
+    }
+}
+
+DON_censor_the_pamphleteers = {
+    icon = generic_secret_police
+    
+    visible = {
+        original_tag = DON
+        has_country_flag = DON_reconstruction_active
+    }
+    available = {
+        has_political_power > 25
+    }
+    
+    cost = 25
+    days_re_enable = 60
+    
+    complete_effect = {
+        add_dynamic_modifier = {
+            modifier = DON_censorship_active
+            days = 60
+        }
+        add_to_variable = { DON_ukrainian_hawkishness = 3 }
+        add_to_variable = { DON_russian_hawkishness = 3 }
+        add_to_variable = { DON_cossack_hawkishness = 3 }
+        DON_clamp_tripartite_vars = yes
+    }
+}
+
+DON_patriotic_work_brigades = {
+    icon = generic_construction
+    
+    visible = {
+        original_tag = DON
+        has_country_flag = DON_reconstruction_active
+    }
+    available = {
+        has_political_power > 15
+    }
+    
+    cost = 15
+    days_re_enable = 35
+    
+    complete_effect = {
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = -0.06
+		}
+        add_to_variable = { DON_council_power = 3 }
+        add_manpower = 500
+    }
+}
+DON_zazoonian_technical_advisors = {
+    icon = generic_research_bonus
+    
+    visible = {
+        original_tag = DON
+        has_completed_focus = DON_cooperation_sphere
+    }
+    available = {
+        has_political_power > 40
+    }
+    
+    cost = 40
+    fire_only_once = yes
+    
+    complete_effect = {
+        add_research_slot = 1
+        add_tech_bonus = {
+            name = DON_zazoonian_advisors_bonus
+            bonus = 0.4
+            uses = 1
+            category = industry
+        }
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = -0.05
+		}
+        add_to_variable = { DON_ukrainian_loyalty = 4 }  
+        add_to_variable = { DON_russian_hawkishness = 4 }  
+        DON_clamp_tripartite_vars = yes
+    }
+}
+
+DON_joint_investment_fund = {
+    icon = generic_foreign_investment
+    
+    visible = {
+        original_tag = DON
+        has_completed_focus = DON_cooperation_sphere
+    }
+    available = {
+        has_political_power > 30
+        has_completed_focus = DON_cooperation_sphere
+    }
+    
+    cost = 30
+    days_re_enable = 90
+    
+    complete_effect = {
+        random_owned_controlled_state = {
+            limit = {
+                OR = {
+                    has_state_flag = DON_ukrainian_region
+                    has_state_flag = DON_russian_region
+                }
+            }
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = industrial_complex
+                level = 1
+                instant_build = yes
+            }
+        }
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = -0.04
+		}
+        add_to_variable = { DON_council_power = 5 }
+    }
+}
+DON_krasnodar_rostov_road = {
+    icon = generic_infrastructure
+    
+    visible = {
+        original_tag = DON
+        has_completed_focus = DON_state_sponsored_construction_works
+    }
+    available = {
+        has_political_power > 25
+    }
+    
+    cost = 25
+    fire_only_once = yes
+    
+    complete_effect = {
+        235 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+        218 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = -0.04
+		}
+    }
+}
+
+DON_worker_settlement_housing = {
+    icon = generic_construction
+    
+    visible = {
+        original_tag = DON
+        has_completed_focus = DON_state_sponsored_construction_works
+    }
+    available = {
+        has_political_power > 20
+    }
+    
+    cost = 20
+    days_re_enable = 60
+    
+    complete_effect = {
+        add_manpower = 1500
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = -0.06
+		}
+        add_to_variable = { DON_ukrainian_loyalty = 3 }   
+        add_to_variable = { DON_russian_loyalty = 2 }
+        DON_clamp_tripartite_vars = yes
+    }
+}
+
+DON_employ_the_reserve = {
+    icon = generic_agrarian_reform
+    
+    visible = {
+        original_tag = DON
+        has_completed_focus = DON_state_sponsored_construction_works
+    }
+    available = {
+        has_political_power > 15
+    }
+    
+    cost = 15
+    days_re_enable = 45
+    
+    complete_effect = {
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = -0.05
+		}
+        add_to_variable = { DON_ukrainian_hawkishness = -3 }
+        add_to_variable = { DON_russian_hawkishness = -3 }
+        add_to_variable = { DON_cossack_hawkishness = -3 }
+        DON_clamp_tripartite_vars = yes
+        add_to_variable = { DON_council_power = 2 }
+		}
+	}	
+}

@@ -9,3 +9,47 @@ DON_clamp_tripartite_vars = {
     clamp_variable = { var = DON_russian_hawkishness    min = 0 max = 100 }
     clamp_variable = { var = DON_cossack_hawkishness    min = 0 max = 100 }
 }
+DON_random_attack_effect = {
+    random_list = {
+        25 = {
+            modifier = {
+                factor = 1.5
+                check_variable = { DON_ukrainian_hawkishness > 55 }
+            }
+            modifier = {
+                factor = 2.0
+                check_variable = { DON_ukrainian_hawkishness > 75 }
+            }
+            country_event = { id = DON_attacks.1 }    # Ukrainian nationalist cell
+        }
+        25 = {
+            modifier = {
+                factor = 1.5
+                check_variable = { DON_russian_hawkishness > 55 }
+            }
+            modifier = {
+                factor = 2.0
+                check_variable = { DON_russian_hawkishness > 75 }
+            }
+            country_event = { id = DON_attacks.2 }    # Russian nationalist group
+        }
+        25 = {
+            modifier = {
+                factor = 1.5
+                check_variable = { DON_cossack_hawkishness > 55 }
+            }
+            modifier = {
+                factor = 2.0
+                check_variable = { DON_cossack_hawkishness > 75 }
+            }
+            country_event = { id = DON_attacks.3 }    # Cossack armed faction
+        }
+        25 = {
+            modifier = {
+                factor = 1.5
+                check_variable = { DON_total_hawkishness > 180 }
+            }
+            country_event = { id = DON_attacks.4 }    # Underground Communist cell
+        }
+    }
+}
