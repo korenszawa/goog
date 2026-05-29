@@ -702,6 +702,7 @@ country_event = {
 	fire_only_once = yes
 		option = {
 		name = "Long Live the Union!"
+		add_dynamic_modifier = {modifier = DON_constitution_idea} 
 	}
 }
 country_event = { 
@@ -721,6 +722,7 @@ country_event = {
 			left_side = DON_positive_public_support
 			right_side = DON_negative_public_support
 			}
+		set_country_flag = DON_reconstruction_active
 		}
 }
 country_event = { 
