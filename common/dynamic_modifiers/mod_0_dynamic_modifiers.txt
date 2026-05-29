@@ -814,6 +814,7 @@ DON_constitution_idea ={
 		stability_factor = DON_cons_stability
 		political_power_gain = DON_cons_ppgain
 		consumer_goods_factor = DON_cons_cg
+		defensive_war_stability_factor = DON_cons_dwsf
 }
 DON_kuban_cornucopia_modifier = { #STATE MODIFIER
 	enable = { always = yes }

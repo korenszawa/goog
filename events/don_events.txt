@@ -255,6 +255,8 @@ country_event = {
 		name = "Choose Ukrainian."
 			custom_effect_tooltip = DON_cons_2a
 			set_country_flag = DON_con_2a
+			add_to_variable = {DON_cons_stability = 0.035}
+			add_to_variable = {DON_cons_ppgain = 0.02}
 			country_event = {
 			id = don_event.5
 			days = 7
@@ -310,6 +312,8 @@ country_event = {
 		name = "Choose Russian."
 			custom_effect_tooltip = DON_cons_2b
 			set_country_flag = DON_con_2b
+			add_to_variable = {DON_cons_stability = 0.02}
+			add_to_variable = {DON_cons_ppgain = 0.04}
 			country_event = {
 			id = don_event.5
 			days = 7
@@ -365,6 +369,8 @@ country_event = {
 		name = "Choose Balachka."
 			custom_effect_tooltip = DON_cons_2c
 			set_country_flag = DON_con_2c
+			add_to_variable = {DON_cons_dwsf = 0.15}
+			add_to_variable = {DON_cons_stability = -0.05}
 			country_event = {
 			id = don_event.5
 			days = 7
@@ -420,6 +426,9 @@ country_event = {
 		name = "All three of them will be official languages!"
 			custom_effect_tooltip = DON_cons_2d
 			set_country_flag = DON_con_2d
+			add_to_variable = {DON_cons_stability = 0.05}
+			add_to_variable = {DON_cons_ppgain = -0.07}
+			add_to_variable = {DON_cons_cg = 0.07}
 			country_event = {
 			id = don_event.5
 			days = 7
@@ -487,6 +496,10 @@ country_event = {
 			custom_effect_tooltip = DON_cons_3a
 			set_country_flag = DON_con_3a
 			set_country_flag = DON_exec_presidency
+			country_event = {
+			id = don_event.6
+			days = 7
+			}
 			add_to_variable = {
 				var = DON_ukrainian_influence
 				value = 1
@@ -591,6 +604,10 @@ country_event = {
 			custom_effect_tooltip = DON_cons_3c
 			set_country_flag = DON_con_3c
 			set_country_flag = DON_exec_commission
+			country_event = {
+			id = don_event.6
+			days = 7
+			}
 			add_to_variable = {
 				var = DON_ukrainian_influence
 				value = 2
@@ -642,6 +659,10 @@ country_event = {
 		name = "The Council will reign supreme."
 			custom_effect_tooltip = DON_cons_3d
 			set_country_flag = DON_con_3d
+			country_event = {
+			id = don_event.6
+			days = 7
+			}
 			add_to_variable = {
 				var = DON_ukrainian_influence
 				value = 4
@@ -703,6 +724,17 @@ country_event = {
 		option = {
 		name = "Long Live the Union!"
 		add_dynamic_modifier = {modifier = DON_constitution_idea} 
+		complete_national_focus = DON_land_of_three_nations
+		swap_ideas = {
+			remove_idea = DON_tripartite_deadlock
+			add_idea = DON_tripartite_strains
+		}
+		hidden_effect = {
+			country_event = {
+				id = don_event.7
+				days = 7
+			}
+		}
 	}
 }
 country_event = { 

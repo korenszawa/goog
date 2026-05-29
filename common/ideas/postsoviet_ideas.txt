@@ -55,6 +55,7 @@ ideas = {
 				consumer_goods_factor = 0.10
 				research_speed = -0.10
 				surrender_limit = -0.3
+				country_lock_all_division_template = yes
 			}
 		}
 		DON_tripartite_strains = {
@@ -79,6 +80,7 @@ ideas = {
 				consumer_goods_factor = 0.05
 				research_speed = -0.05
 				surrender_limit = -0.2
+				country_lock_all_division_template = yes
 			}
 		}
 		DON_tripartite_issues = {
