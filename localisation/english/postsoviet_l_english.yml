@@ -819,6 +819,14 @@
  DON_state_sponsored_construction_works_desc:0 ""
  DON_force_peasants_relief_act:0 "Force Through the Peasant's Relief Act"
  DON_force_peasants_relief_act_desc:0 ""
+ DON_bank_of_the_union:0 "Bank of the Union in Novocherkassk"
+ DON_bank_of_the_union_desc:0 ""
+ DON_economic_stimulus:0 "Now For a Bit of Economic Stimulus"
+ DON_alcohol_to_ease_your_fears:0 "A Good Bit of Alcohol to Ease Your Fears"
+ DON_alcohol_to_ease_your_fears_desc:0 ""
+ 
+ 
+ DON_economic_button_tt:0 "Don-Kuban Economic Administration\nThe economic future of the Union is decided here."
  
  DON_address_ukrainian_grievances:0 "Address Ukrainian Grievances"
  DON_address_ukrainian_grievances_desc:0 "Convene a session of the Tripartite Council specifically to hear Ukrainian community concerns. Will improve Ukrainian loyalty and reduce their hawkishness, but the other two peoples will notice the special attention and respond with their own resentment."

@@ -1,0 +1,7 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_DON_economic_button"
+        texturefile = "gfx/interface/DON/DON_economic_button.dds"
+    }
+}

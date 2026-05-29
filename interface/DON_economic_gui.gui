@@ -1,0 +1,18 @@
+guiTypes = {
+
+    containerWindowType = {
+        name = "DON_economic_button_window"
+        position = { x = -75 y = 250 }
+        size = { width = 64 height = 64 }
+        orientation = "RIGHT"
+        origo = "RIGHT"
+        
+        iconButtonType = {
+            name = "DON_economic_button"
+            position = { x = 0 y = 0 }
+            quadTextureSprite = "GFX_idea_generic_political_support"
+            buttonText = ""
+            clicksound = click_default
+        }
+    }
+}

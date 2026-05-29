@@ -57,6 +57,58 @@ ai_will_do = {	factor = 1	}
 				id = DON_balance_of_power
 				value = -0.05
 			}
+			add_to_variable = {
+				var = DON_council_power
+				value = 1
+				tooltip = CPR_add_1_to_P_tt
+			}
+			
+			
+			add_to_variable = {
+				var = DON_ukrainian_influence
+				value = 1
+				tooltip = UKR_add_1_to_I_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_loyalty
+				value = 2
+				tooltip = UKR_add_2_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness
+				value = -2
+				tooltip = UKR_subtract_1_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_influence
+				value = 1
+				tooltip = RUS_add_1_to_I_tt
+			}
+			add_to_variable = {
+				var = DON_russian_loyalty
+				value = 2
+				tooltip = RUS_add_2_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness
+				value = -2
+				tooltip = RUS_subtract_2_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_influence
+				value = 1
+				tooltip = CSK_add_1_to_I_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = 2
+				tooltip = CSK_add_2_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness
+				value = -2
+				tooltip = CSK_subtract_2_to_H_tt
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}

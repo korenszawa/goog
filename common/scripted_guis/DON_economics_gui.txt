@@ -1,0 +1,21 @@
+scripted_gui = {
+
+    DON_economic_button = {
+        context_type = player_context
+        
+        window_name = "DON_economic_button_window"
+        
+        visible = {
+            original_tag = DON
+            has_completed_focus = DON_economic_potential
+        }
+        
+        effects = {
+            DON_economic_button_click = {
+                # Placeholder for now — this is where the panel opens later.
+                # For testing, just set a flag so you can confirm the click registers:
+                set_country_flag = DON_economic_button_was_clicked
+            }
+        }
+    }
+}
