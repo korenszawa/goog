@@ -14,7 +14,52 @@ scripted_gui = {
             DON_economic_button_click = {
                 # Placeholder for now — this is where the panel opens later.
                 # For testing, just set a flag so you can confirm the click registers:
-                set_country_flag = DON_economic_button_was_clicked
+                set_country_flag = DON_economic_panel_open
+            }
+        }
+    }
+}
+scripted_gui = {
+    DON_economic_panel = {
+        context_type = player_context
+        window_name = "DON_economic_panel_window"
+
+        visible = {
+            has_country_flag = DON_economic_panel_open
+        }
+
+        effects = {
+            DON_economic_panel_close_click = {
+                clr_country_flag = DON_economic_panel_open
+            }
+
+            DON_toggle_poverty_click = { set_variable = { DON_active_toggle = 1 } }
+            DON_toggle_literacy_click = { set_variable = { DON_active_toggle = 2 } }
+            DON_toggle_industry_click = { set_variable = { DON_active_toggle = 3 } }
+
+            DON_state_rostov_click = { set_variable = { DON_active_state = 1 } }
+            DON_state_rostov_selected_click = { set_variable = { DON_active_state = 1 } }
+            DON_state_taganrog_click = { set_variable = { DON_active_state = 2 } }
+            DON_state_taganrog_selected_click = { set_variable = { DON_active_state = 2 } }
+        }
+
+        triggers = {
+            DON_poverty_highlight_visible = { check_variable = { DON_active_toggle = 1 } }
+            DON_literacy_highlight_visible = { check_variable = { DON_active_toggle = 2 } }
+            DON_industry_highlight_visible = { check_variable = { DON_active_toggle = 3 } }
+
+            DON_state_rostov_visible = {
+                NOT = { check_variable = { DON_active_state = 1 } }
+            }
+            DON_state_taganrog_visible = {
+                NOT = { check_variable = { DON_active_state = 2 } }
+            }
+
+            DON_state_rostov_selected_visible = {
+                check_variable = { DON_active_state = 1 }
+            }
+            DON_state_taganrog_selected_visible = {
+                check_variable = { DON_active_state = 2 }
             }
         }
     }

@@ -1,0 +1,30 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_DON_economic_button"
+        texturefile = "gfx/interface/DON_economic_button.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_rostov_layout"
+        texturefile = "gfx/interface/DON_rostov_layout.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_rostov_layout_selected"
+        texturefile = "gfx/interface/DON_rostov_layout_selected.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_taganrog_layout"
+        texturefile = "gfx/interface/DON_taganrog_layout.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_taganrog_layout_selected"
+        texturefile = "gfx/interface/DON_taganrog_layout_selected.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_volgodonsk_layout"
+        texturefile = "gfx/interface/DON_volgodonsk_layout.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_volgodonsk_layout_selected"
+        texturefile = "gfx/interface/DON_volgodonsk_layout_selected.dds"
+    }
+}

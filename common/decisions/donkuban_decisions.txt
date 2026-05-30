@@ -226,10 +226,10 @@ DON_security_situation_report = {
     
     timeout_effect = {
         random_list = {
-            25 = { country_event = { id = DON_attacks.1 } }
-            25 = { country_event = { id = DON_attacks.2 } }
-            25 = { country_event = { id = DON_attacks.3 } }
-            25 = { country_event = { id = DON_attacks.4 } }
+            25 = { country_event = { id = don_event.9 } }
+            25 = { country_event = { id = don_event.10 } }
+            25 = { country_event = { id = don_event.11 } }
+            25 = { country_event = { id = don_event.12 } }
         }
     }
 }

@@ -1,8 +1,8 @@
 guiTypes = {
     containerWindowType = {
         name = "DON_economic_button_window"
-        position = { x = -100 y = 650 }
-        size = { width = 100 height = 100 }
+        position = { x = -105 y = 650 }
+        size = { width = 115 height = 100 }
         orientation = upper_right
 
         background = {
@@ -18,4 +18,114 @@ guiTypes = {
             buttonFont = "hoi_16mbs"
         }
     }
+containerWindowType = {
+        name = "DON_economic_panel_window"
+        position = { x = -250 y = -200 }
+        size = { width = 1000 height = 700 }
+        orientation = center
+        moveable = yes
+
+        background = {
+            name = "DON_economic_panel_bg"
+            quadTextureSprite = "GFX_tiled_window2_1b_border"
+        }
+
+        instantTextBoxType = {
+            name = "DON_economic_panel_title"
+            position = { x = 270	y = 15 }
+            font = "hoi_20b"
+            text = "DON_economic_panel_title"
+            maxWidth = 460
+            maxHeight = 30
+            format = center
+        }
+
+buttonType = {
+            name = "DON_economic_panel_close"
+            position = { x = 380 y = 650 }
+            quadTextureSprite = "GFX_button_261x34"
+            buttonText = "Close"
+            buttonFont = "hoi_16mbs"
+        }
+# --- Toggle buttons ---
+
+buttonType = {
+    name = "DON_toggle_poverty"
+    position = { x = 44 y = 580 }
+    quadTextureSprite = "GFX_doctrines_officer_corps_button_land"
+    buttonText = "DON_toggle_poverty_label"
+    buttonFont = "hoi_20b"
+}
+
+buttonType = {
+    name = "DON_toggle_literacy"
+    position = { x = 154 y = 580 }
+    quadTextureSprite = "GFX_doctrines_officer_corps_button_air"
+    buttonText = "DON_toggle_literacy_label"
+    buttonFont = "hoi_20b"
+}
+
+buttonType = {
+    name = "DON_toggle_industry"
+    position = { x = 264 y = 580 }
+    quadTextureSprite = "GFX_doctrines_officer_corps_button_naval"
+    buttonText = "DON_toggle_industry_label"
+    buttonFont = "hoi_16mbs"
+}
+			buttonType = {
+				name = "DON_state_taganrog"
+				position = { x = 650 y = 188 }
+				quadTextureSprite = "GFX_DON_taganrog_layout"
+				buttonText = ""
+				buttonFont = "hoi_16mbs"
+			}
+			buttonType = {
+				name = "DON_state_taganrog_selected"
+				position = { x = 650 y = 188 }
+				quadTextureSprite = "GFX_DON_taganrog_layout_selected"
+				buttonText = ""
+			}
+
+			buttonType = {
+				name = "DON_state_rostov"
+				position = { x = 673 y = 203 }
+				quadTextureSprite = "GFX_DON_rostov_layout"
+				buttonText = ""
+			}
+			buttonType = {
+				name = "DON_state_rostov_selected"
+				position = { x = 673 y = 203 }
+				quadTextureSprite = "GFX_DON_rostov_layout_selected"
+				buttonText = ""
+			}
+			buttonType = {
+				name = "DON_state_volgodonsk"
+				position = { x = 720 y = 193 }
+				quadTextureSprite = "GFX_DON_volgodonsk_layout"
+				buttonText = ""
+			}
+			buttonType = {
+				name = "DON_state_volgodonsk_selected"
+				position = { x = 720 y = 193 }
+				quadTextureSprite = "GFX_DON_volgodonsk_layout_selected"
+				buttonText = ""
+			}
+iconType = {
+    name = "DON_poverty_highlight"
+    position = { x = 56 y = 584 }
+    spriteType = "GFX_tut_button_glow2"
+}
+
+iconType = {
+    name = "DON_literacy_highlight"
+    position = { x = 165 y = 584 }
+    spriteType = "GFX_tut_button_glow2"
+}
+
+iconType = {
+    name = "DON_industry_highlight"
+    position = { x = 276 y = 584 }
+    spriteType = "GFX_tut_button_glow2"
+		}
+	}
 }

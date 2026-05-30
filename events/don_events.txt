@@ -57,6 +57,9 @@ country_event = {
 			add_stability = 0.03
 			add_political_power = -20
 			set_country_flag = DON_constitution_equal
+			add_to_variable = {DON_cons_cg = 0.04}
+			add_to_variable = {DON_cons_ppgain = -0.06}
+			add_to_variable = {DON_cons_stability = 0.04}
 			custom_effect_tooltip = DON_cons_1a
 			add_to_variable = {
 				var = DON_council_power
@@ -122,6 +125,9 @@ country_event = {
 			add_political_power = 20
 			set_country_flag = DON_constitution_proportional
 			custom_effect_tooltip = DON_cons_1b
+			add_to_variable = {DON_cons_cg = 0.03}
+			add_to_variable = {DON_cons_ppgain = -0.02}
+			add_to_variable = {DON_cons_stability = 0.01}
 			add_to_variable = {
 				var = DON_council_power
 				value = 2
@@ -186,6 +192,8 @@ country_event = {
 			add_political_power = -35
 			custom_effect_tooltip = DON_cons_1c
 			set_country_flag = DON_constitution_protected
+			add_to_variable = {DON_cons_cg = 0.07}
+			add_to_variable = {DON_cons_stability = 0.04}
 			add_to_variable = {
 				var = DON_council_power
 				value = 1
@@ -496,6 +504,8 @@ country_event = {
 			custom_effect_tooltip = DON_cons_3a
 			set_country_flag = DON_con_3a
 			set_country_flag = DON_exec_presidency
+			add_to_variable = {DON_cons_ppgain = -0.04}
+			add_to_variable = {DON_cons_stability = 0.04}
 			country_event = {
 			id = don_event.6
 			days = 7
@@ -749,6 +759,7 @@ country_event = {
 	fire_only_once = yes
 		option = {
 		name = "Let us begin."
+		custom_effect_tooltip = DON_reconstruction_activett
 		set_power_balance = {
 			id = DON_balance_of_power
 			left_side = DON_positive_public_support
@@ -783,6 +794,107 @@ country_event = {
 				var = DON_cossack_hawkishness
 				value = 5
 				tooltip = CSK_add_5_to_H_tt
+			}
+		}
+}
+country_event = { 
+	id = don_event.9
+	title = don_event.9.t
+	desc = don_event.9.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+		option = {
+		name = "Concerning."
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness	
+				value = 4
+				tooltip = UKR_add_4_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_loyalty
+				value = -2
+				tooltip = RUS_subtract_2_to_H_tt
+			}
+		}
+}
+country_event = { 
+	id = don_event.10
+	title = don_event.10.t
+	desc = don_event.10.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+		option = {
+		name = "Concerning."
+			add_to_variable = {
+				var = DON_russian_hawkishness	
+				value = 4
+				tooltip = RUS_add_4_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_loyalty
+				value = -2
+				tooltip = RUS_subtract_2_to_H_tt
+			}
+		}
+}
+country_event = { 
+	id = don_event.11
+	title = don_event.11.t
+	desc = don_event.11.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+		option = {
+		name = "Concerning."
+			add_to_variable = {
+				var = DON_cossack_hawkishness	
+				value = 4
+				tooltip = CSK_add_4_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = -2
+				tooltip = CSK_subtract_2_to_H_tt
+			}
+		}
+}
+country_event = { 
+	id = don_event.12
+	title = don_event.12.t
+	desc = don_event.12.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+		option = {
+		name = "These people must be stopped!"
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness	
+				value = 2
+				tooltip = UKR_add_2_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness	
+				value = 2
+				tooltip = RUS_add_2_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness	
+				value = 2
+				tooltip = CSK_add_2_to_H_tt
 			}
 		}
 }

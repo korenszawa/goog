@@ -1509,16 +1509,11 @@ country_event = {
 			}
 		###RASPBERRY UKRAINE###
 		DON = {
-			set_state_owner = 218
-			set_state_controller = 218
-			set_state_owner = 234
-			set_state_controller = 234
-			set_state_owner = 235
-			set_state_controller = 235
-			set_state_owner = 238
-			set_state_controller = 238
-			set_state_owner = 245
-			set_state_controller = 245
+			transfer_state = 218
+			transfer_state = 234
+			transfer_state = 235
+			transfer_state = 238
+			transfer_state = 245
 			transfer_state = 1048
 			set_cosmetic_tag = DON_pink
 			add_ideas = DON_tripartite_deadlock
@@ -1544,14 +1539,36 @@ country_event = {
 			every_owned_state = {
 				add_core_of = DON
 				}
-				add_popularity = {
-					ideology = neutrality
-					popularity = 0.55
+				set_popularities = {
+					democratic = 1
+					neutrality = 93
+					fascism = 1
+					communism = 5
 				}
 				set_politics = {
 					ruling_party = neutrality
 					elections_allowed = no
 				}
+			set_party_name = {
+				ideology = neutrality
+				long_name = "Tripartite Council - Interim Administration"
+				name = "Tripartite Council"
+			}
+			set_party_name = {
+				ideology = democratic
+				long_name = "Second Kuban Military Council"
+				name = "KMC"
+			}
+			set_party_name = {
+				ideology = communism
+				long_name = "Soviet Remnants"
+				name = "Soviets"
+			}
+			set_party_name = {
+				ideology = fascism
+				long_name = "Resistance of the Almighty Don"
+				name = "DR"
+			}
 			}
 			ZAZ = {
 				puppet = {
