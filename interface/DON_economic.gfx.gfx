@@ -27,4 +27,36 @@ spriteTypes = {
         name = "GFX_DON_volgodonsk_layout_selected"
         texturefile = "gfx/interface/DON_volgodonsk_layout_selected.dds"
     }
+    spriteType = {
+        name = "GFX_DON_novocherkassk_layout"
+        texturefile = "gfx/interface/DON_novocherkassk_layout.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_novocherkassk_layout_selected"
+        texturefile = "gfx/interface/DON_novocherkassk_layout_selected.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_millerovo_layout"
+        texturefile = "gfx/interface/DON_millerovo_layout.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_millerovo_layout_selected"
+        texturefile = "gfx/interface/DON_millerovo_layout_selected.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_krasnodar_layout"
+        texturefile = "gfx/interface/DON_krasnodar_layout.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_krasnodar_layout_selected"
+        texturefile = "gfx/interface/DON_krasnodar_layout_selected.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_novorossiysk_layout"
+        texturefile = "gfx/interface/DON_novorossiysk_layout.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_novorossiysk_layout_selected"
+        texturefile = "gfx/interface/DON_novorossiysk_layout_selected.dds"
+    }
 }

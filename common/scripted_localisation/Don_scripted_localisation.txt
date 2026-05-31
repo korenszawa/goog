@@ -66,3 +66,55 @@ defined_text = {
         localization_key = DON_cossack_loyalty_green
     }
 }
+defined_text = {
+    name = GetDONActiveLore
+
+    text = {
+        trigger = { check_variable = { DON_active_state = 0 } }
+        localization_key = DON_lore_none
+    }
+    text = {
+        trigger = { check_variable = { DON_active_state = 1 } }
+        localization_key = DON_lore_rostov
+    }
+    text = {
+        trigger = { check_variable = { DON_active_state = 2 } }
+        localization_key = DON_lore_taganrog
+    }
+    text = {
+        trigger = { check_variable = { DON_active_state = 3 } }
+        localization_key = DON_lore_novocherkassk
+    }
+    text = {
+        trigger = { check_variable = { DON_active_state = 4 } }
+        localization_key = DON_lore_millerovo
+    }
+    text = {
+        trigger = { check_variable = { DON_active_state = 5 } }
+        localization_key = DON_lore_volgodonsk
+    }
+    text = {
+        trigger = { check_variable = { DON_active_state = 6 } }
+        localization_key = DON_lore_krasnodar
+    }
+    text = {
+        trigger = { check_variable = { DON_active_state = 7 } }
+        localization_key = DON_lore_novorossiysk
+    }
+    text = {
+        trigger = { check_variable = { DON_active_state = 8 } }
+        localization_key = DON_lore_stavropol
+    }
+}
+defined_text = {
+    name = GetDONActiveStats
+
+    text = {
+        trigger = { check_variable = { DON_active_state = 0 } }
+        localization_key = DON_stats_none
+    }
+    text = {
+        trigger = { NOT = { check_variable = { DON_active_state = 0 } } }
+        localization_key = DON_stats_selected
+    }
+}

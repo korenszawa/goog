@@ -10,13 +10,12 @@ scripted_gui = {
             has_completed_focus = DON_economic_potential
         }
         
-        effects = {
-            DON_economic_button_click = {
-                # Placeholder for now — this is where the panel opens later.
-                # For testing, just set a flag so you can confirm the click registers:
-                set_country_flag = DON_economic_panel_open
-            }
-        }
+effects = {
+    DON_economic_button_click = {
+        set_country_flag = DON_economic_panel_open
+        set_variable = { DON_total_factories = num_of_factories }
+			}
+		}
     }
 }
 scripted_gui = {
@@ -32,15 +31,68 @@ scripted_gui = {
             DON_economic_panel_close_click = {
                 clr_country_flag = DON_economic_panel_open
             }
+    DON_budget_display = {
+        context_type = player_context
+        window_name = "DON_budget_window"
+        visible = {
+            original_tag = DON
+        }
+    }
 
             DON_toggle_poverty_click = { set_variable = { DON_active_toggle = 1 } }
             DON_toggle_literacy_click = { set_variable = { DON_active_toggle = 2 } }
             DON_toggle_industry_click = { set_variable = { DON_active_toggle = 3 } }
 
-            DON_state_rostov_click = { set_variable = { DON_active_state = 1 } }
-            DON_state_rostov_selected_click = { set_variable = { DON_active_state = 1 } }
-            DON_state_taganrog_click = { set_variable = { DON_active_state = 2 } }
-            DON_state_taganrog_selected_click = { set_variable = { DON_active_state = 2 } }
+			DON_state_rostov_click = {
+				set_variable = { DON_active_state = 1 }
+				set_variable = { DON_active_literacy = DON_rostov_literacy }
+				set_variable = { DON_active_poverty = DON_rostov_poverty }
+				set_variable = { DON_active_industry = DON_rostov_industry }
+			}
+			DON_state_rostov_selected_click = {
+				set_variable = { DON_active_state = 1 }
+				set_variable = { DON_active_literacy = DON_rostov_literacy }
+				set_variable = { DON_active_poverty = DON_rostov_poverty }
+				set_variable = { DON_active_industry = DON_rostov_industry }
+			}
+			DON_state_taganrog_click = {
+				set_variable = { DON_active_state = 2 }
+				set_variable = { DON_active_literacy = DON_taganrog_literacy }
+				set_variable = { DON_active_poverty = DON_taganrog_poverty }
+				set_variable = { DON_active_industry = DON_taganrog_industry }
+			}
+			DON_state_taganrog_selected_click = {
+				set_variable = { DON_active_state = 2 }
+				set_variable = { DON_active_literacy = DON_taganrog_literacy }
+				set_variable = { DON_active_poverty = DON_taganrog_poverty }
+				set_variable = { DON_active_industry = DON_taganrog_industry }
+			}
+            DON_state_volgodonsk_click = { set_variable = { DON_active_state = 3 } }
+            DON_state_volgodonsk_selected_click = { set_variable = { DON_active_state = 3 } }
+            DON_state_novocherkassk_click = { set_variable = { DON_active_state = 4 } }
+            DON_state_novocherkassk_selected_click = { set_variable = { DON_active_state = 4 } }
+            DON_state_millerovo_click = { set_variable = { DON_active_state = 5 } }
+            DON_state_millerovo_selected_click = { set_variable = { DON_active_state = 5 } }
+            DON_state_krasnodar_click = { set_variable = { DON_active_state = 6 } }
+            DON_state_krasnodar_selected_click = { set_variable = { DON_active_state = 6 } }
+            DON_state_novorossiysk_click = { set_variable = { DON_active_state = 7 } }
+            DON_state_novorossiysk_selected_click = { set_variable = { DON_active_state = 7 } }
+            DON_dec_taganrog_poverty_1_click  = { add_political_power = 25 }
+            DON_dec_taganrog_poverty_2_click  = { add_political_power = 25 }
+            DON_dec_taganrog_literacy_1_click = { add_political_power = 25 }
+            DON_dec_taganrog_literacy_2_click = { add_political_power = 25 }
+            DON_dec_taganrog_industry_1_click = { add_political_power = 25 }
+            DON_dec_taganrog_industry_2_click = { add_political_power = 25 }
+
+            DON_dec_rostov_poverty_1_click    = { add_political_power = 25 }
+            DON_dec_rostov_poverty_2_click    = { add_political_power = 25 }
+            DON_dec_rostov_literacy_1_click   = { add_political_power = 25 }
+            DON_dec_rostov_literacy_2_click   = { add_political_power = 25 }
+            DON_dec_rostov_industry_1_click   = { add_political_power = 25 }
+            DON_dec_rostov_industry_2_click   = { add_political_power = 25 }
+			DON_dec_taganrog_poverty_1_click_enabled = {
+				check_variable = { DON_gov_budget > 1 }
+			}
         }
 
         triggers = {
@@ -48,19 +100,40 @@ scripted_gui = {
             DON_literacy_highlight_visible = { check_variable = { DON_active_toggle = 2 } }
             DON_industry_highlight_visible = { check_variable = { DON_active_toggle = 3 } }
 
-            DON_state_rostov_visible = {
-                NOT = { check_variable = { DON_active_state = 1 } }
-            }
-            DON_state_taganrog_visible = {
-                NOT = { check_variable = { DON_active_state = 2 } }
-            }
+            DON_state_rostov_visible = { NOT = { check_variable = { DON_active_state = 1 } } }
+            DON_state_taganrog_visible = { NOT = { check_variable = { DON_active_state = 2 } } }
+            DON_state_volgodonsk_visible = { NOT = { check_variable = { DON_active_state = 3 } } }
+            DON_state_novocherkassk_visible = { NOT = { check_variable = { DON_active_state = 4 } } }
+            DON_state_millerovo_visible = { NOT = { check_variable = { DON_active_state = 5 } } }
+			DON_state_krasnodar_visible = { NOT = { check_variable = { DON_active_state = 6 } } }
+			DON_state_novorossiysk_visible = { NOT = { check_variable = { DON_active_state = 7 } } }
 
-            DON_state_rostov_selected_visible = {
-                check_variable = { DON_active_state = 1 }
-            }
-            DON_state_taganrog_selected_visible = {
-                check_variable = { DON_active_state = 2 }
-            }
+            DON_state_rostov_selected_visible = { check_variable = { DON_active_state = 1 } }
+            DON_state_taganrog_selected_visible = { check_variable = { DON_active_state = 2 } }
+            DON_state_volgodonsk_selected_visible = { check_variable = { DON_active_state = 3 } }
+            DON_state_novocherkassk_selected_visible = { check_variable = { DON_active_state = 4 } }
+            DON_state_millerovo_selected_visible = { check_variable = { DON_active_state = 5 } }
+			DON_state_krasnodar_selected_visible = { check_variable = { DON_active_state = 6 } }
+			DON_state_novorossiysk_selected_visible = { check_variable = { DON_active_state = 7 } }
+            # Taganrog = state 2
+            DON_dec_taganrog_poverty_1_visible  = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_taganrog_poverty_2_visible  = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 1 } }
+			DON_dec_taganrog_poverty_2_click_enabled = {
+				has_completed_focus = DON_gold_standard
+				NOT = { has_country_flag = DON_dec_tp2_running }
+			}
+            DON_dec_taganrog_literacy_1_visible = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 2 } }
+            DON_dec_taganrog_literacy_2_visible = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 2 } }
+            DON_dec_taganrog_industry_1_visible = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 3 } }
+            DON_dec_taganrog_industry_2_visible = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 3 } }
+
+            # Rostov = state 1
+            DON_dec_rostov_poverty_1_visible    = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_rostov_poverty_2_visible    = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_rostov_literacy_1_visible   = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 2 } }
+            DON_dec_rostov_literacy_2_visible   = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 2 } }
+            DON_dec_rostov_industry_1_visible   = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 3 } }
+            DON_dec_rostov_industry_2_visible   = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 3 } }
         }
     }
 }

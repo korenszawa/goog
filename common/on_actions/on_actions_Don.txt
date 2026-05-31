@@ -25,17 +25,6 @@ on_actions = {
 		}
 	}
 	on_daily = {
-		DON = {
-	    clamp_variable = { var = DON_ukrainian_influence    min = 0 max = 100 }
-		clamp_variable = { var = DON_russian_influence      min = 0 max = 100 }
-		clamp_variable = { var = DON_cossack_influence      min = 0 max = 100 }
-		clamp_variable = { var = DON_ukrainian_loyalty      min = 0 max = 100 }
-		clamp_variable = { var = DON_russian_loyalty        min = 0 max = 100 }
-		clamp_variable = { var = DON_cossack_loyalty        min = 0 max = 100 }
-		clamp_variable = { var = DON_ukrainian_hawkishness  min = 0 max = 100 }
-		clamp_variable = { var = DON_russian_hawkishness    min = 0 max = 100 }
-		clamp_variable = { var = DON_cossack_hawkishness    min = 0 max = 100 }
-		}
     effect = {
         every_country = {
             limit = { original_tag = DON }
@@ -48,6 +37,27 @@ on_actions = {
             multiply_variable = { DON_hawkishness_stability_penalty = -0.01 }
             
            
+			}
+		}	
+    effect = {
+        every_country = {
+            limit = { original_tag = DON }
+			clamp_variable = { var = DON_ukrainian_influence    min = 0 max = 100 }
+			clamp_variable = { var = DON_russian_influence      min = 0 max = 100 }
+			clamp_variable = { var = DON_cossack_influence      min = 0 max = 100 }
+			clamp_variable = { var = DON_ukrainian_loyalty      min = 0 max = 100 }
+			clamp_variable = { var = DON_russian_loyalty        min = 0 max = 100 }
+			clamp_variable = { var = DON_cossack_loyalty        min = 0 max = 100 }
+			clamp_variable = { var = DON_ukrainian_hawkishness  min = 0 max = 100 }
+			clamp_variable = { var = DON_russian_hawkishness    min = 0 max = 100 }
+			clamp_variable = { var = DON_cossack_hawkishness    min = 0 max = 100 }
+			clamp_variable = { var = DON_rostov_literacy    min = 0 max = 100 }
+			clamp_variable = { var = DON_rostov_industry      min = 0 max = 100 }
+			clamp_variable = { var = DON_rostov_poverty      min = 0 max = 100 }
+			clamp_variable = { var = DON_taganrog_literacy      min = 0 max = 100 }
+			clamp_variable = { var = DON_taganrog_poverty        min = 0 max = 100 }
+			clamp_variable = { var = DON_taganrog_industry        min = 0 max = 100 }
+			clamp_variable = { var = DON_gov_budget min = 0 max = 100 }
 			}
 		}	
     effect = {
@@ -70,6 +80,16 @@ on_actions = {
             # (clamp call, unrest check, decore check, etc.)
 			}
 		}
+    effect = {
+        every_country = {
+            limit = { original_tag = DON }
+            set_variable = { DON_total_factories = num_of_factories }
+            set_variable = { DON_total_pop = 0 }
+            every_owned_state = {
+                add_to_variable = { PREV.DON_total_pop = state_population }
+				}
+			}
+		}		
 	}
 on_weekly = {
     effect = {
