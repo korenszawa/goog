@@ -14,6 +14,16 @@ DON_tripartite_council_category = {
 
 	priority = 1000
 }
+DON_military_category = {
+	icon = generic_political
+    priority = 900
+    allowed = { 
+		original_tag = DON 
+		}
+    visible = { 
+		original_tag = DON 
+		}
+}
 DON_balance_of_power_category = {
     icon = generic_economy
     

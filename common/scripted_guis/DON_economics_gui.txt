@@ -14,6 +14,9 @@ effects = {
     DON_economic_button_click = {
         set_country_flag = DON_economic_panel_open
         set_variable = { DON_total_factories = num_of_factories }
+			every_owned_state = {
+				add_to_variable = { ROOT.DON_total_pop = state_population }
+				}		
 			}
 		}
     }
@@ -48,6 +51,7 @@ scripted_gui = {
 				set_variable = { DON_active_literacy = DON_rostov_literacy }
 				set_variable = { DON_active_poverty = DON_rostov_poverty }
 				set_variable = { DON_active_industry = DON_rostov_industry }
+				218 = { set_variable = { PREV.DON_active_state_pop = state_population } }
 			}
 			DON_state_rostov_selected_click = {
 				set_variable = { DON_active_state = 1 }
@@ -60,6 +64,7 @@ scripted_gui = {
 				set_variable = { DON_active_literacy = DON_taganrog_literacy }
 				set_variable = { DON_active_poverty = DON_taganrog_poverty }
 				set_variable = { DON_active_industry = DON_taganrog_industry }
+				1048 = { set_variable = { PREV.DON_active_state_pop = state_population } }
 			}
 			DON_state_taganrog_selected_click = {
 				set_variable = { DON_active_state = 2 }
@@ -77,7 +82,6 @@ scripted_gui = {
             DON_state_krasnodar_selected_click = { set_variable = { DON_active_state = 6 } }
             DON_state_novorossiysk_click = { set_variable = { DON_active_state = 7 } }
             DON_state_novorossiysk_selected_click = { set_variable = { DON_active_state = 7 } }
-            DON_dec_taganrog_poverty_1_click  = { add_political_power = 25 }
             DON_dec_taganrog_poverty_2_click  = { add_political_power = 25 }
             DON_dec_taganrog_literacy_1_click = { add_political_power = 25 }
             DON_dec_taganrog_literacy_2_click = { add_political_power = 25 }
@@ -90,8 +94,10 @@ scripted_gui = {
             DON_dec_rostov_literacy_2_click   = { add_political_power = 25 }
             DON_dec_rostov_industry_1_click   = { add_political_power = 25 }
             DON_dec_rostov_industry_2_click   = { add_political_power = 25 }
-			DON_dec_taganrog_poverty_1_click_enabled = {
-				check_variable = { DON_gov_budget > 1 }
+			DON_dec_taganrog_poverty_1_click = {
+				add_political_power = -10
+				add_ideas = DON_soup_kitchen_reform
+				country_event = { id = DON_econ.1 days = 30 }
 			}
         }
 
@@ -121,6 +127,10 @@ scripted_gui = {
 			DON_dec_taganrog_poverty_2_click_enabled = {
 				has_completed_focus = DON_gold_standard
 				NOT = { has_country_flag = DON_dec_tp2_running }
+			}
+			DON_dec_taganrog_poverty_1_click_enabled = {
+				check_variable = { DON_gov_budget > 1 }
+				NOT = { has_idea = DON_soup_kitchen_reform }
 			}
             DON_dec_taganrog_literacy_1_visible = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 2 } }
             DON_dec_taganrog_literacy_2_visible = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 2 } }

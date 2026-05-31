@@ -862,3 +862,12 @@ DON_demilitarized_zone = {
     state_resources_factor                  = -0.30
     state_production_speed_buildings_factor = -1.00
 }
+DON_army_state_modifier = {
+    icon = GFX_decision_generic_army_support
+    army_attack_factor        = DON_army_pen_neg
+    army_defence_factor       = DON_army_pen_neg
+    army_org_factor           = DON_army_pen_neg
+    army_org_regain           = DON_army_pen_neg
+    army_speed_factor         = DON_army_pen_neg
+    supply_consumption_factor = DON_army_pen
+}

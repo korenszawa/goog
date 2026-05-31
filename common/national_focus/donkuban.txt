@@ -208,6 +208,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			DON_econ_recovery = yes
+			add_days_remove  = {
+				decision = DON_security_situation_report
+				days = 15
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -379,7 +383,7 @@ ai_will_do = {	factor = 1	}
 			add_to_variable = {DON_stab = 0.05}
 			add_to_variable = {
 				var = DON_gov_budget
-				value = 1
+				value = 10
 				tooltip = gov_budget_add_10_tt
 			}
 			clamp_variable = { var = DON_gov_budget min = 0 max = 100 }
@@ -2202,7 +2206,15 @@ ai_will_do = {	factor = 1	}
 			}
 			hidden_effect = {
 				add_dynamic_modifier = {modifier = DON_army}
+				add_dynamic_modifier = {
+					modifier = DON_army_state_modifier
+					hidden = yes
+					}
 				}
+			set_variable = { DON_army_stage = 5 }
+			set_variable = { DON_reform_progress = 0 }
+			set_variable = { DON_army_pen = 0.20 }
+			set_variable = { DON_army_pen_neg = -0.20 }
 			add_to_variable = {DON_morale = -0.05}
 			add_to_variable = {DON_coredefence = 0.1}
 			add_to_variable = {DON_attrition2 = 0.05}
@@ -2226,6 +2238,11 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_to_variable = {
+				var = DON_reform_progress 
+				value = 5
+				tooltip = DON_reformation_progress5_tt
+			}
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = DON_armyfake

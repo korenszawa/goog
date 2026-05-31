@@ -201,6 +201,43 @@ DON_tripartite_council_category = {
 		}
 	}
 }
+DON_military_category = {
+
+    DON_advance_army_stage = {
+        icon = decision_generic_army_support
+
+        cost = 50   
+
+        available = { 
+			original_tag = DON
+			check_variable = {
+				var = DON_reform_progress
+				value = 100
+			}
+			custom_trigger_tooltip = {
+				tooltip = DON_100reformprogress_tt
+			}
+        }
+
+        visible = {
+            original_tag = DON
+        }
+
+        complete_effect = {
+            add_command_power = -20
+            subtract_from_variable = { DON_army_stage = 1 }
+            set_variable = { DON_reform_progress = 0 }
+            clamp_variable = { var = DON_army_stage min = 1 max = 5 }
+
+            # recompute the penalty from the new stage
+            set_variable = { DON_army_pen = DON_army_stage }
+            subtract_from_variable = { DON_army_pen = 1 }
+            multiply_variable = { DON_army_pen = 0.05 }
+            set_variable = { DON_army_pen_neg = DON_army_pen }
+            multiply_variable = { DON_army_pen_neg = -1 }
+        }
+    }
+}
 DON_balance_of_power_category = {
 DON_security_situation_report = {
     icon = generic_prepare_civil_war

@@ -44,7 +44,7 @@ DON_random_attack_effect = {
             }
             country_event = { id = DON_attacks.3 }    # Cossack armed faction
         }
-        25 = {
+        25 = {					
             modifier = {
                 factor = 1.5
                 check_variable = { DON_total_hawkishness > 180 }

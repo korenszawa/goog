@@ -561,51 +561,52 @@ country_event = {
 		name = "Whoever holds the most influence, holds the power."
 			custom_effect_tooltip = DON_cons_3b
 			set_country_flag = DON_con_3b
+			add_to_variable = {DON_cons_ppgain = 0.06}
 			set_country_flag = DON_exec_chancellor
 			add_to_variable = {
 				var = DON_ukrainian_influence
-				value = -2
-				tooltip = UKR_subtract_2_to_I_tt
+				value = 2
+				tooltip = UKR_add_2_to_I_tt
 			}
 			add_to_variable = {
 				var = DON_ukrainian_loyalty
-				value = -2
-				tooltip = UKR_subtract_2_to_L_tt
+				value = 3
+				tooltip = UKR_add_3_to_L_tt
 			}
 			add_to_variable = {
 				var = DON_ukrainian_hawkishness
-				value = 3
-				tooltip = UKR_add_3_to_H_tt
+				value = 2
+				tooltip = UKR_add_2_to_H_tt
 			}
 			add_to_variable = {
 				var = DON_russian_influence
-				value = 7
-				tooltip = RUS_add_7_to_I_tt
+				value = 2
+				tooltip = RUS_add_2_to_I_tt
 			}
 			add_to_variable = {
 				var = DON_russian_loyalty
-				value = 7
-				tooltip = RUS_add_7_to_L_tt
+				value = 3
+				tooltip = RUS_add_3_to_L_tt
 			}
 			add_to_variable = {
 				var = DON_russian_hawkishness
-				value = -4
-				tooltip = RUS_subtract_4_to_H_tt
+				value = 2
+				tooltip = RUS_add_2_to_H_tt
 			}
 			add_to_variable = {
 				var = DON_cossack_influence
-				value = -2
-				tooltip = CSK_subtract_2_to_I_tt
+				value = 2
+				tooltip = RUS_add_2_to_I_tt
 			}
 			add_to_variable = {
 				var = DON_cossack_loyalty
-				value = -2
-				tooltip = CSK_subtract_2_to_L_tt
+				value = 3
+				tooltip = RUS_add_3_to_L_tt
 			}
 			add_to_variable = {
 				var = DON_cossack_hawkishness
-				value = 3
-				tooltip = CSK_add_3_to_H_tt
+				value = 2
+				tooltip = RUS_add_2_to_H_tt
 			}
 			DON_clamp_tripartite_vars = yes
 		}
@@ -614,6 +615,8 @@ country_event = {
 			custom_effect_tooltip = DON_cons_3c
 			set_country_flag = DON_con_3c
 			set_country_flag = DON_exec_commission
+			add_to_variable = {DON_cons_cg = 0.06}
+			add_to_variable = {DON_cons_stability = 0.04}
 			country_event = {
 			id = don_event.6
 			days = 7
@@ -669,54 +672,56 @@ country_event = {
 		name = "The Council will reign supreme."
 			custom_effect_tooltip = DON_cons_3d
 			set_country_flag = DON_con_3d
+			add_political_power = 40
+			add_stability = 0.03
 			country_event = {
 			id = don_event.6
 			days = 7
 			}
 			add_to_variable = {
 				var = DON_ukrainian_influence
-				value = 4
-				tooltip = UKR_add_4_to_I_tt
+				value = -2
+				tooltip = UKR_subtract_2_to_I_tt
 			}
 			add_to_variable = {
 				var = DON_ukrainian_loyalty
-				value = 4
-				tooltip = UKR_add_4_to_L_tt
+				value = -2
+				tooltip = UKR_subtract_2_to_L_tt
 			}
 			add_to_variable = {
 				var = DON_ukrainian_hawkishness
-				value = -4
-				tooltip = UKR_subtract_4_to_H_tt
+				value = 3
+				tooltip = UKR_add_3_to_H_tt
 			}
 			add_to_variable = {
 				var = DON_russian_influence
-				value = 4
-				tooltip = RUS_add_4_to_I_tt
+				value = -2
+				tooltip = RUS_subtract_2_to_I_tt
 			}
 			add_to_variable = {
 				var = DON_russian_loyalty
-				value = 4
-				tooltip = RUS_add_4_to_L_tt
+				value = -2
+				tooltip = RUS_subtract_2_to_L_tt
 			}
 			add_to_variable = {
 				var = DON_russian_hawkishness
-				value = -4
-				tooltip = RUS_subtract_4_to_H_tt
+				value = 3
+				tooltip = RUS_add_3_to_H_tt
 			}
 			add_to_variable = {
 				var = DON_cossack_influence
-				value = 4
-				tooltip = CSK_add_4_to_I_tt
+				value = -2
+				tooltip = CSK_subtract_2_to_I_tt
 			}
 			add_to_variable = {
 				var = DON_cossack_loyalty
-				value = 4
-				tooltip = CSK_add_4_to_L_tt
+				value = -2
+				tooltip = CSK_subtract_2_to_L_tt
 			}
 			add_to_variable = {
 				var = DON_cossack_hawkishness
-				value = -4
-				tooltip = CSK_subtract_4_to_H_tt
+				value = 3
+				tooltip = CSK_add_3_to_H_tt
 			}
 			DON_clamp_tripartite_vars = yes
 		}
@@ -795,6 +800,10 @@ country_event = {
 				value = 5
 				tooltip = CSK_add_5_to_H_tt
 			}
+			add_power_balance_value = {
+				id = DON_balance_of_power
+				value = 0.05
+			}
 		}
 }
 country_event = { 
@@ -809,6 +818,8 @@ country_event = {
 	fire_only_once = yes
 		option = {
 		name = "Concerning."
+			add_stability = -0.02
+			add_political_power = -5
 			add_to_variable = {
 				var = DON_ukrainian_hawkishness	
 				value = 4
@@ -817,7 +828,15 @@ country_event = {
 			add_to_variable = {
 				var = DON_ukrainian_loyalty
 				value = -2
-				tooltip = RUS_subtract_2_to_H_tt
+				tooltip = UKR_subtract_2_to_L_tt
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.03
+			}
+			add_power_balance_value = {
+				id = DON_balance_of_power
+				value = 0.08
 			}
 		}
 }
@@ -833,6 +852,8 @@ country_event = {
 	fire_only_once = yes
 		option = {
 		name = "Concerning."
+			add_stability = -0.02
+			add_political_power = -5
 			add_to_variable = {
 				var = DON_russian_hawkishness	
 				value = 4
@@ -841,7 +862,15 @@ country_event = {
 			add_to_variable = {
 				var = DON_russian_loyalty
 				value = -2
-				tooltip = RUS_subtract_2_to_H_tt
+				tooltip = RUS_subtract_2_to_L_tt
+			}
+			add_popularity = {
+				ideology = neutrality
+				popularity = -0.03
+			}
+			add_power_balance_value = {
+				id = DON_balance_of_power
+				value = 0.08
 			}
 		}
 }
@@ -857,6 +886,8 @@ country_event = {
 	fire_only_once = yes
 		option = {
 		name = "Concerning."
+			add_stability = -0.02
+			add_political_power = -5
 			add_to_variable = {
 				var = DON_cossack_hawkishness	
 				value = 4
@@ -865,7 +896,15 @@ country_event = {
 			add_to_variable = {
 				var = DON_cossack_loyalty
 				value = -2
-				tooltip = CSK_subtract_2_to_H_tt
+				tooltip = CSK_subtract_2_to_L_tt
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+			add_power_balance_value = {
+				id = DON_balance_of_power
+				value = 0.08
 			}
 		}
 }
@@ -881,6 +920,8 @@ country_event = {
 	fire_only_once = yes
 		option = {
 		name = "These people must be stopped!"
+			add_stability = -0.03
+			add_political_power = -10
 			add_to_variable = {
 				var = DON_ukrainian_hawkishness	
 				value = 2
@@ -895,6 +936,14 @@ country_event = {
 				var = DON_ukrainian_hawkishness	
 				value = 2
 				tooltip = CSK_add_2_to_H_tt
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.03
+			}
+			add_power_balance_value = {
+				id = DON_balance_of_power
+				value = 0.1
 			}
 		}
 }

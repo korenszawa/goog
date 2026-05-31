@@ -47,7 +47,7 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			
+			country_lock_all_division_template = yes
 			modifier = {
 				political_power_gain = -0.25
 				stability_factor = -0.15
@@ -55,7 +55,6 @@ ideas = {
 				consumer_goods_factor = 0.10
 				research_speed = -0.10
 				surrender_limit = -0.3
-				country_lock_all_division_template = yes
 			}
 		}
 		DON_tripartite_strains = {
@@ -72,7 +71,7 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			
+			country_lock_all_division_template = yes
 			modifier = {
 				political_power_gain = -0.2
 				stability_factor = -0.1
@@ -80,7 +79,6 @@ ideas = {
 				consumer_goods_factor = 0.05
 				research_speed = -0.05
 				surrender_limit = -0.2
-				country_lock_all_division_template = yes
 			}
 		}
 		DON_tripartite_issues = {
@@ -97,7 +95,7 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			
+			country_lock_all_division_template = yes
 			modifier = {
 				political_power_gain = -0.1
 				stability_factor = -0.05

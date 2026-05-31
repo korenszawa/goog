@@ -58,6 +58,8 @@ on_actions = {
 			clamp_variable = { var = DON_taganrog_poverty        min = 0 max = 100 }
 			clamp_variable = { var = DON_taganrog_industry        min = 0 max = 100 }
 			clamp_variable = { var = DON_gov_budget min = 0 max = 100 }
+			clamp_variable = { var = DON_reform_progress min = 0 max = 100 }
+			clamp_variable = { var = DON_army_stage min = 1 max = 5 }
 			}
 		}	
     effect = {

@@ -21,7 +21,7 @@ guiTypes = {
 containerWindowType = {
         name = "DON_economic_panel_window"
         position = { x = -250 y = -200 }
-        size = { width = 1000 height = 700 }
+        size = { width = 980 height = 710 }
         orientation = center
         moveable = yes
 
@@ -42,7 +42,7 @@ containerWindowType = {
 		instantTextBoxType = {
 			name = "DON_lore_text"
 			position = { x = 30 y = 133 }
-			font = "hoi_18b"
+			font = "hoi_26mbs"
 			text = "[GetDONActiveLore]"
 			maxWidth = 440
 			maxHeight = 260
@@ -51,7 +51,7 @@ containerWindowType = {
     instantTextBoxType = {
         name = "DON_budget_text"
         position = { x = 575 y = 344 }
-        font = "hoi_20b"
+        font = "hoi_26mbs"
         text = "DON_budget_label"
         maxWidth = 260
         maxHeight = 30
@@ -59,8 +59,8 @@ containerWindowType = {
     }
 			instantTextBoxType = {
 				name = "DON_country_totals_text"
-				position = { x = 30 y = 340 }
-				font = "hoi_18b"
+				position = { x = 30 y = 346 }
+				font = "hoi_26mbs"
 				text = "DON_country_totals"
 				maxWidth = 440
 				maxHeight = 80
@@ -68,8 +68,8 @@ containerWindowType = {
 			}
 			instantTextBoxType = {
 				name = "DON_state_stats_text"
-				position = { x = 340 y = 340 }
-				font = "hoi_18b"
+				position = { x = 340 y = 346 }
+				font = "hoi_26mbs"
 				text = "[GetDONActiveStats]"
 				maxWidth = 440
 				maxHeight = 120
@@ -195,14 +195,22 @@ buttonType = {
 # taganrog
 buttonType = { name = "DON_dec_taganrog_poverty_1"   position = { x = 630 y = 380 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_taganrog_poverty_1_label"   buttonFont = "hoi_16mbs" pdx_tooltip = taganrog_pov1_effects }
 buttonType = { name = "DON_dec_taganrog_poverty_2"   position = { x = 630 y = 430 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_taganrog_poverty_2_label"   buttonFont = "hoi_16mbs" pdx_tooltip = taganrog_pov2_effects } 
+buttonType = { name = "DON_dec_taganrog_poverty_3"   position = { x = 630 y = 480 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_taganrog_poverty_3_label"   buttonFont = "hoi_16mbs" pdx_tooltip = taganrog_pov3_effects }
+buttonType = { name = "DON_dec_taganrog_poverty_4"   position = { x = 630 y = 530 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_taganrog_poverty_4_label"   buttonFont = "hoi_16mbs" pdx_tooltip = taganrog_pov4_effects } 
+buttonType = { name = "DON_dec_taganrog_poverty_5"   position = { x = 630 y = 580 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_taganrog_poverty_5_label"   buttonFont = "hoi_16mbs" pdx_tooltip = taganrog_pov5_effects }
+buttonType = { name = "DON_dec_taganrog_poverty_6"   position = { x = 630 y = 630 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_taganrog_poverty_6_label"   buttonFont = "hoi_16mbs" pdx_tooltip = taganrog_pov6_effects } 
 buttonType = { name = "DON_dec_taganrog_literacy_1"  position = { x = 630 y = 380 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_taganrog_literacy_1_label"  buttonFont = "hoi_16mbs" pdx_tooltip = taganrog_lit1_effects}
 buttonType = { name = "DON_dec_taganrog_literacy_2"  position = { x = 630 y = 430 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_taganrog_literacy_2_label"  buttonFont = "hoi_16mbs" pdx_tooltip = taganrog_lit2_effects}
 buttonType = { name = "DON_dec_taganrog_industry_1"  position = { x = 630 y = 380 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_taganrog_industry_1_label"  buttonFont = "hoi_16mbs" pdx_tooltip = taganrog_ind1_effects}
 buttonType = { name = "DON_dec_taganrog_industry_2"  position = { x = 630 y = 430 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_taganrog_industry_2_label"  buttonFont = "hoi_16mbs" pdx_tooltip = taganrog_ind2_effects}
 
 # rostov
-buttonType = { name = "DON_dec_rostov_poverty_1"     position = { x = 630 y = 380 } quadTextureSprite = "GFX_button_148x34_light" buttonText = "DON_dec_rostov_poverty_1_label"     buttonFont = "hoi_16mbs" pdx_tooltip = rostov_pov1_effects}
-buttonType = { name = "DON_dec_rostov_poverty_2"     position = { x = 630 y = 470 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_rostov_poverty_2_label"     buttonFont = "hoi_16mbs" pdx_tooltip = rostov_pov2_effects}
+buttonType = { name = "DON_dec_rostov_poverty_1"     position = { x = 630 y = 380 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_rostov_poverty_1_label"     buttonFont = "hoi_16mbs" pdx_tooltip = rostov_pov1_effects}
+buttonType = { name = "DON_dec_rostov_poverty_2"     position = { x = 630 y = 430 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_rostov_poverty_2_label"     buttonFont = "hoi_16mbs" pdx_tooltip = rostov_pov2_effects}
+buttonType = { name = "DON_dec_rostov_poverty_3"     position = { x = 630 y = 480 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_rostov_poverty_3_label"     buttonFont = "hoi_16mbs" pdx_tooltip = rostov_pov3_effects}
+buttonType = { name = "DON_dec_rostov_poverty_4"     position = { x = 630 y = 530 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_rostov_poverty_4_label"     buttonFont = "hoi_16mbs" pdx_tooltip = rostov_pov4_effects}
+buttonType = { name = "DON_dec_rostov_poverty_5"     position = { x = 630 y = 580 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_rostov_poverty_5_label"     buttonFont = "hoi_16mbs" pdx_tooltip = rostov_pov5_effects}
+buttonType = { name = "DON_dec_rostov_poverty_6"     position = { x = 630 y = 630 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_rostov_poverty_6_label"     buttonFont = "hoi_16mbs" pdx_tooltip = rostov_pov6_effects}
 buttonType = { name = "DON_dec_rostov_literacy_1"    position = { x = 630 y = 380 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_rostov_literacy_1_label"    buttonFont = "hoi_16mbs" pdx_tooltip = rostov_lit1_effects}
 buttonType = { name = "DON_dec_rostov_literacy_2"    position = { x = 630 y = 470 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_rostov_literacy_2_label"    buttonFont = "hoi_16mbs" pdx_tooltip = rostov_lit2_effects}
 buttonType = { name = "DON_dec_rostov_industry_1"    position = { x = 630 y = 380 } quadTextureSprite = "GFX_button_238x38" buttonText = "DON_dec_rostov_industry_1_label"    buttonFont = "hoi_16mbs" pdx_tooltip = rostov_ind1_effects}

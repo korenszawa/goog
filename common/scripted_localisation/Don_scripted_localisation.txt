@@ -83,15 +83,15 @@ defined_text = {
     }
     text = {
         trigger = { check_variable = { DON_active_state = 3 } }
-        localization_key = DON_lore_novocherkassk
+        localization_key = DON_lore_volgodonsk
     }
     text = {
         trigger = { check_variable = { DON_active_state = 4 } }
-        localization_key = DON_lore_millerovo
+        localization_key = DON_lore_novocherkassk
     }
     text = {
         trigger = { check_variable = { DON_active_state = 5 } }
-        localization_key = DON_lore_volgodonsk
+        localization_key = DON_lore_millerovo
     }
     text = {
         trigger = { check_variable = { DON_active_state = 6 } }
@@ -117,4 +117,12 @@ defined_text = {
         trigger = { NOT = { check_variable = { DON_active_state = 0 } } }
         localization_key = DON_stats_selected
     }
+}
+defined_text = {
+    name = GetDONArmyState
+    text = { trigger = { check_variable = { DON_army_stage = 5 } } localization_key = DON_army_abysmal }
+    text = { trigger = { check_variable = { DON_army_stage = 4 } } localization_key = DON_army_insufficient }
+    text = { trigger = { check_variable = { DON_army_stage = 3 } } localization_key = DON_army_getting_there }
+    text = { trigger = { check_variable = { DON_army_stage = 2 } } localization_key = DON_army_competent }
+    text = { trigger = { check_variable = { DON_army_stage = 1 } } localization_key = DON_army_prepared }
 }
