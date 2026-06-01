@@ -59,4 +59,12 @@ spriteTypes = {
         name = "GFX_DON_novorossiysk_layout_selected"
         texturefile = "gfx/interface/DON_novorossiysk_layout_selected.dds"
     }
+    spriteType = {
+        name = "GFX_DON_stavropol_layout"
+        texturefile = "gfx/interface/DON_stavropol_layout.dds"
+    }
+    spriteType = {
+        name = "GFX_DON_stavropol_layout_selected"
+        texturefile = "gfx/interface/DON_stavropol_layout_selected.dds"
+    }
 }

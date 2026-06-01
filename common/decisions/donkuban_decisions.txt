@@ -221,6 +221,7 @@ DON_military_category = {
 
         visible = {
             original_tag = DON
+			has_completed_focus = DON_defence_force
         }
 
         complete_effect = {
@@ -235,6 +236,58 @@ DON_military_category = {
             multiply_variable = { DON_army_pen = 0.05 }
             set_variable = { DON_army_pen_neg = DON_army_pen }
             multiply_variable = { DON_army_pen_neg = -1 }
+        }
+    }
+    DON_whip_them_into_shape = {
+        icon = decision_generic_army_support
+
+		cost = 25
+		days_re_enable = 30
+		fire_only_once = yes
+		days_remove = 25
+
+        available = { 
+			original_tag = DON
+        }
+
+        visible = {
+            original_tag = DON
+			has_completed_focus = DON_defence_force
+        }
+
+        remove_effect = {
+			add_to_variable = {
+				var = DON_reform_progress 
+				value = 5
+				tooltip = DON_reformation_progress5_tt
+			}			
+        }
+    }
+    DON_professionalization = {
+        icon = decision_generic_army_support
+
+		cost = 40
+		days_re_enable = 45
+		fire_only_once = yes
+		days_remove = 35
+
+        available = { 
+			original_tag = DON
+        }
+
+        visible = {
+            original_tag = DON
+			has_completed_focus = DON_defence_force
+        }
+		modifier = {
+			consumer_goods_factor = 0.15
+		}
+        remove_effect = {
+			add_to_variable = {
+				var = DON_reform_progress 
+				value = 10
+				tooltip = DON_reformation_progress10_tt
+			}			
         }
     }
 }
