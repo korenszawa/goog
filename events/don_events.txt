@@ -947,3 +947,155 @@ country_event = {
 			}
 		}
 }
+country_event = { 
+	id = don_event.13
+	title = don_event.13.t
+	desc = don_event.13.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+		option = {
+		name = "Is this the end?"
+			country_event = {
+			id = don_event.14
+			days = 7
+			}
+			add_stability = -0.25
+			add_political_power = -100
+			add_to_variable = {
+				var = DON_ukrainian_loyalty
+				value = -15
+				tooltip = UKR_subtract_15_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_russian_loyalty
+				value = -15
+				tooltip = RUS_subtract_15_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = -15
+				tooltip = CSK_subtract_15_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness	
+				value = 15
+				tooltip = UKR_add_15_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness	
+				value = 15
+				tooltip = RUS_add_15_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness	
+				value = 15
+				tooltip = CSK_add_15_to_H_tt
+			}
+			add_popularity = {
+				ideology = neutrality
+				popularity = -0.3
+			}
+		}
+}
+country_event = { 
+	id = don_event.14
+	title = don_event.14.t
+	desc = don_event.14.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+		option = {
+		name = "Defend Rostov!"
+			add_war_support = -1
+			country_event = {
+			id = don_event.15
+			days = 7
+			}
+			add_to_variable = {
+				var = DON_ukrainian_loyalty
+				value = -15
+				tooltip = UKR_subtract_15_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_russian_loyalty
+				value = -15
+				tooltip = RUS_subtract_15_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = -15
+				tooltip = CSK_subtract_15_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness	
+				value = 15
+				tooltip = UKR_add_15_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness	
+				value = 15
+				tooltip = RUS_add_15_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness	
+				value = 15
+				tooltip = CSK_add_15_to_H_tt
+			}
+			add_popularity = {
+				ideology = neutrality
+				popularity = -0.3
+			}
+		}
+}
+country_event = { 
+	id = don_event.15
+	title = don_event.15.t
+	desc = don_event.15.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+		option = {
+		name = "This time, do it right."
+		set_cosmetic_tag = DON_rostovkrasnodar
+			add_to_variable = {
+				var = DON_ukrainian_loyalty
+				value = -15
+				tooltip = UKR_subtract_15_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_russian_loyalty
+				value = -15
+				tooltip = RUS_subtract_15_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = -15
+				tooltip = CSK_subtract_15_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness	
+				value = 25
+				tooltip = UKR_add_25_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness	
+				value = 15
+				tooltip = RUS_add_15_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness	
+				value = 15
+				tooltip = CSK_add_15_to_H_tt
+			}
+		}
+}

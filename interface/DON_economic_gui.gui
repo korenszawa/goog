@@ -59,7 +59,7 @@ containerWindowType = {
     }
 			instantTextBoxType = {
 				name = "DON_country_totals_text"
-				position = { x = 30 y = 346 }
+				position = { x = 30 y = 377 }
 				font = "hoi_26mbs"
 				text = "DON_country_totals"
 				maxWidth = 440
@@ -68,7 +68,7 @@ containerWindowType = {
 			}
 			instantTextBoxType = {
 				name = "DON_state_stats_text"
-				position = { x = 340 y = 346 }
+				position = { x = 340 y = 377 }
 				font = "hoi_26mbs"
 				text = "[GetDONActiveStats]"
 				maxWidth = 440

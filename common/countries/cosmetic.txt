@@ -89,6 +89,10 @@ YAK_zov = {
 	color = rgb { 22 65 46 }
 	color_ui = rgb { 22 65 46 }
 }
+DON_rostovkrasnodar = {
+	color = rgb { 22 65 46 }
+	color_ui = rgb { 22 65 46 }
+}
 
 YAK_nazbol = {
 	color = rgb { 173 31 52 }
