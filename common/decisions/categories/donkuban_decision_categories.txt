@@ -14,11 +14,25 @@ DON_tripartite_council_category = {
 
 	priority = 1000
 }
+DON_bills_category = {
+	icon = generic_political
+    priority = 950
+	visible_when_empty = yes
+    allowed = { 
+		original_tag = DON 
+		has_country_flag = DON_ruling_body_formed
+		}
+    visible = {
+        original_tag = DON
+        has_country_flag = DON_ruling_body_formed
+    }
+}
 DON_military_category = {
 	icon = generic_political
     priority = 900
     allowed = { 
 		original_tag = DON 
+		has_completed_focus = DON_defence_force
 		}
     visible = { 
 		original_tag = DON 

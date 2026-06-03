@@ -504,8 +504,11 @@ country_event = {
 			custom_effect_tooltip = DON_cons_3a
 			set_country_flag = DON_con_3a
 			set_country_flag = DON_exec_presidency
+			set_country_flag = DON_ruling_body_formed
 			add_to_variable = {DON_cons_ppgain = -0.04}
 			add_to_variable = {DON_cons_stability = 0.04}
+			set_variable = { DON_seat_of_power = 1 }
+			set_country_flag = DON_ruling_body_formed
 			country_event = {
 			id = don_event.6
 			days = 7
@@ -563,6 +566,8 @@ country_event = {
 			set_country_flag = DON_con_3b
 			add_to_variable = {DON_cons_ppgain = 0.06}
 			set_country_flag = DON_exec_chancellor
+			set_variable = { DON_seat_of_power = 2 }
+			set_country_flag = DON_ruling_body_formed
 			add_to_variable = {
 				var = DON_ukrainian_influence
 				value = 2
@@ -615,8 +620,11 @@ country_event = {
 			custom_effect_tooltip = DON_cons_3c
 			set_country_flag = DON_con_3c
 			set_country_flag = DON_exec_commission
+			set_country_flag = DON_ruling_body_formed
 			add_to_variable = {DON_cons_cg = 0.06}
 			add_to_variable = {DON_cons_stability = 0.04}
+			set_variable = { DON_seat_of_power = 3 }
+			set_country_flag = DON_ruling_body_formed
 			country_event = {
 			id = don_event.6
 			days = 7
@@ -673,7 +681,10 @@ country_event = {
 			custom_effect_tooltip = DON_cons_3d
 			set_country_flag = DON_con_3d
 			add_political_power = 40
+			set_country_flag = DON_ruling_body_formed
 			add_stability = 0.03
+			set_variable = { DON_seat_of_power = 4 }
+			set_country_flag = DON_ruling_body_formed
 			country_event = {
 			id = don_event.6
 			days = 7

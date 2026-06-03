@@ -38,6 +38,41 @@ on_actions = {
             
            
 			}
+if = {
+    limit = { has_country_flag = DON_uvda_tabled }
+
+    # running total, used by the default rule and the display
+    set_variable = { DON_bill_total = DON_bill_ukr }
+    add_to_variable = { DON_bill_total = DON_bill_rus }
+    add_to_variable = { DON_bill_total = DON_bill_cos }
+}
+    if = {
+        limit = { has_country_flag = DON_exec_commission }
+
+        # one vote per bloc sitting at 30 or more delegates ( > 29 means "at least 30" )
+        set_variable = { DON_bill_votes = 0 }
+        if = { limit = { check_variable = { DON_bill_ukr > 29 } } add_to_variable = { DON_bill_votes = 1 } }
+        if = { limit = { check_variable = { DON_bill_rus > 29 } } add_to_variable = { DON_bill_votes = 1 } }
+        if = { limit = { check_variable = { DON_bill_cos > 29 } } add_to_variable = { DON_bill_votes = 1 } }
+
+        if = {
+            limit = { check_variable = { DON_bill_votes > 1 } }   # 2 or 3 commissioners
+            clr_country_flag = DON_uvda_tabled
+            # BILL PASSED
+            add_war_support = 0.05
+            complete_national_focus = DON_union_defence_act
+        }
+    }
+    else = {
+        if = {
+            limit = { check_variable = { DON_bill_total > 75 } }   # default delegate rule
+            clr_country_flag = DON_uvda_tabled
+            # BILL PASSED
+            add_war_support = 0.05
+            complete_national_focus = DON_union_defence_act
+        }
+    }
+
 		}	
     effect = {
         every_country = {

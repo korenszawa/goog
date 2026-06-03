@@ -2201,7 +2201,6 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_militarycategoryunlock_tt
 			effect_tooltip = {
 				add_ideas = DON_armyfake
 			}
@@ -2270,11 +2269,6 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_to_variable = {
-				var = DON_reform_progress 
-				value = 5
-				tooltip = DON_reformation_progress5_tt
-			}
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = DON_armyfake
@@ -2301,11 +2295,6 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_to_variable = {
-				var = DON_reform_progress 
-				value = 5
-				tooltip = DON_reformation_progress5_tt
-			}
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = DON_armyfake
@@ -2746,11 +2735,6 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_to_variable = {
-				var = DON_reform_progress 
-				value = 5
-				tooltip = DON_reformation_progress5_tt
-			}
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = DON_armyfake
@@ -3060,11 +3044,6 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_to_variable = {
-				var = DON_reform_progress 
-				value = 5
-				tooltip = DON_reformation_progress5_tt
-			}
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = DON_armyfake
@@ -3264,8 +3243,8 @@ ai_will_do = {	factor = 1	}
 		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
 		x = 4
 		y = 1
-		
-		cost = 4
+		cancelable = no
+		cost = 10
 		relative_position_id = DON_defence_force	
 		prerequisite = { focus = DON_defence_force }
 		bypass = {
@@ -3273,7 +3252,31 @@ ai_will_do = {	factor = 1	}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		select_effect = {
+    set_variable = { DON_bill_ukr = DON_ukrainian_loyalty }
+    divide_variable = { DON_bill_ukr = 3 }
+    round_variable = DON_bill_ukr
+
+    set_variable = { DON_bill_rus = DON_russian_loyalty }
+    divide_variable = { DON_bill_rus = 3 }
+    round_variable = DON_bill_rus
+
+    set_variable = { DON_bill_cos = DON_cossack_loyalty }
+    divide_variable = { DON_bill_cos = 3 }
+    round_variable = DON_bill_cos
+
+    add_to_variable = { DON_bill_cos = 15 }
+    subtract_from_variable = { DON_bill_rus = 10 }
+
+    clamp_variable = { var = DON_bill_ukr min = 0 max = 50 }
+    clamp_variable = { var = DON_bill_rus min = 0 max = 50 }
+    clamp_variable = { var = DON_bill_cos min = 0 max = 50 }
+
+    set_variable = { DON_uvda_total = 0 }
+    set_country_flag = DON_uvda_tabled
+		}
 		completion_reward = {
+			custom_effect_tooltip = DON_uda_drafting_tt
 			effect_tooltip = {
 				add_ideas = DON_military_structuresfake
 			}

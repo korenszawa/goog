@@ -260,6 +260,14 @@ ideologies = {
 			corporatism = {
 				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
 			}
+			consensual_oblivion = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
+				color = { 69 56 56 }
+			}
+			thermidorian_corporatism = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
+				color = { 61 55 39 }
+			}
 		}
 
 		dynamic_faction_names = {

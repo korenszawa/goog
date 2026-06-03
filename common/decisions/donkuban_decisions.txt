@@ -201,6 +201,194 @@ DON_tripartite_council_category = {
 		}
 	}
 }
+DON_bills_category = {
+
+DON_union_defence_act_bill = {
+    icon = decision_generic_political_discourse
+    allowed = { original_tag = DON }
+    activation = { has_country_flag = DON_uvda_tabled }
+    is_good = yes
+    selectable_mission = no
+    available = { always = no }
+    days_mission_timeout = 40
+    priority = 14
+    timeout_effect = {
+        set_variable = { DON_bill_total = DON_bill_ukr }
+        add_to_variable = { DON_bill_total = DON_bill_rus }
+        add_to_variable = { DON_bill_total = DON_bill_cos }
+        set_variable = { DON_bill_votes = 0 }
+        if = { limit = { check_variable = { DON_bill_ukr > 29 } } add_to_variable = { DON_bill_votes = 1 } }
+        if = { limit = { check_variable = { DON_bill_rus > 29 } } add_to_variable = { DON_bill_votes = 1 } }
+        if = { limit = { check_variable = { DON_bill_cos > 29 } } add_to_variable = { DON_bill_votes = 1 } }
+        if = {
+            limit = {
+                OR = {
+                    check_variable = { DON_bill_total > 74 }
+                    AND = {
+                        has_country_flag = DON_exec_commission
+                        check_variable = { DON_bill_votes > 1 }
+                    }
+                }
+            }
+            clr_country_flag = DON_uvda_tabled
+            set_country_flag = DON_uvda_passed
+            # country_event = { id = don_event.6 }
+        }
+        else = {
+            clr_country_flag = DON_uvda_tabled
+            set_country_flag = { flag = DON_uvda_failed days = 120 }
+            # country_event = { id = don_event.7 }
+        }
+    }
+    ai_will_do = { factor = 0 }
+}
+    DON_lobby_ukrainians = {
+        icon = decision_generic_political_discourse
+        visible = { has_country_flag = DON_uvda_tabled }
+        cost = 30
+        days_re_enable = 15
+        complete_effect = {
+            if = {
+                limit = { check_variable = { DON_bill_ukr < 50 } }
+                add_to_variable = { DON_bill_ukr = 12 }
+            }
+            else = { add_to_variable = { DON_bill_ukr = 6 } }
+            subtract_from_variable = { DON_bill_rus = 4 }   # the Russians resent it
+            clamp_variable = { var = DON_bill_ukr min = 0 max = 100 }
+            clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    DON_lobby_russians = {
+        icon = decision_generic_political_discourse
+        visible = { has_country_flag = DON_uvda_tabled }
+        cost = 30
+        days_re_enable = 15
+        complete_effect = {
+            if = {
+                limit = { check_variable = { DON_bill_rus < 50 } }
+                add_to_variable = { DON_bill_rus = 12 }
+            }
+            else = { add_to_variable = { DON_bill_rus = 6 } }
+            subtract_from_variable = { DON_bill_ukr = 4 }
+            clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
+            clamp_variable = { var = DON_bill_ukr min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    DON_lobby_cossacks = {
+        icon = decision_generic_political_discourse
+        visible = { has_country_flag = DON_uvda_tabled }
+        available = { command_power > 9 }
+        cost = 15
+        days_re_enable = 15
+        complete_effect = {
+            add_command_power = -10
+            if = {
+                limit = { check_variable = { DON_bill_cos < 50 } }
+                add_to_variable = { DON_bill_cos = 12 }
+            }
+            else = { add_to_variable = { DON_bill_cos = 6 } }
+            clamp_variable = { var = DON_bill_cos min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # ---- NEW: one-time big push ----
+
+    DON_bill_address_chamber = {
+        icon = decision_generic_political_discourse
+        visible = { has_country_flag = DON_uvda_tabled }
+        available = { NOT = { has_country_flag = DON_bill_address_used } }
+        cost = 60
+        complete_effect = {
+            set_country_flag = DON_bill_address_used
+            add_stability = -0.03
+            add_to_variable = { DON_bill_ukr = 8 }
+            add_to_variable = { DON_bill_rus = 8 }
+            add_to_variable = { DON_bill_cos = 8 }
+            clamp_variable = { var = DON_bill_ukr min = 0 max = 100 }
+            clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
+            clamp_variable = { var = DON_bill_cos min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # ---- NEW: budget-funded broad goodwill ----
+
+    DON_bill_patronage = {
+        icon = decision_generic_political_discourse
+        visible = { has_country_flag = DON_uvda_tabled }
+        available = { check_variable = { DON_gov_budget > 19 } }
+        cost = 10
+        days_re_enable = 20
+        complete_effect = {
+            subtract_from_variable = { DON_gov_budget = 15 }
+            clamp_variable = { var = DON_gov_budget min = 0 max = 100 }
+            add_to_variable = { DON_bill_ukr = 6 }
+            add_to_variable = { DON_bill_rus = 6 }
+            add_to_variable = { DON_bill_cos = 6 }
+            clamp_variable = { var = DON_bill_ukr min = 0 max = 100 }
+            clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
+            clamp_variable = { var = DON_bill_cos min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # ---- NEW: command power gamble ----
+
+    DON_bill_strongarm = {
+        icon = decision_generic_political_discourse
+        visible = { has_country_flag = DON_uvda_tabled }
+        available = { command_power > 19 }
+        cost = 10
+        days_re_enable = 25
+        complete_effect = {
+            add_command_power = -20
+            random_list = {
+                60 = {
+                    add_to_variable = { DON_bill_ukr = 8 }
+                    add_to_variable = { DON_bill_rus = 8 }
+                    add_to_variable = { DON_bill_cos = 8 }
+                }
+                40 = {
+                    add_stability = -0.04
+                    subtract_from_variable = { DON_bill_ukr = 6 }
+                    subtract_from_variable = { DON_bill_rus = 6 }
+                    subtract_from_variable = { DON_bill_cos = 6 }
+                }
+            }
+            clamp_variable = { var = DON_bill_ukr min = 0 max = 100 }
+            clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
+            clamp_variable = { var = DON_bill_cos min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # ---- NEW: slow, cheap grassroots push (pays off after 21 days) ----
+
+    DON_bill_rally = {
+        icon = decision_generic_political_discourse
+        visible = { has_country_flag = DON_uvda_tabled }
+        cost = 20
+        days_remove = 21
+        days_re_enable = 5
+        remove_effect = {
+            if = {
+                limit = { has_country_flag = DON_uvda_tabled }
+                add_to_variable = { DON_bill_ukr = 6 }
+                add_to_variable = { DON_bill_rus = 6 }
+                add_to_variable = { DON_bill_cos = 6 }
+                clamp_variable = { var = DON_bill_ukr min = 0 max = 100 }
+                clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
+                clamp_variable = { var = DON_bill_cos min = 0 max = 100 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
 DON_military_category = {
 
     DON_advance_army_stage = {
@@ -221,7 +409,6 @@ DON_military_category = {
 
         visible = {
             original_tag = DON
-			has_completed_focus = DON_defence_force
         }
 
         complete_effect = {
@@ -238,56 +425,56 @@ DON_military_category = {
             multiply_variable = { DON_army_pen_neg = -1 }
         }
     }
-    DON_whip_them_into_shape = {
+    DON_progress1 = {
         icon = decision_generic_army_support
 
-		cost = 25
-		days_re_enable = 30
-		fire_only_once = yes
-		days_remove = 25
+        cost = 20   
 
         available = { 
 			original_tag = DON
         }
-
+		days_remove = 30
         visible = {
             original_tag = DON
-			has_completed_focus = DON_defence_force
         }
-
+		days_re_enable = 30		
+		fire_only_once = no
         remove_effect = {
 			add_to_variable = {
 				var = DON_reform_progress 
 				value = 5
 				tooltip = DON_reformation_progress5_tt
-			}			
+			}
         }
     }
-    DON_professionalization = {
+    DON_progress2 = {
         icon = decision_generic_army_support
 
-		cost = 40
-		days_re_enable = 45
-		fire_only_once = yes
-		days_remove = 35
+        cost = 40
 
         available = { 
 			original_tag = DON
+			check_variable = {
+				var = DON_reform_progress
+				value = 100
+			}
         }
-
+		days_remove = 45
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+		days_re_enable = 45
+		fire_only_once = no
         visible = {
             original_tag = DON
-			has_completed_focus = DON_defence_force
         }
-		modifier = {
-			consumer_goods_factor = 0.15
-		}
+
         remove_effect = {
 			add_to_variable = {
 				var = DON_reform_progress 
 				value = 10
 				tooltip = DON_reformation_progress10_tt
-			}			
+			}
         }
     }
 }

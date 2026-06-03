@@ -102,3 +102,23 @@ defined_text = {
     text = { trigger = { check_variable = { DON_army_stage = 2 } } localization_key = DON_army_competent }
     text = { trigger = { check_variable = { DON_army_stage = 1 } } localization_key = DON_army_prepared }
 }
+defined_text = {
+    name = GetDONSeatTitle
+    text = { trigger = { check_variable = { DON_seat_of_power = 1 } } localization_key = DON_seat_rotating }
+    text = { trigger = { check_variable = { DON_seat_of_power = 2 } } localization_key = DON_seat_chancellor }
+    text = { trigger = { check_variable = { DON_seat_of_power = 3 } } localization_key = DON_seat_commission }
+    text = { trigger = { check_variable = { DON_seat_of_power = 4 } } localization_key = DON_seat_tripartite }
+}
+
+defined_text = {
+    name = GetDONSeatDesc
+    text = { trigger = { check_variable = { DON_seat_of_power = 1 } } localization_key = DON_seat_rotating_desc }
+    text = { trigger = { check_variable = { DON_seat_of_power = 2 } } localization_key = DON_seat_chancellor_desc }
+    text = { trigger = { check_variable = { DON_seat_of_power = 3 } } localization_key = DON_seat_commission_desc }
+    text = { trigger = { check_variable = { DON_seat_of_power = 4 } } localization_key = DON_seat_tripartite_desc }
+}
+defined_text = {
+    name = GetDONBillRule
+    text = { trigger = { has_country_flag = DON_exec_commission } localization_key = DON_bill_rule_commission }
+    text = { trigger = { always = yes } localization_key = DON_bill_rule_delegates }
+}											

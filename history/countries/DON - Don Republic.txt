@@ -23,7 +23,13 @@ set_variable = { DON_rostov_poverty = 57.1 }
 set_variable = { DON_taganrog_literacy = 38.5 }
 set_variable = { DON_taganrog_poverty = 56.6 }
 set_variable = { DON_taganrog_industry = 29.3 }
-
+set_variable = { DON_seat_of_power = 0 }
+set_variable = { DON_active_bill = 0 }
+set_variable = { DON_bill_ukr = 0 }
+set_variable = { DON_bill_rus = 0 }
+set_variable = { DON_bill_cos = 0 }
+set_variable = { DON_bill_total = 0 }
+set_variable = { DON_bill_votes = 0 }
 set_variable = { DON_active_literacy = 0 }
 set_variable = { DON_active_poverty = 0 }
 set_variable = { DON_active_industry = 0 }
