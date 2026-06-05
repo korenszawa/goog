@@ -97,7 +97,7 @@ scripted_gui = {
 			DON_dec_taganrog_poverty_1_click = {
 				add_political_power = -10
 				add_ideas = DON_soup_kitchen_reform
-				country_event = { id = DON_econ.1 days = 30 }
+				country_event = { id = don_event.16 days = 30 }
 			}
         }
 
@@ -124,6 +124,10 @@ scripted_gui = {
             # Taganrog = state 2
             DON_dec_taganrog_poverty_1_visible  = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 1 } }
             DON_dec_taganrog_poverty_2_visible  = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_taganrog_poverty_3_visible  = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_taganrog_poverty_4_visible  = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_taganrog_poverty_5_visible  = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_taganrog_poverty_6_visible  = { check_variable = { DON_active_state = 2 } check_variable = { DON_active_toggle = 1 } }
 			DON_dec_taganrog_poverty_2_click_enabled = {
 				has_completed_focus = DON_gold_standard
 				NOT = { has_country_flag = DON_dec_tp2_running }
@@ -140,6 +144,10 @@ scripted_gui = {
             # Rostov = state 1
             DON_dec_rostov_poverty_1_visible    = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 1 } }
             DON_dec_rostov_poverty_2_visible    = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_rostov_poverty_3_visible    = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_rostov_poverty_4_visible    = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_rostov_poverty_5_visible    = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 1 } }
+            DON_dec_rostov_poverty_6_visible    = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 1 } }
             DON_dec_rostov_literacy_1_visible   = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 2 } }
             DON_dec_rostov_literacy_2_visible   = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 2 } }
             DON_dec_rostov_industry_1_visible   = { check_variable = { DON_active_state = 1 } check_variable = { DON_active_toggle = 3 } }

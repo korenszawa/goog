@@ -782,6 +782,7 @@ country_event = {
 			right_side = DON_negative_public_support
 			}
 		set_country_flag = DON_reconstruction_active
+		add_ideas = DON_reconstruction_active_idea
 		}
 }
 country_event = { 
@@ -1109,4 +1110,20 @@ country_event = {
 				tooltip = CSK_add_15_to_H_tt
 			}
 		}
+}
+country_event = {
+	id = don_event.16
+	title = don_event.16.t
+	desc = don_event.16.d
+    hidden = yes
+    is_triggered_only = yes
+
+    option = {
+        name = "Cool"
+        remove_ideas = DON_soup_kitchen_reform
+        add_to_variable = { DON_taganrog_poverty = -1.5 }
+        add_to_variable = { DON_gov_budget = -2 }
+        clamp_variable = { var = DON_taganrog_poverty min = 0 max = 100 }
+        clamp_variable = { var = DON_gov_budget min = 0 max = 100 }
+    }
 }

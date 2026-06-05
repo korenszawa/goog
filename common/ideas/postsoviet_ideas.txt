@@ -32,7 +32,45 @@ ideas = {
 				supply_factor = 0.25
 				surrender_limit = -0.5
 			}
-		}	
+		}
+		DON_peasant_tax_burden = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unstable_government
+			modifier = {
+				stability_factor = -0.075
+				political_power_factor = 0.1
+				consumer_goods_factor = -0.1
+			}
+		}		
+		DON_peasant_relief_act = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_agrarian_society
+			modifier = {
+				monthly_population = 0.15
+				political_power_factor = -0.1
+			}
+		}
+		DON_steel_shield = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_industrial_complex_factor = 0.04
+				consumer_goods_factor = 0.04
+			}
+		}
+		DON_economic_stimulus_idea = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				industrial_capacity_factory = 0.05
+				consumer_goods_factor = 0.08
+			}
+		}
 		DON_tripartite_deadlock = {
 			picture = GFX_idea_generic_dysfunctional_government
 		
@@ -125,7 +163,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.15
 				local_resources = -0.35
 				monthly_population = -0.25
-				build_cost_ic = 0.25
+				cic_construction_boost_factor = -0.25
 				supply_consumption_factor = 0.20
 			}
 		}
@@ -150,7 +188,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.15
 				local_resources = -0.35
 				monthly_population = -0.25
-				build_cost_ic = 0.25
+				cic_construction_boost_factor = -0.25
 				supply_consumption_factor = 0.20
 			}
 		}
@@ -175,7 +213,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.15
 				local_resources = -0.35
 				monthly_population = -0.25
-				build_cost_ic = 0.25
+				cic_construction_boost_factor = -0.25
 				supply_consumption_factor = 0.20
 			}
 		}		
@@ -200,7 +238,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.05
 				local_resources = -0.35
 				monthly_population = -0.25
-				build_cost_ic = 0.25
+				cic_construction_boost_factor = -0.25
 				supply_consumption_factor = 0.20
 			}
 		}
@@ -225,7 +263,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.05
 				local_resources = -0.15
 				monthly_population = -0.25
-				build_cost_ic = 0.25
+				cic_construction_boost_factor = -0.25
 				supply_consumption_factor = 0.20
 			}
 		}
@@ -250,7 +288,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.05
 				local_resources = -0.15
 				monthly_population = -0.25
-				build_cost_ic = 0.1
+				cic_construction_boost_factor = -0.1
 				supply_consumption_factor = 0.20
 			}
 		}
@@ -275,7 +313,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.05
 				local_resources = -0.15
 				monthly_population = -0.25
-				build_cost_ic = 0.1
+				cic_construction_boost_factor = -0.1
 				supply_consumption_factor = 0.1
 			}
 		}
@@ -300,7 +338,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.05
 				local_resources = -0.15
 				monthly_population = -0.2
-				build_cost_ic = 0.1
+				cic_construction_boost_factor = -0.1
 				supply_consumption_factor = 0.05
 			}
 		}
@@ -325,7 +363,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.04
 				local_resources = -0.13
 				monthly_population = -0.16
-				build_cost_ic = 0.08
+				cic_construction_boost_factor = -0.08
 				supply_consumption_factor = 0.03
 			}
 		}
@@ -350,7 +388,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.03
 				local_resources = -0.1
 				monthly_population = -0.12
-				build_cost_ic = 0.06
+				cic_construction_boost_factor = -0.06
 			}
 		}
 		DON_postwar_devastation10 = {
@@ -373,7 +411,7 @@ ideas = {
 				production_factory_start_efficiency_factor = -0.08
 				local_resources = -0.05
 				monthly_population = -0.1
-				build_cost_ic = 0.04
+				cic_construction_boost_factor = -0.04
 			}
 		}
 		DON_postwar_devastation11 = {
@@ -397,6 +435,20 @@ ideas = {
 				monthly_population = -0.05
 			}
 		}
+		DON_reconstruction_active_idea = {
+			picture = GFX_idea_generic_political_support
+			
+			modifier = {
+				power_balance_daily = 0.001
+			}
+		}
+DON_soup_kitchen_reform = {
+    picture = GFX_idea_generic_social_support
+    modifier = {
+        consumer_goods_factor = 0.05
+        political_power_factor = -0.05
+    }
+}
 		DON_cossack_host_reformed  = {
 			picture = GFX_idea_generic_devastated_industry
 		
@@ -1927,7 +1979,7 @@ ideas = {
 			removal_cost = -1
 			equipment_bonus = {
 				infantry_equipment = {
-					build_cost_ic = -0.1 instant = yes
+					cic_construction_boost_factor = --0.1 instant = yes
 				}
 			}			
 			modifier = {
@@ -2963,12 +3015,12 @@ ideas = {
 			removal_cost = -1
 			equipment_bonus = {
 				motorized_equipment = {
-					build_cost_ic = -0.1 instant = yes
+					cic_construction_boost_factor = --0.1 instant = yes
 				}
 			}
 			equipment_bonus = {
 				mechanized_infantry = {
-					build_cost_ic = -0.1 instant = yes
+					cic_construction_boost_factor = --0.1 instant = yes
 				}
 			}
 		}	
@@ -2990,12 +3042,12 @@ ideas = {
 			removal_cost = -1
 			equipment_bonus = {
 				motorized_equipment = {
-					build_cost_ic = -0.1 instant = yes
+					cic_construction_boost_factor = --0.1 instant = yes
 				}
 			}
 			equipment_bonus = {
 				mechanized_infantry = {
-					build_cost_ic = -0.1 instant = yes
+					cic_construction_boost_factor = --0.1 instant = yes
 				}
 			}
 		}	

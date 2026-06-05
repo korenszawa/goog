@@ -131,6 +131,7 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			add_political_power = 15
+			add_ideas = DON_peasant_tax_burden
 			DON_econ_recovery = yes
 			add_to_variable = {
 				var = DON_ukrainian_loyalty
@@ -208,8 +209,23 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			DON_econ_recovery = yes
-			add_days_remove  = {
-				decision = DON_security_situation_report
+			add_to_variable = {
+				var = DON_ukrainian_loyalty
+				value = 2
+				tooltip = UKR_add_2_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_russian_loyalty
+				value = 2
+				tooltip = RUS_add_2_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = 2
+				tooltip = CSK_add_2_to_L_tt
+			}
+			add_days_mission_timeout = {
+				mission = DON_security_situation_report
 				days = 15
 			}
 		}
@@ -233,6 +249,8 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			DON_econ_recovery = yes
+			add_ideas = DON_steel_shield
+			add_political_power = -20
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -253,7 +271,25 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_war_support = 0.1
+			add_power_balance_value = {
+				id = DON_balance_of_power
+				value = -0.05
+			}
+			add_to_variable = {
+				var = DON_cossack_influence
+				value = 3
+				tooltip = CSK_add_3_to_I_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = 4
+				tooltip = CSK_add_4_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness
+				value = -2
+				tooltip = CSK_subtract_2_to_H_tt
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -314,6 +350,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			custom_effect_tooltip = DON_constructionworks_tt
 			DON_econ_recovery = yes
 		}
 ai_will_do = {	factor = 1	}
@@ -328,6 +365,7 @@ ai_will_do = {	factor = 1	}
 		prerequisite = { focus = DON_state_sponsored_construction_works }
 		relative_position_id = DON_state_sponsored_construction_works	
 		available = {	
+			has_political_power > 30
 		}		
 		bypass = {
 		}
@@ -336,6 +374,42 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			DON_econ_recovery = yes
+			add_political_power = -40
+			add_stability = 0.03
+			add_timed_idea = {
+				idea = DON_economic_stimulus_idea 
+				days = 150
+			}
+			add_to_variable = {
+				var = DON_ukrainian_loyalty
+				value = 2
+				tooltip = UKR_add_2_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness
+				value = -2
+				tooltip = UKR_subtract_2_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_russian_loyalty
+				value = 2
+				tooltip = RUS_add_2_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness
+				value = -2
+				tooltip = RUS_subtract_2_to_H_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_loyalty
+				value = 2
+				tooltip = CSK_add_2_to_L_tt
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness
+				value = -2
+				tooltip = CSK_subtract_2_to_H_tt
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -351,14 +425,24 @@ ai_will_do = {	factor = 1	}
 		prerequisite = { focus = DON_economic_stimulus }
 		relative_position_id = DON_bank_of_the_union	
 		available = {	
+			power_balance_value = {
+				id = DON_balance_of_power
+				value < -0.85
+			}
 		}		
 		bypass = {
 		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
+		cancel_if_invalid = no
+		continue_if_invalid = yes
 		available_if_capitulated = no
 		completion_reward = {
 			DON_econ_recovery = yes
+			add_stability = 0.1
+			add_war_support = 0.1
+			add_political_power = 50
+			remove_power_balance = {
+				id = DON_balance_of_power
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
