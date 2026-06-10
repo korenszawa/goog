@@ -1,0 +1,57 @@
+KUB_second_rada = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+	}
+
+	visible = {
+		original_tag = KUB
+		has_completed_focus = KUB_the_second_kuban_rada
+	}
+
+	priority = 1000
+}
+KUB_walking_the_tightrope = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+	}
+
+	visible = {
+		original_tag = KUB
+	}
+
+	priority = 900
+}
+KUB_black_earth_country = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+	}
+
+	visible = {
+		original_tag = KUB
+	}
+
+	priority = 800
+}
+KUB_war_next_door = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+	}
+
+	visible = {
+		original_tag = KUB
+	}
+
+	priority = 700
+}

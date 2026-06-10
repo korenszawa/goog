@@ -1,0 +1,40 @@
+unique_id = hearts_of_zazu_achievements
+HoZ_the_boss = {
+    possible = {
+        difficulty > 1
+        has_start_date < 1936.01.02
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+        original_tag = ZAZ
+    }
+
+    happened = {
+        has_completed_focus = ZAZ_placehold
+    }
+}
+HoZ_ashes = {
+    possible = {
+        difficulty > 1
+        has_start_date < 1936.01.02
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+        original_tag = DON
+    }
+
+    happened = {
+        has_completed_focus = DON_memento_mori
+    }
+}
+HoZ_tricolor = {
+    possible = {
+        difficulty > 1
+        has_start_date < 1936.01.02
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+        original_tag = KUB
+    }
+
+    happened = {
+        has_completed_focus = KUB_ecstacy_touch_liberty
+    }
+}

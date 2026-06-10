@@ -442,13 +442,13 @@ ideas = {
 				power_balance_daily = 0.001
 			}
 		}
-DON_soup_kitchen_reform = {
-    picture = GFX_idea_generic_social_support
-    modifier = {
-        consumer_goods_factor = 0.05
-        political_power_factor = -0.05
-    }
-}
+		DON_soup_kitchen_reform = {
+			picture = GFX_idea_generic_social_support
+			modifier = {
+				consumer_goods_factor = 0.05
+				political_power_factor = -0.05
+			}
+		}
 		DON_cossack_host_reformed  = {
 			picture = GFX_idea_generic_devastated_industry
 		
@@ -2180,7 +2180,27 @@ DON_soup_kitchen_reform = {
 				party_popularity_stability_factor = 0.1
 			}
 		}
+		KUB_the_second_republic_fake1 = {
+			picture = GFX_idea_generic_political_support
 
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain_factor = 0.10
+				party_popularity_stability_factor = 0.1
+				political_power_cost = -0.05
+				drift_defence_factor = 0.02
+			}
+		}
 		KUB_black_earth_prosperity = {
 			picture = GFX_idea_generic_agrarian_society
 
@@ -2269,6 +2289,67 @@ DON_soup_kitchen_reform = {
 				supply_consumption_factor = -0.1
 				war_support_factor = 0.06
 				mobilization_speed = 0.10
+			}
+		}
+		KUB_industrialization_drive_idea = {
+			picture = GFX_idea_generic_army_problem
+ 
+			allowed = {
+				always = no
+			}
+ 
+			allowed_civil_war = {
+				always = yes
+			}
+ 
+			removal_cost = -1
+ 
+			modifier = {
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				cic_construction_boost  = 0.1
+			}
+		}
+		KUB_export_surge = {
+			picture = GFX_idea_generic_army_problem
+ 
+			allowed = {
+				always = no
+			}
+ 
+			allowed_civil_war = {
+				always = yes
+			}
+ 
+			removal_cost = -1
+ 
+			modifier = {
+				consumer_goods_factor = 0.1
+				local_resources_factor = -0.1
+				stability_factor  = 0.05
+				stability_weekly_factor = 0.001
+				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		KUB_civilian_subsidies_idea = {
+			picture = GFX_idea_generic_army_problem
+ 
+			allowed = {
+				always = no
+			}
+ 
+			allowed_civil_war = {
+				always = yes
+			}
+ 
+			removal_cost = -1
+ 
+			modifier = {
+				consumer_goods_factor = 0.2
+				drift_defence_factor = 0.1
+				stability_factor = 0.1
+				production_speed_buildings_factor  = 0.15
+				political_power_factor = -0.15
 			}
 		}
 		ZAZ_european_immigration = {

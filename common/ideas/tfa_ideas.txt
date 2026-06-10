@@ -182,6 +182,48 @@ ideas = {
 				}
 			}
 		}
+		OPR_black_death = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_disjointed_gov
+			modifier = {
+				monthly_population = -1.5
+				industrial_capacity_factory = -0.25
+				industrial_capacity_dockyard = -0.25
+				conscription_factor = -0.15
+				stability_factor = -0.15
+				army_org_factor = -0.10
+			}
+		}
+		OPR_power_of_the_boyars = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unstable_government
+			modifier = {
+				political_power_factor = -0.25
+				stability_factor = -0.08
+				conscription_factor = 0.10
+			}
+		}
+		OPR_the_curtain_rises = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unity
+			modifier = {
+				political_power_factor = 0.05
+				party_popularity_stability_factor = -0.1
+				stability_factor = -0.10
+				stability_weekly_factor = -0.001
+				drift_defence_factor = 0.15
+				research_speed_factor = 0.05
+				army_org = -6
+				opinion_gain_monthly_factor = -0.1
+				monthly_population = -0.10
+				conscription_factor = 0.05
+				planning_speed = 0.05
+				supply_consumption_factor = 0.1
+			}
+		}
 	}
 }
 

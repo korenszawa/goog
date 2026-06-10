@@ -871,3 +871,24 @@ DON_army_state_modifier = {
     army_speed_factor         = DON_army_pen_neg
     supply_consumption_factor = DON_army_pen
 }
+KUB_corruption_status = {
+    icon = GFX_idea_generic_political_support
+    
+    political_advisor_cost_factor = var:KUB_political_advisor_cost_factor
+    unit_leader_as_advisor_cp_cost_factor = var:KUB_unit_leader_as_advisor_cp_cost_factor
+	air_advisor_cost_factor = var:KUB_air_advisor_cost_factor
+	army_advisor_cost_factor = var:KUB_army_advisor_cost_factor
+	improve_relations_maintain_cost_factor  = var:KUB_improve_relations_maintain_cost_factor
+	mobilization_laws_cost_factor = var:KUB_mobilization_laws_cost_factor
+	economy_cost_factor = var:KUB_economy_cost_factor
+	trade_laws_cost_factor = var:KUB_trade_laws_cost_factor
+	high_command_cost_factor = var:KUB_high_command_cost_factor
+}
+KUB_the_second_republic = {
+	icon = GFX_idea_generic_political_support
+
+	stability_factor = KUB_stab
+	political_power_cost  = KUB_pp_cost
+	party_popularity_stability_factor = KUB_pp_stab
+	drift_defence_factor = KUB_driftdef
+}

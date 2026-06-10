@@ -19,6 +19,10 @@ LPR = {
 	color = rgb { 163  37  37 }
 	color_ui = rgb { 163  37  37 }
 }
+OPR = {
+	color = rgb { 186  67  69 }
+	color_ui = rgb { 186  67  69 }
+}
 FLA = {
     color = rgb { 75 94 179 }      
     color_ui = rgb { 75 94 179 }

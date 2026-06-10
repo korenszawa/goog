@@ -1,0 +1,25 @@
+on_actions = {
+on_daily = {
+    effect = {
+        every_country = {
+            limit = { original_tag = KUB }
+
+            clamp_variable = { var = KUB_corruption min = 0 max = 100 }
+
+            # 1% worse per 2 points of corruption, capping at 50% at 100
+            set_variable = { KUB_corruption_penalty = KUB_corruption }
+            divide_variable = { KUB_corruption_penalty = 200 }
+
+            set_variable = { KUB_political_advisor_cost_factor = KUB_corruption_penalty }
+            set_variable = { KUB_unit_leader_as_advisor_cp_cost_factor = KUB_corruption_penalty }
+            set_variable = { KUB_air_advisor_cost_factor = KUB_corruption_penalty }
+            set_variable = { KUB_army_advisor_cost_factor = KUB_corruption_penalty }
+            set_variable = { KUB_improve_relations_maintain_cost_factor = KUB_corruption_penalty }
+            set_variable = { KUB_mobilization_laws_cost_factor = KUB_corruption_penalty }
+            set_variable = { KUB_economy_cost_factor = KUB_corruption_penalty }
+            set_variable = { KUB_trade_laws_cost_factor = KUB_corruption_penalty }
+            set_variable = { KUB_high_command_cost_factor = KUB_corruption_penalty }
+        }
+    }
+}
+}
