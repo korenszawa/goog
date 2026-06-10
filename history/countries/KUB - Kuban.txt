@@ -14,7 +14,7 @@ set_technology = {
 }
 set_stability = 0.49
 set_war_support = 0.18
-set_variable = { KUB_corruption = 0 }
+set_variable = { KUB_corruption = 15 }
 set_variable = { KUB_corruption_penalty = 0 }
 set_variable = { KUB_political_advisor_cost_factor = 0 }
 set_variable = { KUB_unit_leader_as_advisor_cp_cost_factor = 0 }
@@ -29,11 +29,11 @@ add_dynamic_modifier = { modifier = KUB_corruption_status }
 add_dynamic_modifier = { modifier = KUB_the_second_republic }
 set_variable = { KUB_stab = 0.05 }
 set_variable = { KUB_pp_stab = 0.1 }
+set_variable = { KUB_zaz_patience = 30 }
 add_ideas = {
 		KUB_shadow_of_kyiv
 		KUB_ukrainian_vanguard
 		KUB_black_earth_prosperity
-		KUB_the_second_republic
 		KUB_sons_of_the_black_land
 		closed_economy
 		volunteer_only

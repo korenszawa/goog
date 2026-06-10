@@ -1,6 +1,58 @@
 KUB_second_rada = {
 
-
+KUB_the_corruption_rises = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+          always = no
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+	fire_only_once = no
+	days_mission_timeout = 21
+    days_re_enable = 3
+	priority = 20
+    
+    timeout_effect = {
+        random_list = {
+            30 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 2
+					tooltip = KUB_add_2_from_corruption_tt
+				}
+			}
+            25 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 3
+					tooltip = KUB_add_3_from_corruption_tt
+				}
+			}
+            25 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 4
+					tooltip = KUB_add_4_from_corruption_tt
+				}
+			}
+            20 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 5
+					tooltip = KUB_add_5_from_corruption_tt
+				}
+			}
+        }
+    }
+}
 	KUB_debate_land_redistribution_bill = {
 		icon = generic_political
 
@@ -78,6 +130,379 @@ KUB_second_rada = {
 						tooltip = KUB_subtract_5_from_corruption_tt
 					}
 				}				
+			}
+		}
+	}
+}
+KUB_walking_the_tightrope = {
+
+KUB_visit_kyiv = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 35
+		fire_only_once = no
+		days_re_enable = 45
+		cost = 25
+		modifier = {
+			political_power_factor = -0.1
+		}
+	priority = 20
+    
+    remove_effect = {
+			add_to_variable = {
+				var = KUB_zazuhappy
+				value = 2
+				tooltip = KUB_add_2_from_zazuhappy_tt
+			}	
+		}
+	}
+}
+KUB_black_earth_country = {
+KUB_export_viticulture = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 50
+		fire_only_once = no
+		days_re_enable = 55
+		cost = 40
+		modifier = {
+			consumer_goods_factor = -0.1
+			trade_opinion_factor = 0.15
+			local_resources_factor = -0.05
+		}
+	priority = 20
+    
+    remove_effect = {
+			add_timed_idea = {
+				idea = KUB_viticulture_profits
+				days = 55
+			}
+		}
+	}
+KUB_krasnodar_mining = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_mining
+		NOT = {
+			has_country_flag = KUB_mining_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.125
+			production_speed_buildings_factor = -0.15
+			industrial_capacity_factory = -0.1
+			cic_construction_boost_factor = -0.05
+		}
+	priority = 19
+    select_effect = {
+		set_country_flag = KUB_mining_check
+	}
+    remove_effect = {
+			add_resource = {
+				type = steel
+				amount = 4
+				state = 234
+			}
+			add_resource = {
+				type = tungsten
+				amount = 3
+				state = 234
+			}
+			clr_country_flag = KUB_mining_check
+		}
+	}
+KUB_novorossiysk_mining = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_mining
+		NOT = {
+			has_country_flag = KUB_mining_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.125
+			production_speed_buildings_factor = -0.15
+			industrial_capacity_factory = -0.1
+			cic_construction_boost_factor = -0.05
+		}
+	priority = 18
+    select_effect = {
+		set_country_flag = KUB_mining_check
+	}
+    remove_effect = {
+			add_resource = {
+				type = steel
+				amount = 3
+				state = 1067
+			}
+			add_resource = {
+				type = aluminium
+				amount = 4
+				state = 1067
+			}
+			clr_country_flag = KUB_mining_check
+		}
+	}
+KUB_stavropol_mining = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_mining
+		NOT = {
+			has_country_flag = KUB_mining_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.125
+			production_speed_buildings_factor = -0.15
+			industrial_capacity_factory = -0.1
+			cic_construction_boost_factor = -0.05
+		}
+    select_effect = {
+		set_country_flag = KUB_mining_check
+	}
+    remove_effect = {
+			add_resource = {
+				type = steel
+				amount = 3
+				state = 235
+			}
+			add_resource = {
+				type = chromium
+				amount = 3
+				state = 235
+			}
+			clr_country_flag = KUB_mining_check
+		}
+	}
+KUB_expand_oil_drilling = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_oil_drilling
+		NOT = {
+			has_country_flag = KUB_oils_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.15
+			production_speed_buildings_factor = -0.1
+			cic_construction_boost_factor = -0.1
+		}
+    select_effect = {
+		set_country_flag = KUB_oils_check
+	}
+    remove_effect = {
+		random_list = {
+			40 = {
+				add_resource = {
+					type = oil
+					amount = 5
+					state = 234
+				}
+			}
+			30 = {
+				add_resource = {
+					type = oil
+					amount = 5
+					state = 1067
+				}
+			}
+			30 = {
+				add_resource = {
+					type = oil
+					amount = 5
+					state = 235
+				}
+			}
+		}
+			clr_country_flag = KUB_oils_check
+		}
+	}
+KUB_chemical_industry = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_oil_drilling
+		NOT = {
+			has_country_flag = KUB_oils_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.15
+			research_speed_factor = -0.1
+		}
+    select_effect = {
+		set_country_flag = KUB_oils_check
+	}
+    remove_effect = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = synth_resources
+			}
+		}
+	}
+KUB_modernize_refineries = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_oil_drilling
+		NOT = {
+			has_country_flag = KUB_oils_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.15
+			production_speed_fuel_silo_factor = 0.15
+			production_speed_synthetic_refinery_factor = 0.15
+		}
+    select_effect = {
+		set_country_flag = KUB_oils_check
+	}
+    remove_effect = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = cat_synth_rubber
+			}
+		}
+	}
+}
+KUB_army = {
+
+KUB_new_guns = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_new_ways_war
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+	fire_only_once = yes
+	days_remove = 50
+	cost = 30
+    
+    remove_effect = {
+        
 		}
 	}
 }

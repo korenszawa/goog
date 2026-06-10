@@ -19,7 +19,26 @@ on_daily = {
             set_variable = { KUB_economy_cost_factor = KUB_corruption_penalty }
             set_variable = { KUB_trade_laws_cost_factor = KUB_corruption_penalty }
             set_variable = { KUB_high_command_cost_factor = KUB_corruption_penalty }
-        }
+			}
+		}
+	}
+	on_weekly = {
+		effect = {
+		every_country = {
+    limit = {
+        original_tag = KUB
+        NOT = { has_country_flag = KUB_zaz_patience_broken }
     }
-}
+
+    subtract_from_variable = { KUB_zaz_patience = 1 }
+    clamp_variable = { var = KUB_zaz_patience min = 0 max = 40 }
+
+    if = {
+        limit = { check_variable = { KUB_zaz_patience = 0 } }
+        set_country_flag = KUB_zaz_patience_broken
+        country_event = { id = kub.3 }
+				}
+			}
+		}
+	}
 }

@@ -891,4 +891,5 @@ KUB_the_second_republic = {
 	political_power_cost  = KUB_pp_cost
 	party_popularity_stability_factor = KUB_pp_stab
 	drift_defence_factor = KUB_driftdef
+	political_power_factor = KUB_ppfactor
 }

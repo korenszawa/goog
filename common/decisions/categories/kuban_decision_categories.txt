@@ -41,6 +41,20 @@ KUB_black_earth_country = {
 
 	priority = 800
 }
+KUB_army = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+	}
+
+	visible = {
+		original_tag = KUB
+	}
+
+	priority = 750
+}
 KUB_war_next_door = {
 	icon = generic_political
 
@@ -54,4 +68,16 @@ KUB_war_next_door = {
 	}
 
 	priority = 700
+}
+KUB_elections_balance = {
+    icon = generic_economy
+    
+    allowed = {
+        original_tag = DON
+    }
+    
+    visible = {
+        original_tag = DON
+        has_country_flag = KUB_elections_season
+    }
 }

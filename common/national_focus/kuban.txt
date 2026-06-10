@@ -12,7 +12,7 @@ focus_tree = {
 	
 	default = no
 	
-	continuous_focus_position = { x = 1000 y = 1000	}
+	continuous_focus_position = { x = 2000 y = 1000	}
 
 	focus = {
 		id = KUB_the_peoples_republic_returns
@@ -51,6 +51,13 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = KUB_secondrada_tt
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = KUB_the_second_republic
+					add_idea = KUB_the_second_republic_fake2
+				}
+			}
+			add_to_variable = { KUB_ppfactor = 0.2  }
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -122,6 +129,114 @@ ai_will_do = {	factor = 1	}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
+		id = KUB_mining
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_industrialization_drive }
+		relative_position_id = KUB_industrialization_drive	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_political_power = 15
+			custom_effect_tooltip = KUB_mining_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_oil_drilling
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_mining }
+		prerequisite = { focus = KUB_civilian_subsidies }
+		relative_position_id = KUB_mining	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = KUB_oil_tt
+			set_technology = {
+				fuel_silos = 1
+			}
+				234 = {
+					add_building_construction = {
+						type = fuel_silo
+						level = 1
+						instant_build = yes
+					}
+				}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_investments
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_oil_drilling }
+		relative_position_id = KUB_oil_drilling	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = KUB_investment_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_accelerate_industrialization
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_investments }
+		relative_position_id = KUB_investments	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = KUB_industrialization_drive_idea
+				}
+				swap_ideas = {
+					remove_idea = KUB_industrialization_drive_idea
+					add_idea = KUB_industrialization_drive_idea1
+				}
+			}
+			else = {
+				add_ideas = KUB_industrialization_drive_idea1
+			}
+			custom_effect_tooltip = KUB_industrialize_more_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
 		id = KUB_exports
 		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
 		x = -3
@@ -140,6 +255,53 @@ ai_will_do = {	factor = 1	}
 		completion_reward = {
 			add_ideas = limited_exports
 			add_ideas = KUB_export_surge
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_goldstandard
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = KUB_exports }
+		relative_position_id = KUB_exports	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = KUB_gold_ruble
+			add_political_power = -20
+			add_stability = 0.025
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_derzhavnyi_bank
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_goldstandard }
+		relative_position_id = KUB_goldstandard	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = KUB_gold_ruble
+				add_idea = KUB_bank
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -225,7 +387,132 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			custom_effect_tooltip = KUB_unlockarmy_tt
+			add_manpower = 10000
+			army_experience = 25
+			navy_experience = 25
+			air_experience = 25
+			swap_ideas = {
+				remove_idea = KUB_sons_of_the_black_land
+				add_idea = KUB_sons_of_the_black_land1
+				}
+			}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_new_ways_war
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_sword_of_republic }
+		relative_position_id = KUB_sword_of_republic	
+		available = {	
+		}		
+		bypass = {
 		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = KUB_newways_tt
+			}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_partisans
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_sword_of_republic }
+		relative_position_id = KUB_sword_of_republic	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = KUB_partisan_tt
+			add_war_support = 0.05
+			}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_deed_and_sacrifice
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_partisans }
+		prerequisite = { focus = KUB_new_ways_war }
+		relative_position_id = KUB_partisans	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = KUB_sons_of_the_black_land1
+				add_idea = KUB_sons_of_the_black_land2
+			}
+			add_war_support = 0.05
+			}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_import_foreign_equipment
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_deed_and_sacrifice }
+		relative_position_id = KUB_deed_and_sacrifice	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = KUB_importweapons_tt
+			}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_scorched_earth
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_import_foreign_equipment }
+		relative_position_id = KUB_import_foreign_equipment	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = KUB_sons_of_the_black_land2
+				add_idea = KUB_sons_of_the_black_land3
+			}
+			add_war_support = 0.05
+			custom_effect_tooltip = KUB_scorched_tt
+			}
 ai_will_do = {	factor = 1	}
 	}
 }
