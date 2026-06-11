@@ -162,9 +162,9 @@ KUB_visit_kyiv = {
     
     remove_effect = {
 			add_to_variable = {
-				var = KUB_zazuhappy
-				value = 2
-				tooltip = KUB_add_2_from_zazuhappy_tt
+				var = KUB_zaz_patience 
+				value = 4
+				tooltip = KUB_add_4_from_zazuhappy_tt
 			}	
 		}
 	}
@@ -478,6 +478,89 @@ KUB_modernize_refineries = {
 			}
 		}
 	}
+KUB_invest_businesses = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+		has_completed_focus = KUB_investments
+    }
+		state_target = yes
+		targets = {
+			state = 234
+			state = 1067
+			state = 235
+		}		    
+    available = {
+		has_completed_focus = KUB_investments
+		num_of_civilian_factories_available_for_projects > 2
+    }
+    
+    
+		days_remove = 60
+		fire_only_once = yes
+		cost = 35
+		modifier = {
+			consumer_goods_factor = 0.2
+			civilian_factory_use = 2
+		}
+    remove_effect = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = example_dynamic_modifier
+					days = 14
+				}
+				increase_state_category = yes
+			}
+		}
+	}
+KUB_heavy_industry = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+		has_completed_focus = KUB_accelerate_industrialization
+    }
+		state_target = yes
+		targets = {
+			state = 234
+			state = 1067
+			state = 235
+		}		    
+    available = {
+		has_completed_focus = KUB_accelerate_industrialization
+		num_of_civilian_factories_available_for_projects > 2
+    }
+    
+    
+		days_remove = 60
+		fire_only_once = yes
+		cost = 35
+		modifier = {
+			consumer_goods_factor = 0.2
+			civilian_factory_use = 2
+		}
+    remove_effect = {
+			FROM = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+				}
+			}
+		}
+	}
 }
 KUB_army = {
 
@@ -503,6 +586,113 @@ KUB_new_guns = {
     
     remove_effect = {
         
+		}
+	}
+KUB_the_partisans = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+		has_completed_focus = KUB_partisans
+    }
+		state_target = yes
+		targets = {
+			state = 234
+			state = 1067
+			state = 235
+		}		    
+    available = {
+		has_completed_focus = KUB_partisans
+    }
+    
+    
+		days_remove = 60
+		fire_only_once = yes
+		cost = 35
+		modifier = {
+			training_time_factor  = 0.25
+			max_command_power_mult = -0.2
+		}
+    remove_effect = {
+			FROM = {
+					add_dynamic_modifier  = { modifier = KUB_partisans_modifier }
+			}
+		}
+	}
+}
+KUB_kuban_election = {
+KUB_opposition_makes_moves = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+          always = no
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+	fire_only_once = no
+	days_mission_timeout = 30
+    days_re_enable = 3
+	priority = 20
+    
+    timeout_effect = {
+        random_list = {
+            30 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 2
+					tooltip = KUB_add_2_from_corruption_tt
+				}
+			}
+            25 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 3
+					tooltip = KUB_add_3_from_corruption_tt
+				}
+			}
+            25 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 4
+					tooltip = KUB_add_4_from_corruption_tt
+				}
+			}
+            20 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 5
+					tooltip = KUB_add_5_from_corruption_tt
+				}
+			}
+        }
+    }
+}
+KUB_lineitsy_campaigns = {
+    icon = generic_political_rally
+    
+    visible = {
+        original_tag = KUB
+        has_country_flag = KUB_lineitsysweep
+    }
+    available = {
+    }
+    
+    cost = 20
+    days_re_enable = 25
+	fire_only_once = no
+    
+    complete_effect = {
+        add_power_balance_value = {
+			id = DON_balance_of_power
+			value = 0.07
+			}
 		}
 	}
 }

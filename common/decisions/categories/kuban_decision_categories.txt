@@ -51,6 +51,7 @@ KUB_army = {
 
 	visible = {
 		original_tag = KUB
+		has_completed_focus = KUB_sword_of_republic
 	}
 
 	priority = 750
@@ -69,15 +70,15 @@ KUB_war_next_door = {
 
 	priority = 700
 }
-KUB_elections_balance = {
+KUB_kuban_election = {
     icon = generic_economy
     
     allowed = {
-        original_tag = DON
+        original_tag = KUB
     }
     
     visible = {
-        original_tag = DON
+        original_tag = KUB
         has_country_flag = KUB_elections_season
     }
 }

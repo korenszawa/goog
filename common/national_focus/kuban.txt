@@ -237,6 +237,71 @@ ai_will_do = {	factor = 1	}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
+		id = KUB_diversify_economy
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_accelerate_industrialization }
+		relative_position_id = KUB_accelerate_industrialization	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = KUB_black_earth_prosperity
+				add_idea = KUB_black_earth_prosperity1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_civilian_goods
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_accelerate_industrialization }
+		relative_position_id = KUB_accelerate_industrialization	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_made_in_kuban
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_diversify_economy }
+		prerequisite = { focus = KUB_civilian_goods }
+		relative_position_id = KUB_civilian_goods	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
 		id = KUB_exports
 		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
 		x = -3
@@ -301,6 +366,80 @@ ai_will_do = {	factor = 1	}
 			swap_ideas = {
 				remove_idea = KUB_gold_ruble
 				add_idea = KUB_bank
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_mechanize_agriculture
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_goldstandard }
+		relative_position_id = KUB_goldstandard	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			234 = {
+				add_dynamic_modifier = { modifier = DON_kuban_cornucopia_modifier }
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_invest_countryside
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_mechanize_agriculture }
+		prerequisite = { focus = KUB_derzhavnyi_bank }
+		relative_position_id = KUB_mechanize_agriculture	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			1067 = {
+				add_dynamic_modifier = { modifier = DON_kuban_cornucopia_modifier }
+			}
+			235 = {
+				add_dynamic_modifier = { modifier = DON_kuban_cornucopia_modifier }
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_fight_for_farmers
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_invest_countryside }
+		relative_position_id = KUB_invest_countryside	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = KUB_export_surge
+				add_idea = KUB_guarantor_of_agriculture
 			}
 		}
 ai_will_do = {	factor = 1	}

@@ -2243,6 +2243,29 @@ ideas = {
 				fuel_gain_factor = 0.05
 			}
 		}
+		KUB_black_earth_prosperity1 = {
+			picture = GFX_idea_generic_agrarian_society
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = -0.05
+				trade_opinion_factor = 0.1
+				monthly_population = 0.25
+				industrial_capacity_factory = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				fuel_gain_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
 		KUB_viticulture_profits = {
 			picture = GFX_idea_generic_agrarian_society
 
@@ -2464,6 +2487,28 @@ ideas = {
 				stability_factor  = 0.05
 				stability_weekly_factor = 0.001
 				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		KUB_guarantor_of_agriculture = {
+			picture = GFX_idea_generic_army_problem
+ 
+			allowed = {
+				always = no
+			}
+ 
+			allowed_civil_war = {
+				always = yes
+			}
+ 
+			removal_cost = -1
+ 
+			modifier = {
+				consumer_goods_factor = 0.15
+				stability_factor  = 0.1
+				stability_weekly_factor = 0.0015
+				production_lack_of_resource_penalty_factor = 0.1
+				monthly_population = 0.25
+				drift_defence_factor = 0.05
 			}
 		}
 		KUB_gold_ruble = {
