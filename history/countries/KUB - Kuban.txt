@@ -30,6 +30,8 @@ add_dynamic_modifier = { modifier = KUB_the_second_republic }
 set_variable = { KUB_stab = 0.05 }
 set_variable = { KUB_pp_stab = 0.1 }
 set_variable = { KUB_zaz_patience = 30 }
+set_variable = { KUB_economy_stage = 3 }
+set_variable = { KUB_economy_progress = 20 }
 add_ideas = {
 		KUB_shadow_of_kyiv
 		KUB_ukrainian_vanguard
@@ -37,6 +39,7 @@ add_ideas = {
 		KUB_sons_of_the_black_land
 		closed_economy
 		volunteer_only
+		KUB_economy_well
    }
 if = {
 	limit = {

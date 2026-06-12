@@ -53,3 +53,17 @@ DON_random_attack_effect = {
         }
     }
 }
+KUB_apply_economy_stage = {
+    remove_ideas = {
+        KUB_economy_booming
+        KUB_economy_up
+        KUB_economy_well
+        KUB_economy_down
+        KUB_economy_poverty
+    }
+    if = { limit = { check_variable = { KUB_economy_stage = 5 } } add_ideas = KUB_economy_booming }
+    if = { limit = { check_variable = { KUB_economy_stage = 4 } } add_ideas = KUB_economy_up }
+    if = { limit = { check_variable = { KUB_economy_stage = 3 } } add_ideas = KUB_economy_well }
+    if = { limit = { check_variable = { KUB_economy_stage = 2 } } add_ideas = KUB_economy_down }
+    if = { limit = { check_variable = { KUB_economy_stage = 1 } } add_ideas = KUB_economy_poverty }
+}

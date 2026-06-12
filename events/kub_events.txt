@@ -1,4 +1,5 @@
 add_namespace = kub_event
+add_namespace = collapse
 
 
 
@@ -82,5 +83,83 @@ country_event = {
             }
         }
 		add_war_support = 0.2
+	}
+}
+country_event = { 
+	id = kub_event.4
+	title = kub_event.4.t
+	desc = kub_event.4.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "LINEITSY SWEEP"
+        set_country_flag = KUB_lineitsy_wins
+		clr_country_flag = KUB_elections_season
+		clr_country_flag = KUB_chernomortsysweep
+		set_country_flag = KUB_lineitsysweep
+		remove_power_balance = {
+			id = KUB_elections_balance
+			}		
+		set_politics = {
+			ruling_party = democratic
+			elections_allowed = no
+			last_election = "1935.12.17"
+			election_frequency = 48
+			long_name = "Lineitsy"
+			name = Lineitsy
+		}
+		add_war_support = 0.05
+		custom_effect_tooltip = KUB_zazu_thoughts_l_tt
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = -4
+				tooltip = KUB_less_4_from_zazuhappy_tt
+			}	
+			mark_focus_tree_layout_dirty = yes
+		custom_effect_tooltip = new_focus_tooltip
+	}
+}
+country_event = { 
+	id = kub_event.5
+	title = kub_event.5.t
+	desc = kub_event.5.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "The Chernomortsy Wins!"
+        set_country_flag = KUB_chernomortsy_wins
+		clr_country_flag = KUB_elections_season
+		clr_country_flag = KUB_chernomortsysweep
+		set_country_flag = KUB_lineitsysweep
+		remove_power_balance = {
+			id = KUB_elections_balance
+			}		
+		set_politics = {
+			ruling_party = democratic
+			elections_allowed = no
+			last_election = "1935.12.17"
+			election_frequency = 48
+			long_name = "Chernomortsy"
+			name = Chernomortsy
+		}
+		add_stability = 0.05
+		custom_effect_tooltip = KUB_zazu_thoughts_c_tt
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = 4
+				tooltip = KUB_add_4_from_zazuhappy_tt
+			}	
+			mark_focus_tree_layout_dirty = yes
+			custom_effect_tooltip = new_focus_tooltip
 	}
 }

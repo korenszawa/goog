@@ -18,6 +18,11 @@ spriteTypes = {
 	name = "GFX_focus_YAK_american_recognition"
 	texturefile = "gfx/interface/goals/focus_YAK_america_recognition.dds"			
 	}
+		
+	SpriteType = {
+	name = "GFX_focus_KUB_second_republic"
+	texturefile = "gfx/interface/goals/KUB_secondrepublic.png"			
+	}
 	
 	SpriteType = {
 	name = "GFX_focus_ZAZ_oohhhh_fuckkkk_keynesianismmmm"

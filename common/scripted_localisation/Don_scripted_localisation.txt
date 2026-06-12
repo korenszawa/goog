@@ -122,3 +122,11 @@ defined_text = {
     text = { trigger = { has_country_flag = DON_exec_commission } localization_key = DON_bill_rule_commission }
     text = { trigger = { always = yes } localization_key = DON_bill_rule_delegates }
 }											
+defined_text = {
+    name = GetKUBEconomyStage
+    text = { trigger = { check_variable = { KUB_economy_stage = 5 } } localization_key = KUB_econ_stage_booming }
+    text = { trigger = { check_variable = { KUB_economy_stage = 4 } } localization_key = KUB_econ_stage_up }
+    text = { trigger = { check_variable = { KUB_economy_stage = 3 } } localization_key = KUB_econ_stage_well }
+    text = { trigger = { check_variable = { KUB_economy_stage = 2 } } localization_key = KUB_econ_stage_down }
+    text = { trigger = { check_variable = { KUB_economy_stage = 1 } } localization_key = KUB_econ_stage_poverty }
+}

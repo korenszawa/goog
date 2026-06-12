@@ -133,6 +133,25 @@ KUB_the_corruption_rises = {
 			}
 		}
 	}
+    KUB_anticorruption_tribunal = {
+        icon = decision_generic_political_discourse
+        fire_only_once = yes
+        cost = 60
+        available = { 
+			check_variable = { KUB_corruption > 30 } 
+			}
+        complete_effect = {
+			custom_effect_tooltip = KUB_needmorecorrupt_tt
+					add_to_variable = {
+						var = KUB_corruption
+						value = -15
+						tooltip = KUB_subtract_15_from_corruption_tt
+					}
+            clamp_variable = { var = KUB_corruption min = 0 max = 100 }
+            add_stability = -0.04
+        }
+        ai_will_do = { factor = 0 }
+    }
 }
 KUB_walking_the_tightrope = {
 
@@ -161,11 +180,32 @@ KUB_visit_kyiv = {
 	priority = 20
     
     remove_effect = {
+		custom_effect_tooltip = "This decision's effectiveness decreases the more it's taken!"
+        if = {
+            limit = { check_variable = { KUB_kyiv_visits < 2 } }
 			add_to_variable = {
 				var = KUB_zaz_patience 
 				value = 4
 				tooltip = KUB_add_4_from_zazuhappy_tt
 			}	
+        }
+        else_if = {
+            limit = { check_variable = { KUB_kyiv_visits = 2 } }
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = 3
+				tooltip = KUB_add_3_from_zazuhappy_tt
+			}	
+        }
+        else = {
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = 2
+				tooltip = KUB_add_2_from_zazuhappy_tt
+			}	
+        }
+        clamp_variable = { var = KUB_zaz_patience min = 0 max = 40 }
+        add_to_variable = { KUB_kyiv_visits = 1 }
 		}
 	}
 }
@@ -200,6 +240,11 @@ KUB_export_viticulture = {
 			add_timed_idea = {
 				idea = KUB_viticulture_profits
 				days = 55
+			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
 			}
 		}
 	}
@@ -491,6 +536,7 @@ KUB_invest_businesses = {
 			state = 1067
 			state = 235
 		}		    
+		
     available = {
 		has_completed_focus = KUB_investments
 		num_of_civilian_factories_available_for_projects > 2
@@ -563,7 +609,103 @@ KUB_heavy_industry = {
 	}
 }
 KUB_army = {
-
+KUB_search_for_manpower = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+        command_power > 15
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    modifier = {
+		weekly_manpower = 100
+		conscription_factor = 0.1
+		}
+	fire_only_once = no
+	days_remove = 60
+	 days_re_enable = 90
+	cost = 25
+    
+    remove_effect = {
+			add_command_power = -15
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_less_3_econ_tt
+				}
+		}
+	}
+KUB_deploy_recruits = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+        command_power > 15
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    modifier = {
+		training_time_factor = -0.35
+		experience_gain_army_factor = -0.1
+		}
+	fire_only_once = no
+	days_remove = 60
+	 days_re_enable = 90
+	cost = 25
+    
+    remove_effect = {
+			add_command_power = -15
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 2
+				tooltip = KUB_less_2_econ_tt
+				}
+		}
+	}
+KUB_war_games = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+        command_power > 15
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    modifier = {
+		training_time_factor = 0.4
+		experience_gain_army_factor = 0.2
+		experience_gain_army = 0.05
+		}
+	fire_only_once = no
+	days_remove = 60
+	 days_re_enable = 90
+	cost = 25
+    
+    remove_effect = {
+			add_command_power = -15
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 2
+				tooltip = KUB_less_2_econ_tt
+				}
+		}
+	}
 KUB_new_guns = {
     icon = generic_prepare_civil_war
     
@@ -579,13 +721,19 @@ KUB_new_guns = {
     activation = {
         original_tag = KUB
     }
-    
-	fire_only_once = yes
+    modifier = {
+		research_speed_factor = -0.08
+		}
+	fire_only_once = no
 	days_remove = 50
+	    days_re_enable = 90
 	cost = 30
     
     remove_effect = {
-        
+			add_timed_idea = {
+				idea = KUB_new_guns
+				days = 60
+			}
 		}
 	}
 KUB_the_partisans = {
@@ -601,6 +749,7 @@ KUB_the_partisans = {
 			state = 1067
 			state = 235
 		}		    
+		on_map_mode = map_only
     available = {
 		has_completed_focus = KUB_partisans
     }
@@ -617,10 +766,116 @@ KUB_the_partisans = {
 			FROM = {
 					add_dynamic_modifier  = { modifier = KUB_partisans_modifier }
 			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 2
+				tooltip = KUB_less_2_econ_tt
+				}
 		}
+	}
+KUB_importing_weapons = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+        command_power > 15
+		has_completed_focus = KUB_import_foreign_equipment
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    modifier = {
+		consumer_goods_factor = 0.1
+		}
+	fire_only_once = no
+	days_remove = 50
+	 days_re_enable = 90
+	cost = 20
+    
+    remove_effect = {
+        random_list = {
+            34 = { 
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 800
+					producer = ROM
+					}
+				}
+            33 = { 
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 150
+					producer = BUL
+					}
+				}
+            33 = { 
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 300
+					producer = TUR
+					}
+				}
+			}
+		}
+	}
+KUB_paint_the_town_red = {
+    icon = decision_generic_operation
+    allowed = { original_tag = KUB }
+    fire_only_once = yes
+
+    visible = { 
+		has_completed_focus = KUB_scorched_earth
+		}
+
+    available = {
+        surrender_progress > 0.5
+		has_war = yes
+        any_owned_state = { NOT = { is_controlled_by = ROOT } }
+    }
+
+    cost = 10
+    complete_effect = {
+        every_owned_state = {
+            limit = { NOT = { is_controlled_by = ROOT } }
+            add_dynamic_modifier = { modifier = KUB_scorched_earth days = 40 }
+        }
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = -30
+				tooltip = KUB_less_30_econ_tt
+			}
+		}
+		ai_will_do = { factor = 0 }
 	}
 }
 KUB_kuban_election = {
+KUB_electionover = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+          always = no
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+	fire_only_once = yes
+	days_mission_timeout = 160
+	priority = 33
+    
+    timeout_effect = {
+       add_political_power = 25
+    }
+}
 KUB_opposition_makes_moves = {
     icon = generic_prepare_civil_war
     

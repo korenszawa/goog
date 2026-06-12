@@ -2176,7 +2176,7 @@ ideas = {
 
 			modifier = {
 				stability_factor = 0.05
-				political_power_gain_factor = 0.10
+				political_power_factor  = 0.10
 				party_popularity_stability_factor = 0.1
 			}
 		}
@@ -2195,7 +2195,7 @@ ideas = {
 
 			modifier = {
 				stability_factor = 0.05
-				political_power_gain_factor = 0.10
+				political_power_factor = 0.10
 				party_popularity_stability_factor = 0.1
 				political_power_cost = -0.05
 				drift_defence_factor = 0.02
@@ -2216,9 +2216,176 @@ ideas = {
 
 			modifier = {
 				stability_factor = 0.05
-				political_power_gain_factor = 0.10
+				political_power_factor  = 0.3
 				party_popularity_stability_factor = 0.1
-				political_power_factor = 0.2
+			}
+		}
+		KUB_the_second_republic_fake3 = {
+			picture = GFX_idea_generic_political_support
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor  = 0.10
+				party_popularity_stability_factor = 0.1
+				army_defence_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+		KUB_the_second_republic_fake4 = {
+			picture = GFX_idea_generic_political_support
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.1
+				political_power_factor  = 0.15
+				party_popularity_stability_factor = 0.1
+				consumer_goods_factor = -0.05
+			}
+		}
+		KUB_the_second_republic_fake5 = {
+			picture = GFX_idea_generic_political_support
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor  = 0.10
+				party_popularity_stability_factor = 0.1
+				drift_defence_factor = 0.05
+			}
+		}
+		KUB_the_second_republic_fake6 = {
+			picture = GFX_idea_generic_political_support
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.075
+				political_power_factor  = 0.10
+				party_popularity_stability_factor = 0.15
+				research_speed_factor = 0.05
+			}
+		}
+		KUB_the_second_republic_fake7 = {
+			picture = GFX_idea_generic_political_support
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor  = 0.10
+				party_popularity_stability_factor = 0.15
+				army_core_defence_factor = 0.05
+				conscription_factor = 0.1
+				resistance_decay_on_our_occupied_states = -0.15
+				resistance_growth_on_our_occupied_states = 0.15
+				resistance_target_on_our_occupied_states = 0.15
+			}
+		}
+		KUB_the_second_republic_fake8 = {
+			picture = GFX_idea_generic_political_support
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.1
+				political_power_factor  = 0.15
+				consumer_goods_factor = -0.05
+				party_popularity_stability_factor = 0.1
+			}
+		}
+		KUB_the_second_republic_fake9 = {
+			picture = GFX_idea_generic_political_support
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.075
+				political_power_factor  = 0.125
+				surrender_limit = 0.2
+				consumer_goods_factor = -0.025
+				party_popularity_stability_factor = 0.1
+			}
+		}
+		KUB_the_second_republic_fake10 = {
+			picture = GFX_idea_generic_political_support
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor  = 0.10
+				industrial_capacity_factory = 0.05
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.05
+				party_popularity_stability_factor = 0.1
 			}
 		}
 		KUB_black_earth_prosperity = {
@@ -2264,6 +2431,35 @@ ideas = {
 				production_factory_efficiency_gain_factor = 0.1
 				fuel_gain_factor = 0.05
 				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		KUB_black_earth_prosperity2 = {
+			picture = GFX_idea_generic_agrarian_society
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = -0.1
+				trade_opinion_factor = 0.1
+				monthly_population = 0.25
+				industrial_capacity_factory = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				fuel_gain_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_lack_of_resource_penalty_factor = 0.1
+				production_speed_buildings_factor = 0.15
+				stability_factor = 0.05
+				factory_energy_consumption = -0.1
+				local_resources_factor = 0.05
 			}
 		}
 		KUB_viticulture_profits = {
@@ -2322,7 +2518,7 @@ ideas = {
 			modifier = {
 				resistance_target = -0.05
 				weekly_manpower = 50
-				political_power_gain_factor = 0.05
+				political_power_factor  = 0.05
 				monthly_population = 0.1
 			}
 		}
@@ -2572,6 +2768,121 @@ ideas = {
 				stability_factor = 0.1
 				production_speed_buildings_factor  = 0.15
 				political_power_factor = -0.15
+			}
+		}
+		KUB_civilian_goods_idea = {
+			picture = GFX_idea_generic_army_problem
+ 
+			allowed = {
+				always = no
+			}
+ 
+			allowed_civil_war = {
+				always = yes
+			}
+ 
+			removal_cost = -1
+ 
+			modifier = {
+				consumer_goods_factor = 0.15
+				production_factory_start_efficiency_factor  = 0.15
+				production_speed_arms_factory_factor = -0.15
+				production_speed_industrial_complex_factor  = 0.5
+			}
+		}
+KUB_economy_booming = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_production_bonus
+    modifier = {
+        consumer_goods_factor = -0.10
+        production_speed_buildings_factor = 0.15
+        industrial_capacity_factory = 0.10
+		production_factory_efficiency_gain_factor = 0.15
+		production_factory_max_efficiency_factor = 0.20
+        political_power_factor = 0.10
+        stability_factor = 0.05
+    }
+}
+
+KUB_economy_up = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_production_bonus
+    modifier = {
+        consumer_goods_factor = -0.05
+        production_speed_buildings_factor = 0.08
+        industrial_capacity_factory = 0.05
+		production_factory_efficiency_gain_factor = 0.05
+		production_factory_max_efficiency_factor = 0.10
+        stability_factor = 0.03
+    }
+}
+
+KUB_economy_well = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_political_support
+    modifier = {
+        industrial_capacity_factory = 0.05
+    }
+}
+
+KUB_economy_down = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+    modifier = {
+        consumer_goods_factor = 0.05
+        production_speed_buildings_factor = -0.08
+        industrial_capacity_factory = -0.05
+		production_factory_efficiency_gain_factor = -0.05
+		production_factory_max_efficiency_factor = -0.10
+        stability_factor = -0.03
+    }
+}
+
+KUB_economy_poverty = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+    modifier = {
+        consumer_goods_factor = 0.12
+        production_speed_buildings_factor = -0.15
+        industrial_capacity_factory = -0.15
+		production_factory_efficiency_gain_factor = -0.15
+		production_factory_max_efficiency_factor = -0.25
+        political_power_factor = -0.10
+        stability_factor = -0.10
+    }
+}
+		KUB_new_guns = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			research_bonus = {
+				infantry_weapons = 0.15
+				artillery = 0.05
+			}
+			modifier = {
+				research_speed_factor = -0.05
+				production_factory_max_efficiency_factor = 0.1
 			}
 		}
 		ZAZ_european_immigration = {

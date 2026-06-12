@@ -5269,7 +5269,7 @@ ZAZ_supernova = {
 		remove_effect = { 
 			declare_war_on = { target = GER 
 			casus_belli = war_goal 
-			}
+				}
 			}
 		}
 }

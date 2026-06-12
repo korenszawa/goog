@@ -892,7 +892,18 @@ KUB_the_second_republic = {
 	party_popularity_stability_factor = KUB_pp_stab
 	drift_defence_factor = KUB_driftdef
 	political_power_factor = KUB_ppfactor
-}
+	army_defence_factor = KUB_sr_armydef
+	army_core_defence_factor = KUB_sr_armycore
+	consumer_goods_factor = KUB_sr_consumergoods
+	research_speed_factor = KUB_sr_research
+	conscription_factor = KUB_sr_confac
+	surrender_limit = KUB_sr_sl
+	resistance_decay_on_our_occupied_states = KUB_sr_resist1
+	resistance_growth_on_our_occupied_states = KUB_sr_resist2
+	resistance_target_on_our_occupied_states = KUB_sr_resist3
+	production_speed_buildings_factor = KUB_sr_construction
+	industrial_capacity_factory = KUB_sr_facout
+}   
 KUB_partisans_modifier = {
 	enable = { always = yes }
 	icon = GFX_modifiers_FIN_motti_tactics_modifier
@@ -904,4 +915,16 @@ KUB_partisans_modifier = {
 	enemy_local_supplies = -0.2
 	enemy_attrition = 0.1
 	enemy_truck_attrition_factor = 0.15
+}
+KUB_scorched_earth = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_political_support
+
+    enemy_attrition = 0.30
+    enemy_truck_attrition_factor = 0.30
+    enemy_local_supplies = -0.30
+	local_supplies_for_controller = -0.2
+	enemy_army_speed_factor = -0.25
+	local_resources_factor = -0.8
+	local_factories = -0.8
 }
