@@ -9,7 +9,7 @@ HoZ_the_boss = {
     }
 
     happened = {
-        has_completed_focus = ZAZ_placehold
+#TEST#         has_completed_focus = ZAZ_placehold
     }
 }
 HoZ_ashes = {
@@ -22,7 +22,7 @@ HoZ_ashes = {
     }
 
     happened = {
-        has_completed_focus = DON_memento_mori
+#TEST#         has_completed_focus = DON_memento_mori
     }
 }
 HoZ_tricolor = {
@@ -35,6 +35,6 @@ HoZ_tricolor = {
     }
 
     happened = {
-        has_completed_focus = KUB_ecstacy_touch_liberty
+#TEST#         has_completed_focus = KUB_ecstacy_touch_liberty
     }
 }

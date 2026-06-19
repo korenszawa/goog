@@ -1,4 +1,4 @@
-﻿capital = 1054     # Adjust to your Flanders capital state ID
+capital = 1054 
 
 oob = "FLA_1936"
 

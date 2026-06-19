@@ -81,15 +81,13 @@ ZAZ_revolutionary_riots_state_modifier = { #state modifier
 	icon = GFX_modifiers_GER_socialist_movement
 	local_factory_sabotage = 0.1
 	attrition = 0.2
-	communism_drift = 0.02
-	democratic_drift = 0.02
 }
 ZAZ_political_dissent_modifier = {
     enable = {
         always = yes
     }
     
-    picture = anti_soviet_pact
+    icon = anti_soviet_pact
     
     stability_factor = ZAZ_dissent_penalty
 }
@@ -109,7 +107,7 @@ ZAZ_kleptocracy = {
 		democratic_drift = ZAZ_klept_Ddrift
 		neutrality_drift = ZAZ_klept_Ndrift
 		military_factory_donations = ZAZ_klept_MILdonation
-		industrial_factory_donations - ZAZ_klept_CIVdonation
+		industrial_factory_donations = ZAZ_klept_CIVdonation
 		consumer_goods_expected_value = ZAZ_klept_consumergoods
 		production_oil_factor = ZAZ_klept_oil
 		airforce_intel_to_others = ZAZ_klept_air_intel
@@ -122,7 +120,7 @@ ZAZ_kleptocracy = {
 		country_resource_tungsten = ZAZ_klept_tungsten
 		country_resource_steel = ZAZ_klept_steel
 }
-ZAZ_economic_malaise ={
+ZAZ_economic_malaise = {
 	enable = { always = yes }
 	
 	icon = GFX_idea_zaz_decimated_industry

@@ -16,8 +16,7 @@ state = {
 		add_core_of = UKR
 		add_core_of = CRI
 
-		victory_points = {
-		}
+		victory_points = { 568 2 }
 		
 		buildings = {
 			infrastructure = 3 #was: 5

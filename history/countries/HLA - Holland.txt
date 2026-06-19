@@ -16,7 +16,6 @@ add_ideas = {
        HOL_herring_buss_innovation 
        HOL_the_dikes_hold 
        HOL_council_of_holland 
-       HOL_rhine_meuse_trade_network 
        HOL_devotio_moderna 
        HOL_memory_of_jacoba
        HOL_hanseatic_rivalry 

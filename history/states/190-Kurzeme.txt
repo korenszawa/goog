@@ -18,7 +18,6 @@ state={
 			9262 = {
 				naval_base = 1
 			}
-			dockyard = 1
 			industrial_complex = 1
 			arms_factory = 1
 		}

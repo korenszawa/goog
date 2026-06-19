@@ -1,0 +1,340 @@
+ideas = {
+	 country = {	
+		RIG_revolutionary_instability = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.2
+				consumer_goods_factor = 0.2
+				defensive_war_stability_factor = -0.1
+				offensive_war_stability_factor = -0.3
+				party_popularity_stability_factor = -0.2
+				drift_defence_factor = -0.1
+				army_morale_factor = -0.15
+				org_loss_when_moving = 0.2
+				coordination_bonus  = -0.15
+				political_advisor_cost_factor  = 0.15
+				political_power_factor = -0.2
+			}
+		}
+		RIG_revolutionary_instability1 = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.15
+				consumer_goods_factor = 0.2
+				defensive_war_stability_factor = -0.1
+				offensive_war_stability_factor = -0.3
+				party_popularity_stability_factor = -0.2
+				drift_defence_factor = -0.1
+				army_morale_factor = -0.15
+				org_loss_when_moving = 0.2
+				coordination_bonus  = -0.15
+				political_advisor_cost_factor  = 0.15
+				political_power_factor = -0.2
+			}
+		}
+		RIG_united_front = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				surrender_limit = 1
+				org_loss_at_low_org_factor = -0.25
+				recon_factor_while_entrenched = 0.2
+				experience_loss_factor = -0.25
+				political_power_gain = 0.8
+				army_core_defence_factor = 0.15
+				army_strength_factor = 0.05
+				weekly_manpower = 100
+			}
+		}
+		RIG_dilapidated_institutions = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				defence = -0.1
+				production_factory_max_efficiency_factor  = -0.3
+				production_factory_start_efficiency_factor  = -0.3
+				production_lack_of_resource_penalty_factor  = 0.5
+				base_fuel_gain_factor  = -0.75
+				industrial_capacity_factory = -0.3
+				industrial_capacity_dockyard = -0.3
+				resistance_activity = 0.3
+				decryption_factor = -0.75
+				encryption_factor = -0.75
+				intel_from_combat_factor = -0.4
+				max_command_power = -40
+				max_training = -0.3
+				training_time_army_factor = -0.15
+			}
+		}
+		RIG_dilapidated_institutions1 = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				defence = -0.09
+				production_factory_max_efficiency_factor  = -0.29
+				production_factory_start_efficiency_factor  = -0.29
+				production_lack_of_resource_penalty_factor  = 0.49
+				base_fuel_gain_factor  = -0.6
+				industrial_capacity_factory = -0.3
+				industrial_capacity_dockyard = -0.3
+				resistance_activity = 0.3
+				decryption_factor = -0.7
+				encryption_factor = -0.7
+				intel_from_combat_factor = -0.39
+				max_command_power = -39
+				max_training = -0.29
+				training_time_army_factor = -0.14
+			}
+		}
+		RIG_dilapidated_institutions2 = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				defence = -0.075
+				production_factory_max_efficiency_factor  = -0.25
+				production_factory_start_efficiency_factor  = -0.25
+				production_lack_of_resource_penalty_factor  = 0.45
+				base_fuel_gain_factor  = -0.55
+				industrial_capacity_factory = -0.3
+				industrial_capacity_dockyard = -0.3
+				resistance_activity = 0.25
+				decryption_factor = -0.6
+				encryption_factor = -0.6
+				intel_from_combat_factor = -0.35
+				max_command_power = -35
+				max_training = -0.25
+				training_time_army_factor = -0.125
+			}
+		}
+		RIG_peoples_anarchy1 = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.33
+				promote_cost_factor = -0.33
+				political_advisor_cost_factor = -0.33
+				air_advisor_cost_factor = -0.33
+				army_advisor_cost_factor = -0.33
+				navy_advisor_cost_factor = -0.33
+				unit_leader_as_advisor_cp_cost_factor = -0.33
+				improve_relations_maintain_cost_factor = -0.33
+				party_popularity_stability_factor = 0.033
+				stability_weekly = -0.003
+			}
+		}
+		RIG_peoples_anarchy2 = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.66
+				promote_cost_factor = -0.66
+				political_advisor_cost_factor = -0.66
+				air_advisor_cost_factor = -0.66
+				army_advisor_cost_factor = -0.66
+				navy_advisor_cost_factor = -0.66
+				unit_leader_as_advisor_cp_cost_factor = -0.66
+				improve_relations_maintain_cost_factor = -0.66
+				party_popularity_stability_factor = 0.066
+				stability_weekly = -0.006
+			}
+		}
+		RIG_peoples_anarchy3 = {
+			picture = EST_vaps_3
+		
+			allowed = {
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -1
+				promote_cost_factor = -1
+				political_advisor_cost_factor = -1
+				air_advisor_cost_factor = -1
+				army_advisor_cost_factor = -1
+				navy_advisor_cost_factor = -1
+				unit_leader_as_advisor_cp_cost_factor = -1
+				improve_relations_maintain_cost_factor = -1
+				party_popularity_stability_factor = 0.1
+				stability_weekly = -0.01
+			}
+		}
+	}		
+}

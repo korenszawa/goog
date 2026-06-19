@@ -1,5 +1,5 @@
 state = {
-	id = 1066
+	id = 1069
 	name = "STATE_980"
 	manpower = 338130
 	resources={
@@ -27,7 +27,7 @@ state = {
 	}
 
 	provinces = {
-		3488 6537 9418 9444 11407
+		3488
 	}
 
 	local_supplies = 14.0 

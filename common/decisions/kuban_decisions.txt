@@ -278,7 +278,7 @@ KUB_krasnodar_mining = {
 			cic_construction_boost_factor = -0.05
 		}
 	priority = 19
-    select_effect = {
+    complete_effect = {
 		set_country_flag = KUB_mining_check
 	}
     remove_effect = {
@@ -325,7 +325,7 @@ KUB_novorossiysk_mining = {
 			cic_construction_boost_factor = -0.05
 		}
 	priority = 18
-    select_effect = {
+    complete_effect = {
 		set_country_flag = KUB_mining_check
 	}
     remove_effect = {
@@ -371,7 +371,7 @@ KUB_stavropol_mining = {
 			industrial_capacity_factory = -0.1
 			cic_construction_boost_factor = -0.05
 		}
-    select_effect = {
+    complete_effect = {
 		set_country_flag = KUB_mining_check
 	}
     remove_effect = {
@@ -416,7 +416,7 @@ KUB_expand_oil_drilling = {
 			production_speed_buildings_factor = -0.1
 			cic_construction_boost_factor = -0.1
 		}
-    select_effect = {
+    complete_effect = {
 		set_country_flag = KUB_oils_check
 	}
     remove_effect = {
@@ -473,7 +473,7 @@ KUB_chemical_industry = {
 			consumer_goods_factor = 0.15
 			research_speed_factor = -0.1
 		}
-    select_effect = {
+    complete_effect = {
 		set_country_flag = KUB_oils_check
 	}
     remove_effect = {
@@ -512,7 +512,7 @@ KUB_modernize_refineries = {
 			production_speed_fuel_silo_factor = 0.15
 			production_speed_synthetic_refinery_factor = 0.15
 		}
-    select_effect = {
+    complete_effect = {
 		set_country_flag = KUB_oils_check
 	}
     remove_effect = {

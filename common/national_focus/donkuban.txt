@@ -912,7 +912,7 @@ ai_will_do = {	factor = 1	}
 				amount = 4
 				state = 1048
 			}
-			1048 = {
+			2048 = {
 				add_building_construction = {
 					type = infrastructure
 					level = 1

@@ -3,55 +3,34 @@ ZAZ_strength_of_UIA = {
 		var = ZAZ_ukranian_partisan_strength
 		value = 1
 	}
-	if = {
-		UKR = {
+	UKR = {
+		if = {
 			limit = { has_idea = UKR_for_freedom }
-			swap_ideas = {
-				remove_idea = UKR_for_freedom
-				add_idea = UKR_for_freedom1
-			}
+			swap_ideas = { remove_idea = UKR_for_freedom add_idea = UKR_for_freedom1 }
 		}
-	}
-	else_if = {
-		limit = { has_idea = UKR_for_freedom1 }
-		swap_ideas = {
-			remove_idea = UKR_for_freedom1
-			add_idea = UKR_for_freedom2
+		else_if = {
+			limit = { has_idea = UKR_for_freedom1 }
+			swap_ideas = { remove_idea = UKR_for_freedom1 add_idea = UKR_for_freedom2 }
 		}
-	}
-	else_if = {
-		limit = { has_idea = UKR_for_freedom2 }
-		swap_ideas = {
-			remove_idea = UKR_for_freedom2
-			add_idea = UKR_for_freedom3
+		else_if = {
+			limit = { has_idea = UKR_for_freedom2 }
+			swap_ideas = { remove_idea = UKR_for_freedom2 add_idea = UKR_for_freedom3 }
 		}
-	}
-	else_if = {
-		limit = { has_idea = UKR_for_freedom3 }
-		swap_ideas = {
-			remove_idea = UKR_for_freedom3
-			add_idea = UKR_for_freedom4
+		else_if = {
+			limit = { has_idea = UKR_for_freedom3 }
+			swap_ideas = { remove_idea = UKR_for_freedom3 add_idea = UKR_for_freedom4 }
 		}
-	}
-	else_if = {
-		limit = { has_idea = UKR_for_freedom4 }
-		swap_ideas = {
-			remove_idea = UKR_for_freedom4
-			add_idea = UKR_for_freedom5
+		else_if = {
+			limit = { has_idea = UKR_for_freedom4 }
+			swap_ideas = { remove_idea = UKR_for_freedom4 add_idea = UKR_for_freedom5 }
 		}
-	}
-	else_if = {
-		limit = { has_idea = UKR_for_freedom5 }
-		swap_ideas = {
-			remove_idea = UKR_for_freedom5
-			add_idea = UKR_for_freedom6
+		else_if = {
+			limit = { has_idea = UKR_for_freedom5 }
+			swap_ideas = { remove_idea = UKR_for_freedom5 add_idea = UKR_for_freedom6 }
 		}
-	}
-	else_if = {
-		limit = { has_idea = UKR_for_freedom6 }
-		swap_ideas = {
-			remove_idea = UKR_for_freedom6
-			add_idea = UKR_for_freedom7
+		else_if = {
+			limit = { has_idea = UKR_for_freedom6 }
+			swap_ideas = { remove_idea = UKR_for_freedom6 add_idea = UKR_for_freedom7 }
 		}
 	}
 }

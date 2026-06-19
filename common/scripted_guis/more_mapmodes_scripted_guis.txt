@@ -120,6 +120,7 @@ scripted_gui = {
 		mapmode = more_mapmodes_guarantees_map_mode
 		mapmode = more_mapmodes_subjects_map_mode
 		mapmode = more_mapmodes_market_access_map_mode
+		mapmode = more_mapmodes_occupations_map_mode
 
 		visible = {
 			is_ai = no
@@ -160,6 +161,12 @@ scripted_gui = {
 					}
 					mapmode = more_mapmodes_market_access_map_mode
 				}
+				force_update_map_mode = {
+					limit = {
+						tag = ROOT
+					}
+					mapmode = more_mapmodes_occupations_map_mode
+				}
 			}
 		}
 	}
@@ -173,6 +180,7 @@ scripted_gui = {
 		mapmode = more_mapmodes_guarantees_map_mode
 		mapmode = more_mapmodes_subjects_map_mode
 		mapmode = more_mapmodes_market_access_map_mode
+		mapmode = more_mapmodes_occupations_map_mode
 
 		visible = {
 			is_ai = no
@@ -212,6 +220,12 @@ scripted_gui = {
 						}
 						mapmode = more_mapmodes_market_access_map_mode
 					}
+					force_update_map_mode = {
+						limit = {
+							tag = ROOT
+						}
+						mapmode = more_mapmodes_occupations_map_mode
+					}
 					clear_variable = show_more_mapmodes_country_map_mode_list_window
 				}
 			}
@@ -233,6 +247,7 @@ scripted_gui = {
 		mapmode = more_mapmodes_guarantees_map_mode
 		mapmode = more_mapmodes_subjects_map_mode
 		mapmode = more_mapmodes_market_access_map_mode
+		mapmode = more_mapmodes_occupations_map_mode
 
 		visible = {
 			ROOT = {
@@ -269,6 +284,12 @@ scripted_gui = {
 							tag = ROOT
 						}
 						mapmode = more_mapmodes_market_access_map_mode
+					}
+					force_update_map_mode = {
+						limit = {
+							tag = ROOT
+						}
+						mapmode = more_mapmodes_occupations_map_mode
 					}
 					clear_variable = show_more_mapmodes_country_map_mode_list_window
 				}

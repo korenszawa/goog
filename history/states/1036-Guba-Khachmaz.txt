@@ -18,7 +18,7 @@ state={
 		}
 		add_core_of = SOV
 		add_core_of = AZR
-
+		air_base = 8
 		}
 
 	provinces={

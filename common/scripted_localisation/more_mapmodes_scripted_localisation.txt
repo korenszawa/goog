@@ -685,3 +685,97 @@ defined_text = {
 		localization_key = ""
 	}
 }
+
+defined_text = {
+	name = GetMoreMapModesOccupationsMapModeTooltip
+
+	text = {
+		trigger = {
+			is_owned_and_controlled_by = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+		}
+		localization_key = more_mapmodes_occupations_map_mode_tt_owned_and_controlled_target
+	}
+	text = {
+		trigger = {
+			OWNER = {
+				has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+			}
+			CONTROLLER = {
+				has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+			}
+		}
+		localization_key = more_mapmodes_occupations_map_mode_tt_owned_and_controlled
+	}
+	text = {
+		trigger = {
+			CONTROLLER = {
+				OR = {
+					tag = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+					has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+				}
+			}
+		}
+		localization_key = more_mapmodes_occupations_map_mode_tt_controlled
+	}
+	text = {
+		trigger = {
+			OWNER = {
+				OR = {
+					tag = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+					has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+				}
+			}
+		}
+		localization_key = more_mapmodes_occupations_map_mode_tt_owned
+	}
+	text = {
+		trigger = {
+			OWNER = {
+				has_war_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+			}
+			CONTROLLER = {
+				has_war_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+			}
+		}
+		localization_key = more_mapmodes_occupations_map_mode_tt_enemy
+	}
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = GetMoreMapModesOccupationsMapModeTooltipDelayed
+
+	text = {
+		trigger = {
+			is_controlled_by = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+		}
+		localization_key = more_mapmodes_occupations_map_mode_tt_controlled_by_us
+	}
+	text = {
+		trigger = {
+			CONTROLLER = {
+				has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+			}
+		}
+		localization_key = more_mapmodes_occupations_map_mode_tt_controlled_by_ally
+	}
+	text = {
+		trigger = {
+			CONTROLLER = {
+				has_war_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+			}
+		}
+		localization_key = more_mapmodes_occupations_map_mode_tt_controlled_by_enemy
+	}
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = ""
+	}
+}

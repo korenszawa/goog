@@ -1,4 +1,4 @@
-﻿capital = 772
+capital = 772
 
 set_oob = "AEF_1936"
 
@@ -6,11 +6,6 @@ set_research_slots = 2
 set_stability = 0.7
 set_war_support = 0.2
 add_ideas = {
-	AEF_integrated_colony
-	AEF_colonial_administration
-	AEF_native_code
-	free_trade
-	AEF_communist_paramilitaries
 }
 
 set_cosmetic_tag = AEF_subject

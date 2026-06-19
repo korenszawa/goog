@@ -1,28 +1,6 @@
 on_actions = {
 	on_startup = {
-		effect = {
-			DON = {
-				set_variable = { DON_ukrainian_influence = 33 }
-				set_variable = { DON_russian_influence = 33 }
-				set_variable = { DON_cossack_influence = 34 }
-				set_variable = { DON_ukrainian_loyalty = 50 }
-				set_variable = { DON_russian_loyalty = 45 }
-				set_variable = { DON_cossack_loyalty = 55 }
-				set_variable = { DON_ukrainian_hawkishness = 30 }
-				set_variable = { DON_russian_hawkishness = 40 }
-				set_variable = { DON_cossack_hawkishness = 45 }
-				set_variable = { DON_council_power = 75 }
-				add_dynamic_modifier = { modifier = DON_tripartite_status }
-			}
-        
-				235 = { set_state_flag = DON_ukrainian_region }
-				234 = { set_state_flag = DON_ukrainian_region }
-				1048 = { set_state_flag = DON_russian_region }
-				218 = { set_state_flag = DON_russian_region }
-				245 = { set_state_flag = DON_cossack_region }
-				238 = { set_state_flag = DON_cossack_region }
-
-		}
+		# (on_startup emptied for crash isolation test)
 	}
 	on_daily = {
     effect = {

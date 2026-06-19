@@ -150,6 +150,136 @@ scripted_map_modes = {
 		update_daily = no
 	}
 
+	more_mapmodes_occupations_map_mode = {
+		top = {
+			type = state
+
+			color = {
+				FROM = {
+					set_temp_variable = { alpha = 1.0 }
+					if = {
+						limit = {
+							is_owned_and_controlled_by = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+						}
+						set_temp_variable = { red = 0.0 }
+						set_temp_variable = { green = 0.5 }
+						set_temp_variable = { blue = 0.0 }
+					}
+					else_if = {
+						limit = {
+							is_controlled_by = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+						}
+						set_temp_variable = { red = 0.08 }
+						set_temp_variable = { green = 0.8 }
+						set_temp_variable = { blue = 0.17 }
+					}
+					else_if = {
+						limit = {
+							is_owned_by = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+						}
+						set_temp_variable = { red = 0.8 }
+						set_temp_variable = { green = 0.0 }
+						set_temp_variable = { blue = 0.0 }
+					}
+					else_if = {
+						limit = {
+							OWNER = {
+								has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+							}
+							CONTROLLER = {
+								has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+							}
+						}
+						set_temp_variable = { red = 0.0 }
+						set_temp_variable = { green = 0.2 }
+						set_temp_variable = { blue = 0.6 }
+						set_temp_variable = { alpha = 0.6 }
+					}
+					else_if = {
+						limit = {
+							OWNER = {
+								has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+							}
+						}
+						set_temp_variable = { red = 0.9 }
+						set_temp_variable = { green = 0.0 }
+						set_temp_variable = { blue = 0.3 }
+						set_temp_variable = { alpha = 0.6 }
+					}
+					else_if = {
+						limit = {
+							CONTROLLER = {
+								has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+							}
+						}
+						set_temp_variable = { red = 0.0 }
+						set_temp_variable = { green = 0.5 }
+						set_temp_variable = { blue = 0.9 }
+						set_temp_variable = { alpha = 0.6 }
+					}
+					else = {
+						set_temp_variable = { red = 0.5 }
+						set_temp_variable = { green = 0.0 }
+						set_temp_variable = { blue = 0.0 }
+						set_temp_variable = { alpha = 0.6 }
+					}
+				}
+			}
+
+			thickness = no
+
+			targets = {
+				target_array = global.states
+				target_trigger = {
+					FROM = {
+						OR = {
+							is_owned_by = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+							is_controlled_by = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+							CONTROLLER = {
+								OR = {
+									has_war_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+									has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+
+		bottom = {
+			type = country
+
+			color = {
+				set_temp_variable = { alpha = 0.3 }
+				set_temp_variable = { thickness = 10.0 }
+				set_temp_variable = { red = 0.0 }
+				set_temp_variable = { green = 0.0 }
+				set_temp_variable = { blue = 0.0 }
+			}
+
+			thickness = yes
+
+			targets = {
+				target_array = global.countries
+				target_trigger = {
+					FROM = {
+						OR = {
+							tag = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+							has_war_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+							has_war_together_with = var:ROOT.more_mapmodes_country_map_mode_target?ROOT.id
+						}
+					}
+				}
+			}
+		}
+
+		far_text = country
+		near_text = state
+
+		update_daily = no
+	}
+
 	more_mapmodes_caused_world_tension_map_mode = {
 		top = {
 			type = country

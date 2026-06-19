@@ -116,6 +116,13 @@
  more_mapmodes_market_access_map_mode_tooltip: "[From.Controller.GetMoreMapModesMarketAccessMapModeTooltip]"
  more_mapmodes_market_access_map_mode_tooltip_delayed: "[This.GetMoreMapModesMarketAccessMapModeTooltipDelayed]"
 
+ more_mapmodes_occupations_map_mode: "Occupations"
+ MAPMODE_MORE_MAPMODES_OCCUPATIONS_MAP_MODE: "§Y$more_mapmodes_occupations_map_mode$§! $MAPMODE_CONSTANT$"
+ MAPMODE_MORE_MAPMODES_OCCUPATIONS_MAP_MODE_NAME: "$more_mapmodes_occupations_map_mode$"
+ MAPMODE_MORE_MAPMODES_OCCUPATIONS_MAP_MODE_DESCRIPTION: "Shows the owned, controlled and occupied states of the selected target, their allies and enemies."
+ more_mapmodes_occupations_map_mode_tooltip: "[From.GetMoreMapModesOccupationsMapModeTooltip]"
+ more_mapmodes_occupations_map_mode_tooltip_delayed: "[From.GetMoreMapModesOccupationsMapModeTooltipDelayed] \n$MORE_MAPMODES_COUNTRY_MAP_MODE_WINDOW_BUTTON_TT_DELAYED$"
+
  # Scripted Localisation:
  more_mapmodes_show_mapicons_button_tt_disable: "§GClick§! to disable the map icons for all custom map modes that use mapicons."
  more_mapmodes_show_mapicons_button_tt_enable: "§GClick§! to enable the map icons for all custom map modes that use mapicons."
@@ -182,6 +189,15 @@
  more_mapmodes_market_access_map_mode_tt_access: "§C[?temp_target.GetNameWithFlag]§! has §Gaccess§! to the [From.Controller.GetFlag] §Y[From.Controller.GetAdjective]§! market."
  more_mapmodes_market_access_map_mode_tt_no_access: "§C[?temp_target.GetNameWithFlag]§! has §Rno access§! to the [From.Controller.GetFlag] §Y[From.Controller.GetAdjective]§! market."
  more_mapmodes_market_access_map_mode_tt_no_dlc: "§RThe §YInternational Market§! mechanic requires the §YArms Against Tyranny DLC§!.§W"
+
+ more_mapmodes_occupations_map_mode_tt_owned_and_controlled_target: "We are currently seeing the $MAPMODE_MORE_MAPMODES_OCCUPATIONS_MAP_MODE$ out of the perspective of §C[From.Controller.GetNameWithFlag]§!. $DOTTET_LINE_SEPERATOR$The state of §Y[From.GetName]§! is owned and controlled by §G[From.Owner.GetNameWithFlag]§!."
+ more_mapmodes_occupations_map_mode_tt_owned_and_controlled: "The state of §Y[From.GetName]§! is owned and controlled by §G[From.Owner.GetNameWithFlag]§!."
+ more_mapmodes_occupations_map_mode_tt_controlled: "The state of §Y[From.GetName]§! is controlled by §G[From.Controller.GetNameWithFlag]§!. \nThe original owner is §R[From.Owner.GetNameWithFlag]§!."
+ more_mapmodes_occupations_map_mode_tt_owned: "The state of §Y[From.GetName]§! is controlled by §R[From.Controller.GetNameWithFlag]§!. \nThe original owner is §G[From.Owner.GetNameWithFlag]§!."
+ more_mapmodes_occupations_map_mode_tt_enemy: "The state of §Y[From.GetName]§! is owned and controlled by §R[From.Owner.GetNameWithFlag]§!."
+ more_mapmodes_occupations_map_mode_tt_controlled_by_us: "§GThe current controller is the selected target.§!"
+ more_mapmodes_occupations_map_mode_tt_controlled_by_ally: "§CThe current controller is the selected target's ally.§!"
+ more_mapmodes_occupations_map_mode_tt_controlled_by_enemy: "§RThe current controller is the selected target's enemy.§!"
 
  # GUIs:
  MORE_MAPMODES_NO_MAPICONS_HEADER: "Map Icons"

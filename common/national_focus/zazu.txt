@@ -44,13 +44,13 @@
 
 		completion_reward = {
 			add_political_power = 100
-			country_event = { id = zazu_event.1 }
+			# country_event = { id = zazu_event.1 }   # DIAGNOSTIC: event removed
 		}
 ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = ZAZ_dusk_latvia
-		icon = GFX_focus_ZAZ_and_again_the_storm
+		icon = GFX_goal_generic_major_war
 		x = 0
 		y = 1
 		relative_position_id = ZAZ_dawn_in_riga
@@ -8369,7 +8369,6 @@ ai_will_do = {
 						infantry = { x = 1 y = 1 }
 						infantry = { x = 1 y = 2 }
 						infantry = { x = 2 y = 1 }
-						artillery= { x = 2 y = 2 }
 					}
 					support = {
 						artillery = { x = 0 y = 0 }
@@ -8391,7 +8390,6 @@ ai_will_do = {
 						infantry = { x = 1 y = 1 }
 						infantry = { x = 1 y = 2 }
 						infantry = { x = 2 y = 1 }
-						artillery= { x = 2 y = 2 }
 					}
 					support = {
 						artillery = { x = 0 y = 0 }
@@ -8415,7 +8413,6 @@ ai_will_do = {
 						infantry = { x = 1 y = 1 }
 						infantry = { x = 1 y = 2 }
 						infantry = { x = 2 y = 1 }
-						artillery= { x = 2 y = 2 }
 					}
 					support = {
 						artillery = { x = 0 y = 0 }
@@ -8438,7 +8435,6 @@ ai_will_do = {
 						infantry = { x = 1 y = 1 }
 						infantry = { x = 1 y = 2 }
 						infantry = { x = 2 y = 0 }
-						artillery= { x = 2 y = 2 }
 					}
 					support = {
 						artillery = { x = 0 y = 0 }

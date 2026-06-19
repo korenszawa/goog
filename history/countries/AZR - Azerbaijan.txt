@@ -1,4 +1,4 @@
-﻿capital = 229 #Baku
+capital = 229 #Baku
 
 oob = "AZR_1936"
 
@@ -16,8 +16,8 @@ set_technology = {
 	motorised_infantry = 1
 	paratroopers = 1
 	gw_artillery = 1
-	mass_assault = 1
-	fleet_in_being = 1
+	#mass_assault = 1
+	#fleet_in_being = 1
 }
 load_focus_tree = azr_postwar_focus
 if = {

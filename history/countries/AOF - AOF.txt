@@ -1,4 +1,4 @@
-﻿capital = 272
+capital = 272
 
 set_oob = "AOF_1936"
 
@@ -7,10 +7,6 @@ set_stability = 0.7
 set_war_support = 0.2
 
 add_ideas = {
-	AEF_integrated_colony
-	AEF_colonial_administration
-	AEF_native_code
-	free_trade
 }
 
 set_cosmetic_tag = AOF_subject

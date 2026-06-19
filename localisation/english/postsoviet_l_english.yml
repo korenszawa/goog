@@ -117,7 +117,7 @@
  YAK_buryatrebel2a:0 "Buryat Rebellion"
  YAK_buryatrebel2b:0 "Buryat Rebellion"
  YAK_rebel_left:0 "Make A Fool Out Of Them"
- YAK_rebel_left:0 "Our plan is simple: make Buryatia beautiful and wage propaganda campaigns against the Buryat resistance. The people of Ulan-Ude will eventually support us and hate the rebel forces, forcing them to stand down."
+ YAK_rebel_left_desc:0 "Our plan is simple: make Buryatia beautiful and wage propaganda campaigns against the Buryat resistance. The people of Ulan-Ude will eventually support us and hate the rebel forces, forcing them to stand down."
  YAK_rebel_left1:0 "Loosen The Grip"
  YAK_rebel_left1_desc:0 "A tight occupation law will only lead to larger civil disobedience and sympathy for the Buryat resistance, which will cause instability in the region to skyrocket. Our first steps to make the populace believe in our rule is to loosen occupation laws."
  YAK_rebel_left2:0 "Develop Ulan-Ude"
@@ -237,7 +237,6 @@
  YAK_jasper_savior:0 "Jasper, Our Savior"
  YAK_jasper_savior_desc:0 ""
  YAK_defender_of_order:0 "Beacon Of Order, Defender Of Civilization!"
- YAK_eliminate_communism_desc:0 "That godless ideology remains in the hearts and minds of the Russian people. This cannot and will not happen any longer. Destroy ALL remnants of any Bolshitvik statue or sympathy the people have."
  YAK_all_loyalty:0 "All Must Swear Loyalty"
  YAK_all_loyalty_desc:0 ""
  YAK_honor_and_legacy:0 "Honor And Legacy"
@@ -981,9 +980,6 @@
  DON_taganrog_aviation_plant_azov_superiority:0 "Azov Sea Superiority"
  DON_taganrog_aviation_plant_azov_superiority_desc:0 "The plant's aircraft are now optimised for naval strike missions in the shallow, unpredictable waters of the Azov Sea, giving the Union a decisive edge over any naval threat in the region."
 
- DON_taganrog_aviation_plant:0 "Taganrog Aviation Production Plant"
- DON_taganrog_aviation_plant_desc:0 "Founded in 1934 under designer Georgy Beriev, the Taganrog plant specialises in maritime patrol aircraft and flying boats. Situated on the Azov Sea coast, it is uniquely positioned to develop aircraft suited to the naval conditions of the Don-Kuban Union's coastline."
-
  DON_mio_trait_maritime_specialist:0 "Maritime Specialist"
  DON_mio_trait_maritime_specialist_desc:0 "The plant's engineers have spent years studying the maritime conditions of the Azov and Black Sea coasts. Salt corrosion, sea spray, coastal storms, the particular demands of operating from water rather than airfields — all of this has been built into the plant's institutional knowledge over decades."
 
@@ -1186,3 +1182,4 @@
  KUB_econ_stage_well:0 "§8All is Well§!"
  KUB_econ_stage_down:0 "§9Red Lines Going Down§!"
  KUB_econ_stage_poverty:0 "§RPoverty For You And Me§!"
+ ZAZ_BOOKMARK_FLAGS_DESC:0 "Powers that endure beyond Riga's reach, for now."

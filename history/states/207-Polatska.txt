@@ -2,7 +2,7 @@
 state={
 	id=1042
 	name="Lepel"
-	manpower =  17106
+	manpower =  216828
 	
 	state_category = rural
 

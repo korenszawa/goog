@@ -29,5 +29,5 @@ ZAZ_comintern_funding_exposed = {
 ZAZ_show_trial_condemnation = {
     value = -25
 	decay = 1
-}
+	}
 }

@@ -1,4 +1,4 @@
-﻿capital = 1050
+capital = 1050
 
 oob = "LPR_1936"
 if = {

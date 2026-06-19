@@ -95,7 +95,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1028 = {
+			2028 = {
 				add_dynamic_modifier = {
 					modifier = ARM_nakhchivan_administration
 					}
@@ -137,7 +137,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1028 = {
+			2028 = {
 				add_resistance = -10
 				add_compliance = 10
 				}
@@ -178,7 +178,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1028 = {
+			2028 = {
 				add_manpower = -2500
 				add_compliance = -5
 				add_resistance = -5
@@ -221,7 +221,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1028 = {
+			2028 = {
 				remove_dynamic_modifier = { modifier = ARM_nakhchivan_administration }
 				add_dynamic_modifier = {
 					modifier = ARM_nakhchivan_administration1 
@@ -309,25 +309,25 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1032 = {
+			2032 = {
 				add_claim_by = ARM
 				}
 			800 = {
 				add_claim_by = ARM
 				}
-			1046 = {
+			2046 = {
 				add_claim_by = ARM
 				}
-			1045 = {
+			2045 = {
 				add_claim_by = ARM
 				}
-			1047 = {
+			2047 = {
 				add_claim_by = ARM
 				}
-			1029 = {
+			2029 = {
 				add_claim_by = ARM
 				}
-			1028 = {
+			2028 = {
 				add_core_of = ARM
 				}
 			}
@@ -368,7 +368,7 @@ ai_will_do = { factor = 1 }
 			TUR = {
 				add_ideas = ARM_anatolian_wolves
 				}
-			1032 = {
+			2032 = {
 				add_core_of = WAC
 				}
 			}
@@ -416,9 +416,52 @@ ai_will_do = { factor = 1 }
 					}
 				add_war_support = 0.25
 				add_stability = 0.25
-				1032 = {
+				2032 = {
 					set_demilitarized_zone = yes
 					}
+				}
+			}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ARM_sons_of_artsakh
+		icon = GFX_focus_chi_army_reform
+		x = 2
+		y = 1
+		relative_position_id = ARM_claims
+		
+		prerequisite = { focus = ARM_claims }
+		cost = 3.6
+		
+
+
+
+
+
+
+		available = {
+
+
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			2029 = {
+				remove_core_of = AZR
+				add_resistance = 30
+				add_resistance_target = 100
+				}
+			2029 = {
+				add_core_of = ART
 				}
 			}
 ai_will_do = { factor = 1 }
@@ -465,7 +508,7 @@ ai_will_do = { factor = 1 }
 					}
 				add_war_support = 0.25
 				add_stability = 0.25
-				1029 = {
+				2029 = {
 					set_demilitarized_zone = yes
 					}
 				}
@@ -504,7 +547,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-				1032 = {
+				2032 = {
 					transfer_state_to  = WAC
 				}
 			WAC = {
@@ -521,14 +564,12 @@ ai_will_do = { factor = 1 }
 							infantry = { x = 1 y = 2 }
 						}
 					}
-					support = {
-					}
 					give_military_access = ARM
 			ARM = {
 				give_military_access = WAC
 			}
 				}
-			1032 = {
+			2032 = {
 					create_unit = {
 						division = "division_template = \"All-Armenian Legions\" start_experience_factor = 0.1 start_equipment_factor = 0.7"
 						owner = WAC
@@ -581,7 +622,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-				1029 = {
+				2029 = {
 					transfer_state_to = ART
 				}
 				
@@ -599,14 +640,12 @@ ai_will_do = { factor = 1 }
 							infantry = { x = 1 y = 2 }
 						}
 					}
-					support = {
-					}
 					give_military_access = ARM
 				}
 			ARM = {
 				give_military_access = ART
 			}
-			1029 = {
+			2029 = {
 					create_unit = {
 						division = "division_template = \"Artsakh Freedom Fighters\" start_experience_factor = 0.1 start_equipment_factor = 0.7"
 						owner = ART
@@ -811,7 +850,7 @@ ai_will_do = { factor = 1 }
 				id = 6997
 				name = "Nakhijevan"
 			}
-			1028 = {
+			2028 = {
 				set_state_name = "Nakhijevan"
 				add_manpower = 10000
 			}
@@ -929,7 +968,7 @@ ai_will_do = { factor = 1 }
 				id = 12376
 				name = "Ararat"
 			}
-			1032 = {
+			2032 = {
 				set_state_name = "Ghars"
 				add_manpower = 10000
 			}
@@ -970,49 +1009,6 @@ ai_will_do = { factor = 1 }
 		completion_reward = {
 			country_event = armenia_event.10
 		}
-ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = ARM_sons_of_artsakh
-		icon = GFX_focus_chi_army_reform
-		x = 2
-		y = 1
-		relative_position_id = ARM_claims
-		
-		prerequisite = { focus = ARM_claims }
-		cost = 3.6
-		
-
-
-
-
-
-
-		available = {
-
-
-		}		
-		bypass = {
-		}
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-		completion_reward = {
-			1029 = {
-				remove_core_of = AZR
-				add_resistance = 30
-				add_resistance_target = 100
-				}
-			1029 = {
-				add_core_of = ART
-				}
-			}
 ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1310,31 +1306,29 @@ ai_will_do = { factor = 1 }
 							infantry = { x = 1 y = 2 }
 						}
 					}
-					support = {
-					}
 				}
-			1039 = {
+			2039 = {
 					create_unit = {
 						division = "division_template = \"Militia\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
 						owner = ARM
 						count = 1
 					}
 				}
-			1031 = {
+			2031 = {
 					create_unit = {
 						division = "division_template = \"Militia\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
 						owner = ARM
 						count = 1
 					}
 				}
-			1030 = {
+			2030 = {
 					create_unit = {
 						division = "division_template = \"Militia\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
 						owner = ARM
 						count = 1
 					}
 				}
-			1040 = {
+			2040 = {
 					create_unit = {
 						division = "division_template = \"Militia\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
 						owner = ARM
@@ -1493,6 +1487,41 @@ ai_will_do = { factor = 1 }
 ai_will_do = { factor = 1 }
 	}
 	focus = {
+		id = ARM_supply_underground_cells
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 1
+		relative_position_id = ARM_new_generation_of_warriors
+		
+		prerequisite = { focus = ARM_new_generation_of_warriors }	
+		cost = 4.3
+		
+
+
+
+
+
+
+		available = {
+		}		
+		bypass = {
+		}
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			add_ideas = ARM_underground_cells
+			add_war_support = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
 		id = ARM_armenian_willpower
 		icon = GFX_focus_chi_army_reform
 		x = 0
@@ -1565,6 +1594,7 @@ ai_will_do = { factor = 1 }
 				remove_idea = ARM_underground_cells
 				add_idea = ARM_underground_cells1
 			}
+			230 = {
 			add_building_construction = {
 				type = bunker
 				level = 3
@@ -1600,6 +1630,7 @@ ai_will_do = { factor = 1 }
 				level = 2
 				instant_build = yes
 				province = 13447
+				}
 			}
 		}
 ai_will_do = { factor = 1 }
@@ -1841,41 +1872,6 @@ ai_will_do = { factor = 1 }
 ai_will_do = { factor = 1 }
 	}
 	focus = {
-		id = ARM_supply_underground_cells
-		icon = GFX_focus_chi_army_reform
-		x = 0
-		y = 1
-		relative_position_id = ARM_new_generation_of_warriors
-		
-		prerequisite = { focus = ARM_new_generation_of_warriors }	
-		cost = 4.3
-		
-
-
-
-
-
-
-		available = {
-		}		
-		bypass = {
-		}
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-		completion_reward = {
-			add_ideas = ARM_underground_cells
-			add_war_support = 0.05
-		}
-ai_will_do = { factor = 1 }
-	}
-	focus = {
 		id = ARM_rebuild_the_homeland
 		icon = GFX_focus_generic_land_reclamation
 		x = 6
@@ -2020,7 +2016,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1031 = {	
+			2031 = {	
 				add_extra_state_shared_building_slots = 1 
 				add_building_construction = {
 					type = industrial_complex
@@ -2062,7 +2058,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1031 = {	
+			2031 = {	
 				add_building_construction = {
 					type = infrastructure
 					level = 1
@@ -2119,7 +2115,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1040 = {	
+			2040 = {	
 				add_building_construction = {
 					type = infrastructure
 					level = 1
@@ -2174,22 +2170,22 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1031 = {	
+			2031 = {	
 				add_dynamic_modifier = {
 					modifier = ARM_regional_development
 					}
 				}
-			1038 = {	
+			2038 = {	
 				add_dynamic_modifier = {
 					modifier = ARM_regional_development
 					}
 				}
-			1040 = {	
+			2040 = {	
 				add_dynamic_modifier = {
 					modifier = ARM_regional_development
 					}
 				}
-			1040 = {
+			2040 = {
 				add_extra_state_shared_building_slots = 1 
 				add_building_construction = {
 					type = arms_factory
@@ -2230,17 +2226,17 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1039 = {	
+			2039 = {	
 				add_dynamic_modifier = {
 					modifier = ARM_regional_development
 					}
 				}
-			1030 = {	
+			2030 = {	
 				add_dynamic_modifier = {
 					modifier = ARM_regional_development
 					}
 				}
-			1039 = {
+			2039 = {
 				add_extra_state_shared_building_slots = 1 
 				add_building_construction = {
 					type = industrial_complex
@@ -2282,7 +2278,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1030 = {	
+			2030 = {	
 				add_extra_state_shared_building_slots = 1 
 				add_building_construction = {
 					type = arms_factory
@@ -2324,7 +2320,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1039 = {	
+			2039 = {	
 				add_extra_state_shared_building_slots = 1 
 				add_building_construction = {
 					type = synthetic_refinery
@@ -2542,17 +2538,10 @@ ai_will_do = { factor = 1 }
 		cost = 4.3
 		
 
-
-
-
-
-
 		available = {
 		}		
 		bypass = {
 		}
-
-
 
 
 		cancel_if_invalid = yes
@@ -2561,12 +2550,15 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
+			2039 = {
 			add_building_construction = {
 				type = supply_node
 				level = 1
 				instant_build = yes
-				province = 13464
+				province = 13462
+				}
 			}
+			2030 = {
 			add_building_construction = {
 				type = supply_node
 				level = 1
@@ -2578,6 +2570,7 @@ ai_will_do = { factor = 1 }
 				level = 1
 				instant_build = yes
 				province = 6642
+				}
 			}
 		}
 ai_will_do = { factor = 1 }
@@ -2612,7 +2605,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1030 = {	
+			2030 = {	
 				add_building_construction = {
 					type = infrastructure
 					level = 1
@@ -2667,7 +2660,7 @@ ai_will_do = { factor = 1 }
 
 
 		completion_reward = {
-			1038 = {
+			2038 = {
 				add_extra_state_shared_building_slots = 1 
 				add_building_construction = {
 					type = arms_factory
@@ -2675,7 +2668,7 @@ ai_will_do = { factor = 1 }
 					instant_build = yes
 					}
 			}
-			1039 = {
+			2039 = {
 				add_extra_state_shared_building_slots = 1 
 				add_building_construction = {
 					type = industrial_complex

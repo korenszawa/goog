@@ -1,4 +1,4 @@
-﻿capital = 35    # Drenthe region — VERIFY against your mod's state files
+capital = 35    # Drenthe region — VERIFY against your mod's state files
 
 oob = "UTR_1936"
 

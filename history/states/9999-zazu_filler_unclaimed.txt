@@ -1,0 +1,75 @@
+state = {
+	id = 334
+	name = "STATE_1101"
+	manpower = 17000000
+	state_category = rural
+	provinces = {
+		1209 1298 1339 1355 1413 4273 4301 4306 4358 4390 4406 4608 7321 7381 7642 7654 10135 10175 10219 10479 10491 12151 12249 12277 12293 12472
+	}
+	history = {
+		owner = INS
+		
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = INS
+	}
+}
+state = {
+	id = 672
+	name = "STATE_1102"
+	manpower = 450000
+	state_category = rural
+	provinces = {
+		1225 1230 1252 1304 1316 1404 1416 2047 2170 2184 2222 4236 4279 4323 4335 4409 5176 5226 7227 7231 7296 7299 7355 7415 7424 8221 10138 10178 10181 10237 10266 10282 10310 10325 12110 12129 12196 12225 12243 12252 12280 12955 13298
+	}
+	history = {
+		owner = INS
+		
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = INS
+	}
+}
+state = {
+	id = 724
+	name = "STATE_1103"
+	manpower = 50000
+	state_category = rural
+	provinces = {
+		1279 1281 1308 1337 1366 1394 4297 4312 4371 4388 4392 7236 10156 10158 12122 12131 12201 12220 12230 12286
+	}
+	history = {
+		owner = SIA
+		
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = SIA
+	}
+}
+state = {
+	id = 834
+	name = "STATE_1104"
+	manpower = 50000
+	state_category = rural
+	provinces = {
+		1244 1427 4319 4348 4433 4566 7225 7292 7312 7338 7353 7367 7408 7544 7559 7572 7587 10193 10221 10250 10293 10398 10411 12173 12224 12345
+	}
+	history = {
+		owner = SIA
+		
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			7408 = {
+				naval_base = 6
+			}
+		}
+		add_core_of = SIA
+	}
+}

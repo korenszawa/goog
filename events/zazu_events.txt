@@ -3,20 +3,14 @@ add_namespace = zazu_event
 
 
 
-country_event = { #If you're reading this, you're going to hell.
+country_event = {
 	id = zazu_event.1
 	title = zazu_event.1.t
 	desc = zazu_event.1.d
-	picture = GFX_report_event_generic_focus_rally
-
-
+	picture = GFX_report_event_generic_sit_table_discussion
 	is_triggered_only = yes
-	
 	fire_only_once = no
-	
-	option = {
-		name = zazu_event.1.a
-		}
+	option = { name = zazu_event.1.a }
 }
 
 
@@ -1524,16 +1518,16 @@ country_event = {
 			add_ideas = DON_cossack_host_reformed
 			add_ideas = disarmed_nation
 			add_ideas = limited_exports
-				set_variable = { var = DON_ukrainian_influence = 33 }
-				set_variable = { var = DON_russian_influence = 33 }
-				set_variable = { var = DON_cossack_influence = 33 }
-				set_variable = { var = DON_ukrainian_loyalty = 33 }
-				set_variable = { var = DON_russian_loyalty = 33 }
-				set_variable = { var = DON_cossack_loyalty = 33 }
-				set_variable = { var = DON_ukrainian_hawkishness = 33 }
-				set_variable = { var = DON_russian_hawkishness = 33 }
-				set_variable = { var = DON_cossack_hawkishness = 33 }
-				set_variable = { var = DON_council_power = 75 }
+				set_variable = { var = DON_ukrainian_influence value = 33 }
+				set_variable = { var = DON_russian_influence value = 33 }
+				set_variable = { var = DON_cossack_influence value = 33 }
+				set_variable = { var = DON_ukrainian_loyalty value = 33 }
+				set_variable = { var = DON_russian_loyalty value = 33 }
+				set_variable = { var = DON_cossack_loyalty value = 33 }
+				set_variable = { var = DON_ukrainian_hawkishness value = 33 }
+				set_variable = { var = DON_russian_hawkishness value = 33 }
+				set_variable = { var = DON_cossack_hawkishness value = 33 }
+				set_variable = { var = DON_council_power value = 75 }
 				add_dynamic_modifier = { modifier = DON_tripartite_status }
 			load_focus_tree = donkuban_focus
 			every_owned_state = {
@@ -2007,7 +2001,6 @@ country_event = {
 			}
 		###BALTIC UNION###
 			LAT = {
-				remove_all_ideas = yes
 				set_state_owner = 810
 				set_state_controller = 810
 				set_state_owner = 12
@@ -2457,7 +2450,6 @@ country_event = {
 			}
 		}
 	}
-}
 news_event = {
 	id = zazu_event.22
 	title = zazu_event.22.t
@@ -2762,6 +2754,28 @@ country_event = {
 	option = {
 		name = "Towards an organic state!"
 		add_manpower = 1000
+	}
+}
+country_event = {
+	id = zazu_event.204
+	title = zazu_event.204.t
+	desc = zazu_event.204.d
+	picture = GFX_report_event_nra_march
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Into the Abyss..."
+		add_stability = -0.2
+		add_war_support = -0.2
+		swap_ideas = {
+			remove_idea = ZAZ_revolutionary_resistance
+			add_idea = RIG_revolutionary_instability
+		}
+		add_ideas = RIG_united_front
+		add_ideas = RIG_dilapidated_institutions
+		custom_effect_tooltip = new_decisions_tooltip
+		custom_effect_tooltip = new_focus_tooltip	
 	}
 }
 country_event = {

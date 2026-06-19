@@ -846,9 +846,7 @@ ZAZ_diplomacy_category = {
                 producer = POL
             }
             POL = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
             }
-            add_opinion_modifier = { target = POL modifier = ZAZ_industrial_partnership }
         }
 
         ai_will_do = { factor = 1 }
@@ -899,9 +897,9 @@ ZAZ_diplomacy_category = {
             }
             POL = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = POL modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = POL modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -948,9 +946,9 @@ ZAZ_diplomacy_category = {
                 category = electronics
             }
             POL = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = POL modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = POL modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1002,9 +1000,9 @@ ZAZ_diplomacy_category = {
                 producer = ROM
             }
             ROM = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = ROM modifier = ZAZ_industrial_partnership }
+            add_opinion_modifier = { target = ROM modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1055,9 +1053,9 @@ ZAZ_diplomacy_category = {
             }
             ROM = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = ROM modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = ROM modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1105,9 +1103,9 @@ ZAZ_diplomacy_category = {
                 category = synth_resources
             }
             ROM = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = ROM modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = ROM modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1164,9 +1162,9 @@ ZAZ_diplomacy_category = {
                 producer = HUN
             }
             HUN = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = HUN modifier = ZAZ_industrial_partnership }
+            add_opinion_modifier = { target = HUN modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1212,9 +1210,9 @@ ZAZ_diplomacy_category = {
             add_manpower = 600
             HUN = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = HUN modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = HUN modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1262,9 +1260,9 @@ ZAZ_diplomacy_category = {
                 category = artillery
             }
             HUN = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = HUN modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = HUN modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1331,9 +1329,9 @@ ZAZ_diplomacy_category = {
                 state = 808
             }
             YUG = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = YUG modifier = ZAZ_industrial_partnership }
+            add_opinion_modifier = { target = YUG modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1383,9 +1381,9 @@ ZAZ_diplomacy_category = {
             }
             YUG = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = YUG modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = YUG modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1433,9 +1431,9 @@ ZAZ_diplomacy_category = {
                 category = land_doctrine
             }
             YUG = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = YUG modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = YUG modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1492,9 +1490,9 @@ ZAZ_diplomacy_category = {
                 producer = GER
             }
             GER = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = GER modifier = ZAZ_industrial_partnership }
+            add_opinion_modifier = { target = GER modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1545,9 +1543,9 @@ ZAZ_diplomacy_category = {
             }
             GER = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = GER modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = GER modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1600,9 +1598,9 @@ ZAZ_diplomacy_category = {
                 category = industry
             }
             GER = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = GER modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = GER modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1653,9 +1651,9 @@ ZAZ_diplomacy_category = {
                 producer = BUL
             }
             BUL = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = BUL modifier = ZAZ_industrial_partnership }
+            add_opinion_modifier = { target = BUL modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1706,9 +1704,9 @@ ZAZ_diplomacy_category = {
             }
             BUL = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = BUL modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = BUL modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1756,9 +1754,9 @@ ZAZ_diplomacy_category = {
                 category = construction_tech
             }
             BUL = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = BUL modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = BUL modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1816,9 +1814,9 @@ ZAZ_diplomacy_category = {
                 producer = GRE
             }
             GRE = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = GRE modifier = ZAZ_industrial_partnership }
+            add_opinion_modifier = { target = GRE modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1869,9 +1867,9 @@ ZAZ_diplomacy_category = {
             }
             GRE = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = GRE modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = GRE modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1919,9 +1917,9 @@ ZAZ_diplomacy_category = {
                 category = naval_doctrine
             }
             GRE = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = GRE modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = GRE modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -1978,9 +1976,9 @@ ZAZ_diplomacy_category = {
                 state = 49
             }
             TUR = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = TUR modifier = ZAZ_industrial_partnership }
+            add_opinion_modifier = { target = TUR modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2030,9 +2028,9 @@ ZAZ_diplomacy_category = {
             }
             TUR = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = TUR modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = TUR modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2079,9 +2077,9 @@ ZAZ_diplomacy_category = {
                 category = support_tech
             }
             TUR = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = TUR modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = TUR modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2138,9 +2136,9 @@ ZAZ_diplomacy_category = {
                 producer = AUS
             }
             AUS = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = AUS modifier = ZAZ_industrial_partnership }
+            add_opinion_modifier = { target = AUS modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2191,9 +2189,9 @@ ZAZ_diplomacy_category = {
             }
             AUS = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = AUS modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = AUS modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2238,9 +2236,9 @@ ZAZ_diplomacy_category = {
 				days = 30
 			}
             AUS = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = AUS modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = AUS modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2291,9 +2289,9 @@ ZAZ_diplomacy_category = {
                 producer = EGY
             }
             EGY = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = EGY modifier = ZAZ_industrial_partnership }
+            add_opinion_modifier = { target = EGY modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2343,9 +2341,9 @@ ZAZ_diplomacy_category = {
             }
             EGY = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = EGY modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = EGY modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2393,9 +2391,9 @@ ZAZ_diplomacy_category = {
                 category = cat_armored_cars
             }
             EGY = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = EGY modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = EGY modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2447,9 +2445,9 @@ ZAZ_diplomacy_category = {
             }
 			add_political_power = 15
             POR = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_industrial_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = POR modifier = ZAZ_industrial_partnership }
+            add_opinion_modifier = { target = POR modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2499,9 +2497,9 @@ ZAZ_diplomacy_category = {
             }
             POR = {
                 army_experience = 10
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_military_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = POR modifier = ZAZ_military_partnership }
+            add_opinion_modifier = { target = POR modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -2548,9 +2546,9 @@ ZAZ_diplomacy_category = {
                 category = naval_equipment
             }
             POR = {
-                add_opinion_modifier = { target = ZAZ modifier = ZAZ_research_partnership }
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
             }
-            add_opinion_modifier = { target = POR modifier = ZAZ_research_partnership }
+            add_opinion_modifier = { target = POR modifier = took_stand_for_us }
         }
 
         ai_will_do = { factor = 1 }
@@ -4136,7 +4134,7 @@ ZAZ_zazu_economics = {
 			add_ideas = ZAZ_ongoing_project
 		}
 		remove_effect = {
-			1019 = {
+			2019 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = synthetic_refinery

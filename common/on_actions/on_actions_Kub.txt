@@ -59,7 +59,7 @@ every_country = {
     limit = { original_tag = KUB }
     234 = { set_variable = { PREV.KUB_lit_krasnodar = literacy } }      # Krasnodar
     235 = { set_variable = { PREV.KUB_lit_stavropol = literacy } }
-    1067 = { set_variable = { PREV.KUB_lit_novorossiysk = literacy } }   # Novorossiysk
+    2067 = { set_variable = { PREV.KUB_lit_novorossiysk = literacy } }   # Novorossiysk
 }
 		}
 	}

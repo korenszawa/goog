@@ -42,7 +42,7 @@ containerWindowType = {
 		instantTextBoxType = {
 			name = "DON_lore_text"
 			position = { x = 30 y = 133 }
-			font = "hoi_26mbs"
+			font = "hoi_20bs"
 			text = "[GetDONActiveLore]"
 			maxWidth = 440
 			maxHeight = 260
@@ -51,7 +51,7 @@ containerWindowType = {
     instantTextBoxType = {
         name = "DON_budget_text"
         position = { x = 575 y = 344 }
-        font = "hoi_26mbs"
+        font = "hoi_20bs"
         text = "DON_budget_label"
         maxWidth = 260
         maxHeight = 30
@@ -60,7 +60,7 @@ containerWindowType = {
 			instantTextBoxType = {
 				name = "DON_country_totals_text"
 				position = { x = 30 y = 377 }
-				font = "hoi_26mbs"
+				font = "hoi_20bs"
 				text = "DON_country_totals"
 				maxWidth = 440
 				maxHeight = 80
@@ -69,7 +69,7 @@ containerWindowType = {
 			instantTextBoxType = {
 				name = "DON_state_stats_text"
 				position = { x = 340 y = 377 }
-				font = "hoi_26mbs"
+				font = "hoi_20bs"
 				text = "[GetDONActiveStats]"
 				maxWidth = 440
 				maxHeight = 120

@@ -64,7 +64,7 @@ scripted_gui = {
 				set_variable = { DON_active_literacy = DON_taganrog_literacy }
 				set_variable = { DON_active_poverty = DON_taganrog_poverty }
 				set_variable = { DON_active_industry = DON_taganrog_industry }
-				1048 = { set_variable = { PREV.DON_active_state_pop = state_population } }
+				2048 = { set_variable = { PREV.DON_active_state_pop = state_population } }
 			}
 			DON_state_taganrog_selected_click = {
 				set_variable = { DON_active_state = 2 }

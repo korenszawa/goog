@@ -1,0 +1,8 @@
+# Hearts of Zazu — overrides vanilla HOL_1936_naval (loaded via HOL's set_naval_oob).
+# Vanilla based the "Nederlands-Indie" East Indies fleet on province IDs that are
+# LAND on this mod's custom map (7381 coastal-land, 13403 interior land), which
+# hard-crashes at game start ("Trying to move navy to land province with no port").
+# Empty navy = no fleet placed = no crash. Add a Dutch fleet later at a real port
+# via the nudger if desired.
+units = {
+}

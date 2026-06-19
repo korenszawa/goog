@@ -16,8 +16,7 @@ state = {
 		add_core_of = GEO
 		add_core_of = NOA
 
-		victory_points = {
-		}
+		victory_points = { 1530 1 }
 		
 		buildings = {
 			infrastructure = 1
