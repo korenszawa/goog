@@ -1,3 +1,37 @@
+KUB_constructing_russia = {
+
+	KUB_debate_land_redistribution_bill = {
+		icon = generic_political
+
+		allowed = {
+			original_tag = KUB
+		}
+
+		available = {
+			has_political_power > 75
+		}
+
+		visible = {
+			original_tag = KUB
+		}
+		fire_only_once = yes
+		days_remove = 40
+
+		cost = 50
+
+		remove_effect = {
+			add_stability = 0.03
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = KUB_the_second_republic
+					add_idea = KUB_the_second_republic_fake1
+				}
+			}
+			add_to_variable = { KUB_pp_cost = -0.005  }
+			add_to_variable = { KUB_driftdef = 0.02  }
+		}
+	}
+}
 KUB_second_rada = {
 
 KUB_the_corruption_rises = {
@@ -152,6 +186,22 @@ KUB_the_corruption_rises = {
         }
         ai_will_do = { factor = 0 }
     }
+    KUB_audit_the_treasuries = {
+        icon = decision_generic_political_discourse
+        cost = 35
+        days_re_enable = 140
+        available = { check_variable = { KUB_corruption > 25 } }
+		days_remove = 70
+        remove_effect = {
+					add_to_variable = {
+						var = KUB_corruption
+						value = -8
+						tooltip = KUB_subtract_8_from_corruption_tt
+					}
+            clamp_variable = { var = KUB_corruption min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
 }
 KUB_walking_the_tightrope = {
 
@@ -293,6 +343,11 @@ KUB_krasnodar_mining = {
 				state = 234
 			}
 			clr_country_flag = KUB_mining_check
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
 		}
 	}
 KUB_novorossiysk_mining = {
@@ -340,6 +395,11 @@ KUB_novorossiysk_mining = {
 				state = 1067
 			}
 			clr_country_flag = KUB_mining_check
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
 		}
 	}
 KUB_stavropol_mining = {
@@ -386,6 +446,11 @@ KUB_stavropol_mining = {
 				state = 235
 			}
 			clr_country_flag = KUB_mining_check
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
 		}
 	}
 KUB_expand_oil_drilling = {
@@ -444,6 +509,11 @@ KUB_expand_oil_drilling = {
 			}
 		}
 			clr_country_flag = KUB_oils_check
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
 		}
 	}
 KUB_chemical_industry = {
@@ -482,6 +552,11 @@ KUB_chemical_industry = {
 				uses = 1
 				category = synth_resources
 			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
 		}
 	}
 KUB_modernize_refineries = {
@@ -521,6 +596,11 @@ KUB_modernize_refineries = {
 				uses = 1
 				category = cat_synth_rubber
 			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 5
+				tooltip = KUB_add_5_econ_tt
+				}
 		}
 	}
 KUB_invest_businesses = {
@@ -558,6 +638,11 @@ KUB_invest_businesses = {
 				}
 				increase_state_category = yes
 			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 5
+				tooltip = KUB_add_5_econ_tt
+				}
 		}
 	}
 KUB_heavy_industry = {
@@ -605,6 +690,11 @@ KUB_heavy_industry = {
 						instant_build = yes
 				}
 			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 5
+				tooltip = KUB_add_5_econ_tt
+				}
 		}
 	}
 }
@@ -623,6 +713,13 @@ KUB_search_for_manpower = {
     activation = {
         original_tag = KUB
     }
+	complete_effect = {
+		add_to_variable = {
+		var = KUB_economy_monthly_growth
+		value = -2
+		tooltip = KUB_remove_2_econgrowth_tt
+		}
+	}
     modifier = {
 		weekly_manpower = 100
 		conscription_factor = 0.1
@@ -639,6 +736,11 @@ KUB_search_for_manpower = {
 				value = 3
 				tooltip = KUB_less_3_econ_tt
 				}
+		add_to_variable = {
+		var = KUB_economy_monthly_growth
+		value = 2
+		tooltip = KUB_add_2_econgrowth_tt
+		}
 		}
 	}
 KUB_deploy_recruits = {
@@ -899,32 +1001,29 @@ KUB_opposition_makes_moves = {
     timeout_effect = {
         random_list = {
             30 = { 
-				add_to_variable = {
-					var = KUB_corruption
-					value = 2
-					tooltip = KUB_add_2_from_corruption_tt
+        add_power_balance_value = {
+			id = KUB_elections_balance
+			value = -0.03
 				}
 			}
             25 = { 
-				add_to_variable = {
-					var = KUB_corruption
-					value = 3
-					tooltip = KUB_add_3_from_corruption_tt
+        add_power_balance_value = {
+			id = KUB_elections_balance
+			value = -0.04
 				}
 			}
             25 = { 
-				add_to_variable = {
-					var = KUB_corruption
-					value = 4
-					tooltip = KUB_add_4_from_corruption_tt
+        add_power_balance_value = {
+			id = KUB_elections_balance
+			value = -0.05
 				}
 			}
             20 = { 
-				add_to_variable = {
-					var = KUB_corruption
-					value = 5
-					tooltip = KUB_add_5_from_corruption_tt
+        add_power_balance_value = {
+			id = KUB_elections_balance
+			value = -0.06
 				}
+				add_stability = -0.03
 			}
         }
     }
@@ -945,7 +1044,7 @@ KUB_lineitsy_campaigns = {
     
     complete_effect = {
         add_power_balance_value = {
-			id = DON_balance_of_power
+			id = KUB_elections_balance
 			value = 0.07
 			}
 		}

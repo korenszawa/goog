@@ -10,8 +10,6 @@ state = {
 	history = {
 		owner = ZAZ
 		victory_points = { 9340 20 }
-		victory_points = { 13376 8 }
-		victory_points = { 13377 1 }
 		
 		buildings = {
 			infrastructure = 3 #was: 5
@@ -27,9 +25,9 @@ state = {
 	}
 
 	provinces = {
-		9340 13376 13377 
+		9340
 	}
-	manpower=557182
+	manpower = 377182
 	buildings_max_level_factor=1.000
 	state_category=city
 }

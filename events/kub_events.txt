@@ -45,6 +45,9 @@ country_event = {
 				value = 0.05
 				tooltip_side = lineitsy
 			}
+			ai_chance = {
+				base = 10
+			}
 		}
 	option = {
 		name = "Unity with Ukrainians!"
@@ -60,6 +63,9 @@ country_event = {
 				id = KUB_elections_balance
 				value = -0.05
 				tooltip_side = chernomortsy
+			}
+			ai_chance = {
+				base = 10
 			}
 		}
 }
@@ -83,6 +89,10 @@ country_event = {
             }
         }
 		add_war_support = 0.2
+		set_country_flag = KUB_zazuwar
+			ai_chance = {
+				base = 10
+			}
 	}
 }
 country_event = { 
@@ -122,6 +132,9 @@ country_event = {
 			}	
 			mark_focus_tree_layout_dirty = yes
 		custom_effect_tooltip = new_focus_tooltip
+					ai_chance = {
+				base = 10
+			}
 	}
 }
 country_event = { 
@@ -161,5 +174,247 @@ country_event = {
 			}	
 			mark_focus_tree_layout_dirty = yes
 			custom_effect_tooltip = new_focus_tooltip
+						ai_chance = {
+				base = 10
+			}
+	}
+}
+country_event = { 
+	id = kub_event.6
+	title = kub_event.6.t
+	desc = kub_event.6.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "sure"
+			ai_chance = {
+				base = 10
+			}
+				country_event = {
+					days = 7
+					id = kub_event.7 
+					}
+	diplomatic_relation = {
+		country = KUB
+		relation = non_aggression_pact
+		active = yes
+		}
+	}
+	option = {
+		name = "Fuck You!"
+			ai_chance = {
+				base = 10
+			}
+				country_event = {
+					days = 7
+					id = kub_event.8 
+					}
+	}
+}
+country_event = { 
+	id = kub_event.7
+	title = kub_event.7.t
+	desc = kub_event.7.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Nice"
+			ai_chance = {
+				base = 10
+			}
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = TUR }
+		add_equipment_to_stockpile = { type = artillery_equipment amount = 100 producer = TUR }
+		add_equipment_to_stockpile = { type = support_equipment amount = 250 producer = TUR }
+		add_equipment_to_stockpile = { type = motorized_equipment amount = 100 producer = TUR }
+		add_equipment_to_stockpile = { type = anti_tank_equipment amount = 60 producer = TUR }
+		add_equipment_to_stockpile = { type = anti_air_equipment amount = 60 producer = TUR }
+	}
+}
+country_event = { 
+	id = kub_event.8
+	title = kub_event.8.t
+	desc = kub_event.8.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Damn"
+			ai_chance = {
+				base = 10
+			}
+	}
+}
+country_event = { 
+	id = kub_event.9
+	title = kub_event.9.t
+	desc = kub_event.9.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Nice"
+			ai_chance = {
+				base = 10
+			}
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = ROM }
+		add_equipment_to_stockpile = { type = artillery_equipment amount = 100 producer = ROM }
+		add_equipment_to_stockpile = { type = support_equipment amount = 250 producer = ROM }
+		add_equipment_to_stockpile = { type = motorized_equipment amount = 100 producer = ROM }
+		add_equipment_to_stockpile = { type = anti_tank_equipment amount = 60 producer = ROM }
+		add_equipment_to_stockpile = { type = anti_air_equipment amount = 60 producer = ROM }
+	}
+}
+country_event = { 
+	id = kub_event.10
+	title = kub_event.10.t
+	desc = kub_event.10.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Damn"
+			ai_chance = {
+				base = 10
+			}
+	}
+}
+country_event = { 
+	id = kub_event.11
+	title = kub_event.11.t
+	desc = kub_event.11.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Nice"
+			ai_chance = {
+				base = 10
+			}
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = BUL }
+		add_equipment_to_stockpile = { type = artillery_equipment amount = 100 producer = BUL }
+		add_equipment_to_stockpile = { type = support_equipment amount = 250 producer = BUL }
+		add_equipment_to_stockpile = { type = motorized_equipment amount = 100 producer = BUL }
+		add_equipment_to_stockpile = { type = anti_tank_equipment amount = 60 producer = BUL }
+		add_equipment_to_stockpile = { type = anti_air_equipment amount = 60 producer = BUL }
+	}
+}
+country_event = { 
+	id = kub_event.12
+	title = kub_event.12.t
+	desc = kub_event.12.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Damn"
+			ai_chance = {
+				base = 10
+			}
+	}
+}
+
+country_event = { 
+	id = kub_event.13
+	title = kub_event.13.t
+	desc = kub_event.13.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "sure"
+			ai_chance = {
+				base = 10
+			}
+				country_event = {
+					days = 7
+					id = kub_event.9 
+					}
+	diplomatic_relation = {
+		country = KUB
+		relation = non_aggression_pact
+		active = yes
+		}
+	}
+	option = {
+		name = "Fuck You!"
+			ai_chance = {
+				base = 10
+			}
+				country_event = {
+					days = 7
+					id = kub_event.10 
+					}
+	}
+}
+
+country_event = { 
+	id = kub_event.14
+	title = kub_event.14.t
+	desc = kub_event.14.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "sure"
+			ai_chance = {
+				base = 10
+			}
+				country_event = {
+					days = 7
+					id = kub_event.11 
+					}
+	diplomatic_relation = {
+		country = KUB
+		relation = non_aggression_pact
+		active = yes
+		}
+	}
+	option = {
+		name = "Fuck You!"
+			ai_chance = {
+				base = 10
+			}
+				country_event = {
+					days = 7
+					id = kub_event.12 
+					}
 	}
 }

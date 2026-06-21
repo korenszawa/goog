@@ -2760,12 +2760,13 @@ country_event = {
 	id = zazu_event.204
 	title = zazu_event.204.t
 	desc = zazu_event.204.d
-	picture = GFX_report_event_nra_march
+	picture = report_event_nra_march
 	
 	is_triggered_only = yes
 	
 	option = {
 		name = "Into the Abyss..."
+		set_cosmetic_tag = ZAZ_RIG_republic
 		add_stability = -0.2
 		add_war_support = -0.2
 		swap_ideas = {

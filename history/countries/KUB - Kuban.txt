@@ -32,6 +32,11 @@ set_variable = { KUB_pp_stab = 0.1 }
 set_variable = { KUB_zaz_patience = 30 }
 set_variable = { KUB_economy_stage = 3 }
 set_variable = { KUB_economy_progress = 20 }
+set_variable = { KUB_economy_monthly_growth = 5 }
+set_variable = { KUB_russian_zeal = 0 }
+set_variable = { KUB_russian_zeal_weekly = 0 }
+set_variable = { KUB_russian_zeal_bonus = 0 }
+set_variable = { KUB_russian_zeal_display = 0 }
 add_ideas = {
 		KUB_shadow_of_kyiv
 		KUB_ukrainian_vanguard

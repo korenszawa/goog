@@ -130,3 +130,9 @@ defined_text = {
     text = { trigger = { check_variable = { KUB_economy_stage = 2 } } localization_key = KUB_econ_stage_down }
     text = { trigger = { check_variable = { KUB_economy_stage = 1 } } localization_key = KUB_econ_stage_poverty }
 }
+defined_text = {
+    name = GetKUBGrowth
+    text = { trigger = { check_variable = { KUB_economy_monthly_growth > 0 } } localization_key = KUB_growth_positive }
+    text = { trigger = { check_variable = { KUB_economy_monthly_growth = 0 } } localization_key = KUB_growth_zero }
+    text = { trigger = { check_variable = { KUB_economy_monthly_growth < 0 } } localization_key = KUB_growth_negative }
+}

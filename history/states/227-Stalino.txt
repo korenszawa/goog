@@ -16,12 +16,19 @@ state={
 		victory_points = { 502 5 }
 		victory_points = { 3479 3 }
 		victory_points = { 3466 3 }
+		victory_points = { 13584 4 }
+		victory_points = { 13585 5 }
+		victory_points = { 13586 3 }
+		victory_points = { 13588 3 }
+		victory_points = { 13589 3 }
+		victory_points = { 13590 3 }
+		victory_points = { 13592 3 }
 		add_core_of = SOV
 		add_core_of = UKR
 	}
 
 	provinces={
-		502 3421 3449 3466 3479 3491 6420 6474 6493 6776 
+		502 3421 3449 3466 3479 3491 6420 6474 6493 6776 13584 13585 13586 13587 13588 13589 13590 13591 13592 13593 13594 13595 13596
 	}
 
 	local_supplies=10.0 

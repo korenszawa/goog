@@ -22,6 +22,12 @@ on_daily = {
 			}
 		}
 	}
+on_monthly = {
+    effect = {
+        add_to_variable = { KUB_economy_progress = KUB_economy_monthly_growth }
+        clamp_variable = { var = KUB_economy_progress min = 0 max = 50 }
+    }
+}
 on_daily = {
     effect = {
 every_country = {
@@ -81,4 +87,16 @@ every_country = {
 			}
 		}
 	}
+on_weekly = {
+    effect = {
+		clamp_variable = { var = KUB_russian_zeal min = 0 max = 100 }
+        add_to_variable = { KUB_russian_zeal = KUB_russian_zeal_weekly }
+
+        set_variable = { KUB_russian_zeal_bonus = KUB_russian_zeal }
+        divide_variable = { KUB_russian_zeal_bonus = 500 }
+
+        set_variable = { KUB_russian_zeal_display = KUB_russian_zeal }
+        divide_variable = { KUB_russian_zeal_display = 5 }
+    }
+}
 }

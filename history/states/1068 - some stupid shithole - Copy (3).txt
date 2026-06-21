@@ -1,0 +1,24 @@
+state={
+	id=1071
+	name="Kyiv"
+	provinces={
+		525 13579 13580 13581 13582
+	}
+	history = {
+		add_core_of = SOV
+		add_core_of = UKR
+		owner = SOV		
+		buildings = {
+			infrastructure = 4 #was: 7
+			arms_factory = 2
+			industrial_complex = 3
+			fuel_silo = 1
+			air_base = 8
+		}		
+		victory_points = { 525 25 }
+	}
+	manpower=846700
+	buildings_max_level_factor=1
+	local_supplies=9
+	state_category=city
+}

@@ -30,6 +30,7 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_stability = 0.05
+			country_event = kub_event.1
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -55,6 +56,12 @@ ai_will_do = {	factor = 1	}
 				swap_ideas = {
 					remove_idea = KUB_the_second_republic
 					add_idea = KUB_the_second_republic_fake2
+				}
+			}
+			hidden_effect = {
+				country_event = {
+				days = 30
+				id = kub_event.2 
 				}
 			}
 			add_to_variable = { KUB_ppfactor = 0.2  }
@@ -123,6 +130,11 @@ ai_will_do = {	factor = 1	}
 						instant_build = yes
 					}
 					add_extra_state_shared_building_slots = 1
+				}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
 				}
 			}
 		}
@@ -485,6 +497,179 @@ ai_will_do = {	factor = 1	}
 			add_to_variable = { KUB_sr_facout = 0.05  }
 			add_to_variable = { KUB_sr_construction = 0.05  }
 			add_to_variable = { KUB_sr_consumergoods = -0.05  }
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
+			add_to_variable = {
+				var = KUB_economy_monthly_growth
+				value = 1
+				tooltip = KUB_add_1_econgrowth_tt
+				}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_restructure_state_corporations
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_interventionism }
+		prerequisite = { focus = KUB_armed_liberalism }
+		relative_position_id = KUB_interventionism	
+		available = {	
+		}		
+		bypass = {
+		}
+    allow_branch = {
+        has_country_flag = KUB_lineitsy_wins
+    }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = KUB_the_second_republic
+					add_idea = KUB_the_second_republic_fake13
+				}
+			}
+			add_to_variable = { KUB_sr_armsfactory = -0.05  }
+			add_to_variable = { KUB_sr_lackresources = 0.05  }
+			add_to_variable = { KUB_sr_freerepair = 0.05  }
+			add_to_variable = { KUB_sr_startefficiency = 0.05  }
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 6
+				tooltip = KUB_less_6_econ_tt
+				}
+			add_to_variable = {
+				var = KUB_economy_monthly_growth
+				value = 1
+				tooltip = KUB_add_1_econgrowth_tt
+				}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_conservatism
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_interventionism }
+		relative_position_id = KUB_interventionism	
+		available = {	
+		}		
+		bypass = {
+		}
+    allow_branch = {
+        has_country_flag = KUB_lineitsy_wins
+    }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_stability = 0.02
+			add_war_support = 0.02
+			add_political_power = 40
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = KUB_the_second_republic
+					add_idea = KUB_the_second_republic_fake12
+				}
+			}
+			add_to_variable = { KUB_sr_monthlypop = 0.2  }
+			add_to_variable = { KUB_sr_morale = 0.05  }
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_dreams_of_federation
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_conservatism }
+		prerequisite = { focus = KUB_restructure_state_corporations }
+		relative_position_id = KUB_conservatism	
+		available = {	
+		}		
+		bypass = {
+		}
+    allow_branch = {
+        has_country_flag = KUB_lineitsy_wins
+    }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = KUB_russian_dream_tt
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = -5
+				tooltip = KUB_less_5_from_zazuhappy_tt
+				}	
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
+			add_political_power = 40
+			add_command_power = 20
+			army_experience = 30
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_building_russia
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_dreams_of_federation }
+		prerequisite = { focus = KUB_black_sea_protocols }
+		relative_position_id = KUB_dreams_of_federation	
+		available = {	
+		}		
+		bypass = {
+		}
+    allow_branch = {
+        has_country_flag = KUB_lineitsy_wins
+    }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = KUB_buildingrussia_tt
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = -40
+				tooltip = KUB_less_40_from_zazuhappy_tt
+				}	
+			add_to_variable = {
+				var = KUB_russian_zeal 
+				value = 15
+				tooltip = KUB_add_15_zeal_tt
+				}			
+			add_to_variable = {
+				var = KUB_russian_zeal_weekly 
+				value = 0.2
+				tooltip = KUB_add_02_zealweekly_tt
+				}					
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = KUB_russian_zeal_modifier hidden = yes }
+				}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -567,6 +752,82 @@ ai_will_do = {	factor = 1	}
 				value = -1
 				tooltip = KUB_less_1_from_zazuhappy_tt
 				}	
+			}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_democratic_populism
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_armed_liberalism }
+		relative_position_id = KUB_armed_liberalism	
+		available = {	
+		}		
+		bypass = {
+		}
+    allow_branch = {
+        has_country_flag = KUB_lineitsy_wins
+    }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = KUB_the_second_republic
+					add_idea = KUB_the_second_republic_fake11
+				}
+			}
+			add_to_variable = { KUB_sr_stabweekly = 0.001  }
+			add_to_variable = { KUB_sr_startcompliance = 0.05  }
+			add_to_variable = { production_factory_max_efficiency_factor = 0.05  }
+			}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_black_sea_protocols
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_democratic_populism }
+		prerequisite = { focus = KUB_restructure_state_corporations }
+		relative_position_id = KUB_democratic_populism	
+		available = {	
+		}		
+		bypass = {
+		}
+    allow_branch = {
+        has_country_flag = KUB_lineitsy_wins
+    }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			TUR = {
+				country_event = {
+					days = 2
+					id = kub_event.6 
+					}
+				}
+			ROM = {
+				country_event = {
+					days = 2
+					id = kub_event.13 
+					}
+				}
+			BUL = {
+				country_event = {
+					days = 2
+					id = kub_event.14 
+					}
+				}
 			}
 ai_will_do = {	factor = 1	}
 	}
@@ -733,7 +994,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			2067 = {
+			1067 = {
 				add_dynamic_modifier = { modifier = DON_kuban_cornucopia_modifier }
 			}
 			235 = {
@@ -983,6 +1244,94 @@ ai_will_do = {	factor = 1	}
 				value = -5
 				tooltip = KUB_less_5_econ_tt
 				}
+			}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_motti_tactics
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_scorched_earth }
+		relative_position_id = KUB_scorched_earth	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = KUB_sons_of_the_black_land3
+				add_idea = KUB_sons_of_the_black_land4
+				}
+			}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_war_in_the_snow
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_scorched_earth }
+		relative_position_id = KUB_scorched_earth	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			army_experience = 25
+			custom_effect_tooltip = FIN_winter_warfare_battalion_tt
+
+			hidden_effect = {
+				set_technology = {
+					winter_logistics_support_tech = 1
+					popup = no
+					}
+				}
+			}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_blood_and_bone
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_war_in_the_snow }
+		prerequisite = { focus = KUB_motti_tactics }
+		relative_position_id = KUB_war_in_the_snow	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = KUB_sons_of_the_black_land4
+				add_idea = KUB_sons_of_the_black_land5
+				}
+			add_war_support = 0.05
+			army_experience = 50
+			custom_effect_tooltip = FIN_long_range_patrols_battalion_tt
+
+			hidden_effect = {
+				set_technology = {
+					long_range_patrol_support_tech = 1
+					popup = no
+				}
+			}
 			}
 ai_will_do = {	factor = 1	}
 	}

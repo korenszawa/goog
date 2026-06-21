@@ -1,3 +1,18 @@
+KUB_constructing_russia = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+		has_completed_focus = KUB_building_russia
+	}
+
+	visible = {
+		original_tag = KUB
+	}
+
+	priority = 1001
+}
 KUB_second_rada = {
 	icon = generic_political
 
@@ -19,6 +34,9 @@ KUB_walking_the_tightrope = {
 
 	allowed = {
 		original_tag = KUB
+		NOT = {
+			has_country_flag = KUB_zazuwar
+		}
 	}
 
 	visible = {

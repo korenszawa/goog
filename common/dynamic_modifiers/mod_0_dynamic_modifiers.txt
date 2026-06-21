@@ -375,6 +375,7 @@ YAK_old_guard_idea = {
 		winter_attrition_factor = YAK_wintatt
 		weekly_manpower = YAK_wm
 		experience_gain_air_factor = YAK_airxp
+		out_of_supply_factor = YAK_nosupplies
 }
 YAK_eurasian_army_idea = {
 	enable = { always = yes }
@@ -419,6 +420,7 @@ YAK_eurasian_army_idea = {
 		air_attack_factor = YAK_E_airatt
 		air_defence_factor = YAK_E_airdef
 		air_agility_factor = YAK_E_airagi
+		out_of_supply_factor = YAK_E_nosupplies
 }
 YAK_economy_idea = {
 	enable = { always = yes }
@@ -888,6 +890,7 @@ KUB_the_second_republic = {
 	stability_factor = KUB_stab
 	political_power_cost  = KUB_pp_cost
 	party_popularity_stability_factor = KUB_pp_stab
+	stability_weekly = KUB_sr_stabweekly
 	drift_defence_factor = KUB_driftdef
 	political_power_factor = KUB_ppfactor
 	army_defence_factor = KUB_sr_armydef
@@ -901,6 +904,14 @@ KUB_the_second_republic = {
 	resistance_target_on_our_occupied_states = KUB_sr_resist3
 	production_speed_buildings_factor = KUB_sr_construction
 	industrial_capacity_factory = KUB_sr_facout
+	production_factory_max_efficiency_factor = KUB_sr_faccap
+	starting_compliance = KUB_sr_startcompliance
+	monthly_population = KUB_sr_monthlypop
+	army_morale_factor = KUB_sr_morale
+	production_speed_arms_factory_factor = KUB_sr_armsfactory
+	production_lack_of_resource_penalty_factor = KUB_sr_lackresources
+	industry_free_repair_factor = KUB_sr_freerepair
+	production_factory_start_efficiency_factor = KUB_sr_startefficiency
 }   
 KUB_partisans_modifier = {
 	enable = { always = yes }
@@ -925,4 +936,11 @@ KUB_scorched_earth = {
 	enemy_army_speed_factor = -0.25
 	local_resources_factor = -0.8
 	local_factories = -0.8
+}
+KUB_russian_zeal_modifier = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_political_support
+    army_morale_factor = var:KUB_russian_zeal_bonus
+    breakthrough_factor = var:KUB_russian_zeal_bonus
+    coordination_bonus = var:KUB_russian_zeal_bonus
 }
