@@ -948,4 +948,5 @@ KUB_literacy_research_modifier = {
     enable = { always = yes }
     icon = GFX_idea_generic_research_bonus
     research_speed_factor = var:KUB_literacy_research_bonus
+	consumer_goods_expected_value = KUB_literacy_consumergoods
 }

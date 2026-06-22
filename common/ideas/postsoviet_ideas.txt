@@ -3063,6 +3063,58 @@ KUB_economy_poverty = {
 				production_factory_max_efficiency_factor = 0.1
 			}
 		}
+KUB_trade_agreement_fair = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_production_bonus
+    modifier = {
+        trade_opinion_factor = 0.20
+        consumer_goods_factor = -0.08
+        production_speed_buildings_factor = 0.10
+        industrial_capacity_factory = 0.08
+        monthly_population = 0.10
+        stability_factor = 0.05
+        political_power_factor = 0.05
+    }
+}
+
+KUB_trade_agreement_moderate = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_production_bonus
+    modifier = {
+        trade_opinion_factor = 0.10
+        consumer_goods_factor = -0.03
+        production_speed_buildings_factor = 0.05
+        industrial_capacity_factory = 0.03
+        stability_factor = 0.02
+    }
+	targeted_modifier = {
+			tag = ZAZ
+			cic_to_target_factor = 0.05
+			mic_to_target_factor = 0.05
+		}
+}
+
+KUB_trade_agreement_zazu_favor = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        trade_opinion_factor = 0.05
+        consumer_goods_factor = 0.06
+        production_speed_buildings_factor = -0.05
+        industrial_capacity_factory = -0.05
+        political_power_factor = -0.08
+        stability_factor = -0.03
+	}
+	targeted_modifier = {
+			tag = ZAZ
+			cic_to_target_factor = 0.1
+			mic_to_target_factor = 0.1
+		}
+}
 		ZAZ_european_immigration = {
 			picture = the_war_to_end_all_wars
 		

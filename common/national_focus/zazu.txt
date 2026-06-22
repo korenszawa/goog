@@ -8229,12 +8229,39 @@ ai_will_do = {
 			}
 		}
 
+		available = {
+			NOT = {
+				has_idea = ZAZ_operation_ongoing
+			}
+		}		
+		
+		
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
 
-
-
-
-
+		completion_reward = {
+			custom_effect_tooltip = ZAZ_blacksea_tt
+			}
+ai_will_do = {			
+		}	
+	}
+		focus = {
+		id = ZAZ_destroy_blockade
+		icon = GFX_focus_ZAZ_destroyblockade
+		x = -2
+		y = 1
+		relative_position_id = ZAZ_control_black_sea
+		prerequisite = { focus = ZAZ_control_black_sea }
+		cost = 3
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+			}
+		}
 
 		available = {
 			NOT = {
@@ -8243,71 +8270,48 @@ ai_will_do = {
 		}		
 		
 		
-		bypass = {
-		}
-
-
-
-
-
-
-
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 
 
+		completion_reward = {
+			custom_effect_tooltip = ZAZ_blacksea_tt
+			}
+ai_will_do = {			
+		}	
+	}
+		focus = {
+		id = ZAZ_strategic_destruction
+		icon = GFX_focus_ZAZ_strategic_annihilation
+		x = 2
+		y = 1
+		relative_position_id = ZAZ_control_black_sea
+		prerequisite = { focus = ZAZ_control_black_sea }
+		cost = 3
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+			}
+		}
 
+		available = {
+			NOT = {
+				has_idea = ZAZ_operation_ongoing
+			}
+		}		
+		
+		
 
-
-
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
 
 		completion_reward = {
 			custom_effect_tooltip = ZAZ_blacksea_tt
-			hidden_effect = {
-			231 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			826 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			233 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			234 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			218 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			137 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			227 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			200 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			196 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			238 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			245 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			197 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			192 = {
-				add_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
-				}
-			add_ideas = ZAZ_operation_ongoing
-			}
 			}
 ai_will_do = {			
 		}	

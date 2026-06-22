@@ -1114,66 +1114,66 @@ country_event = {
 	option = {
 		name = "Out of the ashes..."
 		hidden_effect = {
-		ZAZ = {
-			white_peace = SOV
-		}
-		UKR = {
-			white_peace = SOV
-		}
-		BLR = {
-			white_peace = SOV
-		}
-		TAT = {
-			white_peace = SOV
-		}
-		BSK = {
-			white_peace = SOV
-		}
-		ARM = {
-			white_peace = SOV
-		}
-		BYA = {
-			white_peace = SOV
-		}
-		ZAZ = {
-			set_cosmetic_tag = ZAZ_GREATUKRAINE
+			ZAZ = {
+				white_peace = SOV
 			}
-		766 = {
-			remove_core_of = UKR
+			UKR = {
+				white_peace = SOV
 			}
-		73 = {
-			remove_core_of = UKR
+			BLR = {
+				white_peace = SOV
 			}
-		80 = {
-			remove_core_of = UKR
+			TAT = {
+				white_peace = SOV
 			}
-		97 = {
-			remove_core_of = BLR
+			BSK = {
+				white_peace = SOV
 			}
-		SOV = {
-			dismantle_faction = yes
-		}
-			release  = BLR
-			release  = UKR
-			release  = TAT
-			release  = ARM
-			release  = BYA
-			release  = BSK
-			release  = ALT
-			release  = KAR
-			release  = MEL
-			release  = CHU	
-			release  = KOM
-			release  = UDM
-			release  = DAG
-			release  = YAK
-			release  = FER
-			release  = KHA
-			release  = GEO
-			release  = ARM
-			release  = AZR
-			release  = FIN
-			release  = ROM
+			ARM = {
+				white_peace = SOV
+			}
+			BYA = {
+				white_peace = SOV
+			}
+			ZAZ = {
+				set_cosmetic_tag = ZAZ_GREATUKRAINE
+			}
+			766 = {
+				remove_core_of = UKR
+			}
+			73 = {
+				remove_core_of = UKR
+			}
+			80 = {
+				remove_core_of = UKR
+			}
+			97 = {
+				remove_core_of = BLR
+			}
+			SOV = {
+				dismantle_faction = yes
+			}
+			release = BLR
+			release = UKR
+			release = TAT
+			release = ARM
+			release = BYA
+			release = BSK
+			release = ALT
+			release = KAR
+			release = MEL
+			release = CHU
+			release = KOM
+			release = UDM
+			release = DAG
+			release = YAK
+			release = FER
+			release = KHA
+			release = GEO
+			release = ARM
+			release = AZR
+			release = FIN
+			release = ROM
 			DAG = {
 				add_ideas = DAG_emirate
 				add_popularity = {
@@ -1252,16 +1252,16 @@ country_event = {
 				}
 			}
 			TAT = {
-				add_dynamic_modifier = {modifier = TAT_reorganization}
-				add_to_variable = {TAT_consumergoods = 0.2}
-				add_to_variable = {TAT_production_factory_max_efficiency_factor = 0.05}
-				add_to_variable = {TAT_production_factory_efficiency_gain_factor = -0.05}
-				add_to_variable = {TAT_production_factory_start_efficiency_factor = 0.05}
-				add_to_variable = {TAT_line_change_production_efficiency_factor = -0.1}
-				add_to_variable = {TAT_industrial_capacity_factory = -0.2}
-				add_to_variable = {TAT_production_lack_of_resource_penalty_factor = 0.15}
-				add_to_variable = {TAT_buildspeed = -0.15}
-				add_to_variable = {TAT_monthly_population = -0.1}
+				add_dynamic_modifier = { modifier = TAT_reorganization }
+				add_to_variable = { TAT_consumergoods = 0.2 }
+				add_to_variable = { TAT_production_factory_max_efficiency_factor = 0.05 }
+				add_to_variable = { TAT_production_factory_efficiency_gain_factor = -0.05 }
+				add_to_variable = { TAT_production_factory_start_efficiency_factor = 0.05 }
+				add_to_variable = { TAT_line_change_production_efficiency_factor = -0.1 }
+				add_to_variable = { TAT_industrial_capacity_factory = -0.2 }
+				add_to_variable = { TAT_production_lack_of_resource_penalty_factor = 0.15 }
+				add_to_variable = { TAT_buildspeed = -0.15 }
+				add_to_variable = { TAT_monthly_population = -0.1 }
 				load_focus_tree = tatarstan_wins
 				add_popularity = {
 					ideology = neutrality
@@ -1345,8 +1345,7 @@ country_event = {
 				}
 			}
 			KAR = {
-				set_state_owner = 213
-				set_state_controller = 213
+				transfer_state = 213
 			}
 			213 = {
 				add_core_of = KAR
@@ -1366,7 +1365,7 @@ country_event = {
 				autonomous_state = autonomy_dominion
 				end_wars = no
 				end_civil_wars = no
-				}
+			}
 			UDM = {
 				add_popularity = {
 					ideology = democratic
@@ -1382,7 +1381,7 @@ country_event = {
 				autonomous_state = autonomy_dominion
 				end_wars = no
 				end_civil_wars = no
-				}
+			}
 			MEL = {
 				add_popularity = {
 					ideology = democratic
@@ -1398,7 +1397,7 @@ country_event = {
 				autonomous_state = autonomy_dominion
 				end_wars = no
 				end_civil_wars = no
-				}
+			}
 			TAT = {
 				add_popularity = {
 					ideology = democratic
@@ -1414,7 +1413,7 @@ country_event = {
 				autonomous_state = autonomy_dominion
 				end_wars = no
 				end_civil_wars = no
-				}
+			}
 			BSK = {
 				add_ideas = BSK_south_ural
 				add_popularity = {
@@ -1431,60 +1430,49 @@ country_event = {
 				autonomous_state = autonomy_dominion
 				end_wars = no
 				end_civil_wars = no
-				}
-		UKR = {	
-			every_owned_state = {
-				add_core_of = ZAZ
-				}
-			}																										
-		ZAZ = {
-			annex_country = { target = UKR transfer_troops = yes }
-		}
-		if = {
-			limit = {
-				ZAZ = { owns_state = 202 }
 			}
-		}
-		ZAZ = {
+			UKR = {
+				every_owned_state = {
+					add_core_of = ZAZ
+				}
+			}
+			ZAZ = {
+				annex_country = { target = UKR transfer_troops = yes }
+			}
+			if = {
+				limit = {
+					ZAZ = { owns_state = 202 }
+				}
+			}
+			ZAZ = {
 				set_capital = {
 					state = 202
 					remember_old_capital = no
 				}
 			}
-		
-		ZAZ = {
-			set_state_owner = 137
-			set_state_controller = 137
-		}
-		137 = {
-			add_core_of = ZAZ
-		}
-		
-		###NOVGOROD DISTRICT###
-		OVO = {
-			set_state_owner = 195
-			set_state_controller = 195
-			set_state_owner = 208
-			set_state_controller = 208
-			set_state_owner = 263
-			set_state_controller = 263
-			set_state_owner = 264
-			set_state_controller = 264
-			set_state_owner = 244
-			set_state_controller = 244
-			set_state_owner = 209
-			set_state_controller = 209
-			set_state_owner = 210
-			set_state_controller = 210
-			set_state_owner = 246
-			set_state_controller = 246
-			set_state_owner = 247
-			set_state_controller = 247
-			load_focus_tree = generic_focus
-			add_ideas = OVO_ruin
-			set_cosmetic_tag = OVO_novgorod
-			every_owned_state = {
-				add_core_of = OVO
+			ZAZ = {
+				transfer_state = 137
+			}
+			137 = {
+				add_core_of = ZAZ
+			}
+
+			###NOVGOROD DISTRICT###
+			OVO = {
+				transfer_state = 195
+				transfer_state = 208
+				transfer_state = 263
+				transfer_state = 264
+				transfer_state = 244
+				transfer_state = 209
+				transfer_state = 210
+				transfer_state = 246
+				transfer_state = 247
+				load_focus_tree = generic_focus
+				add_ideas = OVO_ruin
+				set_cosmetic_tag = OVO_novgorod
+				every_owned_state = {
+					add_core_of = OVO
 				}
 				add_popularity = {
 					ideology = neutrality
@@ -1501,23 +1489,26 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###RASPBERRY UKRAINE###
-		DON = {
-			transfer_state = 218
-			transfer_state = 234
-			transfer_state = 235
-			transfer_state = 238
-			transfer_state = 245
-			transfer_state = 1048
-			set_cosmetic_tag = DON_pink
-			add_ideas = DON_tripartite_deadlock
-			add_ideas = DON_postwar_devastation
-			add_ideas = DON_zazu_oversight
-			add_ideas = DON_blood_debt
-			add_ideas = DON_ukrainian_wave
-			add_ideas = DON_cossack_host_reformed
-			add_ideas = disarmed_nation
-			add_ideas = limited_exports
+
+			###RASPBERRY UKRAINE###
+			DON = {
+				transfer_state = 218
+				transfer_state = 234
+				transfer_state = 235
+				transfer_state = 238
+				transfer_state = 245
+				transfer_state = 1048
+				transfer_state = 1066
+				transfer_state = 1067
+				set_cosmetic_tag = DON_pink
+				add_ideas = DON_tripartite_deadlock
+				add_ideas = DON_postwar_devastation
+				add_ideas = DON_zazu_oversight
+				add_ideas = DON_blood_debt
+				add_ideas = DON_ukrainian_wave
+				add_ideas = DON_cossack_host_reformed
+				add_ideas = disarmed_nation
+				add_ideas = limited_exports
 				set_variable = { var = DON_ukrainian_influence value = 33 }
 				set_variable = { var = DON_russian_influence value = 33 }
 				set_variable = { var = DON_cossack_influence value = 33 }
@@ -1529,9 +1520,9 @@ country_event = {
 				set_variable = { var = DON_cossack_hawkishness value = 33 }
 				set_variable = { var = DON_council_power value = 75 }
 				add_dynamic_modifier = { modifier = DON_tripartite_status }
-			load_focus_tree = donkuban_focus
-			every_owned_state = {
-				add_core_of = DON
+				load_focus_tree = donkuban_focus
+				every_owned_state = {
+					add_core_of = DON
 				}
 				set_popularities = {
 					democratic = 1
@@ -1543,26 +1534,26 @@ country_event = {
 					ruling_party = neutrality
 					elections_allowed = no
 				}
-			set_party_name = {
-				ideology = neutrality
-				long_name = "Tripartite Council - Interim Administration"
-				name = "Tripartite Council"
-			}
-			set_party_name = {
-				ideology = democratic
-				long_name = "Second Kuban Military Council"
-				name = "KMC"
-			}
-			set_party_name = {
-				ideology = communism
-				long_name = "Soviet Remnants"
-				name = "Soviets"
-			}
-			set_party_name = {
-				ideology = fascism
-				long_name = "Resistance of the Almighty Don"
-				name = "DR"
-			}
+				set_party_name = {
+					ideology = neutrality
+					long_name = "Tripartite Council - Interim Administration"
+					name = "Tripartite Council"
+				}
+				set_party_name = {
+					ideology = democratic
+					long_name = "Second Kuban Military Council"
+					name = "KMC"
+				}
+				set_party_name = {
+					ideology = communism
+					long_name = "Soviet Remnants"
+					name = "Soviets"
+				}
+				set_party_name = {
+					ideology = fascism
+					long_name = "Resistance of the Almighty Don"
+					name = "DR"
+				}
 			}
 			ZAZ = {
 				puppet = {
@@ -1570,119 +1561,115 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###MOSCOW CONFEDERATION###
-		ZAZ = {
-			set_state_owner = 240
-			set_state_controller = 240
-			}
-		240 = {
-			add_core_of = ZAZ
-		}
-		KBK = {
-			transfer_state  = 220
-			transfer_state  = 224
-			transfer_state  = 222
-			transfer_state  = 223
-			transfer_state  = 205
-			transfer_state  = 242
-			transfer_state  = 243
-			transfer_state  = 351
-			transfer_state  = 400
-			transfer_state  = 252
-			transfer_state  = 219
-			transfer_state  = 254
-			transfer_state  = 255
-			transfer_state  = 260
-			transfer_state  = 248
-			transfer_state  = 253
-			transfer_state  = 257
-			transfer_state  = 258
-			transfer_state = 1025
-			set_cosmetic_tag = KBK_moscow
-					add_country_leader_role = {
-						character = KBK_rigby2
-						promote_leader = yes
-							country_leader = {
-								expire = "1965.1.1"
-								ideology = moderatism
-								traits = {
-									man_of_the_nation
-								}
-							}
-					}
-			every_owned_state = {
-				remove_building = {
-					type = infrastructure
-					level = 1
-				}
-				add_dynamic_modifier = {
-					modifier = KBK_the_ruin_state_modifier
-				}
-			}
-			
-			add_dynamic_modifier = {modifier = KBK_between_abyss_and_hell}
-			add_dynamic_modifier = {modifier = KBK_debt}
-				add_to_variable = {KBK_consumer_goods_factor = 0.6}
-				add_to_variable = {KBK_monthly_population = -0.25}
-				add_to_variable = {KBK_industrial_capacity_factory = -0.25}
-				add_to_variable = {KBK_buildspeed = -0.6}
-				add_to_variable = {KBK_local_resources = -0.25}
-				add_to_variable = {KBK_st = -0.50}
-				add_to_variable = {KBK_production_factory_max_efficiency_factor = -0.4}
-				
-			add_dynamic_modifier = {modifier = KBK_the_crumbling_pillars}
-				add_to_variable = {KBK_local_factory_sabotage = 0.1}
-				add_to_variable = {KBK_required_garrison_factor = 0.15}
-				add_to_variable = {KBK_resistance_activity = 0.15}
-				add_to_variable = {KBK_resistance_target = 0.3}
-				add_to_variable = {KBK_supply_consumption_factor = 0.25}
-				add_to_variable = {KBK_root_out_resistance_effectiveness_factor = -0.2}
-				add_to_variable = {KBK_war_support_factor = -0.50}
-				add_to_variable = {KBK_local_manpower = -0.2}
-				add_to_variable = {KBK_political_power_gain = -0.25}
 
-			add_dynamic_modifier = {modifier = KBK_indefensible_self_defense_force}
-				add_to_variable = {KBK_initiative_factor = -0.1}
-				add_to_variable = {KBK_experience_loss_factor = 0.25}
-				add_to_variable = {KBK_army_org_factor = -0.25}
-				add_to_variable = {KBK_attrition = 0.3}
-				add_to_variable = {KBK_army_defence_factor = -0.20}
-				add_to_variable = {KBK_army_attack_factor = -0.20}
-				add_to_variable = {KBK_army_speed_factor = -0.20}
-				add_to_variable = {KBK_training_time_army_factor = 1}
-				add_to_variable = {KBK_experience_gain_army_factor = -0.5}
-				add_to_variable = {KBK_army_fuel_consumption_factor = 0.5}
-				
-			load_focus_tree = kbk_postwar_focus
-			inherit_technology = ZAZ
-			set_popularities = {
-				democratic = 12
-				neutrality = 49
-				communism = 36
-				fascism = 3
+			###MOSCOW CONFEDERATION###
+			ZAZ = {
+				transfer_state = 240
 			}
-			set_party_name = {
-				ideology = neutrality
-				long_name = "Rigby's Reconstruction Authority"
-				name = RRA
+			240 = {
+				add_core_of = ZAZ
 			}
-			set_party_name = {
-				ideology = communism
-				long_name = "Communist Resistance"
-				name = Resistance
-			}
-			set_party_name = {
-				ideology = democratic
-				long_name = "Democratic Resistance"
-				name = Resistance
-			}
-			set_party_name = {
-				ideology = fascism
-				long_name = "Liberal Democratic Party of Muscovy"
-				name = LDPM
-			}
-			every_owned_state = {
-				add_resistance = 30
+			KBK = {
+				transfer_state = 220
+				transfer_state = 224
+				transfer_state = 222
+				transfer_state = 223
+				transfer_state = 205
+				transfer_state = 242
+				transfer_state = 243
+				transfer_state = 351
+				transfer_state = 400
+				transfer_state = 252
+				transfer_state = 219
+				transfer_state = 254
+				transfer_state = 255
+				transfer_state = 260
+				transfer_state = 248
+				transfer_state = 253
+				transfer_state = 257
+				transfer_state = 258
+				transfer_state = 1025
+				set_cosmetic_tag = KBK_moscow
+				add_country_leader_role = {
+					character = KBK_rigby2
+					promote_leader = yes
+					country_leader = {
+						expire = "1965.1.1"
+						ideology = moderatism
+						traits = {
+							man_of_the_nation
+						}
+					}
+				}
+				every_owned_state = {
+					remove_building = {
+						type = infrastructure
+						level = 1
+					}
+					add_dynamic_modifier = {
+						modifier = KBK_the_ruin_state_modifier
+					}
+				}
+				add_dynamic_modifier = { modifier = KBK_between_abyss_and_hell }
+				add_dynamic_modifier = { modifier = KBK_debt }
+				add_to_variable = { KBK_consumer_goods_factor = 0.6 }
+				add_to_variable = { KBK_monthly_population = -0.25 }
+				add_to_variable = { KBK_industrial_capacity_factory = -0.25 }
+				add_to_variable = { KBK_buildspeed = -0.6 }
+				add_to_variable = { KBK_local_resources = -0.25 }
+				add_to_variable = { KBK_st = -0.50 }
+				add_to_variable = { KBK_production_factory_max_efficiency_factor = -0.4 }
+				add_dynamic_modifier = { modifier = KBK_the_crumbling_pillars }
+				add_to_variable = { KBK_local_factory_sabotage = 0.1 }
+				add_to_variable = { KBK_required_garrison_factor = 0.15 }
+				add_to_variable = { KBK_resistance_activity = 0.15 }
+				add_to_variable = { KBK_resistance_target = 0.3 }
+				add_to_variable = { KBK_supply_consumption_factor = 0.25 }
+				add_to_variable = { KBK_root_out_resistance_effectiveness_factor = -0.2 }
+				add_to_variable = { KBK_war_support_factor = -0.50 }
+				add_to_variable = { KBK_local_manpower = -0.2 }
+				add_to_variable = { KBK_political_power_gain = -0.25 }
+				add_dynamic_modifier = { modifier = KBK_indefensible_self_defense_force }
+				add_to_variable = { KBK_initiative_factor = -0.1 }
+				add_to_variable = { KBK_experience_loss_factor = 0.25 }
+				add_to_variable = { KBK_army_org_factor = -0.25 }
+				add_to_variable = { KBK_attrition = 0.3 }
+				add_to_variable = { KBK_army_defence_factor = -0.20 }
+				add_to_variable = { KBK_army_attack_factor = -0.20 }
+				add_to_variable = { KBK_army_speed_factor = -0.20 }
+				add_to_variable = { KBK_training_time_army_factor = 1 }
+				add_to_variable = { KBK_experience_gain_army_factor = -0.5 }
+				add_to_variable = { KBK_army_fuel_consumption_factor = 0.5 }
+				load_focus_tree = kbk_postwar_focus
+				inherit_technology = ZAZ
+				set_popularities = {
+					democratic = 12
+					neutrality = 49
+					communism = 36
+					fascism = 3
+				}
+				set_party_name = {
+					ideology = neutrality
+					long_name = "Rigby's Reconstruction Authority"
+					name = RRA
+				}
+				set_party_name = {
+					ideology = communism
+					long_name = "Communist Resistance"
+					name = Resistance
+				}
+				set_party_name = {
+					ideology = democratic
+					long_name = "Democratic Resistance"
+					name = Resistance
+				}
+				set_party_name = {
+					ideology = fascism
+					long_name = "Liberal Democratic Party of Muscovy"
+					name = LDPM
+				}
+				every_owned_state = {
+					add_resistance = 30
 				}
 				219 = {
 					add_core_of = KBK
@@ -1697,38 +1684,36 @@ country_event = {
 					name = "Muscovy Self Defense Forces"
 					division_names_group = SOV_INF_01
 					force_allow_recruiting = yes
-						regiments = {
-							infantry = { x = 0 y = 0 }
-							infantry = { x = 0 y = 1 }
-							infantry = { x = 0 y = 2 }
-							infantry = { x = 0 y = 3 }
-						}
-					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
 					support = {
-						}
 					}
 				}
+			}
 			219 = {
-					create_unit = {
-						division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
-						owner = KBK
-						count = 2
-					}
+				create_unit = {
+					division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
+					owner = KBK
+					count = 2
 				}
+			}
 			257 = {
-					create_unit = {
-						division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
-						owner = KBK
-						count = 1
-					}
+				create_unit = {
+					division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
+					owner = KBK
+					count = 1
 				}
+			}
 			252 = {
-					create_unit = {
-						division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
-						owner = KBK
-						count = 1
-					}
-
+				create_unit = {
+					division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
+					owner = KBK
+					count = 1
+				}
 			}
 			ZAZ = {
 				puppet = {
@@ -1736,32 +1721,24 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###YELLOW UKRAINE###
+
+			###YELLOW UKRAINE###
 			KAL = {
-				set_state_owner = 237
-				set_state_controller = 237
-				set_state_owner = 217
-				set_state_controller = 217
-				set_state_owner = 236
-				set_state_controller = 236
-				set_state_owner = 265
-				set_state_controller = 265
-				set_state_owner = 829
-				set_state_controller = 829
-				set_state_owner = 239
-				set_state_controller = 239
-				set_state_owner = 401
-				set_state_controller = 401
-				set_state_owner = 250
-				set_state_controller = 250
-				set_state_owner = 251
-				set_state_controller = 251
+				transfer_state = 237
+				transfer_state = 217
+				transfer_state = 236
+				transfer_state = 265
+				transfer_state = 829
+				transfer_state = 239
+				transfer_state = 401
+				transfer_state = 250
+				transfer_state = 251
 				set_cosmetic_tag = KAL_yellow
 				add_ideas = KAL_volga
 				load_focus_tree = yellow_focus
 				set_capital = {
-				state = 239
-				remember_old_capital = no
+					state = 239
+					remember_old_capital = no
 				}
 				every_owned_state = {
 					add_core_of = KAL
@@ -1773,17 +1750,14 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###CAUCASUS DISTRICT###
+
+			###CAUCASUS DISTRICT###
 			CIN = {
-				set_state_owner = 821
-				set_state_controller = 821
-				set_state_owner = 828
+				transfer_state = 821
+				transfer_state = 828
 				transfer_state = 834
-				set_state_controller = 828
-				set_state_owner = 827
-				set_state_controller = 827
-				set_state_owner = 233
-				set_state_controller = 233
+				transfer_state = 827
+				transfer_state = 233
 				transfer_state = 1043
 				transfer_state = 232
 				transfer_state = 1023
@@ -1799,16 +1773,13 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###NORTHERN ZONE###
+
+			###NORTHERN ZONE###
 			KOM = {
-				set_state_owner = 880
-				set_state_controller = 880
-				set_state_owner = 879
-				set_state_controller = 879
-				set_state_owner = 214
-				set_state_controller = 214
-				set_state_owner = 825
-				set_state_controller = 825
+				transfer_state = 880
+				transfer_state = 879
+				transfer_state = 214
+				transfer_state = 825
 				set_cosmetic_tag = KOM_north
 				add_ideas = KOM_arctic
 				load_focus_tree = generic_focus
@@ -1826,20 +1797,15 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###URAL ZONE###
+
+			###URAL ZONE###
 			TAY = {
-				set_state_owner = 398
-				set_state_controller = 398
-				set_state_owner = 573
-				set_state_controller = 573
-				set_state_owner = 653
-				set_state_controller = 653
-				set_state_owner = 580
-				set_state_controller = 580
-				set_state_owner = 579
-				set_state_controller = 579
-				set_state_owner = 581
-				set_state_controller = 581
+				transfer_state = 398
+				transfer_state = 573
+				transfer_state = 653
+				transfer_state = 580
+				transfer_state = 579
+				transfer_state = 581
 				set_cosmetic_tag = TAY_ural
 				add_ideas = TAY_duty
 				every_owned_state = {
@@ -1856,22 +1822,16 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###GREY UKRAINE###
+
+			###GREY UKRAINE###
 			YAM = {
-				set_state_owner = 572
-				set_state_controller = 572
-				set_state_owner = 582
-				set_state_controller = 582
-				set_state_owner = 583
-				set_state_controller = 583
-				set_state_owner = 590
-				set_state_controller = 590
-				set_state_owner = 882
-				set_state_controller = 882
-				set_state_owner = 571
-				set_state_controller = 571
-				set_state_owner = 403
-				set_state_controller = 403
+				transfer_state = 572
+				transfer_state = 582
+				transfer_state = 583
+				transfer_state = 590
+				transfer_state = 882
+				transfer_state = 571
+				transfer_state = 403
 				set_cosmetic_tag = YAM_grey
 				add_ideas = YAM_middle
 				load_focus_tree = generic_focus
@@ -1889,34 +1849,21 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###SIBERIA FEDERATION###
+
+			###SIBERIA FEDERATION###
 			KHA = {
-				set_state_owner = 568
-				set_state_controller = 568
-				set_state_owner = 567
-				set_state_controller = 567	
-				set_state_owner = 566
-				set_state_controller = 566
-				set_state_owner = 565
-				set_state_controller = 565
-				set_state_owner = 575
-				set_state_controller = 575
-				set_state_owner = 576
-				set_state_controller = 576
-				set_state_owner = 878
-				set_state_controller = 878
-				set_state_owner = 570
-				set_state_controller = 570
-				set_state_owner = 578
-				set_state_controller = 578
-				set_state_owner = 576
-				set_state_controller = 576
-				set_state_owner = 516
-				set_state_controller = 516
-				set_state_owner = 577
-				set_state_controller = 577
-				set_state_owner = 824
-				set_state_controller = 824
+				transfer_state = 568
+				transfer_state = 567
+				transfer_state = 566
+				transfer_state = 565
+				transfer_state = 575
+				transfer_state = 576
+				transfer_state = 878
+				transfer_state = 570
+				transfer_state = 578
+				transfer_state = 516
+				transfer_state = 577
+				transfer_state = 824
 				add_ideas = KHA_many
 				set_cosmetic_tag = KHA_siberia
 				every_owned_state = {
@@ -1933,18 +1880,14 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###YAKUT DISTRICT###
+
+			###YAKUT DISTRICT###
 			YAK = {
-				set_state_owner = 562
-				set_state_controller = 562
-				set_state_owner = 874
-				set_state_controller = 874
-				set_state_owner = 637
-				set_state_controller = 637
-				set_state_owner = 822
-				set_state_controller = 822
-				set_state_owner = 875
-				set_state_controller = 875
+				transfer_state = 562
+				transfer_state = 874
+				transfer_state = 637
+				transfer_state = 822
+				transfer_state = 875
 				set_cosmetic_tag = YAK_sakha
 				add_ideas = YAK_nothing
 				every_owned_state = {
@@ -1958,7 +1901,8 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###GREEN UKRAINE###
+
+			###GREEN UKRAINE###
 			FER = {
 				set_cosmetic_tag = FER_green_ukraine
 				add_ideas = FER_amur
@@ -1973,10 +1917,10 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###RIGA FREE CITY###
+
+			###RIGA FREE CITY###
 			EST = {
-				set_state_owner = 808
-				set_state_controller = 808
+				transfer_state = 808
 				transfer_state = 1019
 				set_cosmetic_tag = EST_riga
 				add_ideas = EST_city
@@ -1999,40 +1943,26 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###BALTIC UNION###
+
+			###BALTIC UNION###
 			LAT = {
-				set_state_owner = 810
-				set_state_controller = 810
-				set_state_owner = 12
+				transfer_state = 810
+				transfer_state = 12
 				transfer_state = 1017
 				transfer_state = 1018
-				set_state_controller = 12
-				set_state_owner = 191
-				set_state_controller = 191
-				set_state_owner = 13
-				set_state_controller = 13
-				set_state_owner = 813
-				set_state_controller = 813
-				set_state_owner = 812
-				set_state_controller = 812
-				set_state_owner = 811
-				set_state_controller = 811
-				set_state_owner = 809
-				set_state_controller = 809
-				set_state_owner = 190
-				set_state_controller = 190
-				set_state_owner = 815
-				set_state_controller = 815
-				set_state_owner = 189
-				set_state_controller = 189
-				set_state_owner = 784
-				set_state_controller = 784
-				set_state_owner = 11
-				set_state_controller = 11
-				set_state_owner = 814
-				set_state_controller = 814
-				set_state_owner = 188
-				set_state_controller = 188
+				transfer_state = 191
+				transfer_state = 13
+				transfer_state = 813
+				transfer_state = 812
+				transfer_state = 811
+				transfer_state = 809
+				transfer_state = 190
+				transfer_state = 815
+				transfer_state = 189
+				transfer_state = 784
+				transfer_state = 11
+				transfer_state = 814
+				transfer_state = 188
 				set_cosmetic_tag = LAT_balticzone
 				add_ideas = LAT_forest
 				every_owned_state = {
@@ -2054,28 +1984,19 @@ country_event = {
 					end_wars = yes
 				}
 			}
-		###CENTRAL ASIA###
+
+			###CENTRAL ASIA###
 			KAZ = {
-				set_state_owner = 406
-				set_state_owner = 407
-				set_state_owner = 652	
-				set_state_owner = 402
-				set_state_owner = 587
-				set_state_owner = 404
-				set_state_owner = 881
-				set_state_owner = 589
-				set_state_owner = 588
-				set_state_owner = 586
-				set_state_controller = 406
-				set_state_controller = 407
-				set_state_controller = 652	
-				set_state_controller = 402
-				set_state_controller = 587
-				set_state_controller = 404
-				set_state_controller = 881
-				set_state_controller = 589
-				set_state_controller = 588
-				set_state_controller = 586
+				transfer_state = 406
+				transfer_state = 407
+				transfer_state = 652
+				transfer_state = 402
+				transfer_state = 587
+				transfer_state = 404
+				transfer_state = 881
+				transfer_state = 589
+				transfer_state = 588
+				transfer_state = 586
 				add_ideas = KAZ_reckoning
 				load_focus_tree = generic_focus
 				every_owned_state = {
@@ -2083,83 +2004,72 @@ country_event = {
 				}
 			}
 			KKP = {
-				set_state_owner = 823
-				set_state_owner = 831
-				set_state_controller = 823
-				set_state_controller = 831
+				transfer_state = 823
+				transfer_state = 831
 				add_ideas = TMS_chaos
 			}
 			KHI = {
-				set_state_owner = 832
-				set_state_controller = 832
+				transfer_state = 832
 				add_ideas = TMS_chaos
 			}
-			TMS = {	
-				set_state_owner = 584
-				set_state_controller = 584
+			TMS = {
+				transfer_state = 584
 				add_ideas = TMS_chaos
 			}
 			BUK = {
-				set_state_owner = 830
-				set_state_controller = 830
+				transfer_state = 830
 				add_ideas = TMS_chaos
 			}
-			UZB = {	
-				set_state_owner = 585
-				set_state_owner = 405
-				set_state_controller = 585
-				set_state_controller = 405
+			UZB = {
+				transfer_state = 585
+				transfer_state = 405
 				add_ideas = TMS_chaos
 			}
 			TAJ = {
-				set_state_owner = 742
-				set_state_controller = 742
+				transfer_state = 742
 				add_ideas = TMS_chaos
 			}
 			KYR = {
-				set_state_owner = 732
-				set_state_controller = 732
+				transfer_state = 732
 				add_ideas = TMS_chaos
 			}
 			ZAZ = {
-			load_focus_tree = zazu_ukraine_focus
-			add_dynamic_modifier = {modifier = ZAZ_reorganizing_army}
-				add_to_variable = {ZAZ_re_army_org_factor = -0.5}
-				add_to_variable = {ZAZ_re_army_strength_factor = -0.5}
-				add_to_variable = {ZAZ_re_army_morale_factor = -0.5}
-				add_to_variable = {ZAZ_re_army_org_regain = -0.5}
-				
-			add_dynamic_modifier = {modifier = ZAZ_occupation_burden}
-				add_to_variable = {ZAZ_resistance_activity = 0.25}
-				add_to_variable = {ZAZ_occupation_conscription_factor = -0.25}
-				add_to_variable = {ZAZ_occupation_weekly_manpower = -1000}
-				
-			add_dynamic_modifier = {modifier = ZAZ_transitioning_economy}
-				add_to_variable = {ZAZ_re_consumer_goods_factor = 0.5}
-				add_to_variable = {ZAZ_re_production_lack_of_resource_penalty_factor = 0.25}
-				add_to_variable = {ZAZ_re_industrial_capacity_dockyard = -0.25}
-				add_to_variable = {ZAZ_re_industrial_capacity_factory = -0.25}
-				add_to_variable = {ZAZ_re_production_factory_efficiency_gain_factor = -0.15}
-				add_to_variable = {ZAZ_re_production_factory_max_efficiency_factor = -0.175}
-				add_to_variable = {ZAZ_re_production_factory_start_efficiency_factor = -0.2}
-				add_to_variable = {ZAZ_re_line_change_production_efficiency_factor = -0.125}
-			remove_dynamic_modifier = {modifier = ZAZ_army_spirit}
-			remove_dynamic_modifier = {modifier = ZAZ_airforce_spirit}
-			country_event = { id = zazu_event.23 }
-			add_ideas = ZAZ_all_eyes_on_zazu
+				load_focus_tree = zazu_ukraine_focus
+				add_dynamic_modifier = { modifier = ZAZ_reorganizing_army }
+				add_to_variable = { ZAZ_re_army_org_factor = -0.5 }
+				add_to_variable = { ZAZ_re_army_strength_factor = -0.5 }
+				add_to_variable = { ZAZ_re_army_morale_factor = -0.5 }
+				add_to_variable = { ZAZ_re_army_org_regain = -0.5 }
+				add_dynamic_modifier = { modifier = ZAZ_occupation_burden }
+				add_to_variable = { ZAZ_resistance_activity = 0.25 }
+				add_to_variable = { ZAZ_occupation_conscription_factor = -0.25 }
+				add_to_variable = { ZAZ_occupation_weekly_manpower = -1000 }
+				add_dynamic_modifier = { modifier = ZAZ_transitioning_economy }
+				add_to_variable = { ZAZ_re_consumer_goods_factor = 0.5 }
+				add_to_variable = { ZAZ_re_production_lack_of_resource_penalty_factor = 0.25 }
+				add_to_variable = { ZAZ_re_industrial_capacity_dockyard = -0.25 }
+				add_to_variable = { ZAZ_re_industrial_capacity_factory = -0.25 }
+				add_to_variable = { ZAZ_re_production_factory_efficiency_gain_factor = -0.15 }
+				add_to_variable = { ZAZ_re_production_factory_max_efficiency_factor = -0.175 }
+				add_to_variable = { ZAZ_re_production_factory_start_efficiency_factor = -0.2 }
+				add_to_variable = { ZAZ_re_line_change_production_efficiency_factor = -0.125 }
+				remove_dynamic_modifier = { modifier = ZAZ_army_spirit }
+				remove_dynamic_modifier = { modifier = ZAZ_airforce_spirit }
+				country_event = { id = zazu_event.23 }
+				add_ideas = ZAZ_all_eyes_on_zazu
 			}
 			set_province_name = {
 				id = 3151
 				name = "Petliurask"
-				}
+			}
 			set_province_name = {
 				id = 3529
 				name = "Vynnychenkograd"
-				}
+			}
 			set_province_name = {
 				id = 6474
 				name = "Donetsk"
-				}
+			}
 			BLR = {
 				remove_ideas = {
 					UKR_for_freedom2
@@ -2179,68 +2089,65 @@ country_event = {
 					name = "Central Asian Infantry"
 					division_names_group = SOV_INF_01
 					force_allow_recruiting = yes
-						regiments = {
-							infantry = { x = 0 y = 0 }
-							infantry = { x = 0 y = 1 }
-							infantry = { x = 0 y = 2 }
-							infantry = { x = 1 y = 0 }
-							infantry = { x = 1 y = 1 }
-							infantry = { x = 1 y = 2 }
-						}
-					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
 					support = {
-						}
 					}
 				}
+			}
 			UZB = {
 				division_template = {
 					name = "Central Asian Infantry"
 					division_names_group = SOV_INF_01
 					force_allow_recruiting = yes
-						regiments = {
-							infantry = { x = 0 y = 0 }
-							infantry = { x = 0 y = 1 }
-							infantry = { x = 0 y = 2 }
-							infantry = { x = 1 y = 0 }
-							infantry = { x = 1 y = 1 }
-							infantry = { x = 1 y = 2 }
-						}
-					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
 					support = {
-						}
 					}
 				}
+			}
 			KYR = {
 				division_template = {
 					name = "Central Asian Infantry"
 					division_names_group = SOV_INF_01
 					force_allow_recruiting = yes
-						regiments = {
-							infantry = { x = 0 y = 0 }
-							infantry = { x = 0 y = 1 }
-							infantry = { x = 0 y = 2 }
-							infantry = { x = 1 y = 0 }
-							infantry = { x = 1 y = 1 }
-							infantry = { x = 1 y = 2 }
-						}
-					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
 					support = {
-						}
 					}
 				}
+			}
 			TAJ = {
 				division_template = {
 					name = "Central Asian Infantry"
 					division_names_group = SOV_INF_01
 					force_allow_recruiting = yes
-						regiments = {
-							infantry = { x = 0 y = 0 }
-							infantry = { x = 0 y = 1 }
-							infantry = { x = 0 y = 2 }
-							infantry = { x = 1 y = 0 }
-							infantry = { x = 1 y = 1 }
-							infantry = { x = 1 y = 2 }
-						}
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
 					support = {
 					}
 				}
@@ -2250,206 +2157,203 @@ country_event = {
 					name = "Central Asian Infantry"
 					division_names_group = SOV_INF_01
 					force_allow_recruiting = yes
-						regiments = {
-							infantry = { x = 0 y = 0 }
-							infantry = { x = 0 y = 1 }
-							infantry = { x = 0 y = 2 }
-							infantry = { x = 1 y = 0 }
-							infantry = { x = 1 y = 1 }
-							infantry = { x = 1 y = 2 }
-						}
-					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
 					support = {
-						}
 					}
 				}
+			}
 			KKP = {
 				division_template = {
 					name = "Central Asian Infantry"
 					division_names_group = SOV_INF_01
 					force_allow_recruiting = yes
-						regiments = {
-							infantry = { x = 0 y = 0 }
-							infantry = { x = 0 y = 1 }
-							infantry = { x = 0 y = 2 }
-							infantry = { x = 1 y = 0 }
-							infantry = { x = 1 y = 1 }
-							infantry = { x = 1 y = 2 }
-						}
-					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
 					support = {
-						}
 					}
 				}
+			}
 			KHI = {
 				division_template = {
 					name = "Central Asian Infantry"
 					division_names_group = SOV_INF_01
 					force_allow_recruiting = yes
-						regiments = {
-							infantry = { x = 0 y = 0 }
-							infantry = { x = 0 y = 1 }
-							infantry = { x = 0 y = 2 }
-							infantry = { x = 1 y = 0 }
-							infantry = { x = 1 y = 1 }
-							infantry = { x = 1 y = 2 }
-						}
-					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
 					support = {
-						}
 					}
 				}
+			}
 			584 = {
-					create_unit = {
-						division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
-						owner = TMS
-						count = 4
-					}
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = TMS
+					count = 4
 				}
+			}
 			831 = {
-					create_unit = {
-						division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
-						owner = KKP
-						count = 4
-					}
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = KKP
+					count = 4
 				}
+			}
 			830 = {
-					create_unit = {
-						division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
-						owner = BUK
-						count = 4
-					}
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = BUK
+					count = 4
 				}
+			}
 			832 = {
-					create_unit = {
-						division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
-						owner = KHI
-						count = 4
-					}
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = KHI
+					count = 4
 				}
+			}
 			405 = {
-					create_unit = {
-						division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
-						owner = UZB
-						count = 5
-					}
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = UZB
+					count = 5
 				}
+			}
 			585 = {
-					create_unit = {
-						division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
-						owner = UZB
-						count = 5
-					}
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = UZB
+					count = 5
 				}
+			}
 			742 = {
-					create_unit = {
-						division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
-						owner = TAJ
-						count = 4
-					}
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = TAJ
+					count = 4
 				}
+			}
 			732 = {
-					create_unit = {
-						division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
-						owner = KYR
-						count = 4
-					}
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = KYR
+					count = 4
 				}
-				TMS = {
-					puppet = {
-						target = KKP
-						end_wars = no
-						}
-					}
-				set_autonomy = {
+			}
+			TMS = {
+				puppet = {
 					target = KKP
-					autonomous_state = autonomy_dominion
 					end_wars = no
-					end_civil_wars = no
 				}
-				BUK = {
-					puppet = {
-						target = KHI
-						end_wars = no
-						}
-					}
-				set_autonomy = {
+			}
+			set_autonomy = {
+				target = KKP
+				autonomous_state = autonomy_dominion
+				end_wars = no
+				end_civil_wars = no
+			}
+			BUK = {
+				puppet = {
 					target = KHI
-					autonomous_state = autonomy_dominion
 					end_wars = no
-					end_civil_wars = no
 				}
-				TMS = {
-					create_faction = "Republican Front"
-					set_politics = {
-						ruling_party = democratic
-					}
+			}
+			set_autonomy = {
+				target = KHI
+				autonomous_state = autonomy_dominion
+				end_wars = no
+				end_civil_wars = no
+			}
+			TMS = {
+				create_faction = "Republican Front"
+				set_politics = {
+					ruling_party = democratic
+				}
 				add_popularity = {
 					ideology = democratic
 					popularity = 0.2
-					}
 				}
-				KKP = {
-					set_politics = {
-						ruling_party = democratic
-					}
+			}
+			KKP = {
+				set_politics = {
+					ruling_party = democratic
+				}
 				add_popularity = {
 					ideology = democratic
 					popularity = 0.2
-					}
 				}
-				BUK = {
-					create_faction = "Jadidist Front"
-					set_politics = {
-						ruling_party = neutrality
-					}
-					add_popularity = {
-						ideology = neutrality
-						popularity = 0.2
-					}
+			}
+			BUK = {
+				create_faction = "Jadidist Front"
+				set_politics = {
+					ruling_party = neutrality
 				}
-				KHI = {
-					set_politics = {
-						ruling_party = neutrality
-					}
-					add_popularity = {
-						ideology = neutrality
-						popularity = 0.2
-					}
-				}
-				UZB = {
-					create_faction = "Reclamation Front"
-					set_politics = {
-						ruling_party = fascism
-					}
-					add_popularity = {
-					ideology = fascism
-					popularity = 0.2
-					}
-				}
-				TAJ = {
-					create_faction = "Confederal Front"
-					set_politics = {
-						ruling_party = neutrality
-					}
 				add_popularity = {
 					ideology = neutrality
 					popularity = 0.2
-					}
 				}
-				KYR = {
-					create_faction = "People's Front"
-					set_politics = {
-						ruling_party = communism
-					}
+			}
+			KHI = {
+				set_politics = {
+					ruling_party = neutrality
+				}
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.2
+				}
+			}
+			UZB = {
+				create_faction = "Reclamation Front"
+				set_politics = {
+					ruling_party = fascism
+				}
+				add_popularity = {
+					ideology = fascism
+					popularity = 0.2
+				}
+			}
+			TAJ = {
+				create_faction = "Confederal Front"
+				set_politics = {
+					ruling_party = neutrality
+				}
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.2
+				}
+			}
+			KYR = {
+				create_faction = "People's Front"
+				set_politics = {
+					ruling_party = communism
+				}
 				add_popularity = {
 					ideology = communism
 					popularity = 0.2
-					}
 				}
 			}
 		}
 	}
+}
 news_event = {
 	id = zazu_event.22
 	title = zazu_event.22.t

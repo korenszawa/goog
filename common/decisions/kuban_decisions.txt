@@ -1,7 +1,7 @@
 KUB_constructing_russia = {
 
 	KUB_rally_the_men = {
-		icon = generic_political
+		icon = GFX_decision_SOV_exiles_state
 
 		allowed = {
 			original_tag = KUB
@@ -127,7 +127,7 @@ KUB_the_corruption_rises = {
 		}
 	}
 	KUB_investigate_bribery = {
-		icon = generic_political
+		icon = GFX_decisions_generic_counter_infiltration
 
 		allowed = {
 			original_tag = KUB
@@ -176,7 +176,7 @@ KUB_the_corruption_rises = {
 		}
 	}
     KUB_anticorruption_tribunal = {
-        icon = decision_generic_political_discourse
+        icon = GFX_decision_generic_assassination
         fire_only_once = yes
         cost = 60
         available = { 
@@ -192,10 +192,48 @@ KUB_the_corruption_rises = {
             clamp_variable = { var = KUB_corruption min = 0 max = 100 }
             add_stability = -0.04
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1 }
+    }
+    KUB_krasnodar_railway = {
+        icon = GFX_decision_generic_motorized
+        fire_only_once = yes
+        cost = 40
+		days_remove = 30
+		fire_only_once = yes
+        available = { 
+			}
+		complete_effect = {
+			add_to_variable = {
+				var = KUB_economy_monthly_growth
+				value = 1
+				tooltip = KUB_add_1_econgrowth_tt
+				}
+		}
+        remove_effect = {
+			add_to_variable = {
+				var = KUB_economy_monthly_growth
+				value = -1
+				tooltip = KUB_less_1_econgrowth_tt
+				}
+			build_railway = {
+				level = 2
+				fallback = no
+				path = { 3734 11729 6741 }
+				start_province = 3734
+				target_province = 6741
+			}
+			build_railway = {
+				level = 2
+				fallback = no
+				path = { 3734 3752 765 6783 }
+				start_province = 3734
+				target_province = 6783
+			}
+        }
+        ai_will_do = { factor = 1 }
     }
     KUB_audit_the_treasuries = {
-        icon = decision_generic_political_discourse
+        icon = GFX_decision_hol_attract_foreign_investors
         cost = 35
         days_re_enable = 140
         available = { check_variable = { KUB_corruption > 25 } }
@@ -208,10 +246,10 @@ KUB_the_corruption_rises = {
 					}
             clamp_variable = { var = KUB_corruption min = 0 max = 100 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1 }
     }
     KUB_crackdown_communist_cells = {
-        icon = decision_generic_political_discourse
+        icon = GFX_decision_USSR_claim_state_1
         cost = 30
         days_re_enable = 70
         available = {  }
@@ -222,10 +260,10 @@ KUB_the_corruption_rises = {
 				popularity = -0.02
 			}
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1 }
     }
     KUB_anti_extremism_decree = {
-        icon = decision_generic_political_discourse
+        icon = GFX_decision_SOV_the_military_conspiracy
         cost = 50
         available = { 
 			has_completed_focus = KUB_state_security
@@ -242,10 +280,10 @@ KUB_the_corruption_rises = {
 				add_idea = KUB_communists2
 			}
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1 }
     }
     KUB_fund_stanitsa_schools = {
-        icon = decision_generic_political_discourse
+        icon = GFX_decision_generic_consumer_goods
         cost = 40
         available = { 
 			has_completed_focus = KUB_continue_literacy
@@ -281,17 +319,16 @@ KUB_the_corruption_rises = {
 				}
 			}
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1 }
 	}
     KUB_krasnodar_science_institute = {
-        icon = decision_generic_political_discourse
+        icon = GFX_decision_generic_research
         cost = 75
         available = { 
 			has_completed_focus = KUB_continue_literacy
 		}
 		days_remove = 50
-		days_re_enable = 60
-		fire_only_once = no
+		fire_only_once = yes
 		modifier = {
 			consumer_goods_factor = 0.1
 		}
@@ -302,8 +339,98 @@ KUB_the_corruption_rises = {
 					tooltip = KUB_add_4_kras_lit_tt
 				}	
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1 }
 	}
+    KUB_establish_novorossiysk_school = {
+        icon = GFX_decision_generic_research
+        cost = 75
+        available = { 
+			has_completed_focus = KUB_novorossiysk_electronics
+		}
+		days_remove = 50
+		days_re_enable = 60
+		fire_only_once = yes
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+        remove_effect = {
+				add_to_variable = {
+					var = DON_novorossiysk_literacy 
+					value = 4
+					tooltip = KUB_add_4_novo_lit_tt
+				}	
+        }
+        ai_will_do = { factor = 1 }
+	}
+KUB_educationmaxxing = {
+        icon = GFX_decision_generic_research
+        cost = 75
+        available = {
+            has_completed_focus = KUB_educationslop
+            check_variable = { KUB_educationmaxxing_count < 3 }
+        }
+        days_remove = 50
+        days_re_enable = 60
+        modifier = {
+            consumer_goods_factor = 0.15
+            production_factory_start_efficiency_factor = -0.05
+        }
+        remove_effect = {
+            add_to_variable = { KUB_educationmaxxing_count = 1 }
+            add_to_variable = {
+                var = DON_krasnodar_literacy
+                value = 1
+                tooltip = KUB_add_1_kras_lit_tt
+            }
+            add_to_variable = {
+                var = DON_stavropol_literacy
+                value = 1
+                tooltip = KUB_add_1_stav_lit_tt
+            }
+            add_to_variable = {
+                var = DON_novorossiysk_literacy
+                value = 1
+                tooltip = KUB_add_1_novo_lit_tt
+            }
+            custom_effect_tooltip = "This decision can only be taken three times!"
+        }
+        ai_will_do = { factor = 1 }
+    }
+    KUB_literate_workforce = {
+        icon = GFX_decision_SOV_place_hq
+        cost = 100
+        available = {
+            check_variable = { KUB_total_literacy > 170 }
+        }
+        fire_only_once = yes
+        complete_effect = {
+            add_research_slot = 1
+			add_to_variable = {
+				var = KUB_literacy_consumergoods 
+				value = 0.05
+				tooltip = "Adds +5% to Expected Consumer Goods"
+			}	
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    KUB_scholarly_republic = {
+        icon = GFX_decision_SOV_academy_of_sciences
+        cost = 100
+        available = {
+            check_variable = { KUB_total_literacy > 240 }
+        }
+        fire_only_once = yes
+        complete_effect = {
+            add_research_slot = 1
+			add_to_variable = {
+				var = KUB_literacy_consumergoods 
+				value = 0.05
+				tooltip = "Adds +5% to Expected Consumer Goods"
+			}	
+        }
+        ai_will_do = { factor = 0 }
+    }
 }
 KUB_walking_the_tightrope = {
 
@@ -745,10 +872,6 @@ KUB_invest_businesses = {
 		}
     remove_effect = {
 			FROM = {
-				add_dynamic_modifier = {
-					modifier = example_dynamic_modifier
-					days = 14
-				}
 				increase_state_category = yes
 			}
 			add_to_variable = {
@@ -1064,7 +1187,7 @@ KUB_paint_the_town_red = {
 				tooltip = KUB_less_30_econ_tt
 			}
 		}
-		ai_will_do = { factor = 0 }
+		ai_will_do = { factor = 1 }
 	}
 }
 KUB_kuban_election = {

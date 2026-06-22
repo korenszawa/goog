@@ -1173,11 +1173,18 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_to_variable = {
-				var = KUB_zaz_patience 
-				value = 3
-				tooltip = KUB_add_3_from_zazuhappy_tt
-				}	
+			custom_effect_tooltip = "Depending on what happens, we may recieve one of the following ideas:"
+			effect_tooltip = {
+				KUB = {
+					add_ideas = KUB_trade_agreement_fair
+				}
+				KUB = {
+					add_ideas = KUB_trade_agreement_moderate
+				}
+				KUB = {
+					add_ideas = KUB_trade_agreement_zazu_favor
+				}
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}

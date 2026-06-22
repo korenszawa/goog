@@ -430,3 +430,27 @@ country_event = {
 				}
 	}
 }
+country_event = { 
+	id = kub_event.15
+	title = kub_event.15.t
+	desc = kub_event.15.d
+	picture = GFX_report_event_generic_focus_rally
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Formalize the agreement in Taman!"
+			ai_chance = {
+				base = 10
+			}
+	}
+	option = {
+		name = "We deserve better."
+			ai_chance = {
+				base = 11
+			}
+	}
+}
