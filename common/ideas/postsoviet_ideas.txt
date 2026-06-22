@@ -2567,6 +2567,57 @@ ideas = {
 				ideology_drift_defence_factor = -0.10
 			}
 		}
+		KUB_communists = {
+			picture = GFX_idea_generic_foreign_capital
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				communism_drift = 0.2
+			}
+		}
+		KUB_communists1 = {
+			picture = GFX_idea_generic_foreign_capital
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				communism_drift = 0.16
+			}
+		}
+		KUB_communists2 = {
+			picture = GFX_idea_generic_foreign_capital
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				communism_drift = 0.12
+			}
+		}
 
 		KUB_ukrainian_vanguard = {
 			picture = GFX_idea_generic_nationalism

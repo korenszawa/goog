@@ -12,7 +12,7 @@ focus_tree = {
 	
 	default = no
 	
-	continuous_focus_position = { x = 2000 y = 1000	}
+	continuous_focus_position = { x = 700 y = 1500	}
 
 	focus = {
 		id = KUB_the_peoples_republic_returns
@@ -329,11 +329,11 @@ ai_will_do = {	factor = 1	}
 	focus = {
 		id = KUB_the_lineitsy
 		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
-		x = 0
-		y = 1
+		x = 4
+		y = -2
 		
 		cost = 4
-		relative_position_id = KUB_made_in_kuban	
+		relative_position_id = KUB_sword_of_republic	
 		available = {	
 		}		
 		bypass = {
@@ -1053,9 +1053,138 @@ ai_will_do = {	factor = 1	}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
+		id = KUB_state_security
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_communism_emerges }
+		relative_position_id = KUB_communism_emerges	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_popularity = {
+				ideology = communism
+				popularity = -0.04
+			}
+			swap_ideas = {
+				remove_idea = KUB_communists
+				add_idea = KUB_communists1
+			}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
 		id = KUB_ghosts_hand
 		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
 		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_the_second_kuban_rada }
+		relative_position_id = KUB_the_second_kuban_rada	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = 3
+				tooltip = KUB_add_3_from_zazuhappy_tt
+				}	
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_ukrainian_cultural_festivals
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_ghosts_hand }
+		relative_position_id = KUB_ghosts_hand	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = 3
+				tooltip = KUB_add_3_from_zazuhappy_tt
+				}	
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_crimea_cooperation
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_ghosts_hand }
+		relative_position_id = KUB_ghosts_hand	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = 3
+				tooltip = KUB_add_3_from_zazuhappy_tt
+				}	
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_ukraine_trade_agreement
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_crimea_cooperation }
+		prerequisite = { focus = KUB_ukrainian_cultural_festivals }
+		relative_position_id = KUB_crimea_cooperation	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = 3
+				tooltip = KUB_add_3_from_zazuhappy_tt
+				}	
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_continue_literacy
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 3
 		y = 1
 		
 		cost = 4
@@ -1073,14 +1202,115 @@ ai_will_do = {	factor = 1	}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
-		id = KUB_continue_literacy
+		id = KUB_krasnodar_science
 		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
-		x = 3
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = KUB_continue_literacy }
+		relative_position_id = KUB_continue_literacy	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_novorossiysk_electronics
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
 		y = 1
 		
 		cost = 4
-		prerequisite = { focus = KUB_the_second_kuban_rada }
-		relative_position_id = KUB_the_second_kuban_rada	
+		prerequisite = { focus = KUB_krasnodar_science }
+		relative_position_id = KUB_krasnodar_science	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_educationslop
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_krasnodar_science }
+		relative_position_id = KUB_krasnodar_science	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_yeysk_institute
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_educationslop }
+		prerequisite = { focus = KUB_novorossiysk_electronics }
+		relative_position_id = KUB_educationslop	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_radio_radar
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_yeysk_institute }
+		relative_position_id = KUB_yeysk_institute	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_theoretical_physics
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_radio_radar }
+		relative_position_id = KUB_radio_radar	
 		available = {	
 		}		
 		bypass = {

@@ -26,6 +26,9 @@ set_variable = { DON_taganrog_industry = 29.3 }
 set_variable = { DON_krasnodar_literacy = 43.4 }
 set_variable = { DON_krasnodar_industry = 32.8 }
 set_variable = { DON_krasnodar_poverty = 57.1 }
+set_variable = { DON_stavropol_literacy = 43.4 }
+set_variable = { DON_stavropol_industry = 32.8 }
+set_variable = { DON_stavropol_poverty = 57.1 }
 set_variable = { DON_novorossiysk_literacy = 38.5 }
 set_variable = { DON_novorossiysk_poverty = 56.6 }
 set_variable = { DON_novorossiysk_industry = 29.3 }

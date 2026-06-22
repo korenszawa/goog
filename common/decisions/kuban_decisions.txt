@@ -1,6 +1,6 @@
 KUB_constructing_russia = {
 
-	KUB_debate_land_redistribution_bill = {
+	KUB_rally_the_men = {
 		icon = generic_political
 
 		allowed = {
@@ -13,22 +13,30 @@ KUB_constructing_russia = {
 
 		visible = {
 			original_tag = KUB
+			has_completed_focus = KUB_building_russia
 		}
 		fire_only_once = yes
 		days_remove = 40
 
 		cost = 50
-
+		complete_effect = {
+			add_to_variable = {
+				var = KUB_russian_zeal_weekly 
+				value = 0.1
+				tooltip = KUB_add_01_zealweekly_tt
+				}	
+		}
 		remove_effect = {
-			add_stability = 0.03
-			effect_tooltip = {
-				swap_ideas = {
-					remove_idea = KUB_the_second_republic
-					add_idea = KUB_the_second_republic_fake1
+			add_to_variable = {
+				var = KUB_russian_zeal 
+				value = 5
+				tooltip = KUB_add_5_zeal_tt
 				}
-			}
-			add_to_variable = { KUB_pp_cost = -0.005  }
-			add_to_variable = { KUB_driftdef = 0.02  }
+			add_to_variable = {
+				var = KUB_russian_zeal_weekly 
+				value = -0.1
+				tooltip = KUB_less_01_zealweekly_tt
+				}					
 		}
 	}
 }
@@ -202,6 +210,100 @@ KUB_the_corruption_rises = {
         }
         ai_will_do = { factor = 0 }
     }
+    KUB_crackdown_communist_cells = {
+        icon = decision_generic_political_discourse
+        cost = 30
+        days_re_enable = 70
+        available = {  }
+		days_remove = 40
+        remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = -0.02
+			}
+        }
+        ai_will_do = { factor = 0 }
+    }
+    KUB_anti_extremism_decree = {
+        icon = decision_generic_political_discourse
+        cost = 50
+        available = { 
+			has_completed_focus = KUB_state_security
+		}
+		days_remove = 30
+		fire_only_once = yes
+        remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = 0.035
+			}
+			swap_ideas = {
+				remove_idea = KUB_communists1
+				add_idea = KUB_communists2
+			}
+        }
+        ai_will_do = { factor = 0 }
+    }
+    KUB_fund_stanitsa_schools = {
+        icon = decision_generic_political_discourse
+        cost = 40
+        available = { 
+			has_completed_focus = KUB_continue_literacy
+		}
+		days_remove = 50
+		days_re_enable = 60
+		fire_only_once = no
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+        remove_effect = {
+			random_list = {
+				50 = {
+					add_to_variable = {
+						var = DON_stavropol_literacy 
+						value = 1.5
+						tooltip = KUB_add_105_stav_lit_tt
+					}	
+				}
+				25 = {
+					add_to_variable = {
+						var = DON_krasnodar_literacy 
+						value = 1.5
+						tooltip = KUB_add_105_kras_lit_tt
+					}	
+				}
+				25 = {
+					add_to_variable = {
+						var = DON_novorossiysk_literacy 
+						value = 1.5
+						tooltip = KUB_add_105_novo_lit_tt
+					}	
+				}
+			}
+        }
+        ai_will_do = { factor = 0 }
+	}
+    KUB_krasnodar_science_institute = {
+        icon = decision_generic_political_discourse
+        cost = 75
+        available = { 
+			has_completed_focus = KUB_continue_literacy
+		}
+		days_remove = 50
+		days_re_enable = 60
+		fire_only_once = no
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+        remove_effect = {
+				add_to_variable = {
+					var = DON_krasnodar_literacy 
+					value = 4
+					tooltip = KUB_add_4_kras_lit_tt
+				}	
+        }
+        ai_will_do = { factor = 0 }
+	}
 }
 KUB_walking_the_tightrope = {
 
@@ -285,7 +387,13 @@ KUB_export_viticulture = {
 			local_resources_factor = -0.05
 		}
 	priority = 20
-    
+    complete_effect = {
+			add_to_variable = {
+				var = KUB_economy_monthly_growth
+				value = 1
+				tooltip = KUB_add_1_econgrowth_tt
+				}
+			}
     remove_effect = {
 			add_timed_idea = {
 				idea = KUB_viticulture_profits
@@ -296,6 +404,11 @@ KUB_export_viticulture = {
 				value = 3
 				tooltip = KUB_add_3_econ_tt
 			}
+			add_to_variable = {
+				var = KUB_economy_monthly_growth
+				value = -1
+				tooltip = KUB_less_1_econgrowth_tt
+				}
 		}
 	}
 KUB_krasnodar_mining = {

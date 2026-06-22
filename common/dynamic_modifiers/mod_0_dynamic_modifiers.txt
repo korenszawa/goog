@@ -944,3 +944,8 @@ KUB_russian_zeal_modifier = {
     breakthrough_factor = var:KUB_russian_zeal_bonus
     coordination_bonus = var:KUB_russian_zeal_bonus
 }
+KUB_literacy_research_modifier = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_research_bonus
+    research_speed_factor = var:KUB_literacy_research_bonus
+}

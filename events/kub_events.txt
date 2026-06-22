@@ -195,10 +195,12 @@ country_event = {
 			ai_chance = {
 				base = 10
 			}
+			KUB = {
 				country_event = {
 					days = 7
 					id = kub_event.7 
 					}
+				}
 	diplomatic_relation = {
 		country = KUB
 		relation = non_aggression_pact
@@ -210,10 +212,12 @@ country_event = {
 			ai_chance = {
 				base = 10
 			}
+			KUB = {
 				country_event = {
 					days = 7
 					id = kub_event.8 
 					}
+				}
 	}
 }
 country_event = { 
@@ -359,10 +363,12 @@ country_event = {
 			ai_chance = {
 				base = 10
 			}
+			KUB = {
 				country_event = {
 					days = 7
 					id = kub_event.9 
 					}
+				}
 	diplomatic_relation = {
 		country = KUB
 		relation = non_aggression_pact
@@ -374,10 +380,12 @@ country_event = {
 			ai_chance = {
 				base = 10
 			}
+			KUB = {
 				country_event = {
 					days = 7
 					id = kub_event.10 
 					}
+				}
 	}
 }
 
@@ -397,10 +405,12 @@ country_event = {
 			ai_chance = {
 				base = 10
 			}
+			KUB = {
 				country_event = {
 					days = 7
 					id = kub_event.11 
 					}
+				}
 	diplomatic_relation = {
 		country = KUB
 		relation = non_aggression_pact
@@ -412,9 +422,11 @@ country_event = {
 			ai_chance = {
 				base = 10
 			}
+				KUB = {
 				country_event = {
 					days = 7
 					id = kub_event.12 
 					}
+				}
 	}
 }
