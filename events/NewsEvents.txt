@@ -11310,6 +11310,9 @@ news_event = {
             owns_state = 12
             owns_state = 810
             owns_state = 1050
+			NOT = {
+				has_cosmetic_tag = LAT_balticzone
+				}
 			}
 		}
 	

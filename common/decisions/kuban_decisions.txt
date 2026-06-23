@@ -262,6 +262,22 @@ KUB_the_corruption_rises = {
         }
         ai_will_do = { factor = 1 }
     }
+    KUB_counter_propaganda = {
+        icon = GFX_decision_category_eng_move_to_secure_the_dominions
+        cost = 35
+        days_re_enable = 75
+        available = { 
+			has_completed_focus = KUB_communism_emerges
+		}
+		days_remove = 45
+        remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = -0.04
+			}
+        }
+        ai_will_do = { factor = 1 }
+    }
     KUB_anti_extremism_decree = {
         icon = GFX_decision_SOV_the_military_conspiracy
         cost = 50

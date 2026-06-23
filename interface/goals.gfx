@@ -37,6 +37,16 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
+	name = "GFX_focus_KUB_buildingrussia"
+	texturefile = "gfx/interface/goals/focus_KUB_buildingrussia.png"			
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_KUB_dreams_federation"
+	texturefile = "gfx/interface/goals/focus_KUB_dreams_federation.png"			
+	}
+	
+	SpriteType = {
 	name = "GFX_focus_ZAZ_oohhhh_fuckkkk_keynesianismmmm"
 	texturefile = "gfx/interface/goals/focus_ZAZ_oohhhh_fuckkkk_keynesianismmmm.png"			
 	}	
