@@ -1562,7 +1562,6 @@ country_event = {
 				}
 			}
 
-			###MOSCOW CONFEDERATION###
 			ZAZ = {
 				transfer_state = 240
 			}

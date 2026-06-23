@@ -490,7 +490,7 @@ KUB_visit_kyiv = {
 }
 KUB_black_earth_country = {
 KUB_export_viticulture = {
-    icon = generic_prepare_civil_war
+    icon = GFX_decision_generic_welfare
     
     visible = {
         original_tag = KUB
@@ -539,7 +539,7 @@ KUB_export_viticulture = {
 		}
 	}
 KUB_krasnodar_mining = {
-    icon = generic_prepare_civil_war
+    icon = GFX_decision_tungsten
     
     visible = {
         original_tag = KUB
@@ -591,7 +591,7 @@ KUB_krasnodar_mining = {
 		}
 	}
 KUB_novorossiysk_mining = {
-    icon = generic_prepare_civil_war
+    icon = GFX_decision_steel
     
     visible = {
         original_tag = KUB
@@ -643,7 +643,7 @@ KUB_novorossiysk_mining = {
 		}
 	}
 KUB_stavropol_mining = {
-    icon = generic_prepare_civil_war
+    icon = GFX_decision_chromium
     
     visible = {
         original_tag = KUB
@@ -694,7 +694,7 @@ KUB_stavropol_mining = {
 		}
 	}
 KUB_expand_oil_drilling = {
-    icon = generic_prepare_civil_war
+    icon = GFX_decision_oil
     
     visible = {
         original_tag = KUB
@@ -757,7 +757,7 @@ KUB_expand_oil_drilling = {
 		}
 	}
 KUB_chemical_industry = {
-    icon = generic_prepare_civil_war
+    icon = GFX_decision_generic_factory
     
     visible = {
         original_tag = KUB
@@ -800,7 +800,7 @@ KUB_chemical_industry = {
 		}
 	}
 KUB_modernize_refineries = {
-    icon = generic_prepare_civil_war
+    icon = GFX_decision_category_generic_prospect_for_resources
     
     visible = {
         original_tag = KUB
@@ -844,7 +844,7 @@ KUB_modernize_refineries = {
 		}
 	}
 KUB_invest_businesses = {
-    icon = generic_prepare_civil_war
+    icon = GFX_decision_generic_consumer_goods
     
     visible = {
         original_tag = KUB
@@ -882,7 +882,7 @@ KUB_invest_businesses = {
 		}
 	}
 KUB_heavy_industry = {
-    icon = generic_prepare_civil_war
+    icon = GFX_decision_generic_construction
     
     visible = {
         original_tag = KUB

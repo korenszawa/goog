@@ -440,7 +440,27 @@
  AZR_neutrality_ADJ:0 "Azerbaijani"
  
  
- 
+ AZV:0 "Azov Republic"
+ AZV_DEF:0 "Azov Republic"
+ AZV_ADJ:0 "Azovan"
+
+ AZV_neutrality:0 "Azov Republic"
+ AZV_neutrality_DEF:0 "Azov Republic"
+ AZV_neutrality_ADJ:0 "Russian"
+ AZV_democratic:0 "Azovan Democratic Federation"
+ AZV_democratic_DEF:0 "Azovan Democratic Federation"
+ AZV_democratic_ADJ:0 "Russian"
+ AZV_fascism:0 "Azovan State"
+ AZV_fascism_DEF:0 "Azovan State"
+ AZV_fascism_ADJ:0 "Azovan State"
+ AZV_communism:0 "Russian"
+ AZV_communism_DEF:0 "Azovan Soviet Republic"
+ AZV_communism_ADJ:0 "Russian"
+
+ AZV_neutrality_party:0 "Azov Council"
+ AZV_democratic_party:0 "Azov Democratic Front"
+ AZV_fascism_party:0 "Azov Nationalists"
+ AZV_communism_party:0 "Azov Soviets"
  
  ### - BAHAMAS - ###
  

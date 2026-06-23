@@ -108,6 +108,16 @@ EST_riga = {
 	color_ui = rgb { 70 14 58 }
 }
 
+DON_cossack_host_cw = {
+	color = rgb { 204 169 107 }
+	color_ui = rgb { 204 169 107 }
+}
+
+AZV_rostov_cw = {
+	color = rgb { 37 77 59 }
+	color_ui = rgb { 37 77 59 }
+}
+
 FER_green_ukraine = {
 	color = rgb { 97 155 42 }
 	color_ui = rgb { 97 155 42 }
