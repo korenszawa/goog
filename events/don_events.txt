@@ -1109,6 +1109,10 @@ country_event = {
 				value = 15
 				tooltip = CSK_add_15_to_H_tt
 			}
+			custom_effect_tooltip = s_tt
+			hidden_effect = {
+				load_focus_tree = donkuban_typhon_focus
+			}
 		}
 }
 country_event = {

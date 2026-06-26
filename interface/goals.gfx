@@ -32,6 +32,11 @@ spriteTypes = {
 	}
 		
 	SpriteType = {
+	name = "GFX_focus_TYPHON_the_veil"
+	texturefile = "gfx/interface/goals/TYPHON_the_veil.png"			
+	}
+		
+	SpriteType = {
 	name = "GFX_focus_KUB_second_republic"
 	texturefile = "gfx/interface/goals/KUB_secondrepublic.png"			
 	}

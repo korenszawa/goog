@@ -1,5 +1,5 @@
 state={
-	id=1071
+	id=1070
 	name="Kyiv"
 	provinces={
 		525 13579 13580 13581 13582

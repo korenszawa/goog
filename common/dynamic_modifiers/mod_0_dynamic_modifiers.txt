@@ -950,3 +950,10 @@ KUB_literacy_research_modifier = {
     research_speed_factor = var:KUB_literacy_research_bonus
 	consumer_goods_expected_value = KUB_literacy_consumergoods
 }
+DON_plunge_modifier = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_economic_crisis
+    consumer_goods_factor = DON_plunge_cg
+    industrial_capacity_factory = DON_plunge_ind
+    production_factory_max_efficiency_factor = DON_plunge_eff
+}

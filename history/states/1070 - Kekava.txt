@@ -1,0 +1,28 @@
+
+state = {
+	id=1069
+	name="Kekava"
+	resources={
+		steel=2.000
+	}
+
+	history = {
+		owner = ZAZ
+		victory_points = { 13376 8 }
+		victory_points = { 13377 1 }
+		victory_points = { 13383 2 }
+		
+		buildings = {
+			infrastructure = 2
+
+		}
+		add_core_of = ZAZ
+	}
+
+	provinces = {
+		13376 13377 13383
+	}
+	manpower= 117278
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

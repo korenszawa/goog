@@ -1,0 +1,15 @@
+state={
+	id=1068
+	name="Karachay-Cherkessia"
+	provinces={
+		6692 11664 9649
+	}
+	history = {
+		add_core_of = SOV
+		owner = SOV		
+	}
+	manpower=269867
+	buildings_max_level_factor=1
+	local_supplies=9
+	state_category=rural
+}

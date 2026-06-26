@@ -95,7 +95,7 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 	SpriteType = {
-		name = GFX_focus_KUB_dreams_federation_shine"
+		name = "GFX_focus_KUB_dreams_federation_shine"
 		texturefile = "gfx/interface/goals/focus_KUB_dreams_federation.png"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {

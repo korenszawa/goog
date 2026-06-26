@@ -2,10 +2,10 @@ focus_tree = {
 	id = donkuban_focus
 	
 	country = {
-		factor = 0
+		factor = 1
 		
 		modifier = {
-			add = 10
+			add = 2
 			tag = DON
 		}
 	}
@@ -3685,6 +3685,1209 @@ ai_will_do = {	factor = 1	}
 			add_to_variable = {DON_airattack = 0.05}
 			add_to_variable = {DON_airdefence = 0.05}
 			add_to_variable = {DON_airagility = 0.05}
+		}
+ai_will_do = {	factor = 1	}
+	}
+}
+focus_tree = {
+	id = donkuban_typhon_focus
+	
+	country = {
+		factor = 2
+		
+		modifier = {
+			add = 2
+			tag = DON
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 2555 y = 555	}
+
+	focus = {
+		id = DON_shining_veil
+		icon = GFX_focus_TYPHON_the_veil
+		x = 10
+		y = 1
+		
+		cost = 3.7
+		cancelable = no
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_profligacy
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -7
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_shining_veil	
+		prerequisite = { focus = DON_shining_veil }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_immoral_progression
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_profligacy	
+		prerequisite = { focus = DON_profligacy }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_smoking_barrels
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_profligacy	
+		prerequisite = { focus = DON_profligacy }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_bastards
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 3.7
+		relative_position_id = DON_profligacy	
+		prerequisite = { focus = DON_immoral_progression }
+		prerequisite = { focus = DON_smoking_barrels }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_extinguishing
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_bastards	
+		prerequisite = { focus = DON_bastards }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_wind_colder
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_extinguishing
+		prerequisite = { focus = DON_extinguishing }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_shepherds
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_extinguishing
+		prerequisite = { focus = DON_extinguishing }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_we_serve_you
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_shepherds
+		prerequisite = { focus = DON_shepherds }
+		prerequisite = { focus = DON_wind_colder }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_union_railways
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_we_serve_you
+		prerequisite = { focus = DON_we_serve_you }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_dumbing_down
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_we_serve_you
+		prerequisite = { focus = DON_we_serve_you }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_megacorp
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_dumbing_down
+		prerequisite = { focus = DON_dumbing_down }
+		prerequisite = { focus = DON_union_railways }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_megalopolis
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_megacorp
+		prerequisite = { focus = DON_megacorp }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_food_surplus
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_megacorp
+		prerequisite = { focus = DON_megacorp }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_public_health_safety
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_food_surplus
+		prerequisite = { focus = DON_food_surplus }
+		prerequisite = { focus = DON_megalopolis }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_greatest_story
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_public_health_safety
+		prerequisite = { focus = DON_public_health_safety }
+		prerequisite = { focus = DON_death_markets }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_calamity
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_shining_veil	
+		prerequisite = { focus = DON_shining_veil }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_noose
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_calamity	
+		prerequisite = { focus = DON_calamity }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_break_their_legs
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_calamity	
+		prerequisite = { focus = DON_calamity }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_hell_isnt_full_yet
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_break_their_legs	
+		prerequisite = { focus = DON_break_their_legs }
+		prerequisite = { focus = DON_noose }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_brutalization_of_victory
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -4
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_hell_isnt_full_yet	
+		prerequisite = { focus = DON_hell_isnt_full_yet }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_overload_the_dingy_elevator
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_brutalization_of_victory	
+		prerequisite = { focus = DON_brutalization_of_victory }
+		prerequisite = { focus = DON_police_force }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_police_force
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_hell_isnt_full_yet	
+		prerequisite = { focus = DON_hell_isnt_full_yet }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_dont_ask
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_police_force	
+		prerequisite = { focus = DON_police_force }
+		prerequisite = { focus = DON_power_forever }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_our_power
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_overload_the_dingy_elevator	
+		prerequisite = { focus = DON_overload_the_dingy_elevator }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_accelerate_obliteration
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_our_power	
+		prerequisite = { focus = DON_our_power }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_deep_infiltration
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_accelerate_obliteration	
+		prerequisite = { focus = DON_accelerate_obliteration }
+		prerequisite = { focus = DON_dumbing_down }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_our_justification
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_dont_ask	
+		prerequisite = { focus = DON_dont_ask }
+		prerequisite = { focus = DON_overload_the_dingy_elevator }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_might_makes_right
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_our_justification	
+		prerequisite = { focus = DON_our_justification }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_human_nature
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_might_makes_right	
+		prerequisite = { focus = DON_might_makes_right }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_modern_media
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_human_nature	
+		prerequisite = { focus = DON_human_nature }
+		prerequisite = { focus = DON_deep_infiltration }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_death_markets
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_modern_media	
+		prerequisite = { focus = DON_modern_media }=
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_dust_storm
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_might_makes_right	
+		prerequisite = { focus = DON_might_makes_right }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_no_loose_ends
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_dust_storm	
+		prerequisite = { focus = DON_dust_storm }
+		prerequisite = { focus = DON_cleaning_chess_board }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_ignorance_is_bliss
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_no_loose_ends	
+		prerequisite = { focus = DON_no_loose_ends }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_hydra
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_dust_storm	
+		prerequisite = { focus = DON_dust_storm }
+		prerequisite = { focus = DON_human_nature }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_unparalleled_evil
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_hydra	
+		prerequisite = { focus = DON_hydra }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_automated_slaughter
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_hydra	
+		prerequisite = { focus = DON_hydra }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_typhon
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 3.7
+		relative_position_id = DON_hydra	
+		prerequisite = { focus = DON_automated_slaughter }
+		prerequisite = { focus = DON_unparalleled_evil }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_our_will
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_dont_ask	
+		prerequisite = { focus = DON_dont_ask }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_do_it_right
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_our_will	
+		prerequisite = { focus = DON_our_will }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_cleaning_chess_board
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_do_it_right	
+		prerequisite = { focus = DON_do_it_right }
+		prerequisite = { focus = DON_docility }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_power_forever
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 4
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_hell_isnt_full_yet	
+		prerequisite = { focus = DON_hell_isnt_full_yet }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_sybaritism
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 7
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_shining_veil	
+		prerequisite = { focus = DON_shining_veil }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_no_blindfold
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_sybaritism	
+		prerequisite = { focus = DON_sybaritism }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_darker
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_no_blindfold	
+		prerequisite = { focus = DON_no_blindfold }
+		prerequisite = { focus = DON_times_up }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_times_up
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_sybaritism	
+		prerequisite = { focus = DON_sybaritism }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_set_the_stage
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_darker	
+		prerequisite = { focus = DON_darker }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_new_jesters
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_set_the_stage	
+		prerequisite = { focus = DON_set_the_stage }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_mass_oblivion
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_set_the_stage	
+		prerequisite = { focus = DON_set_the_stage }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_figureheads
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_mass_oblivion	
+		prerequisite = { focus = DON_mass_oblivion }
+		prerequisite = { focus = DON_new_jesters }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_docility
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_figureheads
+		prerequisite = { focus = DON_figureheads }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_think_tanks
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_figureheads
+		prerequisite = { focus = DON_figureheads }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_whatever_happy
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_think_tanks
+		prerequisite = { focus = DON_think_tanks }
+		prerequisite = { focus = DON_docility }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_celebrations
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_whatever_happy
+		prerequisite = { focus = DON_whatever_happy }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_redefine_justice
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_whatever_happy
+		prerequisite = { focus = DON_whatever_happy }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_lips_deceive
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_redefine_justice
+		prerequisite = { focus = DON_celebrations }
+		prerequisite = { focus = DON_redefine_justice }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_pied_piper
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_lips_deceive
+		prerequisite = { focus = DON_lips_deceive }
+		prerequisite = { focus = DON_ignorance_is_bliss }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+
+	focus = {
+		id = DON_melt_center_hell
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = -4
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_typhon	
+		prerequisite = { focus = DON_typhon }
+		prerequisite = { focus = DON_greatest_story }
+		prerequisite = { focus = DON_pied_piper }
+		mutually_exclusive = { focus = DON_room_for_one_more }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_room_for_one_more
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 4
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = DON_typhon	
+		prerequisite = { focus = DON_typhon }
+		prerequisite = { focus = DON_greatest_story }
+		prerequisite = { focus = DON_pied_piper }
+		mutually_exclusive = { focus = DON_melt_center_hell }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
+		}
+ai_will_do = {	factor = 1	}
+	}
+
+	focus = {
+		id = DON_alea_iacta_est
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 3.7
+		relative_position_id = DON_typhon	
+		prerequisite = { focus = DON_melt_center_hell focus = DON_room_for_one_more }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = DON_apotheosis_tt
 		}
 ai_will_do = {	factor = 1	}
 	}

@@ -48,6 +48,10 @@ set_variable = { DON_bill_votes = 0 }
 set_variable = { DON_active_literacy = 0 }
 set_variable = { DON_active_poverty = 0 }
 set_variable = { DON_active_industry = 0 }
+set_variable = { DON_plunge_depth = 0 }  
+set_variable = { DON_extraction_wealth = 0 } 
+set_variable = { DON_public_awareness = 0 }
+set_variable = { DON_public_concern = 0 }
 if = {
 	limit = {
 		NOT = { has_dlc = "By Blood Alone" }

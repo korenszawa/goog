@@ -297,4 +297,21 @@ on_weekly = {
 
 		}
 	}
+on_daily_DON = {
+    effect = {
+        clamp_variable = { var = DON_plunge_depth min = 0 max = 100 }
+
+        set_variable = { DON_plunge_severity = DON_plunge_depth }
+        divide_variable = { DON_plunge_severity = 100 }
+
+        set_variable = { DON_plunge_cg = DON_plunge_severity }
+        multiply_variable = { DON_plunge_cg = -0.50 }     # up to +50% consumer goods
+
+        set_variable = { DON_plunge_ind = DON_plunge_severity }
+        multiply_variable = { DON_plunge_ind = -0.50 }   # down to -50% factory output
+
+        set_variable = { DON_plunge_eff = DON_plunge_severity }
+        multiply_variable = { DON_plunge_eff = -0.40 }   # down to -40% efficiency cap
+    }
+}	
 }

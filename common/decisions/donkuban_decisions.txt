@@ -201,6 +201,106 @@ DON_tripartite_council_category = {
 		}
 	}
 }
+DON_apotheosis_category = {
+
+
+	DON_familial_coercion = {
+		icon = generic_political
+
+		allowed = {
+			original_tag = DON
+		}
+
+		available = {
+		}
+
+		visible = {
+			original_tag = DON
+		}
+
+		days_remove = 60
+
+		cost = 40
+
+		complete_effect = {
+		}
+	}
+}
+DON_calamity_category = {
+
+    # Suppress awareness through the media apparatus
+    DON_manage_the_narrative = {
+        icon = decision_generic_political_discourse
+        cost = 40
+        days_re_enable = 20
+        available = { check_variable = { DON_public_awareness > 0 } }
+        complete_effect = {
+            subtract_from_variable = { DON_public_awareness = 12 }
+            clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Distribute "welfare" to calm material anxiety (quietly raises awareness over time)
+    DON_expand_the_dole = {
+        icon = decision_generic_form_nation
+        cost = 30
+        days_re_enable = 25
+        available = { check_variable = { DON_public_concern > 0 } }
+        complete_effect = {
+            subtract_from_variable = { DON_public_concern = 15 }
+            clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+            add_to_variable = { DON_public_awareness = 4 }
+            clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
+DON_plunge_category = {
+
+    # Plunge deeper: strip more assets, gain extraction wealth, worsen the economy
+    DON_strip_the_assets = {
+        icon = decision_generic_operation
+        cost = 25
+        days_re_enable = 15
+        available = { check_variable = { DON_plunge_depth < 100 } }
+        complete_effect = {
+            add_to_variable = { DON_plunge_depth = 10 }
+            clamp_variable = { var = DON_plunge_depth min = 0 max = 100 }
+            add_to_variable = { DON_extraction_wealth = 25 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Accelerate the plunge: huge wealth, huge damage, raises Public Concern
+    DON_liquidate_everything = {
+        icon = decision_generic_operation
+        cost = 50
+        days_re_enable = 40
+        available = { check_variable = { DON_plunge_depth < 100 } }
+        complete_effect = {
+            add_to_variable = { DON_plunge_depth = 25 }
+            clamp_variable = { var = DON_plunge_depth min = 0 max = 100 }
+            add_to_variable = { DON_extraction_wealth = 70 }
+            add_to_variable = { DON_public_concern = 15 }
+            clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Spend the skim: convert extraction wealth into something the regime wants
+    DON_feed_the_machine = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        days_re_enable = 20
+        available = { check_variable = { DON_extraction_wealth > 49 } }
+        complete_effect = {
+            subtract_from_variable = { DON_extraction_wealth = 50 }
+            add_political_power = 120
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
 DON_bills_category = {
 
 DON_union_defence_act_bill = {
