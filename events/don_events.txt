@@ -1167,7 +1167,15 @@ country_event = {
 				set_variable = { DON_blood_fuel = 0 }
 				set_variable = { DON_blood_resources = 0 }
 				set_variable = { DON_blood_build = 0 }
-
+				set_variable = { DON_total_hawkishness = 0 }
+				set_variable = { DON_hawk_severity = 0 }
+				set_variable = { DON_unravel_res_target = 0 }
+				set_variable = { DON_unravel_res_activity = 0 }
+				set_variable = { DON_unravel_res_growth = 0 }
+				set_variable = { DON_unravel_garrison = 0 }
+				set_variable = { DON_prisoners = 0 }
+				set_variable = { DON_prison_capacity = 1000 }
+				set_variable = { DON_prison_count = 0 }
 			}
 		}
 }

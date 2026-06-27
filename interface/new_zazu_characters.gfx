@@ -167,4 +167,12 @@ spriteTypes = {
 		name = "GFX_portrait_zaz_Milly_large"
 		texturefile = "gfx/leaders/ZAZ/portrait_large_Milly.dds"
 	}
+	spriteType = {
+		name = "GFX_portrait_EOW_yoru_large"
+		texturefile = "gfx/leaders/EOW/Portrait_large_EOW_Yoru.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_EOW_yoru_small"
+		texturefile = "gfx/leaders/EOW/Portrait_small_EOW_Yoru.png"
+	}
 }

@@ -212,7 +212,7 @@ DON_perfect_the_apparatus = {
         remove_dynamic_modifier = { modifier = DON_rot_beneath_throne }
         add_dynamic_modifier = { modifier = DON_whispering_listening }
     }
-    ai_will_do = { factor = 0 }
+    ai_will_do = { factor = 1}
 }
 	DON_familial_coercion = {
 		icon = generic_political
@@ -229,10 +229,74 @@ DON_perfect_the_apparatus = {
 		}
 
 		days_remove = 60
+		fire_only_once  = no
+		days_re_enable = 50
 
 		cost = 40
 
 		complete_effect = {
+			random_list = {
+				60 = {
+					add_to_variable = {
+						var = DON_bureaucrats_disloyal
+						value = -1
+						tooltip = DON_disloyal_less1_tph
+					}
+					add_to_variable = {
+						var = DON_bureaucrats_loyal
+						value = 1
+						tooltip = DON_loyal_1_tph
+					}
+				}
+				40 = {
+					add_stability = -0.01
+					set_country_flag = DON_defiantinthefaceoffamily
+					custom_effect_tooltip = "Some more advanced methods will be needed."
+				}
+			}
+		}
+	}
+	DON_bribery = {
+		icon = generic_political
+
+		allowed = {
+			original_tag = DON
+		}
+
+		available = {
+		}
+
+		visible = {
+			original_tag = DON
+		}
+
+		days_remove = 50
+		fire_only_once  = no
+		days_re_enable = 50
+
+		cost = 75
+
+		complete_effect = {
+			random_list = {
+				75 = {
+					add_to_variable = {
+						var = DON_bureaucrats_disloyal
+						value = -1
+						tooltip = DON_disloyal_less1_tph
+					}
+					add_to_variable = {
+						var = DON_bureaucrats_loyal
+						value = 1
+						tooltip = DON_loyal_1_tph
+					}
+					add_stabiity = 0.01
+				}
+				25 = {
+					add_stability = -0.01
+					set_country_flag = DON_defiantinthefaceoffamily
+					custom_effect_tooltip = "Some more advanced methods will be needed."
+				}
+			}
 		}
 	}
 }
@@ -244,11 +308,11 @@ DON_calamity_category = {
         cost = 40
         days_re_enable = 20
         available = { check_variable = { DON_public_awareness > 0 } }
-        complete_effect = {
+        remove_effect = {
             subtract_from_variable = { DON_public_awareness = 12 }
             clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     # Distribute "welfare" to calm material anxiety (quietly raises awareness over time)
@@ -257,13 +321,79 @@ DON_calamity_category = {
         cost = 30
         days_re_enable = 25
         available = { check_variable = { DON_public_concern > 0 } }
-        complete_effect = {
+        remove_effect = {
             subtract_from_variable = { DON_public_concern = 15 }
             clamp_variable = { var = DON_public_concern min = 0 max = 100 }
             add_to_variable = { DON_public_awareness = 4 }
             clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
+    }
+# Build a prison: 
+    DON_build_prison = {
+        icon = decision_generic_construction
+        cost = 50
+        days_re_enable = 30
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+        remove_effect = {
+            add_to_variable = { DON_prison_count = 1 }
+			add_to_variable = {
+				var = DON_prison_count
+				value = 1
+				tooltip = "We gain 1 new Prison"
+			}
+			add_to_variable = {
+				var = DON_prison_capacity
+				value = 1000
+				tooltip = DON_prisoncapacity_1000_tph
+			}
+        }
+        ai_will_do = { factor = 1}
+    }
+
+    # Round up rebels to fill the prisons (raises Public Awareness)
+    DON_mass_arrests = {
+        icon = decision_generic_operation
+        cost = 25
+        days_re_enable = 20
+        available = { check_variable = { DON_prisoners < DON_prison_capacity } }
+        remove_effect = {
+			add_to_variable = {
+				var = DON_prisoners
+				value = 500
+				tooltip = "We gain 500 prisoners"
+			}
+			add_to_variable = {
+				var = DON_public_awareness
+				value = 4
+				tooltip = DON_publicawareness_more4_tph
+			}
+			add_to_variable = {
+				var = DON_public_concern
+				value = -2
+				tooltip = DON_publicconcern_less2_tph
+			}
+            clamp_variable = { var = DON_prisoners min = 0 max = DON_prison_capacity }
+            clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness
+				value = -3
+				tooltip = UKR_subtract_3_to_H_typ
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness
+				value = -3
+				tooltip = RUS_subtract_3_to_H_typ
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness
+				value = -3
+				tooltip = CSK_subtract_3_to_H_typ
+			}
+        }
+        ai_will_do = { factor = 1}
     }
 }
 DON_plunge_category = {
@@ -278,14 +408,16 @@ DON_begin_the_descent = {
         remove_dynamic_modifier = { modifier = DON_market_devours_itself }
         add_dynamic_modifier = { modifier = DON_bloodsucking_suffocating }
     }
-    ai_will_do = { factor = 0 }
+    ai_will_do = { factor = 1}
 }
 
     # RECONSTRUCTION PHASE — push the meter up toward 100
     DON_rebuild_the_economy = {
         icon = decision_generic_construction
         cost = 30
-        days_re_enable = 20
+        days_re_enable = 40
+		fire_only_once = no
+		days_remove = 60
         visible = { NOT = { has_country_flag = DON_descent_active } }
         available = { check_variable = { DON_plunge_depth < 100 } }
         complete_effect = {
@@ -293,10 +425,54 @@ DON_begin_the_descent = {
 				var = DON_plunge_depth
 				value = 3
 				tooltip = DON_reconstructionprogress_3_tph
-			}
+			}		
             clamp_variable = { var = DON_plunge_depth min = 0 max = 100 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
+    }
+    DON_rebuild_roads = {
+        icon = decision_generic_construction
+        cost = 40
+        days_re_enable = 35
+		fire_only_once = no
+		days_remove = 50
+        visible = { NOT = { has_country_flag = DON_descent_active } }
+        available = { check_variable = { DON_prisoners > 2999 } }
+		modifier = {
+			industry_free_repair_factor = 0.15
+			industry_repair_factor = 0.15
+		}
+        complete_effect = {
+			add_to_variable = {
+				var = DON_plunge_depth
+				value = 3
+				tooltip = DON_reconstructionprogress_3_tph
+			}
+            clamp_variable = { var = DON_plunge_depth min = 0 max = 100 }
+            clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+				add_to_variable = {
+					var = DON_prisoners
+					value = -400
+					tooltip = "400 prisoners will perish."
+				}
+			random_list = {
+				50 = {
+				add_to_variable = {
+					var = DON_public_concern
+					value = -2
+					tooltip = DON_publicconcern_less2_tph
+				}
+			}
+				50 = {
+				add_to_variable = {
+					var = DON_public_concern
+					value = -3
+					tooltip = DON_publicconcern_less3_tph
+					}
+				}
+			}
+		}
+        ai_will_do = { factor = 1}
     }
 
     # DESCENT PHASE — slide the meter back down, earning extraction wealth
@@ -311,7 +487,7 @@ DON_begin_the_descent = {
             clamp_variable = { var = DON_plunge_depth min = 0 max = 100 }
             add_to_variable = { DON_extraction_wealth = 25 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     # Spend the skim (descent phase only)
@@ -326,7 +502,7 @@ DON_begin_the_descent = {
             subtract_from_variable = { DON_extraction_wealth = 30 }
             add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = DON }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     # Buy heavier military hardware
@@ -342,7 +518,7 @@ DON_begin_the_descent = {
             add_equipment_to_stockpile = { type = support_equipment amount = 300 producer = DON }
             add_equipment_to_stockpile = { type = motorized_equipment amount = 250 producer = DON }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     # Convert wealth into political power (already had this as feed_the_machine; kept for parity)
@@ -356,7 +532,7 @@ DON_begin_the_descent = {
             subtract_from_variable = { DON_extraction_wealth = 50 }
             add_political_power = 120
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     # Buy a temporary industrial surge
@@ -370,7 +546,7 @@ DON_begin_the_descent = {
             subtract_from_variable = { DON_extraction_wealth = 80 }
             add_timed_idea = { idea = DON_extraction_surge days = 120 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     # Buy a temporary war effort boost
@@ -384,7 +560,7 @@ DON_begin_the_descent = {
             subtract_from_variable = { DON_extraction_wealth = 70 }
             add_timed_idea = { idea = DON_extraction_war_drive days = 90 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 }
 DON_bills_category = {
@@ -426,7 +602,7 @@ DON_union_defence_act_bill = {
             # country_event = { id = don_event.7 }
         }
     }
-    ai_will_do = { factor = 0 }
+    ai_will_do = { factor = 1}
 }
     DON_lobby_ukrainians = {
         icon = decision_generic_political_discourse
@@ -443,7 +619,7 @@ DON_union_defence_act_bill = {
             clamp_variable = { var = DON_bill_ukr min = 0 max = 100 }
             clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     DON_lobby_russians = {
@@ -461,7 +637,7 @@ DON_union_defence_act_bill = {
             clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
             clamp_variable = { var = DON_bill_ukr min = 0 max = 100 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     DON_lobby_cossacks = {
@@ -479,7 +655,7 @@ DON_union_defence_act_bill = {
             else = { add_to_variable = { DON_bill_cos = 6 } }
             clamp_variable = { var = DON_bill_cos min = 0 max = 100 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     # ---- NEW: one-time big push ----
@@ -499,7 +675,7 @@ DON_union_defence_act_bill = {
             clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
             clamp_variable = { var = DON_bill_cos min = 0 max = 100 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     # ---- NEW: budget-funded broad goodwill ----
@@ -520,7 +696,7 @@ DON_union_defence_act_bill = {
             clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
             clamp_variable = { var = DON_bill_cos min = 0 max = 100 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     # ---- NEW: command power gamble ----
@@ -550,7 +726,7 @@ DON_union_defence_act_bill = {
             clamp_variable = { var = DON_bill_rus min = 0 max = 100 }
             clamp_variable = { var = DON_bill_cos min = 0 max = 100 }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 
     # ---- NEW: slow, cheap grassroots push (pays off after 21 days) ----
@@ -572,7 +748,7 @@ DON_union_defence_act_bill = {
                 clamp_variable = { var = DON_bill_cos min = 0 max = 100 }
             }
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 1}
     }
 }
 DON_military_category = {

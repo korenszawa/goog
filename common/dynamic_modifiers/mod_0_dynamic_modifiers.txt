@@ -1029,4 +1029,13 @@ DON_unraveling_consent = {
     stability_weekly = DON_unravel_stab_weekly
     war_support_factor = DON_unravel_ws
     war_support_weekly = DON_unravel_ws_weekly
+    resistance_target_on_our_occupied_states = DON_unravel_res_target
+    resistance_activity = DON_unravel_res_activity
+    resistance_growth_on_our_occupied_states = DON_unravel_res_growth
+    required_garrison_factor = DON_unravel_garrison
+}
+DON_prison_labor = {
+    enable = { always = yes }
+    production_speed_buildings_factor = DON_labor_build
+    industrial_capacity_factory = DON_labor_factory
 }

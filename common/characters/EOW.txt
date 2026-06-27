@@ -1,0 +1,28 @@
+characters = {
+
+	EOW_yoru = {
+		name = "Yoru"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_EOW_yoru_large"
+			}
+			army = {
+				large = "GFX_portrait_EOW_yoru_large"
+				small = "GFX_portrait_EOW_yoru_small"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { EOW_war_devil }
+			expire = "1965.1.1"
+		}
+		field_marshal={
+			traits={ trait_cautious charismatic organizer logistics_wizard offensive_doctrine }
+			skill=10
+			attack_skill=10
+			defense_skill=10
+			planning_skill=10
+			logistics_skill=10
+		}
+	}
+}

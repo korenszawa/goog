@@ -2,7 +2,7 @@ DON_tripartite_council_category = {
 	icon = generic_political
 
 	picture = GFX_decision_cat_picture_DON_tripartite_council
-
+	visible_when_empty = yes
 	allowed = {
 		original_tag = DON
 			NOT = {
@@ -24,7 +24,7 @@ DON_apotheosis_category = {
 	icon = generic_political
 
 	picture = GFX_decision_cat_picture_DON_tripartite_council
-
+	visible_when_empty = yes
 	allowed = {
 		original_tag = DON
 		has_completed_focus = DON_profligacy
@@ -43,7 +43,7 @@ DON_calamity_category = {
 	icon = generic_political
 
 	picture = GFX_decision_cat_picture_DON_tripartite_council
-
+	visible_when_empty = yes
 	allowed = {
 		original_tag = DON
 		has_completed_focus = DON_calamity
@@ -62,7 +62,7 @@ DON_plunge_category = {
 	icon = generic_political
 
 	picture = GFX_decision_cat_picture_DON_tripartite_council
-
+	visible_when_empty = yes
 	allowed = {
 		original_tag = DON
 		has_completed_focus = DON_sybaritism
@@ -100,6 +100,7 @@ DON_military_category = {
     visible = { 
 		original_tag = DON 
 		}
+	visible_when_empty = yes
 }
 DON_balance_of_power_category = {
     icon = generic_economy

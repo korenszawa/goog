@@ -4047,7 +4047,22 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_noose_tt
+			add_to_variable = {
+				var = DON_ukrainian_hawkishness
+				value = -2
+				tooltip = UKR_subtract_2_to_H_typ
+			}
+			add_to_variable = {
+				var = DON_russian_hawkishness
+				value = -2
+				tooltip = RUS_subtract_2_to_H_typ
+			}
+			add_to_variable = {
+				var = DON_cossack_hawkishness
+				value = -2
+				tooltip = CSK_subtract_2_to_H_typ
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}

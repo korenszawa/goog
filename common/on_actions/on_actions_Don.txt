@@ -374,6 +374,36 @@ set_variable = { DON_unravel_ws = DON_concern_severity }
 multiply_variable = { DON_unravel_ws = -0.40 }                  # up to -40% war support
 set_variable = { DON_unravel_ws_weekly = DON_concern_severity }
 multiply_variable = { DON_unravel_ws_weekly = -0.015 }          # up to -1.5%/week
+# Total hawkishness -> resistance (max 0.80 at 300 total)
+set_variable = { DON_total_hawkishness = DON_ukrainian_hawkishness }
+add_to_variable = { DON_total_hawkishness = DON_russian_hawkishness }
+add_to_variable = { DON_total_hawkishness = DON_cossack_hawkishness }
+clamp_variable = { var = DON_total_hawkishness min = 0 max = 300 }
+
+set_variable = { DON_hawk_severity = DON_total_hawkishness }
+divide_variable = { DON_hawk_severity = 300 }          # 0 -> 1 across the full range
+
+set_variable = { DON_unravel_res_target = DON_hawk_severity }
+multiply_variable = { DON_unravel_res_target = 0.80 }   # up to +80% resistance target
+
+set_variable = { DON_unravel_res_activity = DON_hawk_severity }
+multiply_variable = { DON_unravel_res_activity = 0.80 } # up to +80% resistance activity
+
+set_variable = { DON_unravel_res_growth = DON_hawk_severity }
+multiply_variable = { DON_unravel_res_growth = 0.80 }   # up to +80% resistance growth
+
+set_variable = { DON_unravel_garrison = DON_hawk_severity }
+multiply_variable = { DON_unravel_garrison = 0.80 }     # up to +80% garrison demand
+clamp_variable = { var = DON_prisoners min = 0 max = 50000 }
+set_variable = { DON_labor_severity = DON_prisoners }
+divide_variable = { DON_labor_severity = 20000 }
+clamp_variable = { var = DON_labor_severity min = 0 max = 1 }
+
+set_variable = { DON_labor_build = DON_labor_severity }
+multiply_variable = { DON_labor_build = 0.20 }
+
+set_variable = { DON_labor_factory = DON_labor_severity }
+multiply_variable = { DON_labor_factory = 0.15 }
 		}
 	}	
 }

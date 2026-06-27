@@ -54,6 +54,21 @@ leader_traits = {
 			factor = 1
 		}
 	}
+	EOW_war_devil = {
+		random = no
+		war_support_factor = 0.20
+		army_attack_factor = 0.10
+		army_morale_factor = 0.10
+		army_org_factor = 0.10
+		generate_wargoal_tension = -0.40
+		justify_war_goal_time_factor = -0.40
+		weekly_manpower = 300
+		surrender_limit = 0.10
+ 
+		ai_will_do = {
+			factor = 1
+		}
+	}
 	
 	dictator = {
 		random = no
