@@ -48,10 +48,28 @@ set_variable = { DON_bill_votes = 0 }
 set_variable = { DON_active_literacy = 0 }
 set_variable = { DON_active_poverty = 0 }
 set_variable = { DON_active_industry = 0 }
-set_variable = { DON_plunge_depth = 0 }  
-set_variable = { DON_extraction_wealth = 0 } 
+set_variable = { DON_plunge_depth = 0 }     
+set_variable = { DON_extraction_wealth = 0 }
 set_variable = { DON_public_awareness = 0 }
 set_variable = { DON_public_concern = 0 }
+set_variable = { DON_rot_severity = 0 }
+set_variable = { DON_plunge_severity = 0 }
+
+set_variable = { DON_rot_pp = 0 } set_variable = { DON_rot_stab = 0 } set_variable = { DON_rot_drift = 0 }
+set_variable = { DON_rot_advisor = 0 } set_variable = { DON_rot_econ = 0 } set_variable = { DON_rot_mob = 0 }
+set_variable = { DON_rot_resist = 0 } set_variable = { DON_rot_garrison = 0 } set_variable = { DON_rot_opinion = 0 }
+set_variable = { DON_rot_party = 0 }
+
+set_variable = { DON_mkt_cg = 0 } set_variable = { DON_mkt_ind = 0 } set_variable = { DON_mkt_dock = 0 }
+set_variable = { DON_mkt_build = 0 } set_variable = { DON_mkt_maxeff = 0 } set_variable = { DON_mkt_effgain = 0 }
+set_variable = { DON_mkt_resourcepen = 0 } set_variable = { DON_mkt_resources = 0 } set_variable = { DON_mkt_fuel = 0 }
+set_variable = { DON_mkt_trade = 0 }
+
+set_variable = { DON_blood_cg = 0 } set_variable = { DON_blood_pop = 0 } set_variable = { DON_blood_ind = 0 }
+set_variable = { DON_blood_maxeff = 0 } set_variable = { DON_blood_stab = 0 } set_variable = { DON_blood_supply = 0 }
+set_variable = { DON_blood_fuel = 0 } set_variable = { DON_blood_resources = 0 } set_variable = { DON_blood_build = 0 }
+
+
 if = {
 	limit = {
 		NOT = { has_dlc = "By Blood Alone" }

@@ -4783,5 +4783,26 @@ YAK_armory_haul = {
 				command_power_gain_mult = 0.4
 			}
 		}
+DON_extraction_surge = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_production_bonus
+    modifier = {
+        production_speed_buildings_factor = 0.15
+        industrial_capacity_factory = 0.10
+        line_change_production_efficiency_factor = 0.10
+    }
+}
+
+DON_extraction_war_drive = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_morale_bonus
+    modifier = {
+        war_support_factor = 0.10
+        army_morale_factor = 0.10
+        planning_speed = 0.10
+    }
+}
 	}
 }

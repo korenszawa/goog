@@ -957,3 +957,76 @@ DON_plunge_modifier = {
     industrial_capacity_factory = DON_plunge_ind
     production_factory_max_efficiency_factor = DON_plunge_eff
 }
+# Reconstruction-phase economy. Debuffs scale with how wrecked you still are.
+DON_market_devours_itself = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_economic_crisis
+    consumer_goods_factor = DON_mkt_cg
+    industrial_capacity_factory = DON_mkt_ind
+    industrial_capacity_dockyard = DON_mkt_dock
+    production_speed_buildings_factor = DON_mkt_build
+    production_factory_max_efficiency_factor = DON_mkt_maxeff
+    production_factory_efficiency_gain_factor = DON_mkt_effgain
+    production_lack_of_resource_penalty_factor = DON_mkt_resourcepen
+    local_resources_factor = DON_mkt_resources
+    base_fuel_gain_factor = DON_mkt_fuel
+    trade_opinion_factor = DON_mkt_trade
+}
+
+# Descent-phase economy. Mix of suffocation (debuffs) and parasitism (buffs), both intensifying as you strip.
+DON_bloodsucking_suffocating = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_economic_crisis
+    # suffocation
+    consumer_goods_factor = DON_blood_cg
+    monthly_population = DON_blood_pop
+    industrial_capacity_factory = DON_blood_ind
+    production_factory_max_efficiency_factor = DON_blood_maxeff
+    stability_factor = DON_blood_stab
+    # bloodsucking (the lean parasite thrives)
+    supply_consumption_factor = DON_blood_supply
+    army_fuel_consumption_factor = DON_blood_fuel
+    local_resources_factor = DON_blood_resources
+    production_speed_buildings_factor = DON_blood_build
+}
+
+# Internal collapse. Debuffs scale with how many bureaucrats still oppose you.
+DON_rot_beneath_throne = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_pp_unstable_government
+    political_power_factor = DON_rot_pp
+    stability_factor = DON_rot_stab
+    drift_defence_factor = DON_rot_drift
+    political_advisor_cost_factor = DON_rot_advisor
+    economy_cost_factor = DON_rot_econ
+    mobilization_laws_cost_factor = DON_rot_mob
+    resistance_activity = DON_rot_resist
+    required_garrison_factor = DON_rot_garrison
+    opinion_gain_monthly_factor = DON_rot_opinion
+    party_popularity_stability_factor = DON_rot_party
+}
+
+# The perfected surveillance apparatus. Pure buffs, constant values.
+DON_whispering_listening = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_intelligence_operation
+    political_power_factor = 0.25
+    stability_factor = 0.15
+    drift_defence_factor = 0.40
+    political_advisor_cost_factor = -0.25
+    economy_cost_factor = -0.25
+    resistance_target_on_our_occupied_states = -0.30
+    resistance_activity = -0.30
+    encryption_factor = 0.25
+    decryption_factor = 0.25
+    enemy_operative_detection_chance_factor = 0.30
+    opinion_gain_monthly_factor = 0.15
+}
+DON_unraveling_consent = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_pp_unstable_government
+    stability_factor = DON_unravel_stab
+    stability_weekly = DON_unravel_stab_weekly
+    war_support_factor = DON_unravel_ws
+    war_support_weekly = DON_unravel_ws_weekly
+}

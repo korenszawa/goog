@@ -135,4 +135,26 @@ defined_text = {
     text = { trigger = { check_variable = { KUB_economy_monthly_growth > 0 } } localization_key = KUB_growth_positive }
     text = { trigger = { check_variable = { KUB_economy_monthly_growth = 0 } } localization_key = KUB_growth_zero }
     text = { trigger = { check_variable = { KUB_economy_monthly_growth < 0 } } localization_key = KUB_growth_negative }
+}defined_text = {
+    name = GetDONPlungeWealth
+    text = {
+        trigger = { has_country_flag = DON_descent_active }
+        localization_key = DON_plunge_wealth_active
+    }
+    text = {
+        trigger = { NOT = { has_country_flag = DON_descent_active } }
+        localization_key = DON_plunge_wealth_locked
+    }
+}
+
+defined_text = {
+    name = GetDONPlungeMeter
+    text = {
+        trigger = { has_country_flag = DON_descent_active }
+        localization_key = DON_plunge_meter_descent
+    }
+    text = {
+        trigger = { NOT = { has_country_flag = DON_descent_active } }
+        localization_key = DON_plunge_meter_recon
+    }
 }

@@ -203,7 +203,17 @@ DON_tripartite_council_category = {
 }
 DON_apotheosis_category = {
 
-
+DON_perfect_the_apparatus = {
+    icon = decision_generic_political_discourse
+    fire_only_once = yes
+    visible = { has_dynamic_modifier = { modifier = DON_rot_beneath_throne } }
+    available = { check_variable = { DON_bureaucrats_disloyal = 0 } }
+    complete_effect = {
+        remove_dynamic_modifier = { modifier = DON_rot_beneath_throne }
+        add_dynamic_modifier = { modifier = DON_whispering_listening }
+    }
+    ai_will_do = { factor = 0 }
+}
 	DON_familial_coercion = {
 		icon = generic_political
 
@@ -258,45 +268,121 @@ DON_calamity_category = {
 }
 DON_plunge_category = {
 
-    # Plunge deeper: strip more assets, gain extraction wealth, worsen the economy
+DON_begin_the_descent = {
+    icon = decision_generic_operation
+    fire_only_once = yes
+    cost = 0
+    available = { check_variable = { DON_plunge_depth > 99 } }
+    complete_effect = {
+        set_country_flag = DON_descent_active
+        remove_dynamic_modifier = { modifier = DON_market_devours_itself }
+        add_dynamic_modifier = { modifier = DON_bloodsucking_suffocating }
+    }
+    ai_will_do = { factor = 0 }
+}
+
+    # RECONSTRUCTION PHASE — push the meter up toward 100
+    DON_rebuild_the_economy = {
+        icon = decision_generic_construction
+        cost = 30
+        days_re_enable = 20
+        visible = { NOT = { has_country_flag = DON_descent_active } }
+        available = { check_variable = { DON_plunge_depth < 100 } }
+        complete_effect = {
+			add_to_variable = {
+				var = DON_plunge_depth
+				value = 3
+				tooltip = DON_reconstructionprogress_3_tph
+			}
+            clamp_variable = { var = DON_plunge_depth min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # DESCENT PHASE — slide the meter back down, earning extraction wealth
     DON_strip_the_assets = {
         icon = decision_generic_operation
         cost = 25
         days_re_enable = 15
-        available = { check_variable = { DON_plunge_depth < 100 } }
+        visible = { has_country_flag = DON_descent_active }
+        available = { check_variable = { DON_plunge_depth > 0 } }
         complete_effect = {
-            add_to_variable = { DON_plunge_depth = 10 }
+            subtract_from_variable = { DON_plunge_depth = 10 }
             clamp_variable = { var = DON_plunge_depth min = 0 max = 100 }
             add_to_variable = { DON_extraction_wealth = 25 }
         }
         ai_will_do = { factor = 0 }
     }
 
-    # Accelerate the plunge: huge wealth, huge damage, raises Public Concern
-    DON_liquidate_everything = {
+    # Spend the skim (descent phase only)
+# Buy infantry equipment off the black market
+    DON_buy_guns = {
         icon = decision_generic_operation
-        cost = 50
-        days_re_enable = 40
-        available = { check_variable = { DON_plunge_depth < 100 } }
+        cost = 0
+        days_re_enable = 15
+        visible = { has_country_flag = DON_descent_active }
+        available = { check_variable = { DON_extraction_wealth > 29 } }
         complete_effect = {
-            add_to_variable = { DON_plunge_depth = 25 }
-            clamp_variable = { var = DON_plunge_depth min = 0 max = 100 }
-            add_to_variable = { DON_extraction_wealth = 70 }
-            add_to_variable = { DON_public_concern = 15 }
-            clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+            subtract_from_variable = { DON_extraction_wealth = 30 }
+            add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = DON }
         }
         ai_will_do = { factor = 0 }
     }
 
-    # Spend the skim: convert extraction wealth into something the regime wants
-    DON_feed_the_machine = {
+    # Buy heavier military hardware
+    DON_buy_military_equipment = {
+        icon = decision_generic_operation
+        cost = 0
+        days_re_enable = 25
+        visible = { has_country_flag = DON_descent_active }
+        available = { check_variable = { DON_extraction_wealth > 59 } }
+        complete_effect = {
+            subtract_from_variable = { DON_extraction_wealth = 60 }
+            add_equipment_to_stockpile = { type = artillery_equipment amount = 200 producer = DON }
+            add_equipment_to_stockpile = { type = support_equipment amount = 300 producer = DON }
+            add_equipment_to_stockpile = { type = motorized_equipment amount = 250 producer = DON }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Convert wealth into political power (already had this as feed_the_machine; kept for parity)
+    DON_buy_political_power = {
         icon = decision_generic_political_discourse
         cost = 0
         days_re_enable = 20
+        visible = { has_country_flag = DON_descent_active }
         available = { check_variable = { DON_extraction_wealth > 49 } }
         complete_effect = {
             subtract_from_variable = { DON_extraction_wealth = 50 }
             add_political_power = 120
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Buy a temporary industrial surge
+    DON_buy_industrial_surge = {
+        icon = decision_generic_construction
+        cost = 0
+        days_re_enable = 60
+        visible = { has_country_flag = DON_descent_active }
+        available = { check_variable = { DON_extraction_wealth > 79 } }
+        complete_effect = {
+            subtract_from_variable = { DON_extraction_wealth = 80 }
+            add_timed_idea = { idea = DON_extraction_surge days = 120 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Buy a temporary war effort boost
+    DON_buy_war_mobilization = {
+        icon = decision_generic_operation
+        cost = 0
+        days_re_enable = 60
+        visible = { has_country_flag = DON_descent_active }
+        available = { check_variable = { DON_extraction_wealth > 69 } }
+        complete_effect = {
+            subtract_from_variable = { DON_extraction_wealth = 70 }
+            add_timed_idea = { idea = DON_extraction_war_drive days = 90 }
         }
         ai_will_do = { factor = 0 }
     }

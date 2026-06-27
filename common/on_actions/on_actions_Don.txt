@@ -58,8 +58,6 @@ if = {
             complete_national_focus = DON_union_defence_act
         }
     }
-
-		}	
     effect = {
         every_country = {
             limit = { original_tag = DON }
@@ -113,7 +111,6 @@ if = {
 				}
 			}
 		}		
-	}
 on_weekly = {
     effect = {
         every_country = {
@@ -312,6 +309,71 @@ on_daily_DON = {
 
         set_variable = { DON_plunge_eff = DON_plunge_severity }
         multiply_variable = { DON_plunge_eff = -0.40 }   # down to -40% efficiency cap
-    }
-}	
+        clamp_variable = { var = DON_bureaucrats_disloyal min = 0 max = 40 }
+        clamp_variable = { var = DON_bureaucrats_loyal min = 0 max = 40 }
+        clamp_variable = { var = DON_bureaucrats_disappeared min = 0 max = 40 }
+        set_variable = { DON_rot_severity = DON_bureaucrats_disloyal }
+        divide_variable = { DON_rot_severity = 40 }
+
+set_variable = { DON_rot_pp = DON_rot_severity }       multiply_variable = { DON_rot_pp = -0.40 }
+set_variable = { DON_rot_stab = DON_rot_severity }     multiply_variable = { DON_rot_stab = -0.40 }
+set_variable = { DON_rot_drift = DON_rot_severity }    multiply_variable = { DON_rot_drift = -0.45 }
+set_variable = { DON_rot_advisor = DON_rot_severity }  multiply_variable = { DON_rot_advisor = 0.45 }
+set_variable = { DON_rot_econ = DON_rot_severity }     multiply_variable = { DON_rot_econ = 0.45 }
+set_variable = { DON_rot_mob = DON_rot_severity }      multiply_variable = { DON_rot_mob = 0.45 }
+set_variable = { DON_rot_resist = DON_rot_severity }   multiply_variable = { DON_rot_resist = 0.40 }
+set_variable = { DON_rot_garrison = DON_rot_severity } multiply_variable = { DON_rot_garrison = 0.40 }
+set_variable = { DON_rot_opinion = DON_rot_severity }  multiply_variable = { DON_rot_opinion = -0.40 }
+set_variable = { DON_rot_party = DON_rot_severity }    multiply_variable = { DON_rot_party = -0.40 }
+
+        # --- PLUNGE severity = (100 - depth) / 100 ---
+        clamp_variable = { var = DON_plunge_depth min = 0 max = 100 }
+        set_variable = { DON_plunge_severity = 100 }
+        subtract_from_variable = { DON_plunge_severity = DON_plunge_depth }
+        divide_variable = { DON_plunge_severity = 100 }
+
+        # Market Devours Itself (reconstruction): severity 1 at depth0 -> 0 at depth100
+set_variable = { DON_mkt_cg = DON_plunge_severity }          multiply_variable = { DON_mkt_cg = 0.60 }
+set_variable = { DON_mkt_ind = DON_plunge_severity }         multiply_variable = { DON_mkt_ind = -0.60 }
+set_variable = { DON_mkt_dock = DON_plunge_severity }        multiply_variable = { DON_mkt_dock = -0.60 }
+set_variable = { DON_mkt_build = DON_plunge_severity }       multiply_variable = { DON_mkt_build = -0.60 }
+set_variable = { DON_mkt_maxeff = DON_plunge_severity }      multiply_variable = { DON_mkt_maxeff = -0.55 }
+set_variable = { DON_mkt_effgain = DON_plunge_severity }     multiply_variable = { DON_mkt_effgain = -0.60 }
+set_variable = { DON_mkt_resourcepen = DON_plunge_severity } multiply_variable = { DON_mkt_resourcepen = 0.65 }
+set_variable = { DON_mkt_resources = DON_plunge_severity }   multiply_variable = { DON_mkt_resources = -0.60 }
+set_variable = { DON_mkt_fuel = DON_plunge_severity }        multiply_variable = { DON_mkt_fuel = -0.60 }
+set_variable = { DON_mkt_trade = DON_plunge_severity }       multiply_variable = { DON_mkt_trade = -0.60 }
+
+        # Bloodsucking, Suffocating (descent): severity 0 at depth100 (just flipped) -> 1 at depth0 (fully stripped)
+        set_variable = { DON_blood_cg = DON_plunge_severity }        multiply_variable = { DON_blood_cg = -0.30 }
+        set_variable = { DON_blood_pop = DON_plunge_severity }       multiply_variable = { DON_blood_pop = -0.25 }
+        set_variable = { DON_blood_ind = DON_plunge_severity }       multiply_variable = { DON_blood_ind = -0.30 }
+        set_variable = { DON_blood_maxeff = DON_plunge_severity }    multiply_variable = { DON_blood_maxeff = -0.25 }
+        set_variable = { DON_blood_stab = DON_plunge_severity }      multiply_variable = { DON_blood_stab = -0.20 }
+        set_variable = { DON_blood_supply = DON_plunge_severity }    multiply_variable = { DON_blood_supply = -0.25 }
+        set_variable = { DON_blood_fuel = DON_plunge_severity }      multiply_variable = { DON_blood_fuel = -0.20 }
+        set_variable = { DON_blood_resources = DON_plunge_severity } multiply_variable = { DON_blood_resources = 0.30 }
+        set_variable = { DON_blood_build = DON_plunge_severity }     multiply_variable = { DON_blood_build = 0.15 }
+				clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+				clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+				clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+# Public Awareness -> stability damage
+clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+set_variable = { DON_aware_severity = DON_public_awareness }
+divide_variable = { DON_aware_severity = 100 }
+set_variable = { DON_unravel_stab = DON_aware_severity }
+multiply_variable = { DON_unravel_stab = -0.40 }                 # up to -40% stability
+set_variable = { DON_unravel_stab_weekly = DON_aware_severity }
+multiply_variable = { DON_unravel_stab_weekly = -0.015 }         # up to -1.5%/week
+
+# Public Concern -> war support damage
+clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+set_variable = { DON_concern_severity = DON_public_concern }
+divide_variable = { DON_concern_severity = 100 }
+set_variable = { DON_unravel_ws = DON_concern_severity }
+multiply_variable = { DON_unravel_ws = -0.40 }                  # up to -40% war support
+set_variable = { DON_unravel_ws_weekly = DON_concern_severity }
+multiply_variable = { DON_unravel_ws_weekly = -0.015 }          # up to -1.5%/week
+		}
+	}	
 }

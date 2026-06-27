@@ -1065,20 +1065,20 @@ country_event = {
 				popularity = -0.3
 			}
 		}
-}
-country_event = { 
+}country_event = { 
 	id = don_event.15
 	title = don_event.15.t
 	desc = don_event.15.d
 	picture = GFX_report_event_generic_focus_rally
-
-
 	is_triggered_only = yes
 	
 	fire_only_once = yes
 		option = {
 		name = "This time, do it right."
 		set_cosmetic_tag = DON_rostovkrasnodar
+		add_dynamic_modifier = { modifier = DON_rot_beneath_throne }
+		add_dynamic_modifier = { modifier = DON_market_devours_itself }
+		add_dynamic_modifier = { modifier = DON_unraveling_consent }
 			add_to_variable = {
 				var = DON_ukrainian_loyalty
 				value = -15
@@ -1112,6 +1112,62 @@ country_event = {
 			custom_effect_tooltip = s_tt
 			hidden_effect = {
 				load_focus_tree = donkuban_typhon_focus
+
+				# clamp hawkishness after the additions above
+				clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+				clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+				clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+
+				# --- Typhon meter starting values ---
+				set_variable = { DON_public_awareness = 5 }
+				set_variable = { DON_public_concern = 85 }
+				set_variable = { DON_bureaucrats_disloyal = 40 }
+				set_variable = { DON_bureaucrats_loyal = 0 }
+				set_variable = { DON_bureaucrats_disappeared = 0 }
+
+				# --- PLUNGE / economy state ---
+				set_variable = { DON_plunge_depth = 0 }
+				set_variable = { DON_extraction_wealth = 0 }
+				set_variable = { DON_plunge_severity = 0 }
+				set_variable = { DON_rot_severity = 0 }
+
+				set_variable = { DON_rot_severity = DON_bureaucrats_disloyal }
+				divide_variable = { DON_rot_severity = 40 }
+				set_variable = { DON_rot_pp = DON_rot_severity }       multiply_variable = { DON_rot_pp = -0.40 }
+				set_variable = { DON_rot_stab = DON_rot_severity }     multiply_variable = { DON_rot_stab = -0.40 }
+				set_variable = { DON_rot_drift = DON_rot_severity }    multiply_variable = { DON_rot_drift = -0.45 }
+				set_variable = { DON_rot_advisor = DON_rot_severity }  multiply_variable = { DON_rot_advisor = 0.45 }
+				set_variable = { DON_rot_econ = DON_rot_severity }     multiply_variable = { DON_rot_econ = 0.45 }
+				set_variable = { DON_rot_mob = DON_rot_severity }      multiply_variable = { DON_rot_mob = 0.45 }
+				set_variable = { DON_rot_resist = DON_rot_severity }   multiply_variable = { DON_rot_resist = 0.40 }
+				set_variable = { DON_rot_garrison = DON_rot_severity } multiply_variable = { DON_rot_garrison = 0.40 }
+				set_variable = { DON_rot_opinion = DON_rot_severity }  multiply_variable = { DON_rot_opinion = -0.40 }
+				set_variable = { DON_rot_party = DON_rot_severity }    multiply_variable = { DON_rot_party = -0.40 }
+
+				set_variable = { DON_plunge_severity = 100 }
+				subtract_from_variable = { DON_plunge_severity = DON_plunge_depth }
+				divide_variable = { DON_plunge_severity = 100 }
+				set_variable = { DON_mkt_cg = DON_plunge_severity }          multiply_variable = { DON_mkt_cg = 0.60 }
+				set_variable = { DON_mkt_ind = DON_plunge_severity }         multiply_variable = { DON_mkt_ind = -0.60 }
+				set_variable = { DON_mkt_dock = DON_plunge_severity }        multiply_variable = { DON_mkt_dock = -0.60 }
+				set_variable = { DON_mkt_build = DON_plunge_severity }       multiply_variable = { DON_mkt_build = -0.60 }
+				set_variable = { DON_mkt_maxeff = DON_plunge_severity }      multiply_variable = { DON_mkt_maxeff = -0.55 }
+				set_variable = { DON_mkt_effgain = DON_plunge_severity }     multiply_variable = { DON_mkt_effgain = -0.60 }
+				set_variable = { DON_mkt_resourcepen = DON_plunge_severity } multiply_variable = { DON_mkt_resourcepen = 0.65 }
+				set_variable = { DON_mkt_resources = DON_plunge_severity }   multiply_variable = { DON_mkt_resources = -0.60 }
+				set_variable = { DON_mkt_fuel = DON_plunge_severity }        multiply_variable = { DON_mkt_fuel = -0.60 }
+				set_variable = { DON_mkt_trade = DON_plunge_severity }       multiply_variable = { DON_mkt_trade = -0.60 }
+
+				set_variable = { DON_blood_cg = 0 }
+				set_variable = { DON_blood_pop = 0 }
+				set_variable = { DON_blood_ind = 0 }
+				set_variable = { DON_blood_maxeff = 0 }
+				set_variable = { DON_blood_stab = 0 }
+				set_variable = { DON_blood_supply = 0 }
+				set_variable = { DON_blood_fuel = 0 }
+				set_variable = { DON_blood_resources = 0 }
+				set_variable = { DON_blood_build = 0 }
+
 			}
 		}
 }
