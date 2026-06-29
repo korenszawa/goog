@@ -301,21 +301,107 @@ DON_perfect_the_apparatus = {
 	}
 }
 DON_calamity_category = {
+    DON_awareness_creep = {
+        icon = GFX_decision_category_eng_organize_the_blackshirts
+        activation = { has_completed_focus = DON_calamity}
+        is_good = no
+        selectable_mission = no
+        available = { always = no }
+        days_mission_timeout = 25
+        timeout_effect = {
+			add_to_variable = {
+				var = DON_public_awareness
+				value = 4
+				tooltip = DON_publicawareness_more4_tph
+			}
+            clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+            activate_mission = DON_awareness_creep
+        }
+        ai_will_do = { factor = 1 }
+		priority = 99
+    }
 
-    # Suppress awareness through the media apparatus
+    DON_concern_creep = {
+        icon = GFX_decision_category_generic_crisis
+        activation = { has_completed_focus = DON_calamity}
+        is_good = no
+        selectable_mission = no
+        available = { always = no }
+        days_mission_timeout = 21
+        timeout_effect = {
+			add_to_variable = {
+				var = DON_public_concern
+				value = 5
+				tooltip = DON_publicconcern_more5_tph
+			}
+            clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+            activate_mission = DON_concern_creep
+        }
+        ai_will_do = { factor = 1 }
+		priority = 98
+    }
+
+    DON_hawkishness_creep = {
+        icon = GFX_decision_category_border_conflicts
+        activation = { has_completed_focus = DON_calamity}
+        is_good = no
+        selectable_mission = no
+        available = { always = no }
+        days_mission_timeout = 15
+        timeout_effect = {
+            random_list = {
+                33 = {
+					add_to_variable = {
+						var = DON_ukrainian_hawkishness
+						value = 7
+						tooltip = UKR_add_7_to_H_typ
+						}
+                    clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+                }
+                33 = {
+					add_to_variable = {
+						var = DON_russian_hawkishness
+						value = 7
+						tooltip = RUS_add_7_to_H_typ
+						}
+                    clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+                }
+                34 = {
+					add_to_variable = {
+						var = DON_cossack_hawkishness
+						value = 7
+						tooltip = CSK_add_7_to_H_typ
+						}
+                    clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+                }
+            }
+            activate_mission = DON_hawkishness_creep
+        }
+        ai_will_do = { factor = 1 }
+		
+		priority = 97
+    }
     DON_manage_the_narrative = {
         icon = decision_generic_political_discourse
         cost = 40
         days_re_enable = 20
+		days_remove = 30
+		fire_only_once = no
         available = { check_variable = { DON_public_awareness > 0 } }
+		modifier = {
+			political_power_gain = -0.1
+		}
         remove_effect = {
-            subtract_from_variable = { DON_public_awareness = 12 }
+			add_to_variable = {
+				var = DON_public_awareness
+				value = -5
+				tooltip = DON_publicawareness_less5_tph
+			}
             clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
         }
         ai_will_do = { factor = 1}
     }
 
-    # Distribute "welfare" to calm material anxiety (quietly raises awareness over time)
     DON_expand_the_dole = {
         icon = decision_generic_form_nation
         cost = 30
@@ -329,16 +415,16 @@ DON_calamity_category = {
         }
         ai_will_do = { factor = 1}
     }
-# Build a prison: 
     DON_build_prison = {
         icon = decision_generic_construction
         cost = 50
         days_re_enable = 30
+		fire_only_once = no
+		days_remove = 60
 		modifier = {
 			consumer_goods_factor = 0.1
 		}
         remove_effect = {
-            add_to_variable = { DON_prison_count = 1 }
 			add_to_variable = {
 				var = DON_prison_count
 				value = 1
@@ -353,17 +439,28 @@ DON_calamity_category = {
         ai_will_do = { factor = 1}
     }
 
-    # Round up rebels to fill the prisons (raises Public Awareness)
     DON_mass_arrests = {
         icon = decision_generic_operation
         cost = 25
         days_re_enable = 20
         available = { check_variable = { DON_prisoners < DON_prison_capacity } }
         remove_effect = {
+			if = {
+				limit = {
+					has_completed_focus = DON_hell_isnt_full_yet
+				}
+			add_to_variable = {
+				var = DON_prisoners
+				value = 600
+				tooltip = "We gain 600 prisoners"
+				}
+			}
+			else = {
 			add_to_variable = {
 				var = DON_prisoners
 				value = 500
 				tooltip = "We gain 500 prisoners"
+				}
 			}
 			add_to_variable = {
 				var = DON_public_awareness
@@ -394,6 +491,297 @@ DON_calamity_category = {
 			}
         }
         ai_will_do = { factor = 1}
+    }
+DON_research_new_torture_methods = {
+    icon = decision_generic_operation
+
+    available = {
+        check_variable = { DON_torture_research_count < 3 }
+		has_completed_focus = DON_break_their_legs
+        command_power > -1
+    }
+
+    cost = 0
+
+    days_re_enable = 30
+
+    visible = {
+		has_completed_focus = DON_break_their_legs
+    }
+
+    # require enough PP for the current tier before allowing selection
+    available = {
+        check_variable = { DON_torture_research_count < 3 }
+        custom_trigger_tooltip = {
+            tooltip = DON_torture_cost_tt
+            check_variable = { political_power > DON_torture_cost_threshold }
+        }
+    }
+
+    complete_effect = {
+        subtract_from_variable = { political_power_temp = 0 } # placeholder, real spend below
+        add_political_power = -50
+        if = {
+            limit = { check_variable = { DON_torture_research_count > 0 } }
+            add_political_power = -25
+        }
+        if = {
+            limit = { check_variable = { DON_torture_research_count > 1 } }
+            add_political_power = -25
+        }
+
+        add_to_variable = { DON_torture_research_count = 1 }
+
+        if = {
+            # NONE unlocked yet: 33/33/33 across all three
+            limit = {
+                NOT = { has_country_flag = DON_unlocked_waterboarding }
+                NOT = { has_country_flag = DON_unlocked_lsd }
+                NOT = { has_country_flag = DON_unlocked_sensory }
+            }
+            random_list = {
+                33 = { set_country_flag = DON_unlocked_waterboarding }
+                33 = { set_country_flag = DON_unlocked_lsd }
+                34 = { set_country_flag = DON_unlocked_sensory }
+            }
+        }
+        else_if = {
+            # exactly ONE unlocked: 50/50 across the remaining two
+            limit = {
+                # waterboarding already in, lsd & sensory open
+                has_country_flag = DON_unlocked_waterboarding
+                NOT = { has_country_flag = DON_unlocked_lsd }
+                NOT = { has_country_flag = DON_unlocked_sensory }
+            }
+            random_list = {
+                50 = { set_country_flag = DON_unlocked_lsd }
+                50 = { set_country_flag = DON_unlocked_sensory }
+            }
+        }
+        else_if = {
+            limit = {
+                has_country_flag = DON_unlocked_lsd
+                NOT = { has_country_flag = DON_unlocked_waterboarding }
+                NOT = { has_country_flag = DON_unlocked_sensory }
+            }
+            random_list = {
+                50 = { set_country_flag = DON_unlocked_waterboarding }
+                50 = { set_country_flag = DON_unlocked_sensory }
+            }
+        }
+        else_if = {
+            limit = {
+                has_country_flag = DON_unlocked_sensory
+                NOT = { has_country_flag = DON_unlocked_waterboarding }
+                NOT = { has_country_flag = DON_unlocked_lsd }
+            }
+            random_list = {
+                50 = { set_country_flag = DON_unlocked_waterboarding }
+                50 = { set_country_flag = DON_unlocked_lsd }
+            }
+        }
+        else = {
+            # exactly TWO unlocked: the last one is guaranteed (100%)
+            if = {
+                limit = { NOT = { has_country_flag = DON_unlocked_waterboarding } }
+                set_country_flag = DON_unlocked_waterboarding
+            }
+            else_if = {
+                limit = { NOT = { has_country_flag = DON_unlocked_lsd } }
+                set_country_flag = DON_unlocked_lsd
+            }
+            else = {
+                set_country_flag = DON_unlocked_sensory
+            }
+        }
+    }
+
+    ai_will_do = { factor = 1 }
+	}
+DON_method_waterboarding = {
+        icon = decision_generic_operation
+        visible = { has_country_flag = DON_unlocked_waterboarding }
+        available = { check_variable = { DON_prisoners > 0 } }
+        cost = 30
+        days_re_enable = 20
+        complete_effect = {
+            subtract_from_variable = { DON_ukrainian_hawkishness = 10 }
+            subtract_from_variable = { DON_russian_hawkishness = 10 }
+            subtract_from_variable = { DON_cossack_hawkishness = 10 }
+            clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+            # forced confessions, gathered fast
+            add_to_variable = { DON_raid_intel = 1 }
+            set_country_flag = { flag = DON_intel_waterboarding days = 30 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    DON_raid_waterboarding = {
+        icon = decision_generic_operation
+        visible = { has_country_flag = DON_intel_waterboarding }
+        available = { check_variable = { DON_raid_intel > 0 } }
+        cost = 0
+        days_re_enable = 10
+        complete_effect = {
+            subtract_from_variable = { DON_raid_intel = 1 }
+            clr_country_flag = DON_intel_waterboarding
+            # the sweep nets fresh prisoners and crushes a cell
+            add_to_variable = { DON_prisoners = 600 }
+            clamp_variable = { var = DON_prisoners min = 0 max = DON_prison_capacity }
+            subtract_from_variable = { DON_ukrainian_hawkishness = 4 }
+            subtract_from_variable = { DON_russian_hawkishness = 4 }
+            subtract_from_variable = { DON_cossack_hawkishness = 4 }
+            clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+DON_method_lsd = {
+        icon = decision_generic_operation
+        visible = { has_country_flag = DON_unlocked_lsd }
+        available = { check_variable = { DON_prisoners > 0 } }
+        cost = 45
+        days_re_enable = 30
+        complete_effect = {
+            subtract_from_variable = { DON_ukrainian_hawkishness = 12 }
+            subtract_from_variable = { DON_russian_hawkishness = 12 }
+            subtract_from_variable = { DON_cossack_hawkishness = 12 }
+            clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+            # chemical interrogation pulls out whole networks: more intel per session
+            add_to_variable = { DON_raid_intel = 2 }
+            set_country_flag = { flag = DON_intel_lsd days = 45 }
+            # the program is costly to run
+            add_stability = -0.03
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    DON_raid_lsd = {
+        icon = decision_generic_operation
+        visible = { has_country_flag = DON_intel_lsd }
+        available = { check_variable = { DON_raid_intel > 1 } }
+        cost = 0
+        days_re_enable = 15
+        complete_effect = {
+            subtract_from_variable = { DON_raid_intel = 2 }
+            clr_country_flag = DON_intel_lsd
+            # a network-wide rollup: mass arrests and a real blow to unrest
+            add_to_variable = { DON_prisoners = 1200 }
+            clamp_variable = { var = DON_prisoners min = 0 max = DON_prison_capacity }
+            subtract_from_variable = { DON_ukrainian_hawkishness = 8 }
+            subtract_from_variable = { DON_russian_hawkishness = 8 }
+            subtract_from_variable = { DON_cossack_hawkishness = 8 }
+            clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+DON_method_sensory_deprivation = {
+        icon = decision_generic_operation
+        visible = { has_country_flag = DON_unlocked_sensory }
+        available = { check_variable = { DON_prisoners > 0 } }
+        cost = 60
+        days_re_enable = 25
+        complete_effect = {
+            subtract_from_variable = { DON_ukrainian_hawkishness = 7 }
+            subtract_from_variable = { DON_russian_hawkishness = 7 }
+            subtract_from_variable = { DON_cossack_hawkishness = 7 }
+            clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+            # slow, precise, high-quality intel
+            add_to_variable = { DON_raid_intel = 1 }
+            set_country_flag = { flag = DON_intel_sensory days = 40 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    DON_raid_sensory = {
+        icon = decision_generic_operation
+        visible = { has_country_flag = DON_intel_sensory }
+        available = { check_variable = { DON_raid_intel > 0 } }
+        cost = 0
+        days_re_enable = 20
+        complete_effect = {
+            subtract_from_variable = { DON_raid_intel = 1 }
+            clr_country_flag = DON_intel_sensory
+            # decapitation: few arrests, but it shatters leadership — big hawkishness hit + stability
+            add_to_variable = { DON_prisoners = 200 }
+            clamp_variable = { var = DON_prisoners min = 0 max = DON_prison_capacity }
+            subtract_from_variable = { DON_ukrainian_hawkishness = 12 }
+            subtract_from_variable = { DON_russian_hawkishness = 12 }
+            subtract_from_variable = { DON_cossack_hawkishness = 12 }
+            clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+            add_stability = 0.04
+        }
+        ai_will_do = { factor = 0 }
+    }
+DON_summary_executions = {
+        icon = decision_generic_operation
+        available = {
+			check_variable = { DON_prisoners > 49 } 
+			 has_completed_focus = DON_noose 
+			}
+        cost = 20
+		fire_only_once = no
+		days_remove = 30
+        days_re_enable = 45
+        remove_effect = {
+            subtract_from_variable = { DON_prisoners = 50 }
+			add_to_variable = {
+				var = DON_prisoners
+				value = -50
+				tooltip = "We lose 50 prisoners"
+			}
+            clamp_variable = { var = DON_prisoners min = 0 max = DON_prison_capacity }
+				add_to_variable = {
+					var = DON_public_concern
+					value = -5
+					tooltip = DON_publicconcern_less5_tph
+					}
+            clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+            add_to_variable = { DON_public_awareness = 10 }
+            clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+            subtract_from_variable = { DON_ukrainian_hawkishness = 6 }
+            subtract_from_variable = { DON_russian_hawkishness = 6 }
+            subtract_from_variable = { DON_cossack_hawkishness = 6 }
+            clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+            clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+			if = {
+				limit = {
+					has_completed_focus = DON_brutalization_of_victory
+				}
+				add_political_power = 5
+			}
+			else = {
+				}
+        }
+        ai_will_do = { factor = 1 }
+    }
+DON_mock_trials = {
+        icon = decision_generic_political_discourse
+        visible = { has_completed_focus = DON_no_blindfold }
+        available = { check_variable = { DON_prisoners > 9 } }
+        cost = 40
+        days_re_enable = 30
+        complete_effect = {
+            subtract_from_variable = { DON_prisoners = 10 }
+            clamp_variable = { var = DON_prisoners min = 0 max = DON_prison_capacity }
+            subtract_from_variable = { DON_public_concern = 5 }
+            clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+            subtract_from_variable = { DON_public_awareness = 3 }
+            clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+            add_stability = 0.02
+        }
+        ai_will_do = { factor = 1 }
     }
 }
 DON_plunge_category = {

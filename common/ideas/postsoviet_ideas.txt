@@ -4813,8 +4813,18 @@ DON_extraction_war_drive = {
 				army_org_factor = 0.20
 				army_morale_factor = 0.25
 				max_dig_in_factor = 0.20
-				land_reinforce_rate = 0.10
+				land_reinforce_rate = 1
 				surrender_limit = 0.30
+				factory_energy_consumption = -0.5
+				cas_damage_reduction = 2
+				pocket_penalty = -1
+				ai_focus_aggressive_factor = 3
+				ai_focus_defense_factor = -3
+				ai_desired_divisions_factor = 1
+				navy_casualty_on_sink = -1
+				navy_casualty_on_hit = -1
+				supply_consumption_factor = -1
+				out_of_supply_factor = -1
 			}
 		}
 
@@ -4825,12 +4835,19 @@ DON_extraction_war_drive = {
 			modifier = {
 				war_support_factor = 0.40
 				conscription_factor = 0.25
-				weekly_manpower = 600
+				weekly_manpower = 1000
 				war_stability_factor = 0.50
 				offensive_war_stability_factor = 0.30
 				training_time_army_factor = -0.20
 				army_core_defence_factor = 0.15
 				army_core_attack_factor = 0.15
+				industrial_capacity_factory = 1
+				military_factory_donations = 50
+				production_factory_max_efficiency_factor = 0.3
+				production_factory_efficiency_gain_factor = 0.3
+				army_attack_factor = 0.2
+				breakthrough_factor = 0.3
+				land_night_attack = -0.5
 			}
 		}
 	}

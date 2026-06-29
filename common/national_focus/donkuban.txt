@@ -2,7 +2,7 @@ focus_tree = {
 	id = donkuban_focus
 	
 	country = {
-		factor = 1
+		factor = 0
 		
 		modifier = {
 			add = 2
@@ -3693,10 +3693,10 @@ focus_tree = {
 	id = donkuban_typhon_focus
 	
 	country = {
-		factor = 2
+		factor = 0
 		
 		modifier = {
-			add = 2
+			add = 33
 			tag = DON
 		}
 	}
@@ -3853,7 +3853,11 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			add_to_variable = {
+				var = DON_plunge_depth
+				value = 5
+				tooltip = DON_reconstructionprogress_5_tph
+			}	
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4081,7 +4085,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_tortureresearch_tt
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4101,7 +4105,19 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_hellisntfullyet_tt
+			add_days_mission_timeout = {
+				mission = DON_awareness_creep
+				days = 10
+			}
+			add_days_mission_timeout = {
+				mission = DON_concern_creep
+				days = 10
+			}
+			add_days_mission_timeout = {
+				mission = DON_hawkishness_creep
+				days = 10
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4120,7 +4136,8 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_brutalization_tt
+			add_political_power = 15
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4624,7 +4641,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_timesup_tt
 		}
 ai_will_do = {	factor = 1	}
 	}

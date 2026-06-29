@@ -1175,7 +1175,7 @@ country_event = {
 				set_variable = { DON_unravel_garrison = 0 }
 				set_variable = { DON_prisoners = 0 }
 				set_variable = { DON_prison_capacity = 1000 }
-				set_variable = { DON_prison_count = 0 }
+				set_variable = { DON_prison_count = 1 }
 			}
 		}
 }

@@ -2,7 +2,7 @@
 	id = zazu_focus
 	
 	country = {
-		factor = 2
+		factor = 0
 		
 		modifier = {
 			add = 15
