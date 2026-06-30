@@ -674,6 +674,34 @@ ai_will_do = {	factor = 1	}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
+		id = KUB_bravest_sons_of_russia
+		icon = GFX_focus_KUB_buildingrussia
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = KUB_building_russia }
+		relative_position_id = KUB_building_russia	
+		available = {	
+			NOT = {
+				has_war = yes
+			}
+		}		
+		bypass = {
+		}
+    allow_branch = {
+        has_country_flag = KUB_lineitsy_wins
+    }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
 		id = KUB_sovereignty_kuban
 		icon = GFX_focus_CHI_protracted_warfare
 		x = 1

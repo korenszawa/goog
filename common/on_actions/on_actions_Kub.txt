@@ -100,7 +100,6 @@ on_daily = {
         every_country = {
             limit = { original_tag = KUB }
 
-            # rebuild the total fresh each day
             set_variable    = { KUB_total_literacy = DON_krasnodar_literacy }
             add_to_variable = { KUB_total_literacy = DON_stavropol_literacy }
             add_to_variable = { KUB_total_literacy = DON_novorossiysk_literacy }
@@ -109,16 +108,26 @@ on_daily = {
             clamp_variable  = { var = DON_stavropol_literacy min = 0 max = 100 }
             clamp_variable  = { var = DON_novorossiysk_literacy min = 0 max = 100 }
 
-            # research bonus = total / 600, capped at 0.50
             set_variable    = { KUB_literacy_research_bonus = KUB_total_literacy }
             divide_variable = { KUB_literacy_research_bonus = 600 }
             clamp_variable  = { var = KUB_literacy_research_bonus min = 0 max = 0.5 }
 
-            # display value: total / 6 (the bonus as a clean percent)
             set_variable    = { KUB_literacy_research_display = KUB_total_literacy }
             divide_variable = { KUB_literacy_research_display = 6 }
             clamp_variable  = { var = KUB_literacy_research_display min = 0 max = 50 }
+			set_variable = { KUB_total_support = KUB_sup_socialist }
+			add_to_variable = { KUB_total_support = KUB_sup_united_dem }
+			add_to_variable = { KUB_total_support = KUB_sup_peoples_freedom }
+			add_to_variable = { KUB_total_support = KUB_sup_lineitsy }
+			add_to_variable = { KUB_total_support = KUB_sup_our_homeland }
+			divide_variable = { KUB_total_support = 5 }
+			set_variable = { KUB_support_stability = KUB_total_support }
+			divide_variable = { KUB_support_stability = 100 }
+			multiply_variable = { KUB_support_stability = 0.30 }
+			set_variable = { KUB_support_stability_display = KUB_support_stability }
+			multiply_variable = { KUB_support_stability_display = 100 }
         }
     }
 }
+
 }

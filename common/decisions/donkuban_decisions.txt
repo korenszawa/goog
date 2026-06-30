@@ -1,3 +1,108 @@
+DON_chemical_state = {
+
+    DON_start_chemtrails = {
+        icon = decision_generic_operation
+        cost = 50
+        available = {
+            check_variable = { DON_chem_active_project = 0 }
+            NOT = { has_country_flag = DON_chemtrails_done }
+        }
+        fire_only_once = no
+        complete_effect = {
+            set_variable = { DON_chem_active_project = 1 }
+            set_variable = { DON_chem_progress = 0 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    DON_launch_chemical_project = {
+        icon = decision_generic_operation
+        available = { check_variable = { DON_chem_progress > 99 } }
+        cost = 0
+        complete_effect = {
+            add_ideas = DON_chemical_apparatus
+            # mark whichever project was active as permanently done, and clear the slot
+            if = {
+                limit = { check_variable = { DON_chem_active_project = 1 } }
+                set_country_flag = DON_chemtrails_done
+            }
+            else_if = {
+                limit = { check_variable = { DON_chem_active_project = 2 } }
+                set_country_flag = DON_pesticides_done
+            }
+            set_variable = { DON_chem_active_project = 0 }
+            set_variable = { DON_chem_progress = 0 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    DON_chemtrail_seed_atmosphere = {
+        icon = decision_generic_operation
+        cost = 30
+        days_re_enable = 20
+        visible = { check_variable = { DON_chem_active_project = 1 } }
+        available = { check_variable = { DON_chem_progress < 100 } }
+        complete_effect = {
+            add_to_variable = { DON_chem_progress = 15 }
+            clamp_variable = { var = DON_chem_progress min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    DON_chemtrail_dispersal_fleet = {
+        icon = decision_generic_air
+        cost = 40
+        days_re_enable = 30
+        visible = { check_variable = { DON_chem_active_project = 1 } }
+        available = { check_variable = { DON_chem_progress < 100 } }
+        complete_effect = {
+            add_to_variable = { DON_chem_progress = 25 }
+            clamp_variable = { var = DON_chem_progress min = 0 max = 100 }
+            add_stability = -0.02
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    DON_chemtrail_refine_compound = {
+        icon = decision_generic_operation
+        cost = 20
+        days_re_enable = 15
+        visible = { check_variable = { DON_chem_active_project = 1 } }
+        available = { check_variable = { DON_chem_progress < 100 } }
+        complete_effect = {
+            add_to_variable = { DON_chem_progress = 10 }
+            clamp_variable = { var = DON_chem_progress min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    DON_chemtrail_field_test = {
+        icon = decision_generic_operation
+        cost = 50
+        days_re_enable = 40
+        visible = { check_variable = { DON_chem_active_project = 1 } }
+        available = { check_variable = { DON_chem_progress < 100 } }
+        complete_effect = {
+            add_to_variable = { DON_chem_progress = 30 }
+            clamp_variable = { var = DON_chem_progress min = 0 max = 100 }
+            add_to_variable = { DON_public_awareness = 6 }
+            clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    DON_start_pesticides = {
+        icon = decision_generic_operation
+        cost = 50
+        available = {
+            check_variable = { DON_chem_active_project = 0 }
+            NOT = { has_country_flag = DON_pesticides_done }
+        }
+        complete_effect = {
+            set_variable = { DON_chem_active_project = 2 }
+            set_variable = { DON_chem_progress = 0 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
 DON_tripartite_council_category = {
 
 
@@ -627,8 +732,10 @@ DON_method_waterboarding = {
         complete_effect = {
             subtract_from_variable = { DON_raid_intel = 1 }
             clr_country_flag = DON_intel_waterboarding
-            # the sweep nets fresh prisoners and crushes a cell
-            add_to_variable = { DON_prisoners = 600 }
+            add_to_variable = { 
+				var = DON_prisoners 
+				value = 800 
+				tooltip = "We gain 800 prisoners."}
             clamp_variable = { var = DON_prisoners min = 0 max = DON_prison_capacity }
             subtract_from_variable = { DON_ukrainian_hawkishness = 4 }
             subtract_from_variable = { DON_russian_hawkishness = 4 }
@@ -645,17 +752,39 @@ DON_method_lsd = {
         available = { check_variable = { DON_prisoners > 0 } }
         cost = 45
         days_re_enable = 30
-        complete_effect = {
-            subtract_from_variable = { DON_ukrainian_hawkishness = 12 }
-            subtract_from_variable = { DON_russian_hawkishness = 12 }
-            subtract_from_variable = { DON_cossack_hawkishness = 12 }
+        remove_effect = {
+			random_list = {
+				34 = {
+					add_to_variable = {
+						var = DON_ukrainian_hawkishness
+						value = -10
+						tooltip = UKR_subtract_10_to_H_typ
+					}
+				}
+				33 = {
+					add_to_variable = {
+						var = DON_russian_hawkishness
+						value = -10
+						tooltip = RUS_subtract_10_to_H_typ
+					}
+				}
+				33 = {
+					add_to_variable = {
+						var = DON_cossack_hawkishness
+						value = -10
+						tooltip = CSK_subtract_10_to_H_typ
+					}
+				}
+			}
             clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
             clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
             clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
-            # chemical interrogation pulls out whole networks: more intel per session
-            add_to_variable = { DON_raid_intel = 2 }
+            add_to_variable = { 
+				var = DON_raid_intel 
+				value = 2 
+				tooltip = "We gain 2 points of Raid Intel."
+				}
             set_country_flag = { flag = DON_intel_lsd days = 45 }
-            # the program is costly to run
             add_stability = -0.03
         }
         ai_will_do = { factor = 0 }
@@ -670,8 +799,10 @@ DON_method_lsd = {
         complete_effect = {
             subtract_from_variable = { DON_raid_intel = 2 }
             clr_country_flag = DON_intel_lsd
-            # a network-wide rollup: mass arrests and a real blow to unrest
-            add_to_variable = { DON_prisoners = 1200 }
+            add_to_variable = { 
+				var = DON_prisoners 
+				value = 1500 
+				tooltip = "We gain 1500 prisoners."}
             clamp_variable = { var = DON_prisoners min = 0 max = DON_prison_capacity }
             subtract_from_variable = { DON_ukrainian_hawkishness = 8 }
             subtract_from_variable = { DON_russian_hawkishness = 8 }
@@ -766,7 +897,7 @@ DON_summary_executions = {
         }
         ai_will_do = { factor = 1 }
     }
-DON_mock_trials = {
+DON_show_trials = {
         icon = decision_generic_political_discourse
         visible = { has_completed_focus = DON_no_blindfold }
         available = { check_variable = { DON_prisoners > 9 } }

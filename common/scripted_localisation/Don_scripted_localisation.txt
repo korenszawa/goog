@@ -135,7 +135,102 @@ defined_text = {
     text = { trigger = { check_variable = { KUB_economy_monthly_growth > 0 } } localization_key = KUB_growth_positive }
     text = { trigger = { check_variable = { KUB_economy_monthly_growth = 0 } } localization_key = KUB_growth_zero }
     text = { trigger = { check_variable = { KUB_economy_monthly_growth < 0 } } localization_key = KUB_growth_negative }
-}defined_text = {
+}
+defined_text = {
+    name = GetKUBSupSocialist
+    text = {
+        trigger = { check_variable = { KUB_sup_socialist < 34 } }
+        localization_key = KUB_sup_socialist_red
+    }
+    text = {
+        trigger = { check_variable = { KUB_sup_socialist < 61 } }
+        localization_key = KUB_sup_socialist_yellow
+    }
+    text = {
+        trigger = { check_variable = { KUB_sup_socialist < 91 } }
+        localization_key = KUB_sup_socialist_teal
+    }
+    text = {
+        localization_key = KUB_sup_socialist_green
+    }
+}
+defined_text = {
+    name = GetKUBSupUnitedDem
+    text = {
+        trigger = { check_variable = { KUB_sup_united_dem < 34 } }
+        localization_key = KUB_sup_united_dem_red
+    }
+    text = {
+        trigger = { check_variable = { KUB_sup_united_dem < 61 } }
+        localization_key = KUB_sup_united_dem_yellow
+    }
+    text = {
+        trigger = { check_variable = { KUB_sup_united_dem < 91 } }
+        localization_key = KUB_sup_united_dem_teal
+    }
+    text = {
+        localization_key = KUB_sup_united_dem_green
+    }
+}
+
+defined_text = {
+    name = GetKUBSupPeoplesFreedom
+    text = {
+        trigger = { check_variable = { KUB_sup_peoples_freedom < 34 } }
+        localization_key = KUB_sup_peoples_freedom_red
+    }
+    text = {
+        trigger = { check_variable = { KUB_sup_peoples_freedom < 61 } }
+        localization_key = KUB_sup_peoples_freedom_yellow
+    }
+    text = {
+        trigger = { check_variable = { KUB_sup_peoples_freedom < 91 } }
+        localization_key = KUB_sup_peoples_freedom_teal
+    }
+    text = {
+        localization_key = KUB_sup_peoples_freedom_green
+    }
+}
+
+defined_text = {
+    name = GetKUBSupLineitsy
+    text = {
+        trigger = { check_variable = { KUB_sup_lineitsy < 34 } }
+        localization_key = KUB_sup_lineitsy_red
+    }
+    text = {
+        trigger = { check_variable = { KUB_sup_lineitsy < 61 } }
+        localization_key = KUB_sup_lineitsy_yellow
+    }
+    text = {
+        trigger = { check_variable = { KUB_sup_lineitsy < 91 } }
+        localization_key = KUB_sup_lineitsy_teal
+    }
+    text = {
+		trigger = { check_variable = { KUB_sup_lineitsy > 91 } }
+        localization_key = KUB_sup_lineitsy_green
+    }
+}
+
+defined_text = {
+    name = GetKUBSupOurHomeland
+    text = {
+        trigger = { check_variable = { KUB_sup_our_homeland < 34 } }
+        localization_key = KUB_sup_our_homeland_red
+    }
+    text = {
+        trigger = { check_variable = { KUB_sup_our_homeland < 61 } }
+        localization_key = KUB_sup_our_homeland_yellow
+    }
+    text = {
+        trigger = { check_variable = { KUB_sup_our_homeland < 91 } }
+        localization_key = KUB_sup_our_homeland_teal
+    }
+    text = {
+        localization_key = KUB_sup_our_homeland_green
+    }
+}
+defined_text = {
     name = GetDONPlungeWealth
     text = {
         trigger = { has_country_flag = DON_descent_active }
@@ -157,4 +252,10 @@ defined_text = {
         trigger = { NOT = { has_country_flag = DON_descent_active } }
         localization_key = DON_plunge_meter_recon
     }
+}
+defined_text = {
+    name = GetDONChemStatus
+    text = { trigger = { check_variable = { DON_chem_active_project = 1 } } localization_key = DON_chem_status_chemtrails }
+    text = { trigger = { check_variable = { DON_chem_active_project = 2 } } localization_key = DON_chem_status_pesticides }
+    text = { trigger = { check_variable = { DON_chem_active_project = 0 } } localization_key = DON_chem_status_none }
 }

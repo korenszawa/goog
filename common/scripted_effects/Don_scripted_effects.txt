@@ -67,3 +67,21 @@ KUB_apply_economy_stage = {
     if = { limit = { check_variable = { KUB_economy_stage = 2 } } add_ideas = KUB_economy_down }
     if = { limit = { check_variable = { KUB_economy_stage = 1 } } add_ideas = KUB_economy_poverty }
 }
+KUB_normalize_popularities = {
+    set_variable = { KUB_pop_sum = KUB_pop_socialist }
+    add_to_variable = { KUB_pop_sum = KUB_pop_united_dem }
+    add_to_variable = { KUB_pop_sum = KUB_pop_peoples_freedom }
+    add_to_variable = { KUB_pop_sum = KUB_pop_lineitsy }
+    add_to_variable = { KUB_pop_sum = KUB_pop_our_homeland }
+	
+    divide_variable = { KUB_pop_socialist = KUB_pop_sum }
+    multiply_variable = { KUB_pop_socialist = 100 }
+    divide_variable = { KUB_pop_united_dem = KUB_pop_sum }
+    multiply_variable = { KUB_pop_united_dem = 100 }
+    divide_variable = { KUB_pop_peoples_freedom = KUB_pop_sum }
+    multiply_variable = { KUB_pop_peoples_freedom = 100 }
+    divide_variable = { KUB_pop_lineitsy = KUB_pop_sum }
+    multiply_variable = { KUB_pop_lineitsy = 100 }
+    divide_variable = { KUB_pop_our_homeland = KUB_pop_sum }
+    multiply_variable = { KUB_pop_our_homeland = 100 }
+}

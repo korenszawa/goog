@@ -1,3 +1,16 @@
+KUB_political_sphere = {
+    icon = generic_political
+    visible_when_empty = yes
+    visible = { 
+		original_tag = KUB 
+		has_country_flag = KUB_russian_uni
+	}
+	allowed = {
+		original_tag = KUB 
+		has_country_flag = KUB_russian_uni
+	}
+    priority = 1001
+}
 KUB_constructing_russia = {
 	icon = generic_political
 

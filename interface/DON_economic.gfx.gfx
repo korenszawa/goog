@@ -59,4 +59,13 @@ spriteTypes = {
         name = "GFX_DON_novorossiysk_layout_selected"
         texturefile = "gfx/interface/DON_novorossiysk_layout_selected.dds"
     }
+    progressbartype = {
+        name = "GFX_DON_chem_progressbar"
+        textureFile1 = "gfx/interface/DON_button_359x34.dds"
+        textureFile2 = "gfx/interface/button_359x34.dds"
+        size = { x = 359 y = 34 }
+        horizontal = yes
+        steps = 100
+    }
+
 }

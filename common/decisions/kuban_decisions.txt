@@ -1,3 +1,48 @@
+KUB_political_sphere = {
+
+# Court the Socialist-Revolutionaries: raises their support, shifts some popularity to them
+    KUB_court_socialists = {
+        icon = decision_generic_political_discourse
+        cost = 40
+        days_re_enable = 30
+		days_remove = 25
+        remove_effect = {
+            add_to_variable = { KUB_sup_socialist = 5 }
+            clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+            add_to_variable = { KUB_pop_socialist = 3 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Rally Our Homeland (the right-wing bloc): raises their support and popularity
+    KUB_rally_our_homeland = {
+        icon = decision_generic_operation
+        cost = 40
+        days_re_enable = 30
+		days_remove = 25
+        remove_effect = {
+            add_to_variable = { KUB_sup_our_homeland = 5 }
+            clamp_variable = { var = KUB_sup_our_homeland min = 0 max = 100 }
+            add_to_variable = { KUB_pop_our_homeland = 3 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Promote the Lineitsy program directly: grows the ruling party's popularity
+    KUB_promote_rejuvenation = {
+        icon = decision_generic_political_discourse
+        cost = 50
+        days_re_enable = 25
+		days_remove = 25
+        remove_effect = {
+            add_to_variable = { KUB_pop_lineitsy = 5 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
 KUB_constructing_russia = {
 
 	KUB_rally_the_men = {

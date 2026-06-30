@@ -155,3 +155,19 @@ scripted_gui = {
         }
     }
 }
+scripted_gui = {
+    DON_chem_progress_gui = {
+        context_type = decision_category
+        window_name = "DON_chem_progress_window"
+
+        visible = {
+            check_variable = { DON_chem_active_project > 0 }
+        }
+
+        properties = {
+            DON_chem_bar = {
+                frame = DON_chem_progress
+            }
+        }
+    }
+}

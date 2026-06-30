@@ -1,0 +1,23 @@
+guiTypes = {
+    containerWindowType = {
+        name = "DON_chem_progress_window"
+        position = { x = 10 y = 10 }
+        size = { width = 380 height = 70 }
+
+        instantTextBoxType = {
+            name = "DON_chem_label"
+            position = { x = 0 y = 0 }
+            font = "hoi4_typewriter16"
+            text = "DON_chem_bar_label"
+            maxWidth = 359
+            maxHeight = 20
+            format = left
+        }
+
+        iconType = {
+            name = "DON_chem_bar"
+            position = { x = 0 y = 26 }
+            spriteType = "GFX_DON_chem_progressbar"
+        }
+    }
+}

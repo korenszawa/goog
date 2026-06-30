@@ -1,24 +1,18 @@
-DON_tripartite_council_category = {
-	icon = generic_political
-
-	picture = GFX_decision_cat_picture_DON_tripartite_council
-	visible_when_empty = yes
+DON_chemical_state = {
+    icon = generic_political
+    visible_when_empty = yes
+    visible = {
+        original_tag = DON
+        has_completed_focus = DON_wind_colder
+		has_cosmetic_tag = DON_rostovkrasnodar
+    }
 	allowed = {
 		original_tag = DON
-			NOT = {
-			has_cosmetic_tag = DON_rostovkrasnodar
-			}
+		has_completed_focus = DON_wind_colder
+		has_cosmetic_tag = DON_rostovkrasnodar
 	}
-
-	visible = {
-		original_tag = DON
-		NOT = { has_country_flag = DON_council_collapsed }
-			NOT = {
-			has_cosmetic_tag = DON_rostovkrasnodar
-			}
-	}
-
-	priority = 1000
+    priority = 1001
+	scripted_gui = DON_chem_progress_gui
 }
 DON_apotheosis_category = {
 	icon = generic_political
@@ -76,6 +70,28 @@ DON_plunge_category = {
 	}
 
 	priority = 999
+}
+DON_tripartite_council_category = {
+	icon = generic_political
+
+	picture = GFX_decision_cat_picture_DON_tripartite_council
+	visible_when_empty = yes
+	allowed = {
+		original_tag = DON
+			NOT = {
+			has_cosmetic_tag = DON_rostovkrasnodar
+			}
+	}
+
+	visible = {
+		original_tag = DON
+		NOT = { has_country_flag = DON_council_collapsed }
+			NOT = {
+			has_cosmetic_tag = DON_rostovkrasnodar
+			}
+	}
+
+	priority = 997
 }
 DON_bills_category = {
 	icon = generic_political

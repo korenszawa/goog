@@ -939,16 +939,18 @@ KUB_scorched_earth = {
 }
 KUB_russian_zeal_modifier = {
     enable = { always = yes }
-    icon = GFX_idea_generic_political_support
     army_morale_factor = var:KUB_russian_zeal_bonus
     breakthrough_factor = var:KUB_russian_zeal_bonus
     coordination_bonus = var:KUB_russian_zeal_bonus
 }
 KUB_literacy_research_modifier = {
     enable = { always = yes }
-    icon = GFX_idea_generic_research_bonus
     research_speed_factor = var:KUB_literacy_research_bonus
 	consumer_goods_expected_value = KUB_literacy_consumergoods
+}
+KUB_political_support = {
+    enable = { always = yes }
+    stability_factor = var:KUB_support_stability
 }
 DON_plunge_modifier = {
     enable = { always = yes }
@@ -957,7 +959,6 @@ DON_plunge_modifier = {
     industrial_capacity_factory = DON_plunge_ind
     production_factory_max_efficiency_factor = DON_plunge_eff
 }
-# Reconstruction-phase economy. Debuffs scale with how wrecked you still are.
 DON_market_devours_itself = {
     enable = { always = yes }
     icon = GFX_idea_generic_economic_crisis
@@ -973,7 +974,6 @@ DON_market_devours_itself = {
     trade_opinion_factor = DON_mkt_trade
 }
 
-# Descent-phase economy. Mix of suffocation (debuffs) and parasitism (buffs), both intensifying as you strip.
 DON_bloodsucking_suffocating = {
     enable = { always = yes }
     icon = GFX_idea_generic_economic_crisis

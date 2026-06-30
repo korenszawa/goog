@@ -3776,8 +3776,20 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
-		}
+			custom_effect_tooltip = "0.5% stability is awarded for making one Bureaucrat loyal. 1.5% stability is awared but 15 political power is taken when one Bureaucrat disappears."
+					add_to_variable = {
+						var = DON_bureaucrats_disloyal
+						value = -1
+						tooltip = DON_disloyal_less1_tph
+					}
+					add_to_variable = {
+						var = DON_bureaucrats_disappeared
+						value = 1
+						tooltip = DON_disappeared_1_tph
+					}
+					add_stability = 0.015
+					add_political_power = -15
+				}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
@@ -3815,7 +3827,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_extinguishing_tt
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3835,6 +3847,8 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			set_variable = { DON_chem_active_project = 0 }  
+			set_variable = { DON_chem_progress = 0 }    
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4106,6 +4120,8 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_hellisntfullyet_tt
+			add_stability= 0.02
+			add_political_power = 30
 			add_days_mission_timeout = {
 				mission = DON_awareness_creep
 				days = 10
@@ -4602,7 +4618,17 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_noblindfold_tt
+			add_to_variable = {
+				var = DON_public_awareness
+				value = -3
+				tooltip = DON_publicawareness_less3_tph
+			}
+			add_to_variable = {
+				var = DON_public_concern
+				value = -3
+				tooltip = DON_publicconcern_less3_tph
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4622,7 +4648,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_darker_tt
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4919,7 +4945,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = final_focus_tooltip
 		}
 ai_will_do = {	factor = 1	}
 	}
