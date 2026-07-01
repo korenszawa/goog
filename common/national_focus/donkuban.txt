@@ -3808,7 +3808,14 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			add_political_power = 30
+			custom_effect_tooltip = DON_bastards_tt
+			add_ideas = DON_work_overtime_idea
+			add_to_variable = {
+				var = DON_public_concern
+				value = -2
+				tooltip = DON_publicconcern_less2_tph
+				}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3892,6 +3899,7 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			add_ideas = DON_serve_you_idea
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3911,6 +3919,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			swap_ideas = {
+				remove_idea = DON_serve_you_idea
+				add_idea = DON_serve_you_idea1
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3950,6 +3962,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			swap_ideas = {
+				remove_idea = DON_serve_you_idea1
+				add_idea = DON_megacorps_idea
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3988,6 +4004,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			swap_ideas = {
+				remove_idea = DON_megacorps_idea
+				add_idea = DON_megacorps_idea1
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4008,6 +4028,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			swap_ideas = {
+				remove_idea = DON_megacorps_idea1
+				add_idea = DON_megacorps_idea2
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4028,6 +4052,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			swap_ideas = {
+				remove_idea = DON_megacorps_idea2
+				add_idea = DON_megacorps_idea3
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4173,7 +4201,12 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_dingyelevator_tt
+			add_to_variable = { DON_hawkishnesscreep_resistance = 1 }
+			add_days_mission_timeout = {
+				mission = DON_hawkishness_creep
+				days = 30
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4192,7 +4225,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			add_ideas = DON_police_force_idea
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4212,7 +4245,16 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_dontask_tt
+			add_days_mission_timeout = {
+				mission = DON_awareness_creep
+				days = 30
+			}
+			add_days_mission_timeout = {
+				mission = DON_concern_creep
+				days = 30
+			}
+			add_to_variable = { DON_awarenesscreep_resistance = 1 }
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4291,6 +4333,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			swap_ideas = {
+				remove_idea = DON_police_force_idea
+				add_idea = DON_police_force_idea1
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4309,7 +4355,16 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_powerforever_tt
+			add_to_variable = { DON_concerncreep_resistance = 1 }
+			custom_effect_tooltip = DON_dingyelevator_tt
+			add_to_variable = { DON_hawkishnesscreep_resistance = 1 }
+			custom_effect_tooltip = DON_dontask_tt
+			add_to_variable = { DON_awarenesscreep_resistance = 1 }
+			swap_ideas = {
+				remove_idea = DON_police_force_idea1
+				add_idea = DON_hundred_hands
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4367,7 +4422,9 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			add_ideas = DON_the_harvest
+			add_war_support = 0.03
+			custom_effect_tooltip = DON_deathmarkets_tt
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4446,6 +4503,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			swap_ideas = {
+				remove_idea = DON_hundred_hands
+				add_idea = DON_hundred_hands1
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4504,6 +4565,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			swap_ideas = {
+				remove_idea = DON_hundred_hands1
+				add_idea = DON_hundred_hands2
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4580,7 +4645,11 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			add_political_power = 100
+			add_stability = 0.05
+			add_war_support = 0.05
+			custom_effect_tooltip = DON_powerforever_tt
+			add_to_variable = { DON_concerncreep_resistance = 1 }
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4667,7 +4736,12 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_political_power = 50
 			custom_effect_tooltip = DON_timesup_tt
+			add_timed_idea = {
+				idea = DON_reconstruction_fervour_idea
+				days = 180
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4904,6 +4978,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			swap_ideas = {
+				remove_idea = DON_hundred_hands2
+				add_idea = DON_hundred_hands3
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4926,6 +5004,10 @@ ai_will_do = {	factor = 1	}
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = DON_apotheosis_tt
+			swap_ideas = {
+				remove_idea = DON_hundred_hands2
+				add_idea = DON_hundred_hands3
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}

@@ -1,46 +1,388 @@
 KUB_political_sphere = {
-
-# Court the Socialist-Revolutionaries: raises their support, shifts some popularity to them
-    KUB_court_socialists = {
+    KUB_view_toggle_sr = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 0
+        complete_effect = {
+            set_country_flag = KUB_view_sr
+            clr_country_flag = KUB_view_udp
+            clr_country_flag = KUB_view_pfp
+            clr_country_flag = KUB_view_prp
+            clr_country_flag = KUB_view_oh
+        }
+        ai_will_do = { factor = 4 }
+    }
+    KUB_view_toggle_udp = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 0
+        complete_effect = {
+            set_country_flag = KUB_view_udp
+            clr_country_flag = KUB_view_sr
+            clr_country_flag = KUB_view_pfp
+            clr_country_flag = KUB_view_prp
+            clr_country_flag = KUB_view_oh
+        }
+        ai_will_do = { factor = 4 }
+    }
+    KUB_view_toggle_pfp = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 0
+        complete_effect = {
+            set_country_flag = KUB_view_pfp
+            clr_country_flag = KUB_view_sr
+            clr_country_flag = KUB_view_udp
+            clr_country_flag = KUB_view_prp
+            clr_country_flag = KUB_view_oh
+        }
+        ai_will_do = { factor = 4 }
+    }
+    KUB_view_toggle_prp = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 0
+        complete_effect = {
+            set_country_flag = KUB_view_prp
+            clr_country_flag = KUB_view_sr
+            clr_country_flag = KUB_view_udp
+            clr_country_flag = KUB_view_pfp
+            clr_country_flag = KUB_view_oh
+        }
+        ai_will_do = { factor = 4 }
+    }
+    KUB_view_toggle_oh = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 0
+        complete_effect = {
+            set_country_flag = KUB_view_oh
+            clr_country_flag = KUB_view_sr
+            clr_country_flag = KUB_view_udp
+            clr_country_flag = KUB_view_pfp
+            clr_country_flag = KUB_view_prp
+        }
+        ai_will_do = { factor = 4 }
+    }
+    KUB_sr_land_redistribution = {
         icon = decision_generic_political_discourse
         cost = 40
-        days_re_enable = 30
-		days_remove = 25
+        fire_only_once = no
+        days_remove = 35
+		visible = { has_country_flag = KUB_view_sr }
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+        complete_effect = { set_country_flag = KUB_party_action_active }
         remove_effect = {
-            add_to_variable = { KUB_sup_socialist = 5 }
-            clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
-            add_to_variable = { KUB_pop_socialist = 3 }
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_socialist value = 4 tooltip = KUB_pop_sr_up_tt }
             KUB_normalize_popularities = yes
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_sr_court_soviet_sympathizers = {
+        icon = decision_generic_political_discourse
+        cost = 35
+        fire_only_once = no
+        days_remove = 30
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_sr }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_sup_socialist value = 5 tooltip = KUB_sup_sr_up_tt }
+            clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_sr_subsidize_communes = {
+        icon = decision_generic_form_nation
+        cost = 45
+        fire_only_once = no
+        days_remove = 40
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_sr }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_socialist value = 2 tooltip = KUB_pop_sr_up_tt }
+            add_to_variable = { var = KUB_sup_socialist value = 3 tooltip = KUB_sup_sr_up_tt }
+            clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_sr_rehabilitate_revolutionaries = {
+        icon = decision_generic_political_discourse
+        cost = 30
+        fire_only_once = no
+        days_remove = 28
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_sr }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_sup_socialist value = 6 tooltip = KUB_sup_sr_up_tt }
+            clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 5 }
     }
 
-    # Rally Our Homeland (the right-wing bloc): raises their support and popularity
-    KUB_rally_our_homeland = {
+    KUB_udp_free_trade_networks = {
+        icon = decision_generic_form_nation
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_udp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_united_dem value = 4 tooltip = KUB_pop_udp_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_udp_reassure_middle_class = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        fire_only_once = no
+        days_remove = 42
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_udp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_united_dem value = 2 tooltip = KUB_pop_udp_up_tt }
+            add_to_variable = { var = KUB_sup_united_dem value = 3 tooltip = KUB_sup_udp_up_tt }
+            clamp_variable = { var = KUB_sup_united_dem min = 0 max = 100 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_udp_liberal_congress = {
+        icon = decision_generic_political_discourse
+        cost = 30
+        fire_only_once = no
+        days_remove = 30
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_udp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_sup_united_dem value = 6 tooltip = KUB_sup_udp_up_tt }
+            clamp_variable = { var = KUB_sup_united_dem min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_udp_expand_civil_liberties = {
+        icon = decision_generic_political_discourse
+        cost = 40
+        fire_only_once = no
+        days_remove = 36
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_udp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_united_dem value = 4 tooltip = KUB_pop_udp_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+
+    KUB_pfp_slash_bureaucracy = {
         icon = decision_generic_operation
         cost = 40
-        days_re_enable = 30
-		days_remove = 25
+        fire_only_once = no
+        days_remove = 33
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_pfp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
         remove_effect = {
-            add_to_variable = { KUB_sup_our_homeland = 5 }
-            clamp_variable = { var = KUB_sup_our_homeland min = 0 max = 100 }
-            add_to_variable = { KUB_pop_our_homeland = 3 }
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_peoples_freedom value = 4 tooltip = KUB_pop_pfp_up_tt }
             KUB_normalize_popularities = yes
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_pfp_champion_free_speech = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        fire_only_once = no
+        days_remove = 44
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_pfp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_peoples_freedom value = 2 tooltip = KUB_pop_pfp_up_tt }
+            add_to_variable = { var = KUB_sup_peoples_freedom value = 3 tooltip = KUB_sup_pfp_up_tt }
+            clamp_variable = { var = KUB_sup_peoples_freedom min = 0 max = 100 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_pfp_deregulate_markets = {
+        icon = decision_generic_form_nation
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_pfp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_peoples_freedom value = 4 tooltip = KUB_pop_pfp_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_pfp_court_minarchists = {
+        icon = decision_generic_political_discourse
+        cost = 30
+        fire_only_once = no
+        days_remove = 28
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_pfp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_sup_peoples_freedom value = 6 tooltip = KUB_sup_pfp_up_tt }
+            clamp_variable = { var = KUB_sup_peoples_freedom min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 5 }
     }
 
-    # Promote the Lineitsy program directly: grows the ruling party's popularity
-    KUB_promote_rejuvenation = {
+    KUB_prp_spread_populism = {
         icon = decision_generic_political_discourse
-        cost = 50
-        days_re_enable = 25
-		days_remove = 25
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_prp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
         remove_effect = {
-            add_to_variable = { KUB_pop_lineitsy = 5 }
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_lineitsy value = 4 tooltip = KUB_pop_prp_up_tt }
             KUB_normalize_popularities = yes
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_prp_celebrate_toppling_goliaths = {
+        icon = decision_generic_form_nation
+        cost = 35
+        fire_only_once = no
+        days_remove = 32
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_prp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_lineitsy value = 5 tooltip = KUB_pop_prp_up_tt }
+            KUB_normalize_popularities = yes
+			add_war_support = 0.02
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_prp_mobilize_movement = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        fire_only_once = no
+        days_remove = 38
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_prp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_lineitsy value = 3 tooltip = KUB_pop_prp_up_tt }
+            add_political_power = 25
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_prp_enshrine_russian_values = {
+        icon = decision_generic_form_nation
+        cost = 50
+        fire_only_once = no
+        days_remove = 50
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_prp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_lineitsy value = 4 tooltip = KUB_pop_prp_up_tt }
+            add_stability = 0.02
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+
+    KUB_oh_rally_under_tricolor = {
+        icon = decision_generic_operation
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_oh }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_our_homeland value = 4 tooltip = KUB_pop_oh_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_oh_appeal_to_nationalists = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        fire_only_once = no
+        days_remove = 40
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_oh }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_our_homeland value = 2 tooltip = KUB_pop_oh_up_tt }
+            add_to_variable = { var = KUB_sup_our_homeland value = 3 tooltip = KUB_sup_oh_up_tt }
+            clamp_variable = { var = KUB_sup_our_homeland min = 0 max = 100 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_oh_fund_patriotic_press = {
+        icon = decision_generic_political_discourse
+        cost = 30
+        fire_only_once = no
+        days_remove = 28
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_oh }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_sup_our_homeland value = 6 tooltip = KUB_sup_oh_up_tt }
+            clamp_variable = { var = KUB_sup_our_homeland min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_oh_promise_superpower_status = {
+        icon = decision_generic_form_nation
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_oh }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_our_homeland value = 4 tooltip = KUB_pop_oh_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
     }
 }
 KUB_constructing_russia = {
@@ -472,7 +814,7 @@ KUB_educationmaxxing = {
 				tooltip = "Adds +5% to Expected Consumer Goods"
 			}	
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 5 }
     }
 
     KUB_scholarly_republic = {
@@ -490,7 +832,7 @@ KUB_educationmaxxing = {
 				tooltip = "Adds +5% to Expected Consumer Goods"
 			}	
         }
-        ai_will_do = { factor = 0 }
+        ai_will_do = { factor = 5 }
     }
 }
 KUB_walking_the_tightrope = {

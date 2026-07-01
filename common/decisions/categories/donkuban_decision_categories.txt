@@ -1,6 +1,7 @@
 DON_chemical_state = {
     icon = generic_political
     visible_when_empty = yes
+	scripted_gui = DON_chem_progress_gui
     visible = {
         original_tag = DON
         has_completed_focus = DON_wind_colder
@@ -12,7 +13,6 @@ DON_chemical_state = {
 		has_cosmetic_tag = DON_rostovkrasnodar
 	}
     priority = 1001
-	scripted_gui = DON_chem_progress_gui
 }
 DON_apotheosis_category = {
 	icon = generic_political

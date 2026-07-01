@@ -61,11 +61,13 @@ spriteTypes = {
     }
     progressbartype = {
         name = "GFX_DON_chem_progressbar"
-        textureFile1 = "gfx/interface/DON_button_359x34.dds"
-        textureFile2 = "gfx/interface/button_359x34.dds"
+        textureFile1 = "gfx/interface/button_359x34.dds"
+        textureFile2 = "gfx/interface/DON_button_359x34.dds"
+		color = { 22 22 22 }
+		colortwo = { 211 17 29 }
         size = { x = 359 y = 34 }
         horizontal = yes
         steps = 100
+		
     }
-
 }

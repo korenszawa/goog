@@ -394,7 +394,7 @@ DON_perfect_the_apparatus = {
 						value = 1
 						tooltip = DON_loyal_1_tph
 					}
-					add_stabiity = 0.01
+					add_stability = 0.01
 				}
 				25 = {
 					add_stability = -0.01
@@ -404,25 +404,212 @@ DON_perfect_the_apparatus = {
 			}
 		}
 	}
+
+		DON_inflate_paperwork = {
+			icon = generic_political
+
+			allowed = {
+				original_tag = DON
+			}
+			available = {
+				has_completed_focus = DON_bastards
+			}
+			visible = {
+				original_tag = DON
+				has_completed_focus = DON_bastards
+			}
+			days_remove = 75
+			fire_only_once  = yes
+
+		cost = 30
+			modifier = {
+				political_power_gain = -0.05
+			}
+		remove_effect = {
+			if = {
+				limit = {
+					has_idea = DON_work_overtime_idea
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea
+					add_idea = DON_work_overtime_idea1
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea1
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea1
+					add_idea = DON_work_overtime_idea2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea2
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea2
+					add_idea = DON_work_overtime_idea3
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea3
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea3
+					add_idea = DON_work_overtime_idea4
+				}
+			}
+		}
+	}
+		DON_work_for_you = {
+			icon = generic_political
+
+			allowed = {
+				original_tag = DON
+			}
+			available = {
+				has_completed_focus = DON_bastards
+			}
+			visible = {
+				original_tag = DON
+				has_completed_focus = DON_bastards
+			}
+			days_remove = 65
+			fire_only_once  = yes
+
+		cost = 40
+			modifier = {
+				political_power_gain = -0.1
+			}
+		remove_effect = {
+			if = {
+				limit = {
+					has_idea = DON_work_overtime_idea
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea
+					add_idea = DON_work_overtime_idea1
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea1
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea1
+					add_idea = DON_work_overtime_idea2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea2
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea2
+					add_idea = DON_work_overtime_idea3
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea3
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea3
+					add_idea = DON_work_overtime_idea4
+				}
+			}
+		}
+	}
+		DON_redefine_meritocracy = {
+			icon = generic_political
+
+			allowed = {
+				original_tag = DON
+			}
+			available = {
+				has_completed_focus = DON_bastards
+			}
+			visible = {
+				original_tag = DON
+				has_completed_focus = DON_bastards
+			}
+			days_remove = 55
+			fire_only_once  = yes
+
+		cost = 50
+			modifier = {
+				political_power_gain = -0.15
+			}
+		remove_effect = {
+			add_stability = -0.02
+			if = {
+				limit = {
+					has_idea = DON_work_overtime_idea
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea
+					add_idea = DON_work_overtime_idea1
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea1
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea1
+					add_idea = DON_work_overtime_idea2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea2
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea2
+					add_idea = DON_work_overtime_idea3
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea3
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea3
+					add_idea = DON_work_overtime_idea4
+				}
+			}
+		}
+	}
 }
 DON_calamity_category = {
-    DON_awareness_creep = {
-        icon = GFX_decision_category_eng_organize_the_blackshirts
-        activation = { has_completed_focus = DON_calamity}
+		DON_awareness_creep = {
+        icon = GFX_decision_category_generic_political_actions
+        activation = { has_completed_focus = DON_calamity }
         is_good = no
         selectable_mission = no
         available = { always = no }
         days_mission_timeout = 25
-        timeout_effect = {
-			add_to_variable = {
-				var = DON_public_awareness
-				value = 4
-				tooltip = DON_publicawareness_more4_tph
-			}
-            clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
-            activate_mission = DON_awareness_creep
-        }
-        ai_will_do = { factor = 1 }
+		timeout_effect = {
+            set_temp_variable = { creep_amount = 5 }
+            subtract_from_temp_variable = { creep_amount = DON_awarenesscreep_resistance }
+            if = {
+                limit = { check_variable = { creep_amount > 0 } }
+                add_to_variable = {
+                    var = DON_public_awareness
+                    value = creep_amount
+                    tooltip = DON_awareness_creep_tt
+                }
+                clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+            }
+            if = {
+                limit = { check_variable = { DON_awarenesscreep_resistance < 5 } }
+                activate_mission = DON_awareness_creep
+            }
+        }	
+        ai_will_do = { factor = 0 }
 		priority = 99
     }
 
@@ -433,14 +620,22 @@ DON_calamity_category = {
         selectable_mission = no
         available = { always = no }
         days_mission_timeout = 21
-        timeout_effect = {
-			add_to_variable = {
-				var = DON_public_concern
-				value = 5
-				tooltip = DON_publicconcern_more5_tph
-			}
-            clamp_variable = { var = DON_public_concern min = 0 max = 100 }
-            activate_mission = DON_concern_creep
+		timeout_effect = {
+            set_temp_variable = { creep_amount = 5 }
+            subtract_from_temp_variable = { creep_amount = DON_concerncreep_resistance }
+            if = {
+                limit = { check_variable = { creep_amount > 0 } }
+                add_to_variable = {
+                    var = DON_public_concern
+                    value = creep_amount
+                    tooltip = DON_concern_creep_tt
+                }
+                clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+            }
+            if = {
+                limit = { check_variable = { DON_concerncreep_resistance < 5 } }
+                activate_mission = DON_concern_creep
+            }
         }
         ai_will_do = { factor = 1 }
 		priority = 98
@@ -453,34 +648,42 @@ DON_calamity_category = {
         selectable_mission = no
         available = { always = no }
         days_mission_timeout = 15
-        timeout_effect = {
-            random_list = {
-                33 = {
-					add_to_variable = {
-						var = DON_ukrainian_hawkishness
-						value = 7
-						tooltip = UKR_add_7_to_H_typ
-						}
-                    clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
-                }
-                33 = {
-					add_to_variable = {
-						var = DON_russian_hawkishness
-						value = 7
-						tooltip = RUS_add_7_to_H_typ
-						}
-                    clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
-                }
-                34 = {
-					add_to_variable = {
-						var = DON_cossack_hawkishness
-						value = 7
-						tooltip = CSK_add_7_to_H_typ
-						}
-                    clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+		timeout_effect = {
+            set_temp_variable = { creep_amount = 8 }
+            subtract_from_temp_variable = { creep_amount = DON_hawkishnesscreep_resistance }
+            if = {
+                limit = { check_variable = { creep_amount > 0 } }
+                random_list = {
+                    33 = {
+                        add_to_variable = {
+                            var = DON_ukrainian_hawkishness
+                            value = creep_amount
+                            tooltip = DON_hawkishness_creep_tt
+                        }
+                        clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
+                    }
+                    33 = {
+                        add_to_variable = {
+                            var = DON_russian_hawkishness
+                            value = creep_amount
+                            tooltip = DON_hawkishness_creep_tt
+                        }
+                        clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
+                    }
+                    34 = {
+                        add_to_variable = {
+                            var = DON_cossack_hawkishness
+                            value = creep_amount
+                            tooltip = DON_hawkishness_creep_tt
+                        }
+                        clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
+                    }
                 }
             }
-            activate_mission = DON_hawkishness_creep
+            if = {
+                limit = { check_variable = { DON_hawkishnesscreep_resistance < 5 } }
+                activate_mission = DON_hawkishness_creep
+            }
         }
         ai_will_do = { factor = 1 }
 		
@@ -539,6 +742,35 @@ DON_calamity_category = {
 				var = DON_prison_capacity
 				value = 1000
 				tooltip = DON_prisoncapacity_1000_tph
+			}
+        }
+        ai_will_do = { factor = 1}
+    }
+    DON_build_panopticon = {
+        icon = decision_generic_construction
+        cost = 75
+        days_re_enable = 120
+		fire_only_once = no
+		days_remove = 90
+		available = {
+			has_completed_focus = DON_hell_isnt_full_yet
+		}
+		visible = {
+			has_completed_focus = DON_hell_isnt_full_yet
+		}
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+        remove_effect = {
+			add_to_variable = {
+				var = DON_prison_count
+				value = 1
+				tooltip = "We gain 1 new Prison"
+			}
+			add_to_variable = {
+				var = DON_prison_capacity
+				value = 3000
+				tooltip = DON_prisoncapacity_3000_tph
 			}
         }
         ai_will_do = { factor = 1}

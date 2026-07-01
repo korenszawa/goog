@@ -1113,19 +1113,19 @@ country_event = {
 			hidden_effect = {
 				load_focus_tree = donkuban_typhon_focus
 
-				# clamp hawkishness after the additions above
+				#newhawkishness
 				clamp_variable = { var = DON_ukrainian_hawkishness min = 0 max = 100 }
 				clamp_variable = { var = DON_russian_hawkishness min = 0 max = 100 }
 				clamp_variable = { var = DON_cossack_hawkishness min = 0 max = 100 }
 
-				# --- Typhon meter starting values ---
+				#startingvalues
 				set_variable = { DON_public_awareness = 5 }
 				set_variable = { DON_public_concern = 85 }
 				set_variable = { DON_bureaucrats_disloyal = 40 }
 				set_variable = { DON_bureaucrats_loyal = 0 }
 				set_variable = { DON_bureaucrats_disappeared = 0 }
 
-				# --- PLUNGE / economy state ---
+				#plunge
 				set_variable = { DON_plunge_depth = 0 }
 				set_variable = { DON_extraction_wealth = 0 }
 				set_variable = { DON_plunge_severity = 0 }
@@ -1176,6 +1176,11 @@ country_event = {
 				set_variable = { DON_prisoners = 0 }
 				set_variable = { DON_prison_capacity = 1000 }
 				set_variable = { DON_prison_count = 1 }
+				
+				#creepresistance
+				set_variable = { DON_awarenesscreep_resistance = 0 }
+				set_variable = { DON_concerncreep_resistance = 0 }
+				set_variable = { DON_hawkishnesscreep_resistance = 0 }
 			}
 		}
 }

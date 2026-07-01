@@ -27,6 +27,12 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
+	name = "GFX_decision_category_picture_kremlin"
+	texturefile = "gfx/interface/decisions/KUB/decision_category_picture_kremlin.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
 	name = "GFX_focus_YAK_american_recognition"
 	texturefile = "gfx/interface/goals/focus_YAK_america_recognition.dds"			
 	}
