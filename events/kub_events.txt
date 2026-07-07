@@ -458,7 +458,7 @@ country_event = {
 	id = kub_event.100
 	title = kub_event.100.t
 	desc = kub_event.100.d
-	picture = GFX_report_event_generic_focus_rally
+	picture = GFX_report_event_canada_patriation
 
 
 	is_triggered_only = yes
@@ -467,10 +467,15 @@ country_event = {
 	
 	option = {
 		name = "And now, to rebuild."
+		set_capital = {state = 219}
+		all_owned_state = {
+			add_core_of = KUB
+		}
 		set_country_flag = KUB_russian_uni
 		add_ideas = KUB_extreme_anti_war
 		add_ideas = KUB_economic_integration
 		add_ideas = KUB_extended_administration
+		set_cosmetic_tag = KUB_russia_lineitsy
 		add_ideas = civilian_economy
 		add_ideas = disarmed_nation
 		add_stability = -0.15
@@ -488,6 +493,19 @@ country_event = {
 		set_variable = { KUB_sup_our_homeland = 63.2 }
 
 		set_variable = { KUB_total_support = 0 }
+		custom_effect_tooltip = new_focus_tooltip
+		custom_effect_tooltip = new_decisions_tooltip
+		set_variable = { KUB_econ_axis = 50 }    
+		set_variable = { KUB_dissatisfaction = 5 }
+		set_variable = { KUB_welfare = 40 }
+		set_variable = { KUB_education = 50 }
+		set_variable = { KUB_energy = 60 }
+		set_variable = { KUB_resources = 45 }
+		hidden_effect = {
+			load_focus_tree = russia_lineitsyfocus
+			add_dynamic_modifier = { modifier = KUB_economic_conditions }
+			add_dynamic_modifier = { modifier = KUB_economic_model }
+		}
 			ai_chance = {
 				base = 10
 			}

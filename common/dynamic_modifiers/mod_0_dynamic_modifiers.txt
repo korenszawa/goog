@@ -952,6 +952,39 @@ KUB_political_support = {
     enable = { always = yes }
     stability_factor = var:KUB_support_stability
 }
+KUB_economic_model = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_construction
+	
+    industrial_capacity_factory = KUB_ind_factory
+    production_speed_buildings_factor = KUB_ind_build
+	
+    local_resources_factor = KUB_ind_resources
+    monthly_population = KUB_ind_population
+}
+
+KUB_economic_conditions = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_political_support
+	
+    war_support_factor = KUB_dis_ws
+    party_popularity_stability_factor = KUB_dis_party
+    political_power_factor = KUB_dis_pp
+	
+    stability_factor = KUB_wel_stab
+    consumer_goods_factor = KUB_wel_cg
+    monthly_population = KUB_wel_pop
+	
+    research_speed_factor = KUB_edu_research
+    consumer_goods_factor = KUB_edu_cg
+	
+    production_factory_max_efficiency_factor = KUB_ene_cap
+    production_speed_buildings_factor = KUB_ene_build
+	factory_energy_consumption = KUB_ene_consumption
+	
+    production_lack_of_resource_penalty_factor = KUB_res_penalty
+	local_resource_gain_efficiency_per_infrastructure = KUB_res_infra
+}
 DON_plunge_modifier = {
     enable = { always = yes }
     icon = GFX_idea_generic_economic_crisis

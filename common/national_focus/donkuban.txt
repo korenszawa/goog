@@ -3725,7 +3725,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_profligacy
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_GER_rally_the_industrialists
 		x = -7
 		y = 1
 		
@@ -3874,11 +3874,48 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_political_power = 25
 			add_to_variable = {
 				var = DON_plunge_depth
 				value = 5
 				tooltip = DON_reconstructionprogress_5_tph
 			}	
+			if = {
+				limit = {
+					has_idea = DON_work_overtime_idea
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea
+					add_idea = DON_work_overtime_idea1
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea1
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea1
+					add_idea = DON_work_overtime_idea2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea2
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea2
+					add_idea = DON_work_overtime_idea3
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_work_overtime_idea3
+				}
+				swap_ideas = {
+					remove_idea = DON_work_overtime_idea3
+					add_idea = DON_work_overtime_idea4
+				}
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4061,7 +4098,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_calamity
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_BUL_condemn_macedonian_organizations
 		x = 0
 		y = 1
 		
@@ -4760,7 +4797,14 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			add_political_power = 30
+			add_ideas = DON_chess_idea
+			custom_effect_tooltip = DON_settingstage_tt
+			add_to_variable = {
+				var = DON_public_awareness
+				value = -2
+				tooltip = DON_publicawareness_less2_tph
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4779,7 +4823,89 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_jesters_tt
+			if = {
+				limit = {
+					has_idea = DON_chess_idea
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea
+					add_idea = DON_chess_idea1
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea1
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea1
+					add_idea = DON_chess_idea2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea2
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea2
+					add_idea = DON_chess_idea3
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea3
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea3
+					add_idea = DON_chess_idea4
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea4
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea4
+					add_idea = DON_chess_idea5
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea5
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea5
+					add_idea = DON_chess_idea6
+				}
+			}
+			
+			if = {
+				limit = {
+					has_country_flag = DON_redrawdistricts_active
+				}
+				add_stability = -0.01
+			}
+			if = {
+				limit = {
+					has_country_flag = DON_appointmayors_active
+				}
+				add_political_power = -25
+			}
+			if = {
+				limit = {
+					has_country_flag = DON_appointgovernors_active
+				}
+					add_to_variable = {
+						var = DON_bureaucrats_disloyal
+						value = 1
+						tooltip = DON_disloyal_less1_tph
+					}
+					add_to_variable = {
+						var = DON_bureaucrats_loyal
+						value = -1
+						tooltip = DON_loyal_less1_tph
+					}
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -4812,13 +4938,69 @@ ai_will_do = {	factor = 1	}
 		relative_position_id = DON_mass_oblivion	
 		prerequisite = { focus = DON_mass_oblivion }
 		prerequisite = { focus = DON_new_jesters }
+		available = {
+			has_idea = DON_work_overtime_idea4
+		}
 		bypass = {
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			if = {
+				limit = {
+					has_idea = DON_chess_idea
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea
+					add_idea = DON_chess_idea1
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea1
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea1
+					add_idea = DON_chess_idea2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea2
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea2
+					add_idea = DON_chess_idea3
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea3
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea3
+					add_idea = DON_chess_idea4
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea4
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea4
+					add_idea = DON_chess_idea5
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea5
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea5
+					add_idea = DON_chess_idea6
+				}
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}

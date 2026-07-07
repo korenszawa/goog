@@ -48,7 +48,13 @@
  AFG_BUK_emirate_neutrality:0 "Emirate of Afghanistan"
  AFG_BUK_emirate_neutrality_DEF:0 "the Emirate of Afghanistan"
 
-
+ #KUBAN
+ 
+ KUB_russia_lineitsy:0 "Russian Federation"
+ KUB_russia_lineitsy_DEF:0 "The Russian Federation"
+ KUB_russia_lineitsy_ADJ:0 "Russian"
+ 
+   
  #KHORSAN
 
  #TAG
@@ -22050,9 +22056,4 @@
  ZIM_neutrality_autonomy_collaboration_governmentn_DEF:0 "the $OVERLORDADJ$ Southern $NONIDEOLOGY$" 
  
  
- #                                                                                                                      __        __
- ####### [OVERWRITES] = CAUSE PDX CANT CODE COSMETIC TAGS ######    []        []
- ####### [OVERWRITES] = CAUSE PDX CANT CODE COSMETIC TAGS ######     ______       THE MONEY VAMPIRE (HE STEALS YOUR MONEY BUT DOESN'T QA TEST)
- ####### [OVERWRITES] = CAUSE PDX CANT CODE COSMETIC TAGS ######    I      I
- #
  

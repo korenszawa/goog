@@ -11,20 +11,39 @@ KUB_political_sphere = {
 	}
     priority = 1001
 }
+KUB_econ_category = {
+    icon = generic_economy
+    visible_when_empty = yes
+    visible = { 
+		original_tag = KUB 
+		has_country_flag = KUB_russian_uni
+	}
+	allowed = {
+		original_tag = KUB 
+		has_country_flag = KUB_russian_uni
+	}
+    priority = 988
+}
 KUB_constructing_russia = {
 	icon = generic_political
 
 
 	allowed = {
 		original_tag = KUB
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
 	}
 
 	visible = {
 		original_tag = KUB
 		has_completed_focus = KUB_building_russia
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
 	}
 
-	priority = 1000
+	priority = 944
 }
 KUB_second_rada = {
 	icon = generic_political
@@ -32,14 +51,20 @@ KUB_second_rada = {
 
 	allowed = {
 		original_tag = KUB
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
 	}
 
 	visible = {
 		original_tag = KUB
 		has_completed_focus = KUB_the_second_kuban_rada
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
 	}
 
-	priority = 999
+	priority = 908
 }
 KUB_walking_the_tightrope = {
 	icon = generic_political
@@ -67,10 +92,16 @@ KUB_black_earth_country = {
 
 	allowed = {
 		original_tag = KUB
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
 	}
 
 	visible = {
 		original_tag = KUB
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
 	}
 
 	priority = 800
@@ -81,11 +112,17 @@ KUB_army = {
 
 	allowed = {
 		original_tag = KUB
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
 	}
 
 	visible = {
 		original_tag = KUB
 		has_completed_focus = KUB_sword_of_republic
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
 	}
 
 	priority = 750

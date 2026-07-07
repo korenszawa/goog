@@ -126,6 +126,94 @@ on_daily = {
 			multiply_variable = { KUB_support_stability = 0.30 }
 			set_variable = { KUB_support_stability_display = KUB_support_stability }
 			multiply_variable = { KUB_support_stability_display = 100 }
+# ===== INDUSTRIALIZATION / AGRARIANISM AXIS =====
+clamp_variable = { var = KUB_econ_axis min = 0 max = 100 }
+# center the axis: -50..+50, then /50 -> -1..+1
+set_variable = { KUB_axis_signed = KUB_econ_axis }
+subtract_from_variable = { KUB_axis_signed = 50 }
+divide_variable = { KUB_axis_signed = 50 }        # -1 (full agrarian) .. +1 (full industrial)
+
+# industrial benefits (positive when industrial, negative when agrarian)
+set_variable = { KUB_ind_factory = KUB_axis_signed }
+multiply_variable = { KUB_ind_factory = 0.30 }     # up to +30% / -30%
+set_variable = { KUB_ind_build = KUB_axis_signed }
+multiply_variable = { KUB_ind_build = 0.30 }
+
+# agrarian benefits (reverse: positive when agrarian)
+set_variable = { KUB_ind_resources = KUB_axis_signed }
+multiply_variable = { KUB_ind_resources = -0.30 }  # industrial hurts resources, agrarian helps
+set_variable = { KUB_ind_population = KUB_axis_signed }
+multiply_variable = { KUB_ind_population = -0.20 } # industrial hurts pop growth, agrarian helps
+
+# ===== DISSATISFACTION (max 40% debuff at 100) =====
+clamp_variable = { var = KUB_dissatisfaction min = 0 max = 100 }
+set_variable = { KUB_dis_sev = KUB_dissatisfaction }
+divide_variable = { KUB_dis_sev = 100 }            # 0..1
+set_variable = { KUB_dis_ws = KUB_dis_sev }        multiply_variable = { KUB_dis_ws = -0.40 }
+set_variable = { KUB_dis_party = KUB_dis_sev }     multiply_variable = { KUB_dis_party = -0.40 }
+set_variable = { KUB_dis_pp = KUB_dis_sev }        multiply_variable = { KUB_dis_pp = -0.40 }
+
+# ===== WELFARE =====
+clamp_variable = { var = KUB_welfare min = 0 max = 100 }
+set_variable = { KUB_wel_sev = KUB_welfare }
+divide_variable = { KUB_wel_sev = 100 }
+set_variable = { KUB_wel_stab = KUB_wel_sev }      multiply_variable = { KUB_wel_stab = 0.25 }   # up to +25% stability
+set_variable = { KUB_wel_pop = KUB_wel_sev }
+multiply_variable = { KUB_wel_pop = 0.15 }        # up to +15% population at full welfare
+
+# ===== EDUCATION =====
+clamp_variable = { var = KUB_education min = 0 max = 100 }
+set_variable = { KUB_edu_sev = KUB_education }
+divide_variable = { KUB_edu_sev = 100 }
+set_variable = { KUB_edu_research = KUB_edu_sev }  multiply_variable = { KUB_edu_research = 0.20 } # up to +20% research
+
+# ===== CONSUMER GOODS from welfare + education (combined, since one token) =====
+# both raise consumer goods regardless of level
+set_variable = { KUB_cg_total = KUB_wel_sev }
+multiply_variable = { KUB_cg_total = 0.08 }        # welfare adds up to +8% CG
+set_temp_variable = { edu_cg = KUB_edu_sev }
+multiply_temp_variable = { edu_cg = 0.07 }         # education adds up to +7% CG
+add_to_variable = { KUB_cg_total = edu_cg }
+# assign to whichever modifier line uses consumer_goods_factor:
+set_variable = { KUB_wel_cg = KUB_cg_total }
+set_variable = { KUB_edu_cg = 0 }                  # zero the duplicate so only one line carries it
+
+# ===== ENERGY =====
+clamp_variable = { var = KUB_energy min = 0 max = 100 }
+set_variable = { KUB_ene_sev = KUB_energy }
+divide_variable = { KUB_ene_sev = 100 }
+set_variable = { KUB_ene_cap = KUB_ene_sev }      multiply_variable = { KUB_ene_cap = 0.15 }
+set_variable = { KUB_ene_build = KUB_ene_sev }     multiply_variable = { KUB_ene_build = 0.15 }
+set_variable = { KUB_ene_consumption = KUB_ene_sev }
+multiply_variable = { KUB_ene_consumption = -0.20 } # up to -20% at full energy
+
+# ===== RESOURCES =====
+clamp_variable = { var = KUB_resources min = 0 max = 100 }
+set_variable = { KUB_res_sev = KUB_resources }
+divide_variable = { KUB_res_sev = 100 }
+# higher resources = LESS lack-of-resource penalty, so invert
+set_variable = { KUB_res_penalty = KUB_res_sev }
+multiply_variable = { KUB_res_penalty = -0.30 }    # up to -30% penalty at full resources
+set_variable = { KUB_res_infra = KUB_res_sev }
+multiply_variable = { KUB_res_infra = 0.20 }  
+
+set_variable = { KUB_disp_ind_factory = KUB_ind_factory }       multiply_variable = { KUB_disp_ind_factory = 100 }
+set_variable = { KUB_disp_ind_build = KUB_ind_build }           multiply_variable = { KUB_disp_ind_build = 100 }
+set_variable = { KUB_disp_ind_resources = KUB_ind_resources }   multiply_variable = { KUB_disp_ind_resources = 100 }
+set_variable = { KUB_disp_ind_population = KUB_ind_population }  multiply_variable = { KUB_disp_ind_population = 100 }
+set_variable = { KUB_disp_dis_ws = KUB_dis_ws }        multiply_variable = { KUB_disp_dis_ws = 100 }
+set_variable = { KUB_disp_dis_party = KUB_dis_party }  multiply_variable = { KUB_disp_dis_party = 100 }
+set_variable = { KUB_disp_dis_pp = KUB_dis_pp }        multiply_variable = { KUB_disp_dis_pp = 100 }
+set_variable = { KUB_disp_wel_stab = KUB_wel_stab }        multiply_variable = { KUB_disp_wel_stab = 100 }
+set_variable = { KUB_disp_wel_cg = KUB_wel_cg }            multiply_variable = { KUB_disp_wel_cg = 100 }
+set_variable = { KUB_disp_edu_research = KUB_edu_research } multiply_variable = { KUB_disp_edu_research = 100 }
+set_variable = { KUB_disp_edu_cg = edu_cg }                multiply_variable = { KUB_disp_edu_cg = 100 }
+set_variable = { KUB_disp_ene_cap = KUB_ene_cap }        multiply_variable = { KUB_disp_ene_cap = 100 }
+set_variable = { KUB_disp_ene_build = KUB_ene_build }      multiply_variable = { KUB_disp_ene_build = 100 }
+set_variable = { KUB_disp_res_penalty = KUB_res_penalty }  multiply_variable = { KUB_disp_res_penalty = 100 }
+set_variable = { KUB_disp_wel_pop = KUB_wel_pop }              multiply_variable = { KUB_disp_wel_pop = 100 }
+set_variable = { KUB_disp_ene_consumption = KUB_ene_consumption } multiply_variable = { KUB_disp_ene_consumption = 100 }
+set_variable = { KUB_disp_res_infra = KUB_res_infra }         multiply_variable = { KUB_disp_res_infra = 100 }
         }
     }
 }

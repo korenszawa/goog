@@ -427,6 +427,62 @@ KUB_constructing_russia = {
 		}
 	}
 }
+KUB_econ_category  = {
+
+# Push industrialization
+    KUB_push_industry = {
+        icon = decision_generic_industry
+        cost = 40
+        days_re_enable = 30
+        available = { check_variable = { KUB_econ_axis < 100 } }
+        complete_effect = {
+            add_to_variable = { KUB_econ_axis = 10 }
+            clamp_variable = { var = KUB_econ_axis min = 0 max = 100 }
+            add_to_variable = { KUB_dissatisfaction = 3 }   # upheaval of industrialization
+            clamp_variable = { var = KUB_dissatisfaction min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Push agrarianism
+    KUB_support_agriculture = {
+        icon = decision_generic_form_nation
+        cost = 40
+        days_re_enable = 30
+        available = { check_variable = { KUB_econ_axis > 0 } }
+        complete_effect = {
+            subtract_from_variable = { KUB_econ_axis = 10 }
+            clamp_variable = { var = KUB_econ_axis min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Invest in welfare
+    KUB_expand_welfare = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        days_re_enable = 35
+        complete_effect = {
+            add_to_variable = { KUB_welfare = 12 }
+            clamp_variable = { var = KUB_welfare min = 0 max = 100 }
+            subtract_from_variable = { KUB_dissatisfaction = 5 }
+            clamp_variable = { var = KUB_dissatisfaction min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Invest in education / energy / resources — same pattern
+    KUB_fund_education = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        days_re_enable = 35
+        complete_effect = {
+            add_to_variable = { KUB_education = 12 }
+            clamp_variable = { var = KUB_education min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
 KUB_second_rada = {
 
 KUB_the_corruption_rises = {

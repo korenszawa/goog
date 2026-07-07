@@ -405,6 +405,242 @@ DON_perfect_the_apparatus = {
 		}
 	}
 
+		DON_redraw_districts = {
+			icon = generic_political
+
+			allowed = {
+				original_tag = DON
+			}
+			available = {
+				has_completed_focus = DON_set_the_stage
+			}
+			visible = {
+				original_tag = DON
+				has_completed_focus = DON_set_the_stage
+			}
+			days_remove = 60
+			fire_only_once  = yes
+
+		cost = 33
+			modifier = {
+				political_power_gain = -0.05
+			}
+			complete_effect = {
+				set_country_flag = DON_redrawdistricts_active
+			}
+		remove_effect = {
+			clr_country_flag = DON_redrawdistricts_active
+			if = {
+				limit = {
+					has_idea = DON_chess_idea
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea
+					add_idea = DON_chess_idea1
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea1
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea1
+					add_idea = DON_chess_idea2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea2
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea2
+					add_idea = DON_chess_idea3
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea3
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea3
+					add_idea = DON_chess_idea4
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea4
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea4
+					add_idea = DON_chess_idea5
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea5
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea5
+					add_idea = DON_chess_idea6
+				}
+			}
+		}
+	}
+		DON_new_mayors = {
+			icon = generic_political
+
+			allowed = {
+				original_tag = DON
+			}
+			available = {
+				has_completed_focus = DON_set_the_stage
+			}
+			visible = {
+				original_tag = DON
+				has_completed_focus = DON_set_the_stage
+			}
+			days_remove = 60
+			fire_only_once  = yes
+
+		cost = 33
+			modifier = {
+				political_power_gain = -0.1
+			}
+		remove_effect = {
+			if = {
+				limit = {
+					has_idea = DON_chess_idea
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea
+					add_idea = DON_chess_idea1
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea1
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea1
+					add_idea = DON_chess_idea2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea2
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea2
+					add_idea = DON_chess_idea3
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea3
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea3
+					add_idea = DON_chess_idea4
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea4
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea4
+					add_idea = DON_chess_idea5
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea5
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea5
+					add_idea = DON_chess_idea6
+				}
+			}
+		}
+	}
+		DON_new_governors = {
+			icon = generic_political
+
+			allowed = {
+				original_tag = DON
+			}
+			available = {
+				has_completed_focus = DON_set_the_stage
+			}
+			visible = {
+				original_tag = DON
+				has_completed_focus = DON_set_the_stage
+			}
+			days_remove = 60
+			fire_only_once  = yes
+
+		cost = 33
+			modifier = {
+				political_power_gain = -0.15
+			}
+		remove_effect = {
+			add_stability = -0.02
+			if = {
+				limit = {
+					has_idea = DON_chess_idea
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea
+					add_idea = DON_chess_idea1
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea1
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea1
+					add_idea = DON_chess_idea2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea2
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea2
+					add_idea = DON_chess_idea3
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea3
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea3
+					add_idea = DON_chess_idea4
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea4
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea4
+					add_idea = DON_chess_idea5
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = DON_chess_idea5
+				}
+				swap_ideas = {
+					remove_idea = DON_chess_idea5
+					add_idea = DON_chess_idea6
+				}
+			}
+		}
+	}
 		DON_inflate_paperwork = {
 			icon = generic_political
 
@@ -759,7 +995,7 @@ DON_calamity_category = {
 			has_completed_focus = DON_hell_isnt_full_yet
 		}
 		modifier = {
-			consumer_goods_factor = 0.1
+			consumer_goods_factor = 0.15
 		}
         remove_effect = {
 			add_to_variable = {

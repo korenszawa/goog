@@ -3138,6 +3138,17 @@ KUB_economic_integration = {
 		production_factory_max_efficiency_factor = -0.3
 	}
 }
+KUB_economic_integration1 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        consumer_goods_factor = 0.27
+		industrial_capacity_factory = -0.27
+		production_factory_max_efficiency_factor = -0.27
+	}
+}
 KUB_extended_administration = {
     allowed = { always = no }
     removal_cost = -1
@@ -3147,6 +3158,144 @@ KUB_extended_administration = {
         stability_factor = -0.25
 		political_power_factor = -0.1
 	}
+}
+		KUB_russian_sdf_idea = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unstable_government
+
+			modifier = {
+				army_attack_factor  = -0.1
+				experience_gain_army_unit_factor  = -0.1
+				initiative_factor = 0.05
+				land_night_attack = 0.05
+				planning_speed = 0.15
+			}
+		}
+		KUB_russian_sdf_idea1 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unstable_government
+
+			modifier = {
+				army_attack_factor  = -0.1
+				army_core_defence_factor = 0.1
+				coordination_bonus = 0.05
+				org_loss_when_moving = 0.05
+				experience_gain_army_unit_factor  = -0.1
+				initiative_factor = 0.05
+				land_night_attack = 0.05
+				planning_speed = 0.15
+			}
+		}
+		
+		KUB_russian_sdf_idea2 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unstable_government
+
+			modifier = {
+				army_attack_factor  = -0.1
+				army_core_defence_factor = 0.1
+				army_org_factor = 0.05
+				army_org_regain = 0.05
+				army_morale_factor = 0.05
+				coordination_bonus = 0.05
+				org_loss_when_moving = 0.05
+				experience_gain_army_unit_factor  = -0.05
+				initiative_factor = 0.05
+				land_night_attack = 0.05
+				planning_speed = 0.15
+			}
+		}
+
+		KUB_russian_sdf_idea3 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unstable_government
+
+			modifier = {
+				army_attack_factor  = -0.1
+				army_core_defence_factor = 0.1
+				army_org_factor = 0.05
+				army_org_regain = 0.05
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+				army_morale_factor = 0.05
+				army_speed_factor = 0.05
+				coordination_bonus = 0.05
+				org_loss_when_moving = 0.05
+				experience_gain_army_unit_factor  = -0.05
+				initiative_factor = 0.05
+				land_night_attack = 0.05
+				planning_speed = 0.15
+			}
+		}
+
+		KUB_russian_sdf_idea4 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unstable_government
+
+			modifier = {
+				army_attack_factor  = -0.1
+				army_core_defence_factor = 0.1
+				army_org_factor = 0.05
+				army_org_regain = 0.05
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+				army_morale_factor = 0.05
+				army_speed_factor = 0.05
+				coordination_bonus = 0.05
+				org_loss_when_moving = 0.05
+				experience_gain_army_unit_factor  = -0.05
+				initiative_factor = 0.1
+				recon_factor = 0.1
+				org_loss_at_low_org_factor = -0.05
+				land_night_attack = 0.05
+				planning_speed = 0.15
+			}
+		}
+
+		KUB_russian_sdf_idea5 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unstable_government
+
+			modifier = {
+				army_attack_factor  = -0.1
+				army_core_defence_factor = 0.1
+				army_org_factor = 0.1
+				experience_gain_army_unit_factor = 0.1
+				army_org_regain = 0.05
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+				army_morale_factor = 0.05
+				army_speed_factor = 0.05
+				coordination_bonus = 0.05
+				initiative_factor = 0.1
+				recon_factor = 0.1
+				org_loss_at_low_org_factor = -0.1
+				land_night_attack = 0.05
+				planning_speed = 0.15
+			}
+		}
+KUB_shock_therapy = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        # the shock: prices freed, subsidies cut, the old economy collapses
+        consumer_goods_factor = 0.25
+        stability_factor = -0.20
+        production_factory_efficiency_gain_factor = -0.25
+        production_factory_start_efficiency_factor = -0.20
+        industrial_capacity_factory = -0.15
+        political_power_gain = -0.15
+        # but the market begins to breathe
+        production_factory_max_efficiency_factor = 0.10
+        line_change_production_efficiency_factor = 0.10
+    }
 }
 
 		ZAZ_european_immigration = {
@@ -5104,6 +5253,109 @@ YAK_armory_haul = {
 				army_defence_against_major_factor = 0.05
 			}
 		}
+		DON_chess_idea = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				political_power_factor = -0.1
+				drift_defence_factor = -0.1
+				political_advisor_cost_factor = 0.1
+				mobilization_laws_cost_factor = 0.1
+				economy_cost_factor = 0.1
+				trade_laws_cost_factor = 0.1
+				army_chief_cost_factor = 0.1
+				navy_chief_cost_factor = 0.1
+				air_chief_cost_factor = 0.1
+				high_command_cost_factor = 0.1
+			}
+		}
+		DON_chess_idea1 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				political_power_factor = -0.08
+				drift_defence_factor = -0.08
+				political_advisor_cost_factor = 0.08
+				mobilization_laws_cost_factor = 0.08
+				economy_cost_factor = 0.08
+				trade_laws_cost_factor = 0.08
+				army_chief_cost_factor = 0.08
+				navy_chief_cost_factor = 0.08
+				air_chief_cost_factor = 0.08
+				high_command_cost_factor = 0.08
+			}
+		}
+		DON_chess_idea2 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				political_power_factor = -0.06
+				drift_defence_factor = -0.06
+				political_advisor_cost_factor = 0.06
+				mobilization_laws_cost_factor = 0.06
+				economy_cost_factor = 0.06
+				trade_laws_cost_factor = 0.06
+				army_chief_cost_factor = 0.06
+				navy_chief_cost_factor = 0.06
+				air_chief_cost_factor = 0.-6
+				high_command_cost_factor = 0.06
+			}
+		}
+		DON_chess_idea3 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				political_power_factor = -0.04
+				drift_defence_factor = -0.04
+				political_advisor_cost_factor = 0.04
+				mobilization_laws_cost_factor = 0.04
+				economy_cost_factor = 0.04
+				trade_laws_cost_factor = 0.04
+				army_chief_cost_factor = 0.04
+				navy_chief_cost_factor = 0.04
+				air_chief_cost_factor = 0.04
+				high_command_cost_factor = 0.04
+			}
+		}
+		DON_chess_idea4 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				political_power_factor = -0.02
+				drift_defence_factor = -0.02
+				political_advisor_cost_factor = 0.02
+				mobilization_laws_cost_factor = 0.02
+				economy_cost_factor = 0.02
+				trade_laws_cost_factor = 0.02
+				army_chief_cost_factor = 0.02
+				navy_chief_cost_factor = 0.02
+				air_chief_cost_factor = 0.02
+				high_command_cost_factor = 0.02
+			}
+		}
+		DON_chess_idea5 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				political_power_factor = 0.05
+			}
+		}
+		DON_chess_idea6 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				political_power_factor = 0.1
+				drift_defence_factor = 0.1
+				stability_weekly_factor = 0.001
+			}
+		}
 		EOW_a_world_without_weapons = {
 			allowed = { always = no }
 			removal_cost = -1
@@ -5125,6 +5377,7 @@ YAK_armory_haul = {
 				navy_casualty_on_hit = -1
 				supply_consumption_factor = -1
 				out_of_supply_factor = -1
+				terrain_penalty_reduction = 0.4
 			}
 		}
 
@@ -5147,7 +5400,7 @@ YAK_armory_haul = {
 				production_factory_efficiency_gain_factor = 0.3
 				army_attack_factor = 0.2
 				breakthrough_factor = 0.3
-				land_night_attack = -0.5
+				land_night_attack = 0.5
 			}
 		}
 	}

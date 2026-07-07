@@ -118,6 +118,86 @@ if = {
 	}
 	
 }
+KUB_econrecovery = {
+if = {
+    limit = { has_idea = KUB_economic_integration }
+    swap_ideas = {
+        remove_idea = KUB_economic_integration
+        add_idea = KUB_economic_integration1
+    }
+}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration1 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration1
+			add_idea = KUB_economic_integration2
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration2 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration2
+			add_idea = KUB_economic_integration3
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration13 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration3
+			add_idea = KUB_economic_integration4
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration4 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration4
+			add_idea = KUB_economic_integration5
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation5 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation5
+			add_idea = DON_postwar_devastation6
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation6 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation6
+			add_idea = DON_postwar_devastation7
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation7 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation7
+			add_idea = DON_postwar_devastation8
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation8 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation8
+			add_idea = DON_postwar_devastation9
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation9 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation9
+			add_idea = DON_postwar_devastation10
+		}
+	}
+	else_if = {
+		limit = { has_idea = DON_postwar_devastation10 }
+		swap_ideas = {
+			remove_idea = DON_postwar_devastation10
+			add_idea = DON_postwar_devastation11
+		}
+	}
+	
+}
 # POVERTY EFFECTS (0-100% limits)
 
 ZAZ_reduce_poverty = {
