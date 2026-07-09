@@ -404,6 +404,7 @@ multiply_variable = { DON_labor_build = 0.20 }
 
 set_variable = { DON_labor_factory = DON_labor_severity }
 multiply_variable = { DON_labor_factory = 0.15 }
+clamp_variable = { var = DON_zazu_suspicion min = 0 max = 100 }
 		}
 	}	
 }

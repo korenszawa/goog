@@ -985,6 +985,18 @@ KUB_economic_conditions = {
     production_lack_of_resource_penalty_factor = KUB_res_penalty
 	local_resource_gain_efficiency_per_infrastructure = KUB_res_infra
 }
+KUB_shock_therapy_idea = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_political_support
+		consumer_goods_factor = KUB_st_consumer_goods_factor
+		stability_factor = KUB_st_
+		production_factory_efficiency_gain_factor = KUB_st_production_factory_efficiency_gain_factor
+		production_factory_start_efficiency_factor = KUB_st_production_factory_start_efficiency_factor
+		industrial_capacity_factory = KUB_st_industrial_capacity_factory
+		political_power_gain = KUB_st_political_power_gain
+		production_factory_max_efficiency_factor = KUB_st_production_factory_max_efficiency_factor
+		line_change_production_efficiency_factor = KUB_st_line_change_production_efficiency_factor
+    }
 DON_plunge_modifier = {
     enable = { always = yes }
     icon = GFX_idea_generic_economic_crisis
@@ -1071,4 +1083,10 @@ DON_prison_labor = {
     enable = { always = yes }
     production_speed_buildings_factor = DON_labor_build
     industrial_capacity_factory = DON_labor_factory
+}
+DON_zazu_oversight_pressure = {
+    enable = { always = yes }
+    icon = GFX_idea_generic_pp_unstable_government
+    political_power_factor = DON_susp_pp
+    stability_factor = DON_susp_stab
 }

@@ -429,7 +429,71 @@ KUB_constructing_russia = {
 }
 KUB_econ_category  = {
 
-# Push industrialization
+    KUB_voronezh_revitalization = {
+        icon = decision_generic_industry
+        cost = 30
+		fire_only_once = yes
+        days_remove = 50
+        available = { 
+			has_completed_focus = KUB_shock_therapy_economy
+			}
+        remove_effect = {
+			260 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+			}
+			265 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+			}
+        }
+        ai_will_do = { factor = 0 }
+    }
+	
+    KUB_bryansk_infrastructure = {
+        icon = decision_generic_industry
+        cost = 30
+		fire_only_once = yes
+        days_remove = 50
+        available = { 
+			has_completed_focus = KUB_shock_therapy_economy
+			}
+        remove_effect = {
+			224 = {
+					increase_state_category = yes
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+			}
+			1025 = {
+					increase_state_category = yes
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+			}
+			241 = {
+					increase_state_category = yes
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+			}
+        }
+        ai_will_do = { factor = 0 }
+    }
     KUB_push_industry = {
         icon = decision_generic_industry
         cost = 40

@@ -1549,6 +1549,61 @@ DON_begin_the_descent = {
         }
         ai_will_do = { factor = 1}
     }
+	
+    DON_new_homes = {
+        icon = decision_generic_construction
+        visible = { 
+			has_completed_focus = DON_darker 
+			}
+        cost = 40
+        days_re_enable = 30
+        complete_effect = {
+            # public face: housing lowers material anxiety
+            subtract_from_variable = { DON_public_concern = 8 }
+            clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+            # the secret: every home is wired
+            hidden_effect = {
+                add_to_variable = { DON_surveillance_network = 10 }
+                clamp_variable = { var = DON_surveillance_network min = 0 max = 100 }
+                # bugged homes let you quietly manage dissent
+                subtract_from_variable = { DON_public_awareness = 3 }
+                clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    DON_domestic_vehicles = {
+        icon = decision_generic_operation
+        visible = { has_completed_focus = DON_darker }
+        cost = 40
+        days_re_enable = 30
+        complete_effect = {
+            # public face: cars signal prosperity and calm concern
+            subtract_from_variable = { DON_public_concern = 10 }
+            clamp_variable = { var = DON_public_concern min = 0 max = 100 }
+            # the secret: microphones in every dashboard
+            hidden_effect = {
+                add_to_variable = { DON_surveillance_network = 10 }
+                clamp_variable = { var = DON_surveillance_network min = 0 max = 100 }
+                subtract_from_variable = { DON_public_awareness = 3 }
+                clamp_variable = { var = DON_public_awareness min = 0 max = 100 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    DON_research_surveillance_tech = {
+        icon = decision_generic_operation
+        visible = { has_completed_focus = DON_darker }
+        cost = 60
+        days_re_enable = 40
+        complete_effect = {
+            add_to_variable = { DON_surveillance_network = 20 }
+            clamp_variable = { var = DON_surveillance_network min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
 }
 DON_bills_category = {
 
