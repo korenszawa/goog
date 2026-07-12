@@ -121,3 +121,32 @@
  YAK_nothing1_desc:0 "Out of all the occupation zones, districts, and friendly regimes, ours is by far the most desolate. Hardly any population and almost zero industry, the nomads of Yakutia wander about, as they will, as the grip of a blind overlord bleeds Yakutia of whatever blood it has left. Isolated and alone, at the end of the world, hope dies, and starlight flickers upon the silent land."
  YAK_nothing2:0 "The Great Nothing"
  YAK_nothing2_desc:0 "Out of all the occupation zones, districts, and friendly regimes, ours is by far the most desolate. Hardly any population and almost zero industry, the nomads of Yakutia wander about, as they will, as the grip of a blind overlord bleeds Yakutia of whatever blood it has left. Isolated and alone, at the end of the world, hope dies, and starlight flickers upon the silent land."
+ 
+ zazukraine_event.1.t: "Poison-Made Portrait"
+ zazukraine_event.1.d: "During our days of being a small, unstable city-state in and around Riga, we espoused fascist ideals and absolute loyalty to Catholicism. We won over the support of the Rigan people, and even a lot of people from all over the Baltics.\n\nLook where we are now, in Ukraine, not the Baltics. Our newly installed Baltic Union puppet state makes sure that loyalists in the region don't feel too betrayed. However, we have had to stop supporting Catholicism and instead become Orthodox, in order not to alienate the Ukrainian people.\n\nThis switch has revealed a broader problem within the National Rally party. Militarists, technocrats, fundamentalists, and futurists have gained more influence in the party, which has widened the rift in the Fascist movement. We must be careful to balance demobilization, economic rebuilding, administrative reform, and overall loyalties."
+ ZAZ_mansion_of_old_cards:0 "The Mansion of Old Cards"
+ ZAZ_mansion_of_old_cards_desc:0 "Factionalism!\n\n    £manpower_texticon The §LMilitarists§! [?ZAZ_military_support|0]/100 \nMarshals and old front commanders who wish to keep the guns pointed east and the army infatuated.\n Effects from Support:\n£organization_texticon    §Y[?ZAZ_military_mod|%0]§!,   £army_morale_texticon    §Y[?ZAZ_military_mod|%0]§!,   £manpower_texticon:   §Y[?ZAZ_military_mod|%0]§!\n\n   £political_power_texticon The §4Bureau§! [?ZAZ_technocrat_support|0]§!/100 §!\nPlanners and factory-men who believe victory was logistics, not glory.\n§H▸§! Build speed, efficiency gain & cap: §Y[?ZAZ_technocrat_mod|%0]§!\n\n£hard_attack_texticon The §gFaithful§! §Y[?ZAZ_fundamentalist_support|0]§!/100 §!\nIdeologues who read the war as scripture. Purity of the cause above all.\n§H▸§! War support, stability & political power: §Y[?ZAZ_fundamentalist_mod|%0]§!\n\n   £industrial_concern_cost_texticon The §0Futur§!§1ists§! [?ZAZ_futurist_support|0]§!/100 §!\nA young, starved clique betting everything on what comes next. Few listen — yet.\n§H▸§! Research, army XP & air XP: §Y[?ZAZ_futurist_mod|%0]§!"
+ 
+ ZAZ_favor_military:0 "Grant the Junta Their Due"
+ ZAZ_favor_military_desc:0 "Hand the marshals what they demand and let the desk-men grumble."
+ 
+ ZAZ_favor_technocrat:0 "Empower the Bureau"
+ ZAZ_favor_technocrat_desc:0 "Let the planners run the numbers — and the country."
+ 
+ ZAZ_favor_fundamentalist:0 "Feed the Old Faith"
+ ZAZ_favor_fundamentalist_desc:0 "Reward zeal. The future-men can wait for a future that never comes."
+ 
+ ZAZ_favor_futurist:0 "Bet on the Coming Age"
+ ZAZ_favor_futurist_desc:0 "Stake the party's credit on the youngest, hungriest house."
+ 
+ ZAZ_tt_military_up:0 "§G+§! The Junta §Y[?ZAZ_military_support|0]§!/100"
+ ZAZ_tt_military_down:0 "§R-§! The Junta §Y[?ZAZ_military_support|0]§!/100"
+ ZAZ_tt_technocrat_up:0 "§G+§! The Bureau §Y[?ZAZ_technocrat_support|0]§!/100"
+ ZAZ_tt_technocrat_down:0 "§R-§! The Bureau §Y[?ZAZ_technocrat_support|0]§!/100"
+ ZAZ_tt_fundamentalist_up:0 "§G+§! The Old Faith §Y[?ZAZ_fundamentalist_support|0]§!/100"
+ ZAZ_tt_fundamentalist_down:0 "§R-§! The Old Faith §Y[?ZAZ_fundamentalist_support|0]§!/100"
+ ZAZ_tt_futurist_up:0 "§G+§! The Coming Age §Y[?ZAZ_futurist_support|0]§!/100"
+ ZAZ_tt_futurist_down:0 "§R-§! The Coming Age §Y[?ZAZ_futurist_support|0]§!/100"
+ 
+ ZAZ_factionalist_modifiers:0 "Factionalism"
+ 

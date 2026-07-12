@@ -198,6 +198,47 @@ if = {
 	}
 	
 }
+KUB_politicalrecovery = {
+if = {
+    limit = { has_idea = KUB_extended_administration }
+    swap_ideas = {
+        remove_idea = KUB_extended_administration
+        add_idea = KUB_extended_administration1
+    }
+}
+	else_if = {
+		limit = { has_idea = KUB_extended_administration1 }
+		swap_ideas = {
+			remove_idea = KUB_extended_administration1
+			add_idea = KUB_extended_administration2
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_extended_administration2 }
+		swap_ideas = {
+			remove_idea = KUB_extended_administration2
+			add_idea = KUB_extended_administration3
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_extended_administration3 }
+		swap_ideas = {
+			remove_idea = KUB_extended_administration3
+			add_idea = KUB_extended_administration4
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_extended_administration4 }
+		swap_ideas = {
+			remove_idea = KUB_extended_administration4
+			add_idea = KUB_extended_administration5
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_extended_administration5 }
+		remove_ideas = KUB_extended_administration5
+	}
+}
 # POVERTY EFFECTS (0-100% limits)
 
 ZAZ_reduce_poverty = {
@@ -283,3 +324,19 @@ ZAZ_increase_inflation = {
     add_to_variable = { ZAZ_inflation = 0.10 }  # Increase by 10%
     custom_effect_tooltip = ZAZ_inflation_increased_tooltip
 }
+ 
+ZAZ_initialize_mansion = {
+	set_variable = { ZAZ_military_support = 60 }
+	set_variable = { ZAZ_technocrat_support = 35 }
+	set_variable = { ZAZ_fundamentalist_support = 42 }
+	set_variable = { ZAZ_futurist_support = 10 }
+ 
+	ZAZ_recalculate_factions = yes
+ 
+	set_country_flag = ZAZ_mansion_active
+	add_dynamic_modifier = { modifier = ZAZ_faction_military }
+	add_dynamic_modifier = { modifier = ZAZ_faction_technocrat }
+	add_dynamic_modifier = { modifier = ZAZ_faction_fundamentalist }
+	add_dynamic_modifier = { modifier = ZAZ_faction_futurist }
+}
+ 

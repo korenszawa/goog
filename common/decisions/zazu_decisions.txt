@@ -1,3 +1,104 @@
+ZAZ_mansion_of_old_cards = {
+
+ZAZ_favor_military = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_mansion_active }
+	available = {
+		check_variable = { ZAZ_military_support < 100 }
+		command_power > 25
+	}
+	cost = 25
+	days_remove = 30
+	fire_only_once = no
+	days_re_enable = 40
+ 
+	complete_effect = {
+		add_command_power = -25
+		add_to_variable = { ZAZ_military_support = 8 tooltip = ZAZ_tt_military_up }
+		add_to_variable = { ZAZ_technocrat_support = -3 tooltip = ZAZ_tt_technocrat_down }
+		add_to_variable = { ZAZ_fundamentalist_support = -2 tooltip = ZAZ_tt_fundamentalist_down }
+		add_to_variable = { ZAZ_futurist_support = -3 tooltip = ZAZ_tt_futurist_down }
+		clamp_variable = { var = ZAZ_military_support min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_technocrat_support min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_futurist_support min = 0 max = 100 }
+		ZAZ_recalculate_factions = yes
+	}
+}
+ 
+ZAZ_favor_technocrat = {
+	icon = GFX_decision_ZAZ_faction_technocrat
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_mansion_active }
+	available = {
+		check_variable = { ZAZ_technocrat_support < 100 }
+		has_political_power > 75
+	}
+	cost = 25
+	days_remove = 30
+	fire_only_once = no
+	days_re_enable = 40
+	
+	complete_effect = {
+		add_to_variable = { ZAZ_technocrat_support = 8 tooltip = ZAZ_tt_technocrat_up }
+		add_to_variable = { ZAZ_military_support = -4 tooltip = ZAZ_tt_military_down }
+		add_to_variable = { ZAZ_fundamentalist_support = -4 tooltip = ZAZ_tt_fundamentalist_down }
+		clamp_variable = { var = ZAZ_technocrat_support min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_military_support min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
+		ZAZ_recalculate_factions = yes
+	}
+}
+ 
+ZAZ_favor_fundamentalist = {
+	icon = GFX_decision_ZAZ_faction_fundamentalist
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_mansion_active }
+	available = {
+		check_variable = { ZAZ_fundamentalist_support < 100 }
+		has_political_power > 75
+	}
+	cost = 25
+	days_remove = 30
+	fire_only_once = no
+	days_re_enable = 40
+ 
+	complete_effect = {
+		add_to_variable = { ZAZ_fundamentalist_support = 8 tooltip = ZAZ_tt_fundamentalist_up }
+		add_to_variable = { ZAZ_technocrat_support = -4 tooltip = ZAZ_tt_technocrat_down }
+		add_to_variable = { ZAZ_futurist_support = -6 tooltip = ZAZ_tt_futurist_down }
+		clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_technocrat_support min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_futurist_support min = 0 max = 100 }
+		ZAZ_recalculate_factions = yes
+	}
+}
+ 
+ZAZ_favor_futurist = {
+	icon = GFX_decision_ZAZ_faction_futurist
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_mansion_active }
+	available = {
+		check_variable = { ZAZ_futurist_support < 100 }
+		has_political_power > 75
+	}
+	cost = 25
+	days_remove = 30
+	fire_only_once = no
+	days_re_enable = 40
+ 
+	complete_effect = {
+		add_to_variable = { ZAZ_futurist_support = 8 tooltip = ZAZ_tt_futurist_up }
+		add_to_variable = { ZAZ_fundamentalist_support = -6 tooltip = ZAZ_tt_fundamentalist_down }
+		add_to_variable = { ZAZ_military_support = -2 tooltip = ZAZ_tt_military_down }
+		clamp_variable = { var = ZAZ_futurist_support min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_military_support min = 0 max = 100 }
+		ZAZ_recalculate_factions = yes
+		}
+	}
+}
 ZAZ_diplomacy_category = {
 
 

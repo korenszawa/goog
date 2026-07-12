@@ -1,4 +1,5 @@
 add_namespace = zazu_event
+add_namespace = zazukraine_event
 
 
 
@@ -2988,4 +2989,36 @@ country_event = {
         
         custom_effect_tooltip = ZAZ_economic_crisis_tooltip
     }
+}
+
+country_event = {
+	id = zazukraine_event.1
+	title = zazukraine_event.1.t
+	desc = zazukraine_event.1.d
+	picture = GFX_report_event_french_tanks
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Let the game begin?"
+		set_country_flag = ZAZ_mansion_active
+		set_variable = {
+			var = ZAZ_military_support
+			value = 60
+		}
+		set_variable = {
+			var = ZAZ_technocrat_support
+			value = 35
+		}
+		set_variable = {
+			var = ZAZ_fundamentalist_support
+			value = 42
+		}
+		set_variable = {
+			var = ZAZ_futurist_support
+			value = 10
+		}
+		add_dynamic_modifier = { modifier = ZAZ_factionalist_modifiers }
+	}
 }

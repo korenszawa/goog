@@ -407,4 +407,27 @@ multiply_variable = { DON_labor_factory = 0.15 }
 clamp_variable = { var = DON_zazu_suspicion min = 0 max = 100 }
 		}
 	}	
+on_daily_ZAZ = {
+    effect = {
+		set_variable          = { ZAZ_military_mod = ZAZ_military_support }
+		subtract_from_variable = { ZAZ_military_mod = 50 }
+		divide_variable       = { ZAZ_military_mod = 250 }
+		clamp_variable = { var = ZAZ_military_support min = 0 max = 100 }
+		set_variable          = { ZAZ_technocrat_mod = ZAZ_technocrat_support }
+		
+		subtract_from_variable = { ZAZ_technocrat_mod = 50 }
+		divide_variable       = { ZAZ_technocrat_mod = 250 }
+		clamp_variable = { var = ZAZ_technocrat_support min = 0 max = 100 }
+ 
+		set_variable          = { ZAZ_fundamentalist_mod = ZAZ_fundamentalist_support }
+		subtract_from_variable = { ZAZ_fundamentalist_mod = 50 }
+		divide_variable       = { ZAZ_fundamentalist_mod = 250 }
+		clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
+ 
+		set_variable          = { ZAZ_futurist_mod = ZAZ_futurist_support }
+		subtract_from_variable = { ZAZ_futurist_mod = 50 }
+		divide_variable       = { ZAZ_futurist_mod = 250 }
+		clamp_variable = { var = ZAZ_futurist_support min = 0 max = 100 }
+		}
+	}	
 }

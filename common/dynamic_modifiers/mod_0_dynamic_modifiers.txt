@@ -37,6 +37,38 @@ TFA_medieval_state_idea = {
         coordination_bonus  = TFA_coordination_bonus
         drift_defence_factor  = TFA_drift_defence_factor
 }
+####################################################################
+# MANSION OF OLD CARDS - Factional support systems for ZAZ
+# Path in mod: common/dynamic_modifiers/ZAZ_mansion_factions.txt
+#
+# Support scale: 0-100, midpoint 50.
+#   > 50 = faction is pleased -> positive modifiers
+#   < 50 = faction is slighted -> negative modifiers
+# Each faction's 3 modifier lines read a single scaled variable
+# ZAZ_<faction>_mod = (support - 50) / 500
+#   support 100 -> +0.10 (+10%)   support 0 -> -0.10 (-10%)
+# Divisor 500 is the tuning knob. Split into per-line variables if
+# a single modifier needs its own magnitude.
+####################################################################
+
+ZAZ_factionalist_modifiers = {
+	enable = { has_country_flag = ZAZ_mansion_active }
+	icon = GFX_idea_ZAZ_faction_military
+
+	army_org_factor = ZAZ_military_mod
+	army_morale_factor = ZAZ_military_mod
+	conscription_factor = ZAZ_military_mod
+	production_speed_buildings_factor = ZAZ_technocrat_mod
+	production_factory_efficiency_gain_factor = ZAZ_technocrat_mod
+	production_factory_max_efficiency_factor = ZAZ_technocrat_mod
+	war_support_factor = ZAZ_fundamentalist_mod
+	stability_factor  = ZAZ_fundamentalist_mod
+	political_power_factor = ZAZ_fundamentalist_mod
+	research_speed_factor = ZAZ_futurist_mod
+	army_experience_gain_factor = ZAZ_futurist_mod
+	air_experience_gain_factor = ZAZ_futurist_mod
+}
+
 ZAZ_balticgerman_resurgence = { #state modifier
 	enable = { always = yes}
 	icon = GFX_modifiers_GER_socialist_movement

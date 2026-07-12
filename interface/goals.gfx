@@ -93,6 +93,66 @@ spriteTypes = {
 	}
 		
 	SpriteType = {
+	name = "GFX_focus_DON_profligacy"
+	texturefile = "gfx/interface/goals/focus_DON_profligacy.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_moralsprogression"
+	texturefile = "gfx/interface/goals/focus_DON_moralsprogression.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_smokingbarrels"
+	texturefile = "gfx/interface/goals/focus_DON_smokingbarrels.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_bastards"
+	texturefile = "gfx/interface/goals/focus_DON_bastards.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_extinguishing"
+	texturefile = "gfx/interface/goals/focus_DON_extinguishing.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_brutalization"
+	texturefile = "gfx/interface/goals/focus_DON_brutalization.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_policeforce"
+	texturefile = "gfx/interface/goals/focus_DON_policeforce.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_powerforever"
+	texturefile = "gfx/interface/goals/focus_DON_powerforever.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_stage"
+	texturefile = "gfx/interface/goals/focus_DON_stage.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_colder"
+	texturefile = "gfx/interface/goals/focus_DON_colder.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
 	name = "GFX_focus_YAK_american_recognition"
 	texturefile = "gfx/interface/goals/focus_YAK_america_recognition.dds"			
 	}

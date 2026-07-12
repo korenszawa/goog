@@ -3159,6 +3159,55 @@ KUB_extended_administration = {
 		political_power_factor = -0.1
 	}
 }
+KUB_extended_administration1 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        stability_factor = -0.2
+		political_power_factor = -0.08
+	}
+}
+KUB_extended_administration2 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        stability_factor = -0.15
+		political_power_factor = -0.06
+	}
+}
+KUB_extended_administration3 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        stability_factor = -0.1
+		political_power_factor = -0.04
+	}
+}
+KUB_extended_administration4 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        stability_factor = -0.05
+		political_power_factor = -0.02
+	}
+}
+KUB_extended_administration5 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+		political_power_factor = -0.02
+	}
+}
 		KUB_russian_sdf_idea = {
 			allowed = { always = no }
 			removal_cost = -1
@@ -3322,6 +3371,20 @@ KUB_shock_therapy2 = {
         industrial_capacity_factory = -0.05
         political_power_gain = -0.15
         production_factory_max_efficiency_factor = 0.10
+        line_change_production_efficiency_factor = 0.10
+    }
+}
+KUB_shock_therapy3 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        consumer_goods_factor = 0.2
+        stability_factor = -0.20
+        production_factory_efficiency_gain_factor = -0.15
+        production_factory_start_efficiency_factor = -0.15
+        political_power_gain = -0.15
+        production_factory_max_efficiency_factor = 0.15
         line_change_production_efficiency_factor = 0.10
     }
 }

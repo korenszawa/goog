@@ -3725,7 +3725,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_profligacy
-		icon = GFX_focus_GER_rally_the_industrialists
+		icon = GFX_focus_DON_profligacy
 		x = -7
 		y = 1
 		
@@ -3738,13 +3738,14 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_political_power = 25
 			custom_effect_tooltip = DON_apotheosis_tt
 		}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_immoral_progression
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_DON_moralsprogression
 		x = -2
 		y = 1
 		
@@ -3763,7 +3764,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_smoking_barrels
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_DON_smokingbarrels
 		x = 2
 		y = 1
 		
@@ -3794,7 +3795,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_bastards
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_DON_bastards
 		x = 0
 		y = 2
 		
@@ -3821,7 +3822,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_extinguishing
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_DON_extinguishing
 		x = -2
 		y = 1
 		
@@ -3840,7 +3841,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_wind_colder
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_DON_colder
 		x = -2
 		y = 1
 		
@@ -3853,7 +3854,8 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			add_political_power = 50
+			custom_effect_tooltip = DON_windcolder_tt
 			set_variable = { DON_chem_active_project = 0 }  
 			set_variable = { DON_chem_progress = 0 }    
 		}
@@ -4204,7 +4206,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_brutalization_of_victory
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_DON_brutalization
 		x = -4
 		y = 1
 		
@@ -4249,7 +4251,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_police_force
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_DON_policeforce
 		x = 0
 		y = 1
 		
@@ -4669,7 +4671,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_power_forever
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_DON_powerforever
 		x = 4
 		y = 1
 		
@@ -4784,7 +4786,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_set_the_stage
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_DON_stage
 		x = 2
 		y = 1
 		
@@ -4924,7 +4926,46 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = DON_apotheosis_tt
+			custom_effect_tooltip = DON_oblivion_tt
+			if = {
+				limit = {	
+					check_variable = {
+						DON_public_awareness > 9
+					}
+					check_variable = {
+						DON_public_awareness < 20
+					}
+				}
+				custom_effect_tooltip = DON_oblivion1_tt
+				hidden_effect = {
+					add_stability = -0.025
+				}
+			}
+			else_if = {
+				limit = {	
+					check_variable = {
+						DON_public_awareness > 20
+					}
+					check_variable = {
+						DON_public_awareness < 26
+					}
+				}
+				custom_effect_tooltip = DON_oblivion2_tt
+				hidden_effect = {
+					add_stability = -0.05
+				}
+			}
+			else_if = {
+				limit = {	
+					check_variable = {
+						DON_public_awareness > 25
+					}
+				}
+				custom_effect_tooltip = DON_oblivion3_tt
+				hidden_effect = {
+					add_stability = -0.05
+				}
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
