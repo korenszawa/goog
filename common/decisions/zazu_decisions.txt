@@ -99,6 +99,347 @@ ZAZ_favor_futurist = {
 		}
 	}
 }
+ZAZ_threeyearplan_category = {
+
+ZAZ_threeyearplan_countdown = {
+    icon = gre_paying_ifc_debt
+    
+    visible = {
+        has_country_flag = ZAZ_threeyearplan_active
+		original_tag = ZAZ
+    }
+ 		activation = {
+			original_tag = ZAZ	
+			has_country_flag = ZAZ_threeyearplan_active
+			NOT = {
+				has_country_flag = ZAZ_landreformdone
+			}
+			NOT = {
+				has_country_flag = ZAZ_industrialdone
+			}
+			NOT = {
+				has_country_flag = ZAZ_factoriesdone
+			}
+		}
+    available = {
+          has_country_flag = ZAZ_threeyearplan_active
+			has_country_flag = ZAZ_landreformdone
+			has_country_flag = ZAZ_industrialdone
+			has_country_flag = ZAZ_factoriesdone			
+    }
+    
+    
+	fire_only_once = yes
+	days_mission_timeout = 1095
+	priority = 20
+    
+    timeout_effect = {
+    }
+}
+ZAZ_industrial_done = {
+	icon = ger_mefo_bills
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+		check_variable = { ZAZ_industrial_score > 90 }
+	}
+	cost = 0
+	fire_only_once = yes
+	complete_effect = {
+		}
+	}
+ZAZ_landreform_done = {
+	icon = ger_mefo_bills
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+		check_variable = { ZAZ_landreform_score > 90 }
+	}
+	cost = 0
+	fire_only_once = yes
+	complete_effect = {
+		}
+	}
+ZAZ_industry_subsidies = {
+	icon = generic_electricity
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 40
+	days_remove = 50
+	fire_only_once = no
+	days_re_enable = 70
+	modifier = {
+		political_power_gain = -0.1
+		production_speed_buildings_factor = 0.075
+	}
+	remove_effect = {
+			add_to_variable = {
+				var = ZAZ_industrial_score
+				value = 3
+				tooltip = ZAZ_industrialscore_more3
+			} 
+		}
+	}
+ZAZ_agricultural_mechanization = {
+	icon = generic_motorized
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 40
+	days_remove = 90
+	fire_only_once = no
+	days_re_enable = 100
+	modifier = {
+		consumer_goods_factor = 0.1
+	}
+	remove_effect = {
+			add_to_variable = {
+				var = ZAZ_landreform_score
+				value = 8
+				tooltip = ZAZ_landreformscore_more8
+			} 
+		}
+	}
+ZAZ_slash_regulations = {
+	icon = generic_fundraising
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 50
+	days_remove = 60
+	fire_only_once = no
+	days_re_enable = 50
+	modifier = {
+		drift_defence_factor = -0.1
+		stability_factor = -0.05
+	}
+	remove_effect = {
+			add_stability = -0.025
+			add_to_variable = {
+				var = ZAZ_industrial_score
+				value = 5
+				tooltip = ZAZ_industrialscore_more5
+			} 
+		}
+	}
+ZAZ_split_large_estates = {
+	icon = generic_wreckers
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 50
+	days_remove = 60
+	fire_only_once = no
+	days_re_enable = 120
+	modifier = {
+		political_power_gain = -0.1
+		stability_factor = -0.05
+	}
+	remove_effect = {
+			add_political_power = -15
+			add_stability = 0.02
+			add_to_variable = {
+				var = ZAZ_landreform_score
+				value = 7
+				tooltip = ZAZ_landreformscore_more7
+			} 
+		}
+	}
+ZAZ_industrial_heartland_project = {
+	icon = generic_construction
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 75
+	days_remove = 60
+	fire_only_once = yes
+	modifier = {
+		civilian_factory_use = 3
+	}
+	remove_effect = {
+			1070 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			1021 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			202 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+ZAZ_rural_credit_banks = {
+	icon = generic_consumer_goods
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 60
+	days_remove = 90
+	fire_only_once = yes
+	modifier = {
+		political_power_gain = -0.1
+		consumer_goods_factor = 0.1
+	}
+	remove_effect = {
+			add_to_variable = {
+				var = ZAZ_landreform_score
+				value = 9
+				tooltip = ZAZ_landreformscore_more9
+			} 
+		}
+	}
+ZAZ_revive_dniprohes_dam = {
+	icon = generic_industry
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 50
+	days_remove = 180
+	fire_only_once = yes
+	days_re_enable = 50
+	modifier = {
+		consumer_goods_expected_value = 0.15
+	}
+	remove_effect = {
+			add_stability = -0.025
+			200 = {
+			add_building_construction = {
+				type = dam
+				level = 1
+				instant_build = yes
+				province = 11405
+				}
+			}
+			add_to_variable = {
+				var = ZAZ_industrial_score
+				value = 7
+				tooltip = ZAZ_industrialscore_more7
+			} 
+		}
+	}
+ZAZ_expand_healthcare = {
+	icon = generic_welfare
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 40
+	days_remove = 70
+	fire_only_once = no
+	days_re_enable = 110
+	modifier = {
+		consumer_goods_factor = 0.15
+	}
+	remove_effect = {
+			add_to_variable = {
+				var = ZAZ_landreform_score
+				value = 6
+				tooltip = ZAZ_landreformscore_more6
+			} 
+		}
+	}
+ZAZ_kharkiv_steelworks = {
+    icon = steel
+    
+	visible = { 
+		has_country_flag = ZAZ_threeyearplan_active 
+		original_tag = ZAZ
+		}
+	available = {
+	}
+		state_target = yes
+		targets = {
+			state = 221
+		}		    
+		on_map_mode = map_only
+    available = {
+		has_completed_focus = KUB_partisans
+    }
+    
+    
+		days_remove = 60
+		fire_only_once = yes
+		cost = 40
+		modifier = {
+			training_time_factor  = 0.25
+			max_command_power_mult = -0.2
+		}
+    remove_effect = {
+		add_resource = {
+			type = steel
+			amount = 9
+			state = 221
+			}
+			add_to_variable = {
+				var = ZAZ_industrial_score
+				value = 3
+				tooltip = ZAZ_industrialscore_more3
+			} 
+		}
+	}
+ZAZ_great_western_railways = {
+	icon = generic_construction
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 55
+	days_remove = 60
+	fire_only_once = yes
+	modifier = {
+		civilian_factory_use = 2
+	}
+	remove_effect = {
+			1070 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			1021 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			202 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
 ZAZ_diplomacy_category = {
 
 

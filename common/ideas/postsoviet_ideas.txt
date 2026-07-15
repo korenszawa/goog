@@ -3149,6 +3149,61 @@ KUB_economic_integration1 = {
 		production_factory_max_efficiency_factor = -0.27
 	}
 }
+KUB_economic_integration2 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        consumer_goods_factor = 0.24
+		industrial_capacity_factory = -0.24
+		production_factory_max_efficiency_factor = -0.24
+	}
+}
+KUB_economic_integration3 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        consumer_goods_factor = 0.21
+		industrial_capacity_factory = -0.21
+		production_factory_max_efficiency_factor = -0.21
+	}
+}
+KUB_economic_integration4 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        consumer_goods_factor = 0.18
+		industrial_capacity_factory = -0.18
+		production_factory_max_efficiency_factor = -0.18
+	}
+}
+KUB_economic_integration5 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        consumer_goods_factor = 0.15
+		industrial_capacity_factory = -0.15
+		production_factory_max_efficiency_factor = -0.15
+	}
+}
+KUB_economic_integration6 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        consumer_goods_factor = 0.12
+		industrial_capacity_factory = -0.12
+		production_factory_max_efficiency_factor = -0.12
+	}
+}
 KUB_extended_administration = {
     allowed = { always = no }
     removal_cost = -1

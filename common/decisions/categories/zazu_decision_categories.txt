@@ -1,9 +1,17 @@
 ZAZ_mansion_of_old_cards = {
 	icon = generic_political_support
-	picture = GFX_decision_cat_ZAZ_mansion_of_old_cards
+	picture = decision_cat_generic_mefo_bills
 	priority = 15
 	allowed = { original_tag = ZAZ }
 	visible = { has_country_flag = ZAZ_mansion_active }
+	visible_when_empty = yes
+}
+ZAZ_threeyearplan_category = {
+	icon = generic_political_support
+	picture = GFX_decision_cat_generic_mefo_bills
+	priority = 14
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
 	visible_when_empty = yes
 }
 ZAZ_diplomacy_category = {

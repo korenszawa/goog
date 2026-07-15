@@ -153,6 +153,84 @@ spriteTypes = {
 	}
 		
 	SpriteType = {
+	name = "GFX_focus_DON_shepherds"
+	texturefile = "gfx/interface/goals/focus_DON_shepherds.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_we_serve_you"
+	texturefile = "gfx/interface/goals/focus_DON_we_serve_you.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_oblivion"
+	texturefile = "gfx/interface/goals/focus_DON_oblivion.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_jesters"
+	texturefile = "gfx/interface/goals/focus_DON_jesters.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_dontask"
+	texturefile = "gfx/interface/goals/focus_DON_dontask.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_railways"
+	texturefile = "gfx/interface/goals/focus_DON_railways.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_dumbing_down"
+	texturefile = "gfx/interface/goals/focus_DON_dumbing_down.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_dingyelevator"
+	texturefile = "gfx/interface/goals/focus_DON_dingyelevator.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_justification"
+	texturefile = "gfx/interface/goals/focus_DON_justification.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_ourpower"
+	texturefile = "gfx/interface/goals/focus_DON_ourpower.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_ourwill"
+	texturefile = "gfx/interface/goals/focus_DON_ourwill.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_mightmakesright"
+	texturefile = "gfx/interface/goals/focus_DON_mightmakesright.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
+	name = "GFX_focus_DON_accelerate_obliteration"
+	texturefile = "gfx/interface/goals/focus_DON_accelerate_obliteration.png"	
+	legacy_lazy_load = no
+	}
+		
+	SpriteType = {
 	name = "GFX_focus_YAK_american_recognition"
 	texturefile = "gfx/interface/goals/focus_YAK_america_recognition.dds"			
 	}
