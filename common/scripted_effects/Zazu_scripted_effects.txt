@@ -141,7 +141,7 @@ if = {
 		}
 	}
 	else_if = {
-		limit = { has_idea = KUB_economic_integration13 }
+		limit = { has_idea = KUB_economic_integration3 }
 		swap_ideas = {
 			remove_idea = KUB_economic_integration3
 			add_idea = KUB_economic_integration4
@@ -155,48 +155,37 @@ if = {
 		}
 	}
 	else_if = {
-		limit = { has_idea = DON_postwar_devastation5 }
+		limit = { has_idea = KUB_economic_integration5 }
 		swap_ideas = {
-			remove_idea = DON_postwar_devastation5
-			add_idea = DON_postwar_devastation6
+			remove_idea = KUB_economic_integration5
+			add_idea = KUB_economic_integration6
 		}
 	}
 	else_if = {
-		limit = { has_idea = DON_postwar_devastation6 }
+		limit = { has_idea = KUB_economic_integration6 }
 		swap_ideas = {
-			remove_idea = DON_postwar_devastation6
-			add_idea = DON_postwar_devastation7
+			remove_idea = KUB_economic_integration6
+			add_idea = KUB_economic_integration7
 		}
 	}
 	else_if = {
-		limit = { has_idea = DON_postwar_devastation7 }
+		limit = { has_idea = KUB_economic_integration7 }
 		swap_ideas = {
-			remove_idea = DON_postwar_devastation7
-			add_idea = DON_postwar_devastation8
+			remove_idea = KUB_economic_integration7
+			add_idea = KUB_economic_integration8
 		}
 	}
 	else_if = {
-		limit = { has_idea = DON_postwar_devastation8 }
+		limit = { has_idea = KUB_economic_integration8 }
 		swap_ideas = {
-			remove_idea = DON_postwar_devastation8
-			add_idea = DON_postwar_devastation9
+			remove_idea = KUB_economic_integration8
+			add_idea = KUB_economic_integration9
 		}
 	}
 	else_if = {
-		limit = { has_idea = DON_postwar_devastation9 }
-		swap_ideas = {
-			remove_idea = DON_postwar_devastation9
-			add_idea = DON_postwar_devastation10
-		}
+		limit = { has_idea = KUB_economic_integration9 }
+		remove_ideas = KUB_economic_integration9
 	}
-	else_if = {
-		limit = { has_idea = DON_postwar_devastation10 }
-		swap_ideas = {
-			remove_idea = DON_postwar_devastation10
-			add_idea = DON_postwar_devastation11
-		}
-	}
-	
 }
 KUB_politicalrecovery = {
 if = {

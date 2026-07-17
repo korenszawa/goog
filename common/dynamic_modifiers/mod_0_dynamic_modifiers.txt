@@ -1021,7 +1021,7 @@ KUB_shock_therapy_idea = {
     enable = { always = yes }
     icon = GFX_idea_generic_political_support
 		consumer_goods_factor = KUB_st_consumer_goods_factor
-		stability_factor = KUB_st_
+		stability_factor = KUB_st_stability
 		production_factory_efficiency_gain_factor = KUB_st_production_factory_efficiency_gain_factor
 		production_factory_start_efficiency_factor = KUB_st_production_factory_start_efficiency_factor
 		industrial_capacity_factory = KUB_st_industrial_capacity_factory
@@ -1067,7 +1067,6 @@ DON_bloodsucking_suffocating = {
     production_speed_buildings_factor = DON_blood_build
 }
 
-# Internal collapse. Debuffs scale with how many bureaucrats still oppose you.
 DON_rot_beneath_throne = {
     enable = { always = yes }
     icon = GFX_idea_generic_pp_unstable_government
@@ -1083,7 +1082,6 @@ DON_rot_beneath_throne = {
     party_popularity_stability_factor = DON_rot_party
 }
 
-# The perfected surveillance apparatus. Pure buffs, constant values.
 DON_whispering_listening = {
     enable = { always = yes }
     icon = GFX_idea_generic_intelligence_operation

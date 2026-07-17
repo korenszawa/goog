@@ -3127,6 +3127,18 @@ KUB_extreme_anti_war = {
 		
 	}
 }
+KUB_extreme_anti_war1 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        war_support_factor = -0.4
+		conscription_factor = -0.4
+		training_time_factor = 0.4
+		
+	}
+}
 KUB_economic_integration = {
     allowed = { always = no }
     removal_cost = -1
@@ -3204,6 +3216,39 @@ KUB_economic_integration6 = {
 		production_factory_max_efficiency_factor = -0.12
 	}
 }
+KUB_economic_integration7 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        consumer_goods_factor = 0.09
+		industrial_capacity_factory = -0.09
+		production_factory_max_efficiency_factor = -0.09
+	}
+}
+KUB_economic_integration8 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        consumer_goods_factor = 0.06
+		industrial_capacity_factory = -0.06
+		production_factory_max_efficiency_factor = -0.06
+	}
+}
+KUB_economic_integration9 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        consumer_goods_factor = 0.03
+		industrial_capacity_factory = -0.03
+		production_factory_max_efficiency_factor = -0.03
+	}
+}
 KUB_extended_administration = {
     allowed = { always = no }
     removal_cost = -1
@@ -3269,7 +3314,7 @@ KUB_extended_administration5 = {
 			picture = generic_pp_unstable_government
 
 			modifier = {
-				army_attack_factor  = -0.1
+				army_attack_factor  = -0.2
 				experience_gain_army_unit_factor  = -0.1
 				initiative_factor = 0.05
 				land_night_attack = 0.05
@@ -3282,7 +3327,7 @@ KUB_extended_administration5 = {
 			picture = generic_pp_unstable_government
 
 			modifier = {
-				army_attack_factor  = -0.1
+				army_attack_factor  = -0.2
 				army_core_defence_factor = 0.1
 				coordination_bonus = 0.05
 				org_loss_when_moving = 0.05
@@ -3299,7 +3344,7 @@ KUB_extended_administration5 = {
 			picture = generic_pp_unstable_government
 
 			modifier = {
-				army_attack_factor  = -0.1
+				army_attack_factor  = -0.2
 				army_core_defence_factor = 0.1
 				army_org_factor = 0.05
 				army_org_regain = 0.05
@@ -3319,7 +3364,7 @@ KUB_extended_administration5 = {
 			picture = generic_pp_unstable_government
 
 			modifier = {
-				army_attack_factor  = -0.1
+				army_attack_factor  = -0.2
 				army_core_defence_factor = 0.1
 				army_org_factor = 0.05
 				army_org_regain = 0.05
@@ -3342,7 +3387,7 @@ KUB_extended_administration5 = {
 			picture = generic_pp_unstable_government
 
 			modifier = {
-				army_attack_factor  = -0.1
+				army_attack_factor  = -0.2
 				army_core_defence_factor = 0.1
 				army_org_factor = 0.05
 				army_org_regain = 0.05
@@ -3367,7 +3412,7 @@ KUB_extended_administration5 = {
 			picture = generic_pp_unstable_government
 
 			modifier = {
-				army_attack_factor  = -0.1
+				army_attack_factor  = -0.2
 				army_core_defence_factor = 0.1
 				army_org_factor = 0.1
 				experience_gain_army_unit_factor = 0.1
@@ -3441,6 +3486,54 @@ KUB_shock_therapy3 = {
         political_power_gain = -0.15
         production_factory_max_efficiency_factor = 0.15
         line_change_production_efficiency_factor = 0.10
+    }
+}
+KUB_shock_therapy4 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        consumer_goods_factor = 0.2
+        stability_factor = -0.05
+        production_factory_efficiency_gain_factor = -0.15
+        production_factory_start_efficiency_factor = -0.15
+        production_factory_max_efficiency_factor = 0.15
+        line_change_production_efficiency_factor = 0.10
+    }
+}
+KUB_shock_therapy5 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        consumer_goods_factor = 0.2
+        stability_factor = -0.05
+        production_factory_efficiency_gain_factor = -0.05
+        production_factory_start_efficiency_factor = -0.05
+        production_factory_max_efficiency_factor = 0.15
+        line_change_production_efficiency_factor = 0.10
+    }
+}
+KUB_shock_therapy6 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        consumer_goods_factor = 0.2
+        production_factory_max_efficiency_factor = 0.15
+        line_change_production_efficiency_factor = 0.10
+		industrial_capacity_dockyard = 0.05
+		industrial_capacity_factory = 0.05
+    }
+}
+KUB_russians_return = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        monthly_population = 0.4
+		stability_factor = -0.05
+		consumer_goods_factor = 0.075
     }
 }
 

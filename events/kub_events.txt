@@ -519,3 +519,150 @@ country_event = {
 			}
 	}
 }
+country_event = { 
+	id = kub_event.101
+	title = kub_event.101.t
+	desc = kub_event.101.d
+	picture = GFX_report_event_canada_patriation
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "We cannot let Reds erase our Democracy."
+			ai_chance = {
+				base = 10
+			}
+			add_stability = 0.05
+			add_political_power = -40
+			add_to_variable = {
+				var = KUB_pop_socialist
+				value = -10
+				tooltip = KUB_pop_sr_down10_tt
+				}
+			add_to_variable = {
+				var = KUB_sup_socialist
+				value = -50
+				tooltip = KUB_sup_sr_down50_tt
+				}
+			add_to_variable = {
+				var = KUB_pop_our_homeland
+				value = 2
+				tooltip = KUB_pop_oh_up2_tt
+				}
+			add_to_variable = {
+				var = KUB_sup_our_homeland
+				value = 5
+				tooltip = KUB_sup_oh_up5_tt
+				}
+            KUB_normalize_popularities = yes
+	        clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_united_dem min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_peoples_freedom min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_lineitsy min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_our_homeland min = 0 max = 100 }
+	        clamp_variable = { var = KUB_pop_socialist min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_united_dem min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_peoples_freedom min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_lineitsy min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_our_homeland min = 0 max = 100 }
+	}
+	option = {
+		name = "Fascists are unwelcome in our country!"
+			ai_chance = {
+				base = 10
+			}
+			add_stability = 0.05
+			add_political_power = -40
+			add_to_variable = {
+				var = KUB_pop_our_homeland
+				value = -10
+				tooltip = KUB_pop_oh_down10_tt
+				}
+			add_to_variable = {
+				var = KUB_sup_our_homeland
+				value = -50
+				tooltip = KUB_sup_oh_down50_tt
+				}
+			add_to_variable = {
+				var = KUB_pop_socialist
+				value = 2
+				tooltip = KUB_pop_sr_up2_tt
+				}
+			add_to_variable = {
+				var = KUB_sup_socialist
+				value = 5
+				tooltip = KUB_sup_sr_up5_tt
+				}
+            KUB_normalize_popularities = yes
+	        clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_united_dem min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_peoples_freedom min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_lineitsy min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_our_homeland min = 0 max = 100 }
+	        clamp_variable = { var = KUB_pop_socialist min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_united_dem min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_peoples_freedom min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_lineitsy min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_our_homeland min = 0 max = 100 }
+	}
+	option = {
+		name = "We can't let any radicals gain power."
+			ai_chance = {
+				base = 10
+			}
+			add_stability = 0.1
+			add_political_power = -100
+			add_to_variable = {
+				var = KUB_pop_our_homeland
+				value = -10
+				tooltip = KUB_pop_oh_down10_tt
+				}
+			add_to_variable = {
+				var = KUB_sup_our_homeland
+				value = -50
+				tooltip = KUB_sup_oh_down50_tt
+				}
+			add_to_variable = {
+				var = KUB_pop_socialist
+				value = -10
+				tooltip = KUB_pop_sr_down10_tt
+				}
+			add_to_variable = {
+				var = KUB_sup_socialist
+				value = -50
+				tooltip = KUB_sup_sr_down50_tt
+				}
+            KUB_normalize_popularities = yes
+	        clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_united_dem min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_peoples_freedom min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_lineitsy min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_our_homeland min = 0 max = 100 }
+	        clamp_variable = { var = KUB_pop_socialist min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_united_dem min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_peoples_freedom min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_lineitsy min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_our_homeland min = 0 max = 100 }
+	}
+	option = {
+		name = "Banning them is undemocratic!"
+			ai_chance = {
+				base = 10
+			}
+			add_political_power = 25
+            KUB_normalize_popularities = yes
+	        clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_united_dem min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_peoples_freedom min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_lineitsy min = 0 max = 100 }
+            clamp_variable = { var = KUB_sup_our_homeland min = 0 max = 100 }
+	        clamp_variable = { var = KUB_pop_socialist min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_united_dem min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_peoples_freedom min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_lineitsy min = 0 max = 100 }
+            clamp_variable = { var = KUB_pop_our_homeland min = 0 max = 100 }
+	}
+}

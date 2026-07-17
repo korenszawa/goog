@@ -668,7 +668,7 @@ ai_will_do = {	factor = 1	}
 				tooltip = KUB_add_02_zealweekly_tt
 				}					
 			hidden_effect = {
-				add_dynamic_modifier = { modifier = KUB_russian_zeal_modifier hidden = yes }
+				add_dynamic_modifier = { modifier = KUB_russian_zeal_modifier }
 				}
 		}
 ai_will_do = {	factor = 1	}
@@ -1669,11 +1669,11 @@ focus_tree = {
 
 	focus = {
 		id = KUB_ecstacy_liberty
-		icon = GFX_focus_ZAZ_67
+		icon = GFX_focus_AST_a_democratic_bulwark
 		x = 10
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		available = {	
 		}		
 		bypass = {
@@ -1689,11 +1689,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_organize_political_sphere
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_SOV_third_rome
 		x = -2
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_ecstacy_liberty }
 		relative_position_id = KUB_ecstacy_liberty	
 		available = {	
@@ -1712,11 +1712,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_free_political_prisoners
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_PRC_rebuild_28_bolshevik
 		x = -1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_organize_political_sphere }
 		relative_position_id = KUB_organize_political_sphere	
 		available = {	
@@ -1742,11 +1742,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_extremist_question
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_generic_anti_fascist_diplomacy
 		x = 0
 		y = 2
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_free_political_prisoners }
 		relative_position_id = KUB_free_political_prisoners	
 		available = {	
@@ -1762,11 +1762,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_united_country
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_ICE_embrace_the_workers_revolution
 		x = -1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_healthy_debate }
 		prerequisite = { focus = KUB_extremist_question }
 		relative_position_id = KUB_extremist_question	
@@ -1783,11 +1783,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_healthy_debate
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_SIA_the_duty_of_the_thai_people_during_the_war_act
 		x = -1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_free_political_prisoners }
 		relative_position_id = KUB_free_political_prisoners	
 		available = {	
@@ -1803,11 +1803,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_liberalize_media
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_SWE_radiotjanst
 		x = 1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_free_political_prisoners }
 		relative_position_id = KUB_free_political_prisoners	
 		available = {	
@@ -1823,11 +1823,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_russian_dream
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_usa_guarantee_the_american_dream
 		x = 0
 		y = 2
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_liberalize_media }
 		prerequisite = { focus = KUB_extremist_question }
 		relative_position_id = KUB_liberalize_media	
@@ -1844,11 +1844,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_nation_of_patriots
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_generic_limited_social_mobilization
 		x = -1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_russian_dream }
 		prerequisite = { focus = KUB_united_country }
 		relative_position_id = KUB_russian_dream	
@@ -1860,16 +1860,21 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_war_support = 0.1
+				swap_ideas = {
+					remove_idea = KUB_extreme_anti_war
+					add_idea = KUB_extreme_anti_war1
+				}	
 		}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_self_defence_force
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_JAP_implement_army_reforms
 		x = 0
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_ecstacy_liberty }
 		relative_position_id = KUB_ecstacy_liberty	
 		available = {	
@@ -1886,11 +1891,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_defending_democracy
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_CHI_guerrilla_warfare
 		x = -1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_self_defence_force }
 		relative_position_id = KUB_self_defence_force	
 		available = {	
@@ -1901,6 +1906,9 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			army_experience = 25
+			air_experience = 25 
+			navy_experience = 25
 				swap_ideas = {
 					remove_idea = KUB_russian_sdf_idea
 					add_idea = KUB_russian_sdf_idea1
@@ -1910,11 +1918,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_border_guards
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_CHI_meritocratic_principles
 		x = 1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_self_defence_force }
 		relative_position_id = KUB_self_defence_force	
 		available = {	
@@ -1931,11 +1939,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_professionalization
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_SOV_organization_centralization_discipline
 		x = -1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_defending_democracy }
 		prerequisite = { focus = KUB_border_guards }
 		relative_position_id = KUB_border_guards	
@@ -1956,11 +1964,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_intelligence_agency
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_goal_generic_intelligence_exchange
 		x = -1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_professionalization }
 		relative_position_id = KUB_professionalization	
 		available = {	
@@ -1977,11 +1985,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_armored_warfare
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_NZL_bob_semple_tank
 		x = 1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_professionalization }
 		relative_position_id = KUB_professionalization	
 		available = {	
@@ -2001,11 +2009,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_modern_command
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_PRC_army_command
 		x = -1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_armored_warfare }
 		prerequisite = { focus = KUB_intelligence_agency }
 		relative_position_id = KUB_armored_warfare	
@@ -2026,11 +2034,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_military_innovations
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_PER_construct_air_defenses
 		x = 0
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_modern_command }
 		relative_position_id = KUB_modern_command	
 		available = {	
@@ -2050,11 +2058,11 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_shock_therapy_economy
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_GER_factories_for_resources
 		x = 2
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_ecstacy_liberty }
 		relative_position_id = KUB_ecstacy_liberty	
 		available = {	
@@ -2065,18 +2073,31 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = KUB_shock_therapy
+			effect_tooltip = {
+				add_ideas = KUB_shock_therapy
+			}
 			KUB_econrecovery = yes
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = KUB_shock_therapy_idea }
+				add_to_variable = { KUB_st_consumer_goods_factor = 0.25  }
+				add_to_variable = { KUB_st_stability = -0.2  }
+				add_to_variable = { KUB_st_production_factory_efficiency_gain_factor = -0.25  }
+				add_to_variable = { KUB_st_industrial_capacity_factory = -0.15  }
+				add_to_variable = { KUB_st_production_factory_start_efficiency_factor = -0.2  }
+				add_to_variable = { KUB_st_political_power_gain = -0.15  }
+				add_to_variable = { KUB_st_production_factory_max_efficiency_factor = 0.1  }
+				add_to_variable = { KUB_st_line_change_production_efficiency_factor = 0.1  }
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_enter_international_market
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_GER_customs_union
 		x = 0
 		y = 2
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_shock_therapy_economy }
 		relative_position_id = KUB_shock_therapy_economy	
 		available = {	
@@ -2087,22 +2108,25 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_ideas = export_focus
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = KUB_shock_therapy1
 					add_idea = KUB_shock_therapy2
 				}		
 			}		
+			add_to_variable = { KUB_st_production_factory_efficiency_gain_factor = 0.05  }
+			add_to_variable = { KUB_st_production_factory_start_efficiency_factor = 0.05  }			
 		}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_ensure_corporate_transparency
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_BEL_poudreries_reunies_de_belgique
 		x = 1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_shock_therapy_economy }
 		relative_position_id = KUB_shock_therapy_economy	
 		available = {	
@@ -2120,16 +2144,19 @@ ai_will_do = {	factor = 1	}
 					add_idea = KUB_shock_therapy1
 				}		
 			}
+			add_to_variable = { KUB_st_production_factory_efficiency_gain_factor = 0.05  }
+			add_to_variable = { KUB_st_consumer_goods_factor = -0.05  }
+			add_to_variable = { KUB_st_industrial_capacity_factory = 0.1  }
 		}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_resilient_sustainable_economy
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_generic_stockpile_currency
 		x = 0
 		y = 2
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_ensure_corporate_transparency }
 		relative_position_id = KUB_ensure_corporate_transparency	
 		available = {	
@@ -2140,17 +2167,25 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			KUB_econrecovery = yes
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = KUB_shock_therapy3
+					add_idea = KUB_shock_therapy4
+				}		
+			}
+			add_to_variable = { KUB_st_stability = 0.15  }
+			add_to_variable = { KUB_st_political_power_gain = 0.15  }			
 		}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_reverse_brain_drain
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_ARG_develop_the_electricity_sector
 		x = -1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_resilient_sustainable_economy }
 		prerequisite = { focus = KUB_enter_international_market }
 		relative_position_id = KUB_resilient_sustainable_economy	
@@ -2162,17 +2197,22 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			add_research_slot = 1	
+			add_stability = 0.05
+			add_timed_idea = {
+				idea = KUB_russians_return
+				days = 150
+			}
 		}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_patriotic_work_brigades
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_NORDIC_com_selector_civilian
 		x = 1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_rejuvenate_industrial_production }
 		prerequisite = { focus = KUB_resilient_sustainable_economy }
 		relative_position_id = KUB_resilient_sustainable_economy	
@@ -2184,17 +2224,25 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = KUB_shock_therapy4
+					add_idea = KUB_shock_therapy5
+				}		
+			}		
+			KUB_econrecovery = yes
+			add_to_variable = { KUB_st_production_factory_efficiency_gain_factor = 0.1  }
+			add_to_variable = { KUB_st_production_factory_start_efficiency_factor = 0.1  }					
 		}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_rejuvenate_industrial_production
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_SOV_organize_wreckers
 		x = 1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_ensure_corporate_transparency }
 		relative_position_id = KUB_ensure_corporate_transparency	
 		available = {	
@@ -2205,17 +2253,25 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			KUB_econrecovery = yes
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = KUB_shock_therapy2
+					add_idea = KUB_shock_therapy3
+				}		
+			}
+			add_to_variable = { KUB_st_production_factory_max_efficiency_factor = 0.05  }
+			add_to_variable = { KUB_st_industrial_capacity_factory = 0.05  }		
 		}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_russian_capitalism
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_generic_low_cost_housing
 		x = 1
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_reverse_brain_drain }
 		prerequisite = { focus = KUB_patriotic_work_brigades }
 		relative_position_id = KUB_reverse_brain_drain	
@@ -2227,21 +2283,1049 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_shock_therapy5
+					add_idea = KUB_shock_therapy6
+				}		
+				KUB_econrecovery = yes
+				hidden_effect = {
+					remove_dynamic_modifier = { modifier = KUB_shock_therapy_idea }
+				}	
 		}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_first_elections
-		icon = GFX_focus_KUB_second_republic
+		icon = GFX_focus_generic_election
 		x = 0
 		y = 1
 		
-		cost = 5
+		cost = 3.7
 		prerequisite = { focus = KUB_nation_of_patriots }
 		prerequisite = { focus = KUB_russian_capitalism }
 		prerequisite = { focus = KUB_military_innovations }
 		relative_position_id = KUB_military_innovations	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_return_of_srs
+		icon = GFX_focus_SOV_the_supreme_soviet
+		x = -3
+		y = 0
+		
+		cost = 3.7
+		relative_position_id = KUB_victory_uds	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_confiscate_private_property
+		icon = GFX_focus_spr_unify_the_london_bureau
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_return_of_srs	
+		prerequisite = { focus = KUB_return_of_srs }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_collectivize_labor
+		icon = GFX_focus_GER_liberate_exploited_colonial_workers
+		x = 0
+		y = 2
+		
+		cost = 3.7
+		relative_position_id = KUB_confiscate_private_property	
+		prerequisite = { focus = KUB_confiscate_private_property }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_propaganda_systems
+		icon = GFX_focus_generic_soviet_politics
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_collectivize_labor	
+		prerequisite = { focus = KUB_collectivize_labor }
+		prerequisite = { focus = KUB_socialreforms }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_russian_red_democracy
+		icon = GFX_focus_generic_social_democracy
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_confiscate_private_property	
+		prerequisite = { focus = KUB_no_farmer_left_behind }
+		prerequisite = { focus = KUB_confiscate_private_property }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_socialreforms
+		icon = GFX_focus_SWE_socialist_reforms
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_russian_red_democracy	
+		prerequisite = { focus = KUB_russian_red_democracy }
+		prerequisite = { focus = KUB_destroy_landlords }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_socialist_civic_orgs
+		icon = GFX_focus_generic_spur_communist_revolutions
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_socialreforms	
+		prerequisite = { focus = KUB_socialreforms }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_no_farmer_left_behind
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		x = -3
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_return_of_srs	
+		prerequisite = { focus = KUB_return_of_srs }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_destroy_landlords
+		icon = GFX_focus_generic_sabotage
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_no_farmer_left_behind	
+		prerequisite = { focus = KUB_no_farmer_left_behind }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_industrial_socialism
+		icon = GFX_focus_generic_stalinist_industry
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_destroy_landlords	
+		prerequisite = { focus = KUB_destroy_landlords }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_anticorruption
+		icon = GFX_focus_ARG_crackdown_on_corruption
+		x = 0
+		y = 2
+		
+		cost = 3.7
+		relative_position_id = KUB_industrial_socialism	
+		prerequisite = { focus = KUB_industrial_socialism }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_ussr_back
+		icon = GFX_focus_SOV_socialism_in_one_country
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_socialist_civic_orgs	
+		prerequisite = { focus = KUB_socialist_civic_orgs }
+		prerequisite = { focus = KUB_propaganda_systems }
+		mutually_exclusive = { focus = KUB_red_russia }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_red_russia
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = 3
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_socialist_civic_orgs	
+		prerequisite = { focus = KUB_socialist_civic_orgs }
+		prerequisite = { focus = KUB_propaganda_systems }
+		mutually_exclusive = { focus = KUB_ussr_back }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_victory_uds
+		icon = GFX_focus_CHI_demonstrate_our_resolve
+		x = -3
+		y = 0
+		
+		cost = 3.7
+		relative_position_id = KUB_libertarianslop	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_expand_welfare
+		icon = GFX_focus_generic_field_hostpital
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_victory_uds	
+		prerequisite = { focus = KUB_victory_uds focus = KUB_return_of_srs }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_education_initiatives
+		icon = GFX_focus_JAP_expand_the_showa_research_association
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_expand_welfare	
+		prerequisite = { focus = KUB_expand_welfare }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_trade_with_world
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_expand_welfare	
+		prerequisite = { focus = KUB_expand_welfare }
+		prerequisite = { focus = KUB_welcome_to_russia }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_eec
+		icon = GFX_focus_CHI_planned_economy
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_trade_with_world	
+		prerequisite = { focus = KUB_trade_with_world }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_dialogue_with_west
+		icon = GFX_focus_generic_approach_the_west
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_eec	
+		prerequisite = { focus = KUB_eec }
+		prerequisite = { focus = KUB_education_initiatives }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_for_peace_and_freedom
+		icon = GFX_focus_generic_election
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_dialogue_with_west	
+		prerequisite = { focus = KUB_dialogue_with_west }
+		prerequisite = { focus = KUB_pacifism }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_welcome_to_russia
+		icon = GFX_focus_AST_liberty_loans
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_victory_uds	
+		prerequisite = { focus = KUB_victory_uds }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_distance_from_militarism
+		icon = GFX_focus_generic_crush_the_military
+		x = 0
+		y = 2
+		
+		cost = 3.7
+		relative_position_id = KUB_welcome_to_russia	
+		prerequisite = { focus = KUB_welcome_to_russia }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_pacifism
+		icon = GFX_focus_SWI_neutrality_on_the_move
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_distance_from_militarism	
+		prerequisite = { focus = KUB_distance_from_militarism }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_regulate_gun_ownership
+		icon = GFX_focus_ETH_freedom_at_gunpoint
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_pacifism	
+		prerequisite = { focus = KUB_pacifism }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_question_of_religion
+		icon = GFX_focus_BUL_restore_the_bulgarian_patriarchate
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_welcome_to_russia	
+		prerequisite = { focus = KUB_welcome_to_russia focus = KUB_decentralization }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_lineitsy_again
+		icon = GFX_focus_AFG_pashtunistan_referendum
+		x = 21
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_ecstacy_liberty	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_party_cooperation
+		icon = GFX_focus_NOR_approach_kretsen
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_orthodox_nation
+		prerequisite = { focus = KUB_orthodox_nation }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_maintain_powerful_military
+		icon = GFX_focus_generic_army_attack
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_party_cooperation
+		prerequisite = { focus = KUB_party_cooperation }
+		prerequisite = { focus = KUB_new_dawn_culture }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_orthodox_nation
+		icon = GFX_focus_GRE_an_orthodox_state
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_lineitsy_again
+		prerequisite = { focus = KUB_lineitsy_again }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_centralize_administration
+		icon = GFX_focus_LAT_suspend_constitution_of_latvia
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_maintain_powerful_military
+		prerequisite = { focus = KUB_maintain_powerful_military }
+		prerequisite = { focus = KUB_meritocracy }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_new_dawn_culture
+		icon = GFX_focus_generic_population_growth
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_orthodox_nation
+		prerequisite = { focus = KUB_orthodox_nation }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_meritocracy
+		icon = GFX_focus_PRC_bolshevik_urbanization_1
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_new_dawn_culture
+		prerequisite = { focus = KUB_new_dawn_culture }
+		prerequisite = { focus = KUB_tap_into_gas_reserves }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_newoligarchs
+		icon = GFX_focus_CHI_arrest_the_seven_gentlemen
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_meritocracy
+		prerequisite = { focus = KUB_meritocracy }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_protecting_russian_economy
+		icon = GFX_focus_JAP_taiheiyo_belt
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_lineitsy_again
+		prerequisite = { focus = KUB_lineitsy_again }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_tap_into_gas_reserves
+		icon = GFX_focus_PER_increase_oil_sales
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_protecting_russian_economy
+		prerequisite = { focus = KUB_protecting_russian_economy }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_siberian_urbanization
+		icon = GFX_focus_generic_industrial_experts
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_centralize_administration
+		prerequisite = { focus = KUB_centralize_administration }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_federation_millenia
+		icon = GFX_focus_generic_happy_cheer
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_newoligarchs
+		prerequisite = { focus = KUB_newoligarchs }
+		prerequisite = { focus = KUB_centralize_administration }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_libertarianslop
+		icon = GFX_focus_PRC_petition_for_freedom
+		x = -3
+		y = 0
+		
+		cost = 3.7
+		relative_position_id = KUB_lineitsy_again	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_decentralization
+		icon = GFX_focus_AFG_establish_darulaman
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_libertarianslop
+		prerequisite = { focus = KUB_libertarianslop }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_decrease_taxes
+		icon = GFX_focus_generic_reduce_unneccessary_expenditure
+		x = 0
+		y = 2
+		
+		cost = 3.7
+		relative_position_id = KUB_decentralization
+		prerequisite = { focus = KUB_decentralization }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_free_market
+		icon = GFX_focus_CHI_promote_national_currency
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_decrease_taxes
+		prerequisite = { focus = KUB_decrease_taxes }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_free_speech
+		icon = GFX_focus_PRC_petition_for_freedom
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_free_market
+		prerequisite = { focus = KUB_free_market }
+		prerequisite = { focus = KUB_empower_regional_dumas }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_empower_regional_dumas
+		icon = GFX_focus_CHI_registry_of_property
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_decrease_taxes
+		prerequisite = { focus = KUB_decrease_taxes }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_long_live_liberty
+		icon = GFX_focus_JAP_foreign_exchange_allocation_policy
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_empower_regional_dumas
+		prerequisite = { focus = KUB_empower_regional_dumas }
+		prerequisite = { focus = KUB_shrink_police }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_prevent_powerful_intelligence_agency
+		icon = GFX_focus_NORDIC_com_capstone_materiel
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_libertarianslop
+		prerequisite = { focus = KUB_libertarianslop }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_reduce_overreach
+		icon = GFX_focus_CZE_coalition_building
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_decentralization
+		prerequisite = { focus = KUB_decentralization }
+		prerequisite = { focus = KUB_prevent_powerful_intelligence_agency }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_dont_tread_on_me
+		icon = GFX_focus_ITA_liberation_or_death
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_reduce_overreach
+		prerequisite = { focus = KUB_reduce_overreach }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_shrink_police
+		icon = GFX_focus_ARG_anti_corruption_policies
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_dont_tread_on_me
+		prerequisite = { focus = KUB_dont_tread_on_me }
 		available = {	
 		}		
 		bypass = {
