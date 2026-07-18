@@ -3603,6 +3603,7 @@ ZAZ_counter_communist_category = {
                         ideology = democratic
                         popularity = -0.02
                     }
+					clr_country_flag = ZAZ_investigation_ongoing
 					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
 					set_country_flag = ZAZ_llkjs1
                 }
@@ -3622,6 +3623,7 @@ ZAZ_counter_communist_category = {
                     }
 					add_stability = 0.015
 					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+					clr_country_flag = ZAZ_investigation_ongoing
                 }
                 30 = {
                     custom_effect_tooltip = ZAZ_youth_protests_tooltip
@@ -3631,6 +3633,7 @@ ZAZ_counter_communist_category = {
 						days = 40
 						}
 						clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+						clr_country_flag = ZAZ_investigation_ongoing
 					}
 				}
 			}
@@ -3638,8 +3641,6 @@ ZAZ_counter_communist_category = {
 
         ai_will_do = { factor = 1 }
     }
-
-    # ── 6. INVESTIGATE FOREIGN CURRENCY TRANSFERS ────────────────────────
 
     ZAZ_investigate_foreign_funding = {
         icon = GFX_decision_generic_diplomacy

@@ -1665,7 +1665,7 @@ focus_tree = {
 	
 	default = no
 	
-	continuous_focus_position = { x = 700 y = 1500	}
+	continuous_focus_position = { x = 500 y = 1250	}
 
 	focus = {
 		id = KUB_ecstacy_liberty
@@ -1757,6 +1757,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			country_event = kub_event.101
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -1778,6 +1779,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			KUB_politicalrecovery = yes		
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -1818,6 +1820,8 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_political_power = 100
+			KUB_politicalrecovery = yes		
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -1839,6 +1843,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			KUB_politicalrecovery = yes		
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -2569,6 +2574,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			set_cosmetic_tag = SOV
 		
 		}
 ai_will_do = {	factor = 1	}
@@ -2592,7 +2598,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			set_cosmetic_tag = KUB_russia_srs
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -2804,7 +2810,10 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_extreme_anti_war1
+					add_idea = KUB_pacifism_idea
+				}			
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -2866,7 +2875,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			add_ideas = KUB_lineitsy_new_era_idea
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -2887,7 +2896,10 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_lineitsy_new_era_idea1
+					add_idea = KUB_lineitsy_new_era_idea2
+				}				
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -2909,7 +2921,14 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_extreme_anti_war1
+					add_idea = KUB_extreme_anti_war2
+				}		
+				swap_ideas = {
+					remove_idea = KUB_russian_sdf_idea5
+					add_idea = KUB_russian_sdf_idea6d
+				}			
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -2930,7 +2949,10 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_lineitsy_new_era_idea
+					add_idea = KUB_lineitsy_new_era_idea1
+				}			
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -2952,7 +2974,10 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_lineitsy_new_era_idea2
+					add_idea = KUB_lineitsy_new_era_idea3
+				}					
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -2973,7 +2998,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			add_ideas = KUB_cultural_renaissance
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -2995,7 +3020,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			add_ideas = KUB_meritocracy_idea
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3016,7 +3041,11 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				add_stability = -0.04
+				swap_ideas = {
+					remove_idea = KUB_russonomics_2d
+					add_idea = KUB_russonomics_3d
+				}		
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3037,7 +3066,15 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				add_to_variable = {
+					var = KUB_welfare
+					value = 5
+					tooltip = KUB_welfare5_tt
+				}
+				swap_ideas = {
+					remove_idea = KUB_shock_therapy6
+					add_idea = KUB_russonomics_1d
+				}				
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3058,7 +3095,20 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				add_to_variable = {
+					var = KUB_resources
+					value = 5
+					tooltip = KUB_resources5_tt
+				}
+				add_to_variable = {
+					var = KUB_econ_axis
+					value = 10
+					tooltip = KUB_econaxis10_tt
+				}
+				swap_ideas = {
+					remove_idea = KUB_russonomics_1d
+					add_idea = KUB_russonomics_2d
+				}		
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3101,7 +3151,17 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				add_political_power = 100
+				add_stability = 0.1
+				add_war_support = 0.1
+				swap_ideas = {
+					remove_idea = KUB_lineitsy_new_era_idea3
+					add_idea = KUB_lineitsy_new_era_idea4
+				}		
+				swap_ideas = {
+					remove_idea = KUB_russonomics_3d
+					add_idea = KUB_russonomics_4d
+				}			
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3326,6 +3386,368 @@ ai_will_do = {	factor = 1	}
 		cost = 3.7
 		relative_position_id = KUB_dont_tread_on_me
 		prerequisite = { focus = KUB_dont_tread_on_me }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+
+	focus = {
+		id = KUB_the_bear_roars
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = -1
+		y = 2
+		
+		cost = 3.7
+		relative_position_id = KUB_red_russia	
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_red_vanguard
+		icon = GFX_focus_SOV_international_union_of_soviet_republics
+		x = -4
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_the_bear_roars	
+		prerequisite = { focus = KUB_the_bear_roars }
+		mutually_exclusive = { focus = KUB_new_interventionism }
+		mutually_exclusive = { focus = KUB_peace }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_eastern_europe_pressure
+		icon = GFX_focus_SOV_restore_cossack_units
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_red_vanguard	
+		prerequisite = { focus = KUB_red_vanguard }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_export_revolution
+		icon = GFX_focus_SOV_the_comecon
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_eastern_europe_pressure	
+		prerequisite = { focus = KUB_eastern_europe_pressure }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_central_asia_pressure
+		icon = GFX_focus_spr_class_war
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_red_vanguard	
+		prerequisite = { focus = KUB_red_vanguard }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_support_communist_china
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_central_asia_pressure	
+		prerequisite = { focus = KUB_central_asia_pressure }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_new_interventionism
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_the_bear_roars	
+		prerequisite = { focus = KUB_the_bear_roars }
+		mutually_exclusive = { focus = KUB_red_vanguard }
+		mutually_exclusive = { focus = KUB_peace }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_finnish_question
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = -2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_new_interventionism
+		prerequisite = { focus = KUB_new_interventionism focus = KUB_red_vanguard }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_secure_scandinavia
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = 0
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_new_interventionism
+		prerequisite = { focus = KUB_new_interventionism }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_secure_grip_on_west
+		icon = GFX_focus_SOV_free_Rutenia
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_secure_scandinavia
+		prerequisite = { focus = KUB_secure_scandinavia }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_pressure_romania
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = -1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_secure_grip_on_west
+		prerequisite = { focus = KUB_secure_grip_on_west }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_secure_grip_centralasia
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_secure_scandinavia
+		prerequisite = { focus = KUB_secure_scandinavia }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_support_war_against_japan
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = 1
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_secure_grip_centralasia
+		prerequisite = { focus = KUB_secure_grip_centralasia }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_advance_decolonization_efforts
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = 0
+		y = 2
+		
+		cost = 3.7
+		relative_position_id = KUB_secure_scandinavia
+		prerequisite = { focus = KUB_secure_scandinavia }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_expand_eec
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = 2
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_new_interventionism
+		prerequisite = { focus = KUB_new_interventionism focus = KUB_peace }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_peace
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = 4
+		y = 1
+		
+		cost = 3.7
+		relative_position_id = KUB_the_bear_roars	
+		prerequisite = { focus = KUB_the_bear_roars }
+		mutually_exclusive = { focus = KUB_red_vanguard }
+		mutually_exclusive = { focus = KUB_new_interventionism }
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = KUB_arsenal_of_russia
+		icon = GFX_focus_SWE_the_beast_stirs
+		x = 0
+		y = 2
+		
+		cost = 3.7
+		relative_position_id = KUB_long_live_liberty	
 		available = {	
 		}		
 		bypass = {

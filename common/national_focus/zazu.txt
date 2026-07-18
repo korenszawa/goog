@@ -5843,17 +5843,7 @@ ai_will_do = {
 			}
 		}
 
-
-
-
-
-
-
-
 		available = {
-			LAT = {
-				has_war = yes
-			}
 		}		
 		
 		
@@ -5861,21 +5851,9 @@ ai_will_do = {
 		}
 
 
-
-
-
-
-
-
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
-
-
-
-
-
-
 
 
 		completion_reward = {
@@ -5934,6 +5912,9 @@ ai_will_do = {
 
 		available = {
 			LAT = {
+				exists = no
+			}
+			LPR = {
 				exists = no
 			}
 		}		

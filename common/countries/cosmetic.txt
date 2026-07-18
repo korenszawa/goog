@@ -8,6 +8,11 @@ KUB_russia_lineitsy = {
     color_ui = rgb { 56 97 70 }
 }
 
+KUB_russia_srs = {
+    color = rgb { 176 41 83 }
+    color_ui = rgb { 176 41 83 }
+}
+
 ZAZ_SOCIALIST = {
     color = rgb { 213 89 43 }
     color_ui = rgb { 213 89 43 }

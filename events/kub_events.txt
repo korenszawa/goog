@@ -666,3 +666,186 @@ country_event = {
             clamp_variable = { var = KUB_pop_our_homeland min = 0 max = 100 }
 	}
 }
+country_event = { 
+	id = kub_event.102
+	title = kub_event.102.t
+	desc = kub_event.102.d
+	picture = GFX_report_event_canada_patriation
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "We are liberators, not oppressors..."
+			ai_chance = {
+				base = 10
+			}
+			hidden_effect = {
+				release_autonomy = {
+					target = BLR
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				BLR = {
+					transfer_state = 207
+					transfer_state = 206
+					transfer_state = 204
+					transfer_state = 194
+					transfer_state = 1042
+					transfer_state = 94
+					transfer_state = 95
+					transfer_state = 96
+					transfer_state = 97
+					transfer_state = 241
+					transfer_state = 1024
+				}
+				release_autonomy = {
+					target = UKR
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				release_autonomy = {
+					target = LAT
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				LAT = {
+					transfer_state = 1069
+					transfer_state = 808
+					transfer_state = 1019
+					transfer_state = 1017
+					transfer_state = 1018
+					transfer_state = 12
+					transfer_state = 810
+					transfer_state = 1050
+					all_owned_state = {
+						add_core_of = ROOT
+					}
+				}
+				release_autonomy = {
+					target = LIT
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				release_autonomy = {
+					target = EST
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				release_autonomy = {
+					target = GEO
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				release_autonomy = {
+					target = ARM
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				release_autonomy = {
+					target = AZR
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				release_autonomy = {
+					target = KAZ
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				release_autonomy = {
+					target = UZB
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				release_autonomy = {
+					target = TMS
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				release_autonomy = {
+					target = KYR
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+				release_autonomy = {
+					target = TAJ
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+				}
+			}
+	}
+}
+country_event = { 
+	id = kub_event.103
+	title = kub_event.103.t
+	desc = kub_event.103.d
+	picture = GFX_report_event_canada_patriation
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Let's not take anything from them."
+			ai_chance = {
+				base = 10
+			}
+		}
+	option = {
+		name = "We must liberate the Donbass Russians."
+			ai_chance = {
+				base = 10
+			}
+			transfer_state = 228
+			transfer_state = 227
+			UKR = {
+				add_stability = -0.05
+				add_war_support = -0.05
+				add_political_power = -50
+			}
+		}
+	option = {
+		name = "We must reunite with the Russians of southeast Ukraine!"
+			ai_chance = {
+				base = 10
+			}
+			add_stability = -0.05
+			transfer_state = 228
+			transfer_state = 227
+			transfer_state = 200
+			transfer_state = 196
+			transfer_state = 1041
+			UKR = {
+				add_stability = -0.1
+				add_war_support = -0.1
+				add_political_power = -100
+			}
+		}
+	option = {
+		name = "All of Novorossiya must reunite with the Motherland!"
+			ai_chance = {
+				base = 10
+			}
+			add_stability = -0.1
+			transfer_state = 228
+			transfer_state = 227
+			transfer_state = 200
+			transfer_state = 196
+			transfer_state = 1041
+			transfer_state = 221
+			transfer_state = 1020
+			transfer_state = 226
+			transfer_state = 197
+			transfer_state = 192
+			transfer_state = 1022
+			UKR = {
+				add_stability = -0.15
+				add_war_support = -0.15
+				add_political_power = -150
+			}
+			custom_effect_tooltip = KUB_ukraineremembers_tt
+		}
+}

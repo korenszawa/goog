@@ -11312,12 +11312,17 @@ news_event = {
             owns_state = 1050
 			NOT = {
 				has_cosmetic_tag = LAT_balticzone
+				has_country_flag = LAT_we_get_it
 				}
 			}
 		}
 	
 	option = {
 		name = news.1108.a
+		LAT = {
+			set_country_flag = LAT_we_get_it
+			remove_ideas = LAT_civilwar
+		}
 	}
 }
 news_event = {
@@ -11333,10 +11338,17 @@ news_event = {
             owns_state = 190
             owns_state = 809
             owns_state = 1050
+			NOT = {
+				has_country_flag = LPR_we_get_it
+			}
         }
     }
 	
 	option = {
 		name = news.1109.a
+		LPR = {
+			set_country_flag = LPR_we_get_it
+			remove_ideas = LAT_civilwar
+		}
 	}
 }
