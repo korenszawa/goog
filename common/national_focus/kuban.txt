@@ -2921,6 +2921,8 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+				add_ideas = low_economic_mobilisation
+				add_ideas = volunteer_only
 				swap_ideas = {
 					remove_idea = KUB_extreme_anti_war1
 					add_idea = KUB_extreme_anti_war2
@@ -3046,6 +3048,7 @@ ai_will_do = {	factor = 1	}
 					remove_idea = KUB_russonomics_2d
 					add_idea = KUB_russonomics_3d
 				}		
+			KUB_econrecovery = yes
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3074,7 +3077,8 @@ ai_will_do = {	factor = 1	}
 				swap_ideas = {
 					remove_idea = KUB_shock_therapy6
 					add_idea = KUB_russonomics_1d
-				}				
+				}			
+			KUB_econrecovery = yes	
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3109,6 +3113,7 @@ ai_will_do = {	factor = 1	}
 					remove_idea = KUB_russonomics_1d
 					add_idea = KUB_russonomics_2d
 				}		
+			KUB_econrecovery = yes
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3161,7 +3166,9 @@ ai_will_do = {	factor = 1	}
 				swap_ideas = {
 					remove_idea = KUB_russonomics_3d
 					add_idea = KUB_russonomics_4d
-				}			
+				}		
+			KUB_econrecovery = yes	
+			country_event = kub_event.200
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3181,7 +3188,7 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			add_ideas = KUB_libertarian_revolution_idea
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3202,7 +3209,10 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_shock_therapy6
+					add_idea = KUB_russonomics_1c
+				}			
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3223,7 +3233,12 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				add_stability = -0.05
+				add_political_power = -50
+				swap_ideas = {
+					remove_idea = KUB_russonomics_1c
+					add_idea = KUB_russonomics_2c
+				}				
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3244,7 +3259,11 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				add_ideas = export_focus
+				swap_ideas = {
+					remove_idea = KUB_russonomics_2c
+					add_idea = KUB_russonomics_3c
+				}			
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3309,9 +3328,15 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				add_political_power = 100				
+				add_stability = 0.1		
+				add_war_support = 0.1
+				swap_ideas = {
+					remove_idea = KUB_libertarian_revolution_idea4
+					add_idea = KUB_libertarian_revolution_idea5
+				}			
+			KUB_econrecovery = yes	
 		}
-ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = KUB_prevent_powerful_intelligence_agency
@@ -3330,7 +3355,10 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_libertarian_revolution_idea
+					add_idea = KUB_libertarian_revolution_idea1
+				}		
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3352,7 +3380,10 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_libertarian_revolution_idea1
+					add_idea = KUB_libertarian_revolution_idea2
+				}		
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3373,7 +3404,10 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_libertarian_revolution_idea2
+					add_idea = KUB_libertarian_revolution_idea3
+				}			
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3394,7 +3428,10 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+				swap_ideas = {
+					remove_idea = KUB_libertarian_revolution_idea3
+					add_idea = KUB_libertarian_revolution_idea4
+				}					
 		}
 ai_will_do = {	factor = 1	}
 	}
@@ -3415,7 +3452,8 @@ ai_will_do = {	factor = 1	}
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			add_war_support = 0.05
+			add_manpower = 20000
 		}
 ai_will_do = {	factor = 1	}
 	}

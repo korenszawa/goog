@@ -13,6 +13,36 @@ KUB_russia_srs = {
     color_ui = rgb { 176 41 83 }
 }
 
+KUB_russia_pfp = {
+    color = rgb { 55 53 115 }
+    color_ui = rgb { 55 53 115 }
+}
+
+KUB_russia_udp = {
+    color = rgb { 64 128 108 }
+    color_ui = rgb { 64 128 108 }
+}
+
+KUB_russia_oh_natrep = {
+    color = rgb { 64 128 108 }
+    color_ui = rgb { 64 128 108 }
+}
+
+KUB_russia_oh_natstate = {
+    color = rgb { 64 128 108 }
+    color_ui = rgb { 64 128 108 }
+}
+
+KUB_russia_oh_empire = {
+    color = rgb { 64 128 108 }
+    color_ui = rgb { 64 128 108 }
+}
+
+KUB_russia_oh_god = {
+    color = rgb { 64 128 108 }
+    color_ui = rgb { 64 128 108 }
+}
+
 ZAZ_SOCIALIST = {
     color = rgb { 213 89 43 }
     color_ui = rgb { 213 89 43 }

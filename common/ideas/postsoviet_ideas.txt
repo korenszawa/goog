@@ -42,6 +42,16 @@ ideas = {
 				political_power_factor = 0.1
 				consumer_goods_factor = -0.1
 			}
+		}	
+		DON_peasant_tax_burden1 = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unstable_government
+			modifier = {
+				stability_factor = -0.05
+				political_power_factor = 0.12
+				consumer_goods_factor = -0.06
+			}
 		}		
 		DON_peasant_relief_act = {
 			allowed = { always = no }
@@ -1004,7 +1014,7 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				consumer_goods_factor = 0.2
+				consumer_goods_factor = 0.1
 				production_factory_start_efficiency_factor = -0.05
 				local_resources_factor = -0.1
 				monthly_population = -0.15	
@@ -2859,7 +2869,7 @@ ideas = {
 				consumer_goods_factor = 0.1
 				local_resources_factor = -0.1
 				stability_factor  = 0.05
-				stability_weekly_factor = 0.001
+				stability_weekly  = 0.001
 				production_lack_of_resource_penalty_factor = 0.1
 			}
 		}
@@ -2879,7 +2889,7 @@ ideas = {
 			modifier = {
 				consumer_goods_factor = 0.15
 				stability_factor  = 0.1
-				stability_weekly_factor = 0.0015
+				stability_weekly  = 0.0015
 				production_lack_of_resource_penalty_factor = 0.1
 				monthly_population = 0.25
 				drift_defence_factor = 0.05
@@ -3313,6 +3323,107 @@ KUB_cultural_renaissance = {
 		stability_weekly = 0.0005
 	}
 }
+KUB_libertarian_revolution_idea = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        party_popularity_stability_factor = 0.05
+	}
+}
+KUB_libertarian_revolution_idea1 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        party_popularity_stability_factor = 0.075
+		operation_cost = 0.1
+		consumer_goods_expected_value = -0.05
+		operation_outcome = -0.1
+		civilian_intel_factor = -0.1
+	}
+}
+KUB_libertarian_revolution_idea2 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        party_popularity_stability_factor = 0.075
+		operation_cost = 0.1
+		political_power_factor = -0.1
+		drift_defence_factor = -0.05
+		production_factory_start_efficiency_factor = 0.05
+		political_advisor_cost_factor = -0.1
+		consumer_goods_expected_value = -0.05
+		operation_outcome = -0.1
+		civilian_intel_factor = -0.1
+	}
+}
+KUB_libertarian_revolution_idea3 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        party_popularity_stability_factor = 0.1
+		operation_cost = 0.1
+		stability_factor = -0.03
+		political_power_factor = -0.15
+		drift_defence_factor = -0.05
+		stability_weekly  = 0.0005
+		production_factory_start_efficiency_factor = 0.05
+		local_resources_factor = 0.05
+		political_advisor_cost_factor = -0.1
+		consumer_goods_expected_value = -0.05
+		operation_outcome = -0.1
+		civilian_intel_factor = -0.1
+	}
+}
+KUB_libertarian_revolution_idea4 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        party_popularity_stability_factor = 0.1
+		operation_cost = 0.1
+		stability_factor = -0.03
+		political_power_factor = -0.1
+		drift_defence_factor = -0.05
+		stability_weekly  = 0.001
+		production_factory_start_efficiency_factor = 0.05
+		local_resources_factor = 0.05
+		political_advisor_cost_factor = -0.1
+		consumer_goods_expected_value = -0.1
+		operation_outcome = -0.1
+		civilian_intel_factor = -0.1
+		civilian_intel_to_others = 10
+	}
+}
+KUB_libertarian_revolution_idea5 = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_pp_unstable_government
+
+    modifier = {
+        party_popularity_stability_factor = 0.125
+		operation_cost = 0.1
+		political_power_factor = -0.05
+		drift_defence_factor = -0.05
+		stability_weekly  = 0.001
+		production_factory_start_efficiency_factor = 0.1
+		coordination_bonus = 0.025
+		local_resources_factor = 0.05
+		political_advisor_cost_factor = -0.1
+		consumer_goods_expected_value = -0.1
+		operation_outcome = -0.05
+		civilian_intel_factor = -0.05
+		civilian_intel_to_others = 5
+	}
+}
 KUB_lineitsy_new_era_idea = {
     allowed = { always = no }
     removal_cost = -1
@@ -3476,7 +3587,6 @@ KUB_extended_administration5 = {
 			modifier = {
 				army_attack_factor  = -0.2
 				army_core_defence_factor = 0.1
-				army_org_factor = 0.05
 				army_org_regain = 0.05
 				army_morale_factor = 0.05
 				coordination_bonus = 0.05
@@ -3496,7 +3606,6 @@ KUB_extended_administration5 = {
 			modifier = {
 				army_attack_factor  = -0.2
 				army_core_defence_factor = 0.1
-				army_org_factor = 0.05
 				army_org_regain = 0.05
 				army_armor_attack_factor = 0.05
 				army_armor_defence_factor = 0.05
@@ -3519,7 +3628,6 @@ KUB_extended_administration5 = {
 			modifier = {
 				army_attack_factor  = -0.2
 				army_core_defence_factor = 0.1
-				army_org_factor = 0.05
 				army_org_regain = 0.05
 				army_armor_attack_factor = 0.05
 				army_armor_defence_factor = 0.05
@@ -3544,8 +3652,7 @@ KUB_extended_administration5 = {
 			modifier = {
 				army_attack_factor  = -0.2
 				army_core_defence_factor = 0.1
-				army_org_factor = 0.1
-				experience_gain_army_unit_factor = 0.1
+				army_org_factor = 0.05
 				army_org_regain = 0.05
 				army_armor_attack_factor = 0.05
 				army_armor_defence_factor = 0.05
@@ -3567,8 +3674,7 @@ KUB_extended_administration5 = {
 			modifier = {
 				army_attack_factor  = -0.05
 				army_core_defence_factor = 0.1
-				army_org_factor = 0.1
-				experience_gain_army_unit_factor = 0.1
+				army_org_factor = 0.05
 				army_org_regain = 0.05
 				army_armor_attack_factor = 0.05
 				army_armor_defence_factor = 0.05
@@ -3690,6 +3796,56 @@ KUB_meritocracy_idea = {
 		industry_free_repair_factor = 0.1
     }
 }
+KUB_russonomics_1c = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        consumer_goods_factor = 0.25
+        production_factory_max_efficiency_factor = 0.15
+        line_change_production_efficiency_factor = 0.10
+		industrial_capacity_dockyard = 0.05
+		industrial_capacity_factory = 0.05
+		production_speed_buildings_factor = 0.1
+		global_building_slots_factor = 0.05
+    }
+}
+KUB_russonomics_2c = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        consumer_goods_factor = 0.25
+		base_fuel_gain_factor = 0.15
+		conversion_cost_mil_to_civ_factor = -0.15
+		production_speed_industrial_complex_factor = 0.15
+        production_factory_max_efficiency_factor = 0.15
+        line_change_production_efficiency_factor = 0.10
+		industrial_capacity_dockyard = 0.05
+		industrial_capacity_factory = 0.05
+		production_speed_buildings_factor = 0.1
+		global_building_slots_factor = 0.05
+    }
+}
+KUB_russonomics_3c = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        consumer_goods_factor = 0.25
+		base_fuel_gain_factor = 0.15
+		conversion_cost_mil_to_civ_factor = -0.15
+		production_speed_industrial_complex_factor = 0.15
+        production_factory_max_efficiency_factor = 0.15
+        line_change_production_efficiency_factor = 0.10
+		industrial_capacity_dockyard = 0.05
+		industrial_capacity_factory = 0.05
+		production_speed_buildings_factor = 0.1
+		global_building_slots_factor = 0.05
+		research_speed_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.05
+    }
+}
 KUB_russonomics_1d = {
     allowed = { always = no }
     removal_cost = -1
@@ -3764,6 +3920,59 @@ KUB_russians_return = {
         monthly_population = 0.4
 		stability_factor = -0.05
 		consumer_goods_factor = 0.075
+    }
+}
+
+UKR_antirussian_protests = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+		stability_factor = -0.05
+		consumer_goods_factor = 0.05
+		local_resources_factor = -0.05
+		industrial_capacity_factory = -0.05
+		drift_defence_factor = -0.05
+		stability_weekly = -0.0005
+    }
+}
+UKR_antirussian_strikes = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+		stability_factor = -0.1
+		consumer_goods_factor = 0.1
+		local_resources_factor = -0.1
+		industrial_capacity_factory = -0.15
+		drift_defence_factor = -0.1
+		stability_weekly = -0.0005
+    }
+}
+UKR_antirussian_riots = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+		stability_factor = -0.15
+		consumer_goods_factor = 0.15
+		local_resources_factor = -0.15
+		industrial_capacity_factory = -0.15
+		drift_defence_factor = -0.15
+		stability_weekly = -0.001
+    }
+}
+UKR_antirussian_revolt = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+		stability_factor = -0.25
+		consumer_goods_factor = 0.25
+		local_resources_factor = -0.25
+		industrial_capacity_factory = -0.25
+		drift_defence_factor = -0.25
+		stability_weekly = -0.002
     }
 }
 
@@ -5084,7 +5293,7 @@ YAK_armory_haul = {
 			
 			modifier = {
 				stability_factor = -0.15
-				stability_weekly_factor = -0.001
+				stability_weekly  = -0.001
 				supply_consumption_factor = 0.1
 				attrition = 0.05
 			}
@@ -5822,7 +6031,7 @@ YAK_armory_haul = {
 			modifier = {
 				political_power_factor = 0.1
 				drift_defence_factor = 0.1
-				stability_weekly_factor = 0.001
+				stability_weekly  = 0.001
 			}
 		}
 		EOW_a_world_without_weapons = {

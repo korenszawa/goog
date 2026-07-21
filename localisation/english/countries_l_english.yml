@@ -4309,6 +4309,29 @@
  KUB_neutrality_DEF:0 "the Kuban National Republic"
  KUB_neutrality_ADJ:0 "Kuban"
  
+ ### - OPERA O - ###
+ 
+ #TAG
+ OPR:0 "Volhynia"
+ OPR_DEF:0 "Volhynia"
+ OPR_ADJ:0 "Volhynian"
+  
+ OPR_democratic:0 "Operatic Republic of Volhynia"
+ OPR_democratic_DEF:0 "The Operatic Republic of Volhynia"
+ OPR_democratic_ADJ:0 "Volhynian"
+ 
+ OPR_communism:0 "Commonwealth of Volhynia"
+ OPR_communism_DEF:0 "The Commonwealth of Volhynia"
+ OPR_communism_ADJ:0 "Volhynian"
+ 
+ OPR_fascism:0 "Volhynian Operadom"
+ OPR_fascism_DEF:0 "The Volhynian Operadom"
+ OPR_fascism_ADJ:0 "Volhynian"
+ 
+ OPR_neutrality:0 "Operatic Duchy of Volhynia"
+ OPR_neutrality_DEF:0 "The Operatic Duchy of Volhynia"
+ OPR_neutrality_ADJ:0 "Volhynian"
+ 
  
  
  

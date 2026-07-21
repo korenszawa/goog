@@ -58,6 +58,29 @@
  KUB_russia_srs_DEF:0 "The Russian Socialist Federative Republic"
  KUB_russia_srs_ADJ:0 "Russian"
  
+ KUB_russia_pfp:0 "Federation of Neo-Russia"
+ KUB_russia_pfp_DEF:0 "The Libertarian Federation of Neo-Russia"
+ KUB_russia_pfp_ADJ:0 "Russian"
+ 
+ KUB_russia_udp:0 "Russian Federative Republic"
+ KUB_russia_udp_DEF:0 "The Russian Federative Republic"
+ KUB_russia_udp_ADJ:0 "Russian"
+ 
+ KUB_russia_oh_natrep:0 "Russian National Republic"
+ KUB_russia_oh_natrep_DEF:0 "The Russian Federative Republic"
+ KUB_russia_oh_natrep_ADJ:0 "Russian"
+ 
+ KUB_russia_oh_natstate:0 "Russian National State"
+ KUB_russia_oh_natstate_DEF:0 "The Russian National State"
+ KUB_russia_oh_natstate_ADJ:0 "Russian"
+ 
+ KUB_russia_oh_empire:0 "Empire of Russia"
+ KUB_russia_oh_empire_DEF:0 "The Russian Empire"
+ KUB_russia_oh_empire_ADJ:0 "Russian"
+ 
+ KUB_russia_oh_god:0 "Holy Land of Rus'"
+ KUB_russia_oh_god_DEF:0 "The Holy Land of Rus'"
+ KUB_russia_oh_god_ADJ:0 "Russian"
    
  #KHORSAN
 

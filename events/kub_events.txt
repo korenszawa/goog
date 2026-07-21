@@ -793,6 +793,16 @@ country_event = {
 			ai_chance = {
 				base = 10
 			}
+			add_to_variable = {
+				var = KUB_pop_our_homeland
+				value = 0.5
+				tooltip = KUB_pop_oh_up05_tt
+				}
+			add_to_variable = {
+				var = KUB_sup_our_homeland
+				value = -10
+				tooltip = KUB_sup_oh_down10_tt
+				}
 		}
 	option = {
 		name = "We must liberate the Donbass Russians."
@@ -823,6 +833,16 @@ country_event = {
 				add_war_support = -0.1
 				add_political_power = -100
 			}
+			add_to_variable = {
+				var = KUB_pop_our_homeland
+				value = -0.5
+				tooltip = KUB_pop_oh_down05_tt
+				}
+			add_to_variable = {
+				var = KUB_sup_our_homeland
+				value = 10
+				tooltip = KUB_sup_oh_up10_tt
+				}
 		}
 	option = {
 		name = "All of Novorossiya must reunite with the Motherland!"
@@ -847,5 +867,121 @@ country_event = {
 				add_political_power = -150
 			}
 			custom_effect_tooltip = KUB_ukraineremembers_tt
+			set_country_flag = KUB_maximalistdemands
+			add_to_variable = {
+				var = KUB_pop_our_homeland
+				value = -1.5
+				tooltip = KUB_pop_oh_down1_5_tt
+				}
+			add_to_variable = {
+				var = KUB_sup_our_homeland
+				value = 20
+				tooltip = KUB_sup_oh_up20_tt
+				}
+		}
+}
+country_event = { 
+	id = kub_event.104
+	title = kub_event.104.t
+	desc = kub_event.104.d
+	picture = GFX_report_event_canada_patriation
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Leave Belarus untouched."
+			ai_chance = {
+				base = 10
+			}
+		}
+	option = {
+		name = "We should liberate the Russians of Gomel."
+			ai_chance = {
+				base = 10
+			}
+			transfer_state = 241
+			BLR = {
+				add_stability = -0.05
+				add_war_support = -0.05
+				add_political_power = -50
+			}
+		}
+	option = {
+		name = "Take the Belarusian border provinces."
+			ai_chance = {
+				base = 10
+			}
+			transfer_state = 241
+			transfer_state = 1024
+			transfer_state = 207
+			BLR = {
+				add_stability = -0.1
+				add_war_support = -0.1
+				add_political_power = -100
+			}
+			if = {
+				limit = {
+					has_country_flag = KUB_maximalistdemands
+				}
+				custom_effect_tooltip = KUB_maximalist_demands_tt
+			}
+		}
+}
+country_event = { 
+	id = kub_event.105
+	title = kub_event.105.t
+	desc = kub_event.105.d
+	picture = GFX_report_event_canada_patriation
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "We need to keep Crimea."
+			ai_chance = {
+				base = 10
+			}
+		}
+	option = {
+		name = "Give it to Ukraine as a sign of our friendship!"
+			ai_chance = {
+				base = 10
+			}
+			UKR = {
+				transfer_state = 137
+			}
+			add_to_variable = {
+				var = KUB_pop_our_homeland
+				value = 3
+				tooltip = KUB_pop_oh_up3_tt
+				}
+			add_to_variable = {
+				var = KUB_sup_our_homeland
+				value = -35
+				tooltip = KUB_sup_oh_down35_tt
+				}			
+		}
+}
+country_event = { 
+	id = kub_event.200
+	title = kub_event.200.t
+	desc = kub_event.200.d
+	picture = GFX_report_event_canada_patriation
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Живи долго и процветай, моя Россия..."
+			ai_chance = {
+				base = 10
+			}
 		}
 }
