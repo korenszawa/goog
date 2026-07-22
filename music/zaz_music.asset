@@ -1,0 +1,262 @@
+music = {
+	name = "maintheme"
+	file = "mainmenu.ogg"
+	volume = 0.85
+}
+
+#OP
+music = {
+	name = "BrightestHeart"
+	file = "BrightestHeart.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "grennoyumiafull"
+	file = "홍련의화살풀.ogg"
+	volume = 0.85
+}
+music = {
+	name = "nightofnights"
+	file = "nightofnights.ogg"
+	volume = 0.85
+}
+music = {
+	name = "JiyuunoTsubasa"
+	file = "자유의날개TVA.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "discomoscow"
+	file = "discomoscow.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "ShinzouwoSasageyo"
+	file = "심장을바쳐라TVA.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "ShinzouwoSasageyofull"
+	file = "심장을바쳐라풀.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "RedSwanfull"
+	file = "RedSwan풀.ogg"
+	volume = 0.85
+}
+music = {
+	name = "heads"
+	file = "heads.ogg"
+	volume = 0.85
+}
+music = {
+	name = "veridisquo"
+	file = "veridisquo.ogg"
+	volume = 0.85
+}
+music = {
+	name = "impala"
+	file = "impala.ogg"
+	volume = 0.85
+}
+music = {
+	name = "americankids"
+	file = "americankids.ogg"
+	volume = 0.85
+}
+music = {
+	name = "sweetchild"
+	file = "sweetchild.ogg"
+	volume = 0.85
+}
+music = {
+	name = "acdcblood"
+	file = "acdcblood.ogg"
+	volume = 0.85
+}
+music = {
+	name = "ShoukeitoShikabanenoMichi"
+	file = "동경과시체의길TVA.ogg"
+	volume = 2
+}
+
+music = {
+	name = "ShoukeitoShikabanenoMichifull"
+	file = "동경과시체의길풀.ogg"
+	volume = 2
+}
+
+music = {
+	name = "Mywar"
+	file = "나의전쟁.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "Mywarfull"
+	file = "나의전쟁풀.ogg"
+	volume = 0.85
+}
+music = {
+	name = "virtualinsanity"
+	file = "virtualinsanity.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Beautifulandcruelworld"
+	file = "아름답고도잔혹한세계.ogg"
+	volume = 0.85
+}
+music = {
+	name = "greatescape"
+	file = "great escape.ogg"
+	volume = 0.85
+}
+music = {
+	name = "iran"
+	file = "iran.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "everybodywantstoruletheworld"
+	file = "everybodywantstoruletheworld.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "forwhomtherelighttolls"
+	file = "forwhomtherelighttolls.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "anearlymorningmatrimonialhome"
+	file = "새벽의 진혼가.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "NameofLove"
+	file = "Name of Love.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "Shock"
+	file = "충격.ogg"
+	volume = 0.85
+}
+music = {
+	name = "JoJo2FightingGold"
+	file = "JoJo2FightingGold.ogg"
+	volume = 0.72
+}
+music = {
+	name = "JoJo2GoldenWindMainTheme"
+	file = "JoJo2GoldenWindMainTheme.ogg"
+	volume = 0.9
+}
+music = {
+	name = "JoJo2TortureDanceSong"
+	file = "JoJo2TortureDanceSong.ogg"
+	volume = 0.85
+}
+music = {
+	name = "JoJoCrazyNoisyBizarreTown"
+	file = "JoJoCrazyNoisyBizarreTown.ogg"
+	volume = 0.85
+}
+music = {
+	name = "fire"
+	file = "fire.ogg"
+	volume = 0.8
+}
+
+#OST
+music = {
+	name = "EMA"
+	file = "EMA.ogg"
+	volume = 0.85
+}
+music = {
+	name = "CounterAttack"
+	file = "CounterAttack.ogg"
+	volume = 0.85
+}
+music = {
+	name = "CallYourName"
+	file = "CallYourName.ogg"
+	volume = 0.85
+}
+music = {
+	name = "BodyMotion"
+	file = "Body Motion.ogg"
+	volume = 0.85
+}
+music = {
+	name = "attackontitan"
+	file = "attackontitan.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Bauklotze"
+	file = "Bauklötze.ogg"
+	volume = 0.85
+}
+music = {
+	name = "looping"
+	file = "looping.ogg"
+	volume = 0.85
+}
+music = {
+	name = "ThanksAT"
+	file = "ThanksAT.ogg"
+	volume = 0.85
+}
+music = {
+	name = "whokilledunowen"
+	file = "whokilledunowen.ogg"
+	volume = 0.85
+}
+music = {
+	name = "ERENtheCoordinate"
+	file = "ERENtheCoordinate.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Toothi"
+	file = "Tooth-i.ogg"
+	volume = 0.85
+}
+music = {
+	name = "TKT"
+	file = "T-KT.ogg"
+	volume = 0.85
+}
+music = {
+	name = "mesmerizer"
+	file = "mesmerizer.ogg"
+	volume = 0.85
+}
+music = {
+	name = "TheReluctantHeroes"
+	file = "The Reluctant Heroes.ogg"
+	volume = 0.85
+}
+music = {
+	name = "AppleSeed"
+	file = "Apple Seed.ogg"
+	volume = 0.85
+}
+music = {
+	name = "nureinwort"
+	file = "nureinwort.ogg"
+	volume = 0.85
+}

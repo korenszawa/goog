@@ -1,0 +1,522 @@
+music_station = "zaz_music"
+
+music = {
+    song = "maintheme"
+    chance = {
+        base = 1  
+    }
+}
+
+music = {
+	song = "BrightestHeart"
+	
+	chance = {
+		modifier = {
+			factor = 1
+
+		}		
+	}	
+}
+
+music = {
+	song = "grennoyumiafull"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "nightofnights"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "JiyuunoTsubasa"
+	
+	chance = {
+		modifier = {
+			factor = 1
+
+		}		
+	}	
+}
+
+music = {
+	song = "discomoscow"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "ShinzouwoSasageyo"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "ShinzouwoSasageyofull"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "RedSwanfull"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "heads"
+	
+	chance = {
+		modifier = {
+			factor = 1
+
+		}		
+	}	
+}
+music = {
+	song = "veridisquo"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "impala"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "americankids"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "sweetchild"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "acdcblood"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "ShoukeitoShikabanenoMichi"
+	
+	chance = {
+		modifier = {
+			factor = 1
+
+		}		
+	}	
+}
+
+music = {
+	song = "ShoukeitoShikabanenoMichifull"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "fire"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "Mywar"
+	
+	chance = {
+		modifier = {
+			factor = 1
+
+		}		
+	}	
+}
+
+music = {
+	song = "Mywarfull"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "virtualinsanity"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "Beautifulandcruelworld"
+	
+	chance = {
+		modifier = {
+			factor = 1
+
+		}		
+	}	
+}
+
+music = {
+	song = "greatescape"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "iran"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "everybodywantstoruletheworld"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "forwhomtherelighttolls"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "anearlymorningmatrimonialhome"
+	
+	chance = {
+		modifier = {
+			factor = 1
+
+		}		
+	}	
+}
+music = {
+	song = "JoJoCrazyNoisyBizarreTown"
+	
+	chance = {
+		modifier = {
+			factor = 1
+
+		}		
+	}	
+}
+music = {
+	song = "JoJo2GoldenWindMainTheme"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "JoJo2TortureDanceSong"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "NameofLove"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "Shock"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "JoJo2FightingGold"
+	
+	chance = {
+		modifier = {
+			factor = 1
+
+		}		
+	}	
+}
+
+music = {
+	song = "EMA"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "CounterAttack"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "CallYourName"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "BodyMotion"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "attackontitan"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "Bauklotze"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "looping"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "ThanksAT"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "whokilledunowen"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "ERENtheCoordinate"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "Toothi"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "TKT"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "mesmerizer"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "TheReluctantHeroes"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "Apple Seed"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+
+music = {
+	song = "nureinwort"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}

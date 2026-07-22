@@ -844,11 +844,11 @@ country_event = {
 			}
 			add_popularity = {
 				ideology = democratic
-				popularity = 0.03
+				popularity = 0.02
 			}
 			add_power_balance_value = {
 				id = DON_balance_of_power
-				value = 0.08
+				value = 0.04
 			}
 		}
 }
@@ -878,11 +878,11 @@ country_event = {
 			}
 			add_popularity = {
 				ideology = neutrality
-				popularity = -0.03
+				popularity = -0.02
 			}
 			add_power_balance_value = {
 				id = DON_balance_of_power
-				value = 0.08
+				value = 0.04
 			}
 		}
 }
@@ -912,11 +912,11 @@ country_event = {
 			}
 			add_popularity = {
 				ideology = fascism
-				popularity = 0.03
+				popularity = 0.02
 			}
 			add_power_balance_value = {
 				id = DON_balance_of_power
-				value = 0.08
+				value = 0.04
 			}
 		}
 }
@@ -955,7 +955,7 @@ country_event = {
 			}
 			add_power_balance_value = {
 				id = DON_balance_of_power
-				value = 0.1
+				value = 0.06
 			}
 		}
 }

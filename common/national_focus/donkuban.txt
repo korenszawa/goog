@@ -2306,6 +2306,7 @@ ai_will_do = {	factor = 1	}
 		cost = 4
 		relative_position_id = DON_defence_force	
 		prerequisite = { focus = DON_defence_force }
+		mutually_exclusive = { focus = DON_mass_assaults focus = DON_cavalry_new }
 		bypass = {
 		}
 		cancel_if_invalid = yes
@@ -2330,7 +2331,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_centralize_military_railway_service
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_BEL_engine_of_the_economy
 		x = -3
 		y = 1
 		
@@ -2409,7 +2410,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_great_training_standards
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_generic_soldier_salute
 		x = 0
 		y = 2
 		
@@ -2436,7 +2437,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_improved_communications
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_generic_radio_communication
 		x = 1
 		y = 1
 		
@@ -2462,7 +2463,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_military_academies
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_CHI_tongzi_jun
 		x = 1
 		y = 1
 		
@@ -2514,7 +2515,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_study_mechanization
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_generic_purchase_mechanized_equipment
 		x = 1
 		y = 1
 		
@@ -2545,7 +2546,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_heavy_armored_vehicle
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_generic_tank_assembly
 		x = 0
 		y = 2
 		
@@ -2571,7 +2572,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_railway_artillery
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_generic_railway_gun
 		x = 1
 		y = 1
 		
@@ -2633,8 +2634,7 @@ ai_will_do = {	factor = 1	}
 		
 		cost = 4
 		relative_position_id = DON_railway_artillery	
-		prerequisite = { focus = DON_railway_artillery }
-		prerequisite = { focus = DON_various_environments }
+		prerequisite = { focus = DON_railway_artillery focus = DON_various_environments focus = DON_good_horses}
 		bypass = {
 		}
 		cancel_if_invalid = yes
@@ -2654,7 +2654,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_firepower
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_goal_generic_army_artillery2
 		x = 1
 		y = 1
 		
@@ -2803,6 +2803,7 @@ ai_will_do = {	factor = 1	}
 		cost = 4
 		relative_position_id = DON_defence_force	
 		prerequisite = { focus = DON_defence_force }
+		mutually_exclusive = { focus = DON_cavalry_new focus = DON_odesa_lessons }
 		bypass = {
 		}
 		cancel_if_invalid = yes
@@ -3105,13 +3106,14 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_cavalry_new
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_BEL_the_french_horse_and_the_red_rider
 		x = 2
 		y = 1
 		
 		cost = 4
 		relative_position_id = DON_defence_force	
 		prerequisite = { focus = DON_defence_force }
+		mutually_exclusive = { focus = DON_mass_assaults focus = DON_odesa_lessons }
 		bypass = {
 		}
 		cancel_if_invalid = yes
@@ -3131,7 +3133,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_supply_horses
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_generic_horse_studs
 		x = 0
 		y = 1
 		
@@ -3157,7 +3159,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_cossack_will
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_SOV_restore_cossack_units
 		x = -1
 		y = 1
 		
@@ -3183,7 +3185,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_modern_cavalry_tactics
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_HABSBURG_the_modern_hussar
 		x = 0
 		y = 2
 		
@@ -3235,7 +3237,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_recon_experts
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_generic_swooping_falcon
 		x = 0
 		y = 2
 		
@@ -3261,7 +3263,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_good_horses
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_HABSBURG_defensive_hussars
 		x = 0
 		y = 2
 		
@@ -3287,7 +3289,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_horsemen_partisans
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_HABSBURG_bring_back_royal_and_imperial_hussars
 		x = -1
 		y = 1
 		
