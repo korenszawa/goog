@@ -259,3 +259,403 @@ defined_text = {
     text = { trigger = { check_variable = { DON_chem_active_project = 2 } } localization_key = DON_chem_status_pesticides }
     text = { trigger = { check_variable = { DON_chem_active_project = 0 } } localization_key = DON_chem_status_none }
 }
+defined_text = {
+	name = GetKaleidoscope
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 0 } }
+		localization_key = ZAZ_kal_0
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 1 } }
+		localization_key = ZAZ_kal_1
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 2 } }
+		localization_key = ZAZ_kal_2
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 3 } }
+		localization_key = ZAZ_kal_3
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 4 } }
+		localization_key = ZAZ_kal_4
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 5 } }
+		localization_key = ZAZ_kal_5
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 6 } }
+		localization_key = ZAZ_kal_6
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 7 } }
+		localization_key = ZAZ_kal_7
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 8 } }
+		localization_key = ZAZ_kal_8
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 9 } }
+		localization_key = ZAZ_kal_9
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 10 } }
+		localization_key = ZAZ_kal_10
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 11 } }
+		localization_key = ZAZ_kal_11
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 12 } }
+		localization_key = ZAZ_kal_12
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 13 } }
+		localization_key = ZAZ_kal_13
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 14 } }
+		localization_key = ZAZ_kal_14
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 15 } }
+		localization_key = ZAZ_kal_15
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 16 } }
+		localization_key = ZAZ_kal_16
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 17 } }
+		localization_key = ZAZ_kal_17
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 18 } }
+		localization_key = ZAZ_kal_18
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 19 } }
+		localization_key = ZAZ_kal_19
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 20 } }
+		localization_key = ZAZ_kal_20
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 21 } }
+		localization_key = ZAZ_kal_21
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 22 } }
+		localization_key = ZAZ_kal_22
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 23 } }
+		localization_key = ZAZ_kal_23
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 24 } }
+		localization_key = ZAZ_kal_24
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 25 } }
+		localization_key = ZAZ_kal_25
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 26 } }
+		localization_key = ZAZ_kal_26
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 27 } }
+		localization_key = ZAZ_kal_27
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 28 } }
+		localization_key = ZAZ_kal_28
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 29 } }
+		localization_key = ZAZ_kal_29
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 30 } }
+		localization_key = ZAZ_kal_30
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 31 } }
+		localization_key = ZAZ_kal_31
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 32 } }
+		localization_key = ZAZ_kal_32
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 33 } }
+		localization_key = ZAZ_kal_33
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 34 } }
+		localization_key = ZAZ_kal_34
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 35 } }
+		localization_key = ZAZ_kal_35
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 36 } }
+		localization_key = ZAZ_kal_36
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 37 } }
+		localization_key = ZAZ_kal_37
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 38 } }
+		localization_key = ZAZ_kal_38
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 39 } }
+		localization_key = ZAZ_kal_39
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 40 } }
+		localization_key = ZAZ_kal_40
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 41 } }
+		localization_key = ZAZ_kal_41
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 42 } }
+		localization_key = ZAZ_kal_42
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 43 } }
+		localization_key = ZAZ_kal_43
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 44 } }
+		localization_key = ZAZ_kal_44
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 45 } }
+		localization_key = ZAZ_kal_45
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 46 } }
+		localization_key = ZAZ_kal_46
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 47 } }
+		localization_key = ZAZ_kal_47
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 48 } }
+		localization_key = ZAZ_kal_48
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 49 } }
+		localization_key = ZAZ_kal_49
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 50 } }
+		localization_key = ZAZ_kal_50
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 51 } }
+		localization_key = ZAZ_kal_51
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 52 } }
+		localization_key = ZAZ_kal_52
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 53 } }
+		localization_key = ZAZ_kal_53
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 54 } }
+		localization_key = ZAZ_kal_54
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 55 } }
+		localization_key = ZAZ_kal_55
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 56 } }
+		localization_key = ZAZ_kal_56
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 57 } }
+		localization_key = ZAZ_kal_57
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 58 } }
+		localization_key = ZAZ_kal_58
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 59 } }
+		localization_key = ZAZ_kal_59
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 60 } }
+		localization_key = ZAZ_kal_60
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 61 } }
+		localization_key = ZAZ_kal_61
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 62 } }
+		localization_key = ZAZ_kal_62
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 63 } }
+		localization_key = ZAZ_kal_63
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 64 } }
+		localization_key = ZAZ_kal_64
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 65 } }
+		localization_key = ZAZ_kal_65
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 66 } }
+		localization_key = ZAZ_kal_66
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 67 } }
+		localization_key = ZAZ_kal_67
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 68 } }
+		localization_key = ZAZ_kal_68
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 69 } }
+		localization_key = ZAZ_kal_69
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 70 } }
+		localization_key = ZAZ_kal_70
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 71 } }
+		localization_key = ZAZ_kal_71
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 72 } }
+		localization_key = ZAZ_kal_72
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 73 } }
+		localization_key = ZAZ_kal_73
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 74 } }
+		localization_key = ZAZ_kal_74
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 75 } }
+		localization_key = ZAZ_kal_75
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 76 } }
+		localization_key = ZAZ_kal_76
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 77 } }
+		localization_key = ZAZ_kal_77
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 78 } }
+		localization_key = ZAZ_kal_78
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 79 } }
+		localization_key = ZAZ_kal_79
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 80 } }
+		localization_key = ZAZ_kal_80
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 81 } }
+		localization_key = ZAZ_kal_81
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 82 } }
+		localization_key = ZAZ_kal_82
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 83 } }
+		localization_key = ZAZ_kal_83
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 84 } }
+		localization_key = ZAZ_kal_84
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 85 } }
+		localization_key = ZAZ_kal_85
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 86 } }
+		localization_key = ZAZ_kal_86
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 87 } }
+		localization_key = ZAZ_kal_87
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 88 } }
+		localization_key = ZAZ_kal_88
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 89 } }
+		localization_key = ZAZ_kal_89
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 90 } }
+		localization_key = ZAZ_kal_90
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 91 } }
+		localization_key = ZAZ_kal_91
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 92 } }
+		localization_key = ZAZ_kal_92
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 93 } }
+		localization_key = ZAZ_kal_93
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 94 } }
+		localization_key = ZAZ_kal_94
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 95 } }
+		localization_key = ZAZ_kal_95
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 96 } }
+		localization_key = ZAZ_kal_96
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 97 } }
+		localization_key = ZAZ_kal_97
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 98 } }
+		localization_key = ZAZ_kal_98
+	}
+	text = { localization_key = ZAZ_kal_99 }
+}

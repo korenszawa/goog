@@ -114,13 +114,23 @@ music = {
 	volume = 0.85
 }
 music = {
-	name = "greatescape"
-	file = "great escape.ogg"
+	name = "countdown"
+	file = "countdown.ogg"
 	volume = 0.85
 }
 music = {
 	name = "iran"
 	file = "iran.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Let_Happen"
+	file = "Let_Happen.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Feel_Good"
+	file = "Feel_Good.ogg"
 	volume = 0.85
 }
 
@@ -166,7 +176,7 @@ music = {
 music = {
 	name = "JoJo2TortureDanceSong"
 	file = "JoJo2TortureDanceSong.ogg"
-	volume = 0.85
+	volume = 0.95
 }
 music = {
 	name = "JoJoCrazyNoisyBizarreTown"
@@ -176,6 +186,11 @@ music = {
 music = {
 	name = "fire"
 	file = "fire.ogg"
+	volume = 0.8
+}
+music = {
+	name = "lovin"
+	file = "lovin.ogg"
 	volume = 0.8
 }
 
@@ -251,12 +266,47 @@ music = {
 	volume = 0.85
 }
 music = {
-	name = "AppleSeed"
-	file = "Apple Seed.ogg"
+	name = "nureinwort"
+	file = "nureinwort.ogg"
 	volume = 0.85
 }
 music = {
-	name = "nureinwort"
-	file = "nureinwort.ogg"
+	name = "Borderline_T"
+	file = "Borderline_T.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Down_Under"
+	file = "Down_Under.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Every_Breath"
+	file = "Every_Breath.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Take_On_Me"
+	file = "Take_On_Me.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Blue_Sky"
+	file = "Blue_Sky.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Stayin_Alive"
+	file = "Stayin_Alive.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Piano_Man"
+	file = "Piano_Man.ogg"
+	volume = 0.85
+}
+music = {
+	name = "Dancing_Queen"
+	file = "Dancing_Queen.ogg"
 	volume = 0.85
 }

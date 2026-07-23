@@ -123,6 +123,16 @@ music = {
 		}		
 	}	
 }
+music = {
+	song = "Dancing_Queen"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
 
 music = {
 	song = "americankids"
@@ -210,6 +220,16 @@ music = {
 		}		
 	}	
 }
+music = {
+	song = "lovin"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
 
 music = {
 	song = "virtualinsanity"
@@ -234,7 +254,7 @@ music = {
 }
 
 music = {
-	song = "greatescape"
+	song = "countdown"
 	
 	chance = {
 		modifier = {
@@ -500,7 +520,7 @@ music = {
 	}	
 }
 music = {
-	song = "Apple Seed"
+	song = "nureinwort"
 	
 	chance = {
 		modifier = {
@@ -509,9 +529,78 @@ music = {
 		}		
 	}	
 }
-
 music = {
-	song = "nureinwort"
+	song = "Let_Happen"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "Feel_Good"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "Down_Under"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "Every_Breath"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "Take_On_Me"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "Blue_Sky"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "Stayin_Alive"
+	
+	chance = {
+		modifier = {
+			factor = 2
+
+		}		
+	}	
+}
+music = {
+	song = "Piano_Man"
 	
 	chance = {
 		modifier = {

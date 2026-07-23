@@ -428,6 +428,11 @@ on_daily_ZAZ = {
 		subtract_from_variable = { ZAZ_futurist_mod = 50 }
 		divide_variable       = { ZAZ_futurist_mod = 250 }
 		clamp_variable = { var = ZAZ_futurist_support min = 0 max = 100 }
+			if = {
+				limit = { has_idea = ZAZ_kaleidoscope }
+				add_to_variable = { ZAZ_kaleidoscope_index = 1 }
+				modulo_variable = { var = ZAZ_kaleidoscope_index value = 100 }
+			}
 		}
 	}	
 }
