@@ -1200,3 +1200,15 @@ country_event = {
         clamp_variable = { var = DON_gov_budget min = 0 max = 100 }
     }
 }
+country_event = {
+	id = don_event.333
+	title = don_event.333.t
+	desc = don_event.333.d
+    hidden = yes
+    is_triggered_only = yes
+
+    option = {
+        name = "And then, young Matvejs looked up."
+        custom_effect_tooltip = DON_pauseyourgame_tt
+    }
+}
