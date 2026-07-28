@@ -1855,6 +1855,8 @@
  KUB_view_toggle_oh_desc:0 "Our Homeland is an alliance of a myriad of right-wing to far-right political parties in the young Russian Federation. Fascists, ethnonationalists, Tsarists, and theocrats rally under the black-gold-white tricolor and preach the message of a Great Russia with a powerful army and superpower status."
  ZAZ_BOOKMARK_FLAGS_DESC:0 "Powers that endure beyond Riga's reach, for now."
  
+ KUB_homeland_secured:0 "Homeland Secured"
+ KUB_homeland_secured_desc:0 "It wasn't easy, but after extensive political campaigns and actions by the Lineitsy government that inadvertently sharpened our determination to win, the Our Homeland party won the first Presidential Elections of the Russian Federation.\n\nEvery other party sees our victory as a storm unleashed to destroy their liberal democratic system. Their worst fears will turn out to be true. The time for liberal half-measures and tolerance towards capitalism and communism is over, and Russia will prevail. Slava Rossii!"
  
  
  
@@ -2158,7 +2160,8 @@
  don_event.333.t: "One Last Look at the Scarlet Sky"
  don_event.333.d: "The sun rose over the city of Riga once again. Kids got ready to go to school. Office workers went on their commute. Those who worked construction jobs went to resume building the newest structures in the city.\n\nYoung Matvejs, a kid with big dreams, begged his mother for permission to leave the house and play with his friends kids in the backyard.\n\nMatvejs and friends threw a ball at each other until someone missed. Whoever missed had to sit down. The last person standing won.\n\nMatvejs won a game, his friend Klaudijs won another, then Matvejs won another two games. Everyone had fun.\n\nThe ground began to rumble. The intensity grew more powerful. Young Matvejs was knocked to the ground, hitting his head on some concrete."
  DON_pauseyourgame_tt:0 "§RPause your game.§!"
- 
+ news.1110.t: "Annihilation of Riga!"
+ news.1110.desc: "Tremors in the ground were felt all across the Baltics today as reports of the sky opening up and raining down on Riga dominated regional headlines. Initially believed to be ludicrous fabicrations, search parties have confirmed that Riga and her surroundings have been completely destroyed.\n\nIt is estimated that the half a million people that live in and around Riga all perished in the event. Nobody can explain the phenomenon, but some conspiracy theorists are blaming the Rostov-Krasnodar state as the perpetrator behind this calamity."
  
  
  EOW:0 "Empire of War"
@@ -2178,4 +2181,4 @@
  EOW_a_world_without_weapons_desc:0 "Yoru's dream is not a world of corpses. It is a world that has outgrown the gun, the bomb, the blade, where conflict is settled flesh against flesh and the fallen always rise again. Here no one truly dies. They only fight, and fight, and fight, and are returned to fight once more."
  EOW_eternal_bloodless_war:0 "...Endless"
  EOW_eternal_bloodless_war_desc:0 "War without end and without death is, to the War Devil, not a horror but a paradise. A humanity locked in perpetual struggle that never loses anyone is a humanity that never has to stop, never has to grieve, never has to lay down its fists. It is the most terrible peace ever imagined, and she offers it as a gift."
- 
+ ZZZ_nothing_idea:0 "...there's nobody here..."

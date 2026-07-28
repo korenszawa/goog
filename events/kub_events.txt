@@ -502,6 +502,7 @@ country_event = {
 		set_variable = { KUB_energy = 60 }
 		set_variable = { KUB_resources = 45 }
 		hidden_effect = {
+			KUB = {
 			load_focus_tree = russia_lineitsyfocus
 			add_dynamic_modifier = { modifier = KUB_economic_conditions }
 			add_dynamic_modifier = { modifier = KUB_economic_model }
@@ -513,6 +514,7 @@ country_event = {
 			remove_ideas = KUB_sons_of_the_black_land
 			remove_ideas = KUB_economy_well
 			remove_ideas = KUB_communists
+			}
 		}
 			ai_chance = {
 				base = 10

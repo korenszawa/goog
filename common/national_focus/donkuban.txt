@@ -1700,6 +1700,60 @@ ai_will_do = {	factor = 1	}
 ai_will_do = {	factor = 1	}
 	}
 	focus = {
+		id = DON_land
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 1
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_new_schedule	
+		prerequisite = { focus = DON_new_schedule }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_beginning_land_reformfake
+					add_idea = DON_beginning_land_reformfake2
+				}
+			}
+			add_to_variable = {DON_ar_political_power_factor = 0.1}
+			add_to_variable = {DON_ar_monthly_population = 0.1}
+			add_to_variable = {DON_ar_stability_factor = 0.03}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
+		id = DON_landowner_peasant_cooperation
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		x = 0
+		y = 2
+		
+		cost = 4
+		relative_position_id = DON_land	
+		prerequisite = { focus = DON_land }
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = DON_beginning_land_reformfake
+					add_idea = DON_beginning_land_reformfake2
+				}
+			}
+			add_to_variable = {DON_ar_political_power_factor = 0.1}
+			add_to_variable = {DON_ar_monthly_population = 0.1}
+			add_to_variable = {DON_ar_stability_factor = 0.03}
+		}
+ai_will_do = {	factor = 1	}
+	}
+	focus = {
 		id = DON_cossack_expertise
 		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
 		x = 0

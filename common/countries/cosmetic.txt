@@ -24,23 +24,23 @@ KUB_russia_udp = {
 }
 
 KUB_russia_oh_natrep = {
-    color = rgb { 64 128 108 }
-    color_ui = rgb { 64 128 108 }
+    color = rgb { 50 79 70 }
+    color_ui = rgb { 50 79 70 }
 }
 
 KUB_russia_oh_natstate = {
-    color = rgb { 64 128 108 }
-    color_ui = rgb { 64 128 108 }
+    color = rgb { 58 82 66 }
+    color_ui = rgb { 58 82 66 }
 }
 
 KUB_russia_oh_empire = {
-    color = rgb { 64 128 108 }
-    color_ui = rgb { 64 128 108 }
+    color = rgb { 77 89 64 }
+    color_ui = rgb { 77 89 64 }
 }
 
 KUB_russia_oh_god = {
-    color = rgb { 64 128 108 }
-    color_ui = rgb { 64 128 108 }
+    color = rgb { 50 50 50 }
+    color_ui = rgb { 50 50 50 }
 }
 
 ZAZ_SOCIALIST = {

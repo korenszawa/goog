@@ -175,4 +175,8 @@ spriteTypes = {
 		name = "GFX_portrait_EOW_yoru_small"
 		texturefile = "gfx/leaders/EOW/Portrait_small_EOW_Yoru.png"
 	}
+	spriteType = {
+		name = "GFX_portrait_all_gone"
+		texturefile = "gfx/leaders/EOW/portrait_large_allgone.png"
+	}
 }

@@ -25,6 +25,35 @@ ideas = {
 				research_speed_factor = 0.05
 			}
 		}
+		ZZZ_nothing_idea = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = LAT
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = -10
+				industrial_capacity_factory = -10
+				production_speed_buildings_factor = -10
+				conscription = -10
+				resistance_growth_on_our_occupied_states = -10
+			}
+		}
 	TFA_medieval_state = {
     picture = generic_disjointed_gov
 
