@@ -177,6 +177,6 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_all_gone"
-		texturefile = "gfx/leaders/EOW/portrait_large_allgone.png"
+		texturefile = "gfx/leaders/ZZZ/portrait_large_allgone.png"
 	}
 }

@@ -39,6 +39,288 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
+	name = "GFX_focus_ROM_We_Shall_Raise_Ourselves"
+	texturefile = "gfx/interface/goals/ROM_We_Shall_Raise_Ourselves.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_A_Great_Leap_Forward"
+	texturefile = "gfx/interface/goals/RUS_A_Great_Leap_Forward.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_A_New_Generation"
+	texturefile = "gfx/interface/goals/RUS_A_New_Generation.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_A_New_Russian_Worker"
+	texturefile = "gfx/interface/goals/RUS_A_New_Russian_Worker.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Accept_Moderate_Pluralism"
+	texturefile = "gfx/interface/goals/RUS_Accept_Moderate_Pluralism.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Agricultural_Mechanization"
+	texturefile = "gfx/interface/goals/RUS_Agricultural_Mechanization.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Accept_Moderate_Pluralism"
+	texturefile = "gfx/interface/goals/RUS_Accept_Moderate_Pluralism.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Agricultural_Mechanization"
+	texturefile = "gfx/interface/goals/RUS_Agricultural_Mechanization.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_All_Russian_Regency_Council"
+	texturefile = "gfx/interface/goals/RUS_All_Russian_Regency_Council.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_autdems"
+	texturefile = "gfx/interface/goals/RUS_autdems.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Begin_Industrialization"
+	texturefile = "gfx/interface/goals/RUS_Begin_Industrialization.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_demoblisation"
+	texturefile = "gfx/interface/goals/RUS_demoblisation.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_black_hundred"
+	texturefile = "gfx/interface/goals/RUS_black_hundred.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_black_tsar"
+	texturefile = "gfx/interface/goals/RUS_black_tsar.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_yevraziystvo"
+	texturefile = "gfx/interface/goals/RUS_yevraziystvo.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_by_sword_and_cross"
+	texturefile = "gfx/interface/goals/RUS_by_sword_and_cross.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Black_Tsar_2"
+	texturefile = "gfx/interface/goals/RUS_Black_Tsar_2.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Capitalism_Will_Prosper_In_Russia"
+	texturefile = "gfx/interface/goals/RUS_Capitalism_Will_Prosper_In_Russia.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_catechism"
+	texturefile = "gfx/interface/goals/RUS_catechism.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_centralise_party"
+	texturefile = "gfx/interface/goals/RUS_centralise_party.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_cult_of_vozhd"
+	texturefile = "gfx/interface/goals/RUS_cult_of_vozhd.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Convince_Republican_Generals"
+	texturefile = "gfx/interface/goals/RUS_Convince_Republican_Generals.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_dominate_japan"
+	texturefile = "gfx/interface/goals/RUS_dominate_japan.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_empire_reborn"
+	texturefile = "gfx/interface/goals/RUS_empire_reborn.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_entrench_kadets"
+	texturefile = "gfx/interface/goals/RUS_entrench_kadets.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_krestostrel"
+	texturefile = "gfx/interface/goals/RUS_krestostrel.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_lone_warrior"
+	texturefile = "gfx/interface/goals/RUS_lone_warrior.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Monarchist_Propaganda"
+	texturefile = "gfx/interface/goals/RUS_Monarchist_Propaganda.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_monarchy"
+	texturefile = "gfx/interface/goals/RUS_monarchy.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Ingraining_Combat_Squads"
+	texturefile = "gfx/interface/goals/RUS_Ingraining_Combat_Squads.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_neoeurasianism"
+	texturefile = "gfx/interface/goals/RUS_neoeurasianism.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_revolution_in_spirit"
+	texturefile = "gfx/interface/goals/RUS_revolution_in_spirit.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Rostorg"
+	texturefile = "gfx/interface/goals/RUS_Rostorg.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_siberia_industry"
+	texturefile = "gfx/interface/goals/RUS_siberia_industry.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_soldier_with_flag"
+	texturefile = "gfx/interface/goals/RUS_soldier_with_flag.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Sovereign_Power"
+	texturefile = "gfx/interface/goals/RUS_Sovereign_Power.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_solidify_power"
+	texturefile = "gfx/interface/goals/RUS_solidify_power.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_third_russia"
+	texturefile = "gfx/interface/goals/RUS_third_russia.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Ingraining_Combat_Squads"
+	texturefile = "gfx/interface/goals/RUS_Ingraining_Combat_Squads.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Solidarists_Stay_Loyal"
+	texturefile = "gfx/interface/goals/RUS_Solidarists_Stay_Loyal.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_third_angel"
+	texturefile = "gfx/interface/goals/RUS_third_angel.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_stabs_captain_movement"
+	texturefile = "gfx/interface/goals/RUS_stabs_captain_movement.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_Bet_On_Big_Capital"
+	texturefile = "gfx/interface/goals/RUS_Bet_On_Big_Capital.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_taurida_palace"
+	texturefile = "gfx/interface/goals/RUS_taurida_palace.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_supreme_court"
+	texturefile = "gfx/interface/goals/RUS_supreme_court.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_vanguard_of_knights_of_terror"
+	texturefile = "gfx/interface/goals/RUS_vanguard_of_knights_of_terror.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_RUS_white_legacy"
+	texturefile = "gfx/interface/goals/RUS_white_legacy.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
 	name = "GFX_focus_DON_aleaiactaest"
 	texturefile = "gfx/interface/goals/focus_DON_aleaiactaest.png"	
 	legacy_lazy_load = no

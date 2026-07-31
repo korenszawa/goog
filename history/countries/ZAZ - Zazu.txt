@@ -2,7 +2,7 @@ capital = 808
 
 # Starting tech
 
-load_focus_tree = zazu_focus
+load_focus_tree = zazu_ukraine_focus
 recruit_character = ZAZ_zazu
 
 set_oob = "ZAZ_1936"
