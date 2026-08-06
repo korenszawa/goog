@@ -2,7 +2,7 @@ capital = 808
 
 # Starting tech
 
-load_focus_tree = zazu_ukraine_focus
+load_focus_tree = zazu_focus
 recruit_character = ZAZ_zazu
 
 set_oob = "ZAZ_1936"
@@ -11,7 +11,7 @@ set_convoys = 47
 
 add_ideas = {
     zero_army
-	# the_port_of_riga    # TEMP: invalid idea (logged "Invalid idea: the_port_of_riga"). Re-add once defined.
+	# the_port_of_riga   
     political_nightmare
     eastern_troubles
 	civilian_economy

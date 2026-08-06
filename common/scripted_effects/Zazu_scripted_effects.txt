@@ -1,3 +1,31 @@
+KUB_united_opposition_decays = {
+	KUB = {
+		if = {
+			limit = { has_idea = KUB_united_opposition }
+			swap_ideas = { remove_idea = KUB_united_opposition add_idea = KUB_united_opposition1 }
+		}
+		else_if = {
+			limit = { has_idea = KUB_united_opposition1 }
+			swap_ideas = { remove_idea = KUB_united_opposition1 add_idea = KUB_united_opposition2 }
+		}
+		else_if = {
+			limit = { has_idea = KUB_united_opposition2 }
+			swap_ideas = { remove_idea = KUB_united_opposition2 add_idea = KUB_united_opposition3 }
+		}
+		else_if = {
+			limit = { has_idea = KUB_united_opposition3 }
+			swap_ideas = { remove_idea = KUB_united_opposition3 add_idea = KUB_united_opposition4 }
+		}
+		else_if = {
+			limit = { has_idea = KUB_united_opposition4 }
+			swap_ideas = { remove_idea = KUB_united_opposition4 add_idea = KUB_united_opposition5 }
+		}
+		else_if = {
+			limit = { has_idea = KUB_united_opposition5 }
+			swap_ideas = { remove_idea = KUB_united_opposition5 }
+		}
+	}
+}
 ZAZ_strength_of_UIA = {
 	add_to_variable = {
 		var = ZAZ_ukranian_partisan_strength

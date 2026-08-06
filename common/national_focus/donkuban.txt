@@ -17,7 +17,7 @@ focus_tree = {
 	focus = {
 		id = DON_land_of_three_nations
 		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
-		x = 10
+		x = 7
 		y = 1
 		
 		cost = 20
@@ -37,30 +37,691 @@ focus_tree = {
 		}
 ai_will_do = {	factor = 1	}
 	}
+ 
 	focus = {
-		id = DON_shining_sky_over_field
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		id = DON_shining_sky_over_the_fields
+		icon = GFX_goal_generic_political_pressure
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
 		x = -6
 		y = 1
-		
-		cost = 3.7
 		prerequisite = { focus = DON_land_of_three_nations }
-		relative_position_id = DON_land_of_three_nations	
-		cancelable = no
-		available = {	
-		}		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		select_effect = {
-			country_event = don_event.2
-		}
+		available_if_capitulated = yes
 		completion_reward = {
-			add_war_support = 0.1
+			# placeholder
 		}
-ai_will_do = {	factor = 1	}
+	}
+ 
+	focus = {
+		id = DON_land_three_nations
+		icon = GFX_goal_generic_propaganda
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -2
+		y = 1
+		prerequisite = { focus = DON_land_of_three_nations }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_from_moskva_with_love
+		icon = GFX_goal_generic_improve_relations
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 2
+		y = 1
+		prerequisite = { focus = DON_land_of_three_nations }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_the_cossacks_ride_again
+		icon = GFX_goal_support_democracy
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 6
+		y = 1
+		prerequisite = { focus = DON_land_of_three_nations }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_blossoming_ukrainian_identity_of_taman
+		icon = GFX_goal_generic_construct_civ_factory
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -7
+		y = 2
+		prerequisite = { focus = DON_shining_sky_over_the_fields }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_benefits_to_ukrainian_settlers
+		icon = GFX_goal_generic_position_armies
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -5
+		y = 2
+		prerequisite = { focus = DON_shining_sky_over_the_fields }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_draft_the_freedom_of_movement_act
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -3
+		y = 2
+		prerequisite = { focus = DON_land_three_nations }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_orthodoxy_as_the_unifying_force
+		icon = GFX_goal_generic_national_unity
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -1
+		y = 2
+		prerequisite = { focus = DON_land_three_nations }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_russian_positions_in_rostov_courts
+		icon = GFX_goal_generic_political_pressure
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 1
+		y = 2
+		prerequisite = { focus = DON_from_moskva_with_love }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_compensate_russian_veterans
+		icon = GFX_goal_generic_propaganda
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 3
+		y = 2
+		prerequisite = { focus = DON_from_moskva_with_love }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_resolve_ukrainian_cossack_land_disputes
+		icon = GFX_goal_generic_improve_relations
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 5
+		y = 2
+		prerequisite = { focus = DON_the_cossacks_ride_again }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_secure_cossack_customary_laws
+		icon = GFX_goal_support_democracy
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 7
+		y = 2
+		prerequisite = { focus = DON_the_cossacks_ride_again }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_encourage_ukrainian_language_in_kuban
+		icon = GFX_goal_generic_construct_civ_factory
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -6
+		y = 3
+		prerequisite = { focus = DON_blossoming_ukrainian_identity_of_taman focus = DON_benefits_to_ukrainian_settlers }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_cultural_preservation_of_the_three_peoples
+		icon = GFX_goal_generic_position_armies
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -4
+		y = 3
+		prerequisite = { focus = DON_benefits_to_ukrainian_settlers focus = DON_draft_the_freedom_of_movement_act }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_the_discrimination_prevention_bill
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -2
+		y = 3
+		prerequisite = { focus = DON_draft_the_freedom_of_movement_act focus = DON_orthodoxy_as_the_unifying_force }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_supreme_court_of_the_union
+		icon = GFX_goal_generic_national_unity
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 0
+		y = 3
+		prerequisite = { focus = DON_orthodoxy_as_the_unifying_force focus = DON_russian_positions_in_rostov_courts }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_attract_russian_investors_from_abroad
+		icon = GFX_goal_generic_political_pressure
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 2
+		y = 3
+		prerequisite = { focus = DON_russian_positions_in_rostov_courts focus = DON_compensate_russian_veterans }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_the_kulak_question
+		icon = GFX_goal_generic_propaganda
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 4
+		y = 3
+		prerequisite = { focus = DON_compensate_russian_veterans focus = DON_resolve_ukrainian_cossack_land_disputes }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_bring_back_the_stanitsa_system
+		icon = GFX_goal_generic_improve_relations
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 6
+		y = 3
+		prerequisite = { focus = DON_resolve_ukrainian_cossack_land_disputes focus = DON_secure_cossack_customary_laws }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_cultural_renaissance_of_the_kuban_ukrainians
+		icon = GFX_goal_support_democracy
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -7
+		y = 4
+		prerequisite = { focus = DON_encourage_ukrainian_language_in_kuban }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_kuban_ministry_of_culture
+		icon = GFX_goal_generic_construct_civ_factory
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -5
+		y = 4
+		prerequisite = { focus = DON_encourage_ukrainian_language_in_kuban focus = DON_cultural_preservation_of_the_three_peoples }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_joint_economic_council
+		icon = GFX_goal_generic_position_armies
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -3
+		y = 4
+		prerequisite = { focus = DON_cultural_preservation_of_the_three_peoples focus = DON_the_discrimination_prevention_bill }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_efforts_to_equalize_land_ownership
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -1
+		y = 4
+		prerequisite = { focus = DON_the_discrimination_prevention_bill focus = DON_supreme_court_of_the_union }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_invite_russian_diaspora
+		icon = GFX_goal_generic_national_unity
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 1
+		y = 4
+		prerequisite = { focus = DON_supreme_court_of_the_union focus = DON_attract_russian_investors_from_abroad }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_intelligence_forged_with_russian_expertise
+		icon = GFX_goal_generic_political_pressure
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 3
+		y = 4
+		prerequisite = { focus = DON_attract_russian_investors_from_abroad focus = DON_the_kulak_question }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_traditions_of_the_don_cossacks
+		icon = GFX_goal_generic_propaganda
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 5
+		y = 4
+		prerequisite = { focus = DON_the_kulak_question focus = DON_bring_back_the_stanitsa_system }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_more_cossack_positions_in_agriculture
+		icon = GFX_goal_generic_improve_relations
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 7
+		y = 4
+		prerequisite = { focus = DON_bring_back_the_stanitsa_system }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_ukrainian_cossack_connections
+		icon = GFX_goal_support_democracy
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -6
+		y = 5
+		prerequisite = { focus = DON_cultural_renaissance_of_the_kuban_ukrainians focus = DON_kuban_ministry_of_culture }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_maintain_ukrainian_dominance_in_kuban
+		icon = GFX_goal_generic_construct_civ_factory
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -4
+		y = 5
+		prerequisite = { focus = DON_kuban_ministry_of_culture focus = DON_joint_economic_council }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_guarantee_economic_democratization
+		icon = GFX_goal_generic_position_armies
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -2
+		y = 5
+		prerequisite = { focus = DON_joint_economic_council focus = DON_efforts_to_equalize_land_ownership }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_rostov_purely_russian
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 0
+		y = 5
+		prerequisite = { focus = DON_efforts_to_equalize_land_ownership focus = DON_invite_russian_diaspora }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_remove_communism_from_russian_minds
+		icon = GFX_goal_generic_national_unity
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 2
+		y = 5
+		prerequisite = { focus = DON_invite_russian_diaspora focus = DON_intelligence_forged_with_russian_expertise }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_fields_of_cossacks_and_cossacks_only
+		icon = GFX_goal_generic_political_pressure
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 4
+		y = 5
+		prerequisite = { focus = DON_intelligence_forged_with_russian_expertise focus = DON_traditions_of_the_don_cossacks }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_the_call_to_cossacks_abroad
+		icon = GFX_goal_generic_propaganda
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 6
+		y = 5
+		prerequisite = { focus = DON_traditions_of_the_don_cossacks focus = DON_more_cossack_positions_in_agriculture }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_redistribute_old_ruthenian_works
+		icon = GFX_goal_generic_improve_relations
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -7
+		y = 6
+		prerequisite = { focus = DON_ukrainian_cossack_connections }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_university_of_novorossiysk
+		icon = GFX_goal_support_democracy
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -5
+		y = 6
+		prerequisite = { focus = DON_ukrainian_cossack_connections focus = DON_maintain_ukrainian_dominance_in_kuban }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_two_court_languages
+		icon = GFX_goal_generic_construct_civ_factory
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -3
+		y = 6
+		prerequisite = { focus = DON_maintain_ukrainian_dominance_in_kuban focus = DON_guarantee_economic_democratization }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_the_anti_corruption_commission
+		icon = GFX_goal_generic_position_armies
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -1
+		y = 6
+		prerequisite = { focus = DON_guarantee_economic_democratization focus = DON_rostov_purely_russian }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_rehabilitate_soviet_professionals
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 1
+		y = 6
+		prerequisite = { focus = DON_rostov_purely_russian focus = DON_remove_communism_from_russian_minds }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_elegance_of_russian_culture
+		icon = GFX_goal_generic_national_unity
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 3
+		y = 6
+		prerequisite = { focus = DON_remove_communism_from_russian_minds focus = DON_fields_of_cossacks_and_cossacks_only }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_beauty_of_cossack_art_and_music
+		icon = GFX_goal_generic_political_pressure
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 5
+		y = 6
+		prerequisite = { focus = DON_fields_of_cossacks_and_cossacks_only focus = DON_the_call_to_cossacks_abroad }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_hijack_cossack_romanticism
+		icon = GFX_goal_generic_propaganda
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 7
+		y = 6
+		prerequisite = { focus = DON_the_call_to_cossacks_abroad }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_question_of_kuban_autonomy
+		icon = GFX_goal_generic_improve_relations
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -6
+		y = 7
+		prerequisite = { focus = DON_redistribute_old_ruthenian_works focus = DON_university_of_novorossiysk }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_festival_of_three_peoples
+		icon = GFX_goal_support_democracy
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -4
+		y = 7
+		prerequisite = { focus = DON_university_of_novorossiysk focus = DON_two_court_languages }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_develop_a_special_unifying_dialect
+		icon = GFX_goal_generic_construct_civ_factory
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = -2
+		y = 7
+		prerequisite = { focus = DON_two_court_languages focus = DON_the_anti_corruption_commission }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_civic_nationalism_of_don_kuban_identity
+		icon = GFX_goal_generic_position_armies
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 0
+		y = 7
+		prerequisite = { focus = DON_the_anti_corruption_commission focus = DON_rehabilitate_soviet_professionals }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_question_of_russian_autonomy
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 2
+		y = 7
+		prerequisite = { focus = DON_rehabilitate_soviet_professionals focus = DON_elegance_of_russian_culture }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_intertwined_history_of_russians_and_cossacks
+		icon = GFX_goal_generic_national_unity
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 4
+		y = 7
+		prerequisite = { focus = DON_elegance_of_russian_culture focus = DON_beauty_of_cossack_art_and_music }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = DON_question_of_cossack_autonomy
+		icon = GFX_goal_generic_political_pressure
+		cost = 10
+		relative_position_id = DON_land_of_three_nations
+		x = 6
+		y = 7
+		prerequisite = { focus = DON_beauty_of_cossack_art_and_music focus = DON_hijack_cossack_romanticism }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
 	}
 	focus = {
 		id = DON_ending_the_endless
