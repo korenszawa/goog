@@ -534,7 +534,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_new_military
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_NORDIC_com_selector_army
 		x = -8
 		y = 1
 		
@@ -556,7 +556,21 @@ ai_will_do = {
 
 
 		completion_reward = {
-			country_event = { id = zazu_event.1 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_reorg_army_fake
+					add_idea = ZAZ_reorg_army_fake1
+				}
+			}
+			
+			add_dynamic_modifier = { modifier = UKR_ministry_of_defence }
+			add_dynamic_modifier = { modifier = UKR_general_staff }
+			add_dynamic_modifier = { modifier = UKR_armed_forces }
+			add_dynamic_modifier = { modifier = UKR_special_operations_forces }
+				add_to_variable = { ZAZ_re_army_org_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -640,12 +654,17 @@ ai_will_do = {
 
 
 		completion_reward = {
-			country_event = { id = zazu_event.1 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_mr_fake
+					add_idea = ZAZ_mr_fake1
+				}
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
-		id = ZAZ_professsionalism
+		id = ZAZ_professionalism
 		icon = GFX_focus_ZAZ_begin_statue
 		x = -1
 		y = 1
@@ -666,6 +685,29 @@ ai_will_do = {
 
 
 
+
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_motorization
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_professionalism }
+		relative_position_id = ZAZ_professionalism
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
 		completion_reward = {
 			country_event = { id = zazu_event.1 }
@@ -696,7 +738,12 @@ ai_will_do = {
 
 
 		completion_reward = {
-			country_event = { id = zazu_event.1 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_afu_fake
+					add_idea = ZAZ_afu_fake1
+				}
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -1568,6 +1615,233 @@ ai_will_do = {
 				remove_idea = ZAZ_all_eyes_on_zazu3
 				add_idea = ZAZ_all_eyes_on_zazu4
 			}
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_mindboggling_experiment
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_future_is_fascism }
+		relative_position_id = ZAZ_future_is_fascism
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_elysium
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mindboggling_experiment }
+		relative_position_id = ZAZ_mindboggling_experiment
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_prometheus
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_elysium }
+		relative_position_id = ZAZ_elysium
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_every_neuron
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_prometheus }
+		relative_position_id = ZAZ_prometheus
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_elysium
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mindboggling_experiment }
+		relative_position_id = ZAZ_mindboggling_experiment
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_aeiou
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mindboggling_experiment }
+		relative_position_id = ZAZ_mindboggling_experiment
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_hieroglyphic
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_aeiou }
+		relative_position_id = ZAZ_aeiou
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_everywhere
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_aeiou }
+		relative_position_id = ZAZ_aeiou
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_everythingism
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_hieroglyphic }
+		prerequisite = { focus = ZAZ_everywhere }
+		relative_position_id = ZAZ_everywhere
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -1655,7 +1929,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_rebuild_ukraine
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_NORDIC_com_capstone_civilian
 		x = 8
 		y = 1
 		

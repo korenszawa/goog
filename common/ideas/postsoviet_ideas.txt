@@ -3048,7 +3048,7 @@ KUB_economy_poverty = {
 			picture = generic_constitutional_guarantees
 			
 			allowed = {
-				tag = ZAZ
+				tag = KUB
 			}
 
 
@@ -3709,6 +3709,30 @@ KUB_extended_administration5 = {
 				planning_speed = 0.125
 			}
 		}
+		KUB_oh_imperial_army = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unstable_government
+
+			modifier = {
+				army_attack_factor  = 0.075
+				conscription_factor = 0.15
+				army_core_defence_factor = 0.05
+				army_org_regain = 0.025
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+				army_morale_factor = 0.025
+				army_speed_factor = 0.025
+				coordination_bonus = 0.025
+				initiative_factor = 0.075
+				recon_factor = 0.05
+				org_loss_at_low_org_factor = -0.05
+				land_night_attack = 0.025
+				planning_speed = 0.1
+			}
+		}
 		KUB_russian_sdf_idea6d = {
 			allowed = { always = no }
 			removal_cost = -1
@@ -3854,6 +3878,8 @@ KUB_oh_russonomics_2a = {
 		industrial_capacity_factory = 0.05
 		production_lack_of_resource_penalty_factor = -0.05
 		global_building_slots_factor = 0.05
+		research_speed_factor = 0.05
+		production_speed_buildings_factor = 0.05
     }
 }
 KUB_united_opposition = {
@@ -3955,7 +3981,7 @@ KUB_new_russia_idea2 = {
         political_power_factor = 0.075
 		army_morale_factor = 0.05
 		stability_factor = 0.02
-		army_intel_to_others = -0.05
+		army_intel_to_others = -5
 		encryption_factor = 0.05
 		decryption_factor = 0.05
 		drift_defence_factor = 0.075
@@ -3969,12 +3995,48 @@ KUB_new_russia_idea3 = {
         political_power_factor = 0.075
 		army_morale_factor = 0.07
 		stability_factor = 0.025
-		army_intel_to_others = -0.05
+		army_intel_to_others = -5
 		encryption_factor = 0.05
 		decryption_factor = 0.05
 		monthly_population = 0.15
 		consumer_goods_expected_value = -0.03
 		army_org_factor = 0.02
+		drift_defence_factor = 0.075
+    }
+}
+KUB_new_russia_idea4a = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        political_power_factor = 0.15
+		army_morale_factor = 0.07
+		stability_factor = 0.025
+		army_intel_to_others = -15
+		encryption_factor = 0.1
+		decryption_factor = 0.1
+		monthly_population = 0.15
+		consumer_goods_expected_value = -0.03
+		army_org_factor = 0.025
+		drift_defence_factor = 0.075
+		production_factory_start_efficiency_factor = 0.05
+    }
+}
+KUB_new_russia_idea4b = {
+    allowed = { always = no }
+    removal_cost = -1
+    picture = generic_economic_crisis
+    modifier = {
+        political_power_factor = 0.075
+		army_morale_factor = 0.07
+		stability_factor = 0.1
+		army_intel_to_others = -15
+		civilian_intel_to_others = -15
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		monthly_population = 0.25
+		consumer_goods_expected_value = -0.03
+		army_org_factor = 0.025
 		drift_defence_factor = 0.075
     }
 }
@@ -3985,21 +4047,6 @@ KUB_new_empire_idea = {
     modifier = {
         army_org_factor = 0.05
 		stability_factor = 0.025
-    }
-}
-KUB_oh_russonomics_2a = {
-    allowed = { always = no }
-    removal_cost = -1
-    picture = generic_economic_crisis
-    modifier = {
-        consumer_goods_factor = 0.15
-        production_factory_max_efficiency_factor = 0.15
-        line_change_production_efficiency_factor = 0.05
-		production_speed_infrastructure_factor = 0.05
-		industrial_capacity_dockyard = 0.05
-		industrial_capacity_factory = 0.05
-		production_lack_of_resource_penalty_factor = -0.05
-		global_building_slots_factor = 0.05
     }
 }
 KUB_meritocracy_idea = {
@@ -4207,6 +4254,145 @@ UKR_antirussian_revolt = {
     }
 }
 
+		ZAZ_reorg_army_fake = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_org_factor = -0.5
+				army_strength_factor = -0.5
+				army_morale_factor = -0.5
+				army_org_regain = -0.5
+			}
+		}	
+		ZAZ_reorg_army_fake1 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_org_factor = -0.45
+				army_strength_factor = -0.45
+				army_morale_factor = -0.45
+				army_org_regain = -0.45
+			}
+		}	
+		ZAZ_mr_fake = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_arms_factory_factor = -0.1
+				production_factory_start_efficiency_factor = -0.05
+				conscription_factor = 0.05
+				equipment_conversion_speed = -0.1
+				production_speed_bunker_factor = 0.1
+			}
+		}	
+		ZAZ_mr_fake1 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_arms_factory_factor = -0.1
+				conscription_factor = 0.05
+				equipment_conversion_speed = -0.05
+				production_speed_bunker_factor = 0.1
+			}
+		}	
+		ZAZ_afu_fake = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				army_morale_factor = 0.05
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				training_time_army_factor = 0.15
+				experience_gain_army_factor = -0.1
+			}
+		}	
+		ZAZ_afu_fake1 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				army_morale_factor = 0.05
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				training_time_army_factor = 0.15
+				minimum_training_level = 0.1
+			}
+		}		
 		ZAZ_european_immigration = {
 			picture = the_war_to_end_all_wars
 		

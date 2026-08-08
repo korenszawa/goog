@@ -9016,7 +9016,6 @@ ZAZ_ecstatic_inner_circle = {
 			}
 			
 			cancel = {		
-				has_war = no
 			}
 
 
@@ -9048,7 +9047,6 @@ ZAZ_ecstatic_inner_circle = {
 			}
 			
 			cancel = {		
-				has_war = no
 			}
 
 
@@ -9080,7 +9078,6 @@ ZAZ_ecstatic_inner_circle = {
 			}
 			
 			cancel = {		
-				has_war = no
 			}
 
 
@@ -9112,7 +9109,6 @@ ZAZ_ecstatic_inner_circle = {
 			}
 			
 			cancel = {		
-				has_war = no
 			}
 
 
@@ -9144,7 +9140,6 @@ ZAZ_ecstatic_inner_circle = {
 			}
 			
 			cancel = {		
-				has_war = no
 			}
 
 
