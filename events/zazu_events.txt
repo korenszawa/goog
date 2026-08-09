@@ -1117,6 +1117,7 @@ country_event = {
 		hidden_effect = {
 			ZAZ = {
 				white_peace = SOV
+				set_country_flag = ZAZ_zazukraine_formed
 				set_variable = { var = UKR_mod_arms value = -0.1 }
 				set_variable = { var = UKR_mod_starteff value = -0.05 }
 				set_variable = { var = UKR_mod_consc value = 0.05 }
@@ -1128,7 +1129,7 @@ country_event = {
 				set_variable = { var = UKR_gs_cp value = 0.1 }
 				set_variable = { var = UKR_gs_supply value = 0.1 }
 				set_variable = { var = UKR_gs_decrypt value = 0.1 }
-				set_variable = { var = UKR_gs_org value = 0.05 }
+				set_variable = { var = UKR_gs_org value = -0.05 }
 				
 				set_variable = { var = UKR_af_atk value = -0.05 }
 				set_variable = { var = UKR_af_def value = -0.05 }

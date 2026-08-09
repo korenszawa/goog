@@ -24,6 +24,9 @@ ZAZ_diplomacy_category = {
         NOT = {
 			has_idea = political_nightmare
 		}
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
     }
 }
 ZAZ_propaganda_posters_category = {
@@ -34,6 +37,9 @@ ZAZ_propaganda_posters_category = {
 
     visible = {
         has_completed_focus = ZAZ_new_ministry_of_culture
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
     }
 }
 ZAZ_counter_communist_category = {
@@ -47,6 +53,9 @@ ZAZ_counter_communist_category = {
 		 has_government = fascism
 	NOT = {
 		 has_country_flag = ZAZ_commie_manhunt
+		}
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
 		}
     }
 
@@ -69,6 +78,9 @@ ZAZ_communist_manhunt_category = {
     }
     available = {
            has_country_flag = ZAZ_commie_manhunt
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
     }
 }
 ZAZ_economic_indicators = {
@@ -78,34 +90,55 @@ ZAZ_economic_indicators = {
     priority = 6
     visible = {
         has_country_flag = ZAZ_economic_crisis_active
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
     }
     
     allowed = {
         always = yes
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
     }
 }
 ZAZ_zazu_economics = {
 	
 	allowed = {
 		original_tag = ZAZ
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
 	}
 	
 	priority = 5
 
 	visible = {
 		original_tag = ZAZ
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
 	}
 }
 ZAZ_zazu_defense_force = {
 	
 	allowed = {
 		original_tag = ZAZ
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
 	}
 	
 	priority =  4
 
 	visible = {
 		original_tag = ZAZ
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
 	}
 }
 ZAZ_pacify_frontier = {
@@ -115,10 +148,16 @@ ZAZ_pacify_frontier = {
 	allowed = {
 		original_tag = ZAZ
 		has_idea = eastern_troubles
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
 	}
 	priority = 3
 	visible = {
 		has_idea = eastern_troubles
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
 		}
 }
 ZAZ_frontier_dev_projects = {
@@ -127,10 +166,16 @@ ZAZ_frontier_dev_projects = {
 	
 	allowed = {
 		original_tag = ZAZ
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
 	}
 	
 	visible = {
 		has_completed_focus = ZAZ_frontier_projects
+        NOT = {
+			has_country_flag = ZAZ_zazukraine_formed
+		}
 		}
 }
 KBK_quelling_resistance = {

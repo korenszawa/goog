@@ -4343,6 +4343,50 @@ UKR_antirussian_revolt = {
 				production_speed_bunker_factor = 0.1
 			}
 		}	
+		ZAZ_mr_fake2 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_arms_factory_factor = -0.1
+				conscription_factor = 0.05
+				equipment_conversion_speed = -0.05
+				production_speed_bunker_factor = 0.15
+				production_speed_anti_air_building_factor = 0.1
+			}
+		}	
+		ZAZ_mr_fake3 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = 0.05
+				production_speed_bunker_factor = 0.15
+				production_speed_anti_air_building_factor = 0.1
+			}
+		}	
 		ZAZ_afu_fake = {
 			picture = the_war_to_end_all_wars
 		
@@ -4391,6 +4435,312 @@ UKR_antirussian_revolt = {
 				army_core_defence_factor = 0.1
 				training_time_army_factor = 0.15
 				minimum_training_level = 0.1
+			}
+		}		
+		ZAZ_afu_fake2 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				army_morale_factor = 0.05
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				training_time_army_factor = 0.15
+				minimum_training_level = 0.1
+			}
+		}	
+		ZAZ_afu_fake3 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				army_morale_factor = 0.05
+				army_speed_factor = 0.05
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				training_time_army_factor = 0.15
+				minimum_training_level = 0.1
+			}
+		}		
+		ZAZ_afu_fake4 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = 0.05
+				army_speed_factor = 0.05
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				training_time_army_factor = 0.15
+				minimum_training_level = 0.1
+			}
+		}		
+		ZAZ_gsf_fake = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				max_planning_factor = -0.05
+				planning_speed = -0.05
+				command_power_gain_mult = 0.1
+				supply_consumption_factor = 0.1
+				decryption_factor = 0.1
+				army_org_factor = -0.05
+			}
+		}	
+		ZAZ_gsf_fake1 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				command_power_gain_mult = 0.1
+				supply_consumption_factor = 0.1
+				decryption_factor = 0.1
+				army_org_factor = -0.05
+			}
+		}		
+		ZAZ_gsf_fake2 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				command_power_gain_mult = 0.1
+				supply_consumption_factor = 0.1
+				decryption_factor = 0.1
+				army_org_factor = -0.05
+				org_loss_when_moving = -0.05
+			}
+		}		
+		ZAZ_gsf_fake3 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				command_power_gain_mult = 0.1
+				supply_consumption_factor = 0.05
+				decryption_factor = 0.1
+				org_loss_when_moving = -0.05
+			}
+		}	
+		ZAZ_gsf_fake4 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				command_power_gain_mult = 0.1
+				land_reinforce_rate = 0.05
+				decryption_factor = 0.1
+				org_loss_when_moving = -0.05
+			}
+		}	
+		ZAZ_gsf_fake5 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				command_power_gain_mult = 0.1
+				land_reinforce_rate = 0.05
+				decryption_factor = 0.1
+				org_loss_when_moving = -0.05
+				coordination_bonus = 0.025
+				planning_speed = 0.05
+			}
+		}		
+		ZAZ_sof_fake = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_cap = -0.1
+				special_forces_out_of_supply_factor = -0.1
+				paradrop_organization_factor = -0.15
+				terrain_penalty_reduction = -0.05
+			}
+		}	
+		ZAZ_sof_fake1 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_out_of_supply_factor = -0.1
+				paradrop_organization_factor = -0.15
+				terrain_penalty_reduction = -0.05
+			}
+		}		
+		ZAZ_sof_fake2 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_out_of_supply_factor = -0.1
+				paradrop_organization_factor = -0.15
+				terrain_penalty_reduction = -0.05
+				initiative_factor = 0.05
+				recon_factor = 0.05
+			}
+		}		
+		ZAZ_sof_fake3 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_out_of_supply_factor = -0.1
+				paradrop_organization_factor = -0.15
+				initiative_factor = 0.05
+				recon_factor = 0.05
 			}
 		}		
 		ZAZ_european_immigration = {

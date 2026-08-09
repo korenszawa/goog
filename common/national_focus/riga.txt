@@ -1,0 +1,2194 @@
+focus_tree = {
+	id = riga_revolution_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 1
+			tag = ZAZ
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 333 y = 8 }
+
+	focus = {
+		id = RIG_long_live_the_revolution
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		x = 18
+		y = 0
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_war_against_poverty
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -2
+		y = 1
+		prerequisite = { focus = RIG_long_live_the_revolution }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_war_against_religion
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 0
+		y = 1
+		prerequisite = { focus = RIG_long_live_the_revolution }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_war_against_resistance
+		icon = GFX_goal_support_communism
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 2
+		y = 1
+		prerequisite = { focus = RIG_long_live_the_revolution }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_unleash_progressive_taxation
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -5
+		y = 2
+		prerequisite = { focus = RIG_war_against_poverty }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_pensions_for_the_poor
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -3
+		y = 2
+		prerequisite = { focus = RIG_war_against_poverty }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_law_of_the_maximum
+		icon = GFX_goal_generic_position_armies
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -1
+		y = 2
+		prerequisite = { focus = RIG_war_against_religion }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_destroy_church_influence
+		icon = GFX_goal_generic_improve_relations
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 1
+		y = 2
+		prerequisite = { focus = RIG_war_against_religion }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_virtue_armed_with_terror
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 3
+		y = 2
+		prerequisite = { focus = RIG_war_against_resistance }
+		mutually_exclusive = { focus = RIG_avoid_bloody_revolution }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_avoid_bloody_revolution
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 5
+		y = 2
+		prerequisite = { focus = RIG_war_against_resistance }
+		mutually_exclusive = { focus = RIG_virtue_armed_with_terror }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_new_currency_plan
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -6
+		y = 3
+		prerequisite = { focus = RIG_unleash_progressive_taxation }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_seize_the_means_of_production
+		icon = GFX_goal_support_communism
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -4
+		y = 3
+		prerequisite = { focus = RIG_pensions_for_the_poor }
+		mutually_exclusive = { focus = RIG_regulation_of_private_property }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_regulation_of_private_property
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -2
+		y = 3
+		prerequisite = { focus = RIG_pensions_for_the_poor }
+		prerequisite = { focus = RIG_law_of_the_maximum }
+		mutually_exclusive = { focus = RIG_seize_the_means_of_production }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_heavy_centralization_of_the_state
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 0
+		y = 3
+		prerequisite = { focus = RIG_law_of_the_maximum }
+		mutually_exclusive = { focus = RIG_no_masters_doctrine }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_no_masters_doctrine
+		icon = GFX_goal_generic_position_armies
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 2
+		y = 3
+		prerequisite = { focus = RIG_destroy_church_influence }
+		mutually_exclusive = { focus = RIG_heavy_centralization_of_the_state }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_sharpened_guillotine
+		icon = GFX_goal_generic_improve_relations
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 4
+		y = 3
+		prerequisite = { focus = RIG_virtue_armed_with_terror }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_defense_of_civil_liberties
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 6
+		y = 3
+		prerequisite = { focus = RIG_avoid_bloody_revolution }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_egalitarian_redistribution
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -5
+		y = 4
+		prerequisite = { focus = RIG_seize_the_means_of_production }
+		mutually_exclusive = { focus = RIG_slaughter_the_elites }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_slaughter_the_elites
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -3
+		y = 4
+		prerequisite = { focus = RIG_seize_the_means_of_production }
+		mutually_exclusive = { focus = RIG_egalitarian_redistribution }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_national_surveillance_committees
+		icon = GFX_goal_support_communism
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -1
+		y = 4
+		prerequisite = { focus = RIG_heavy_centralization_of_the_state }
+		prerequisite = { focus = RIG_regulation_of_private_property }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_empower_individual_authority
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 1
+		y = 4
+		prerequisite = { focus = RIG_no_masters_doctrine }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_revolutionary_cult_of_personality
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 3
+		y = 4
+		prerequisite = { focus = RIG_sharpened_guillotine }
+		mutually_exclusive = { focus = RIG_repression_as_initial_stabilization }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_repression_as_initial_stabilization
+		icon = GFX_goal_generic_position_armies
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 5
+		y = 4
+		prerequisite = { focus = RIG_sharpened_guillotine }
+		mutually_exclusive = { focus = RIG_revolutionary_cult_of_personality }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_stabilize_war_economy
+		icon = GFX_goal_generic_improve_relations
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -6
+		y = 5
+		prerequisite = { focus = RIG_egalitarian_redistribution }
+		prerequisite = { focus = RIG_new_currency_plan }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_workers_blooming_voices
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -4
+		y = 5
+		prerequisite = { focus = RIG_slaughter_the_elites focus = RIG_egalitarian_redistribution }
+		mutually_exclusive = { focus = RIG_second_le_chapelier_law }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_second_le_chapelier_law
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = -2
+		y = 5
+		prerequisite = { focus = RIG_national_surveillance_committees }
+		mutually_exclusive = { focus = RIG_workers_blooming_voices }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_communal_assemblies
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 0
+		y = 5
+		prerequisite = { focus = RIG_empower_individual_authority }
+		mutually_exclusive = { focus = RIG_economic_dirigisme }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_economic_dirigisme
+		icon = GFX_goal_support_communism
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 2
+		y = 5
+		prerequisite = { focus = RIG_revolutionary_cult_of_personality }
+		mutually_exclusive = { focus = RIG_communal_assemblies }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_the_grand_army
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 4
+		y = 5
+		prerequisite = { focus = RIG_revolutionary_cult_of_personality focus = RIG_repression_as_initial_stabilization }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+
+	focus = {
+		id = RIG_solidarity_with_the_liberated
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_long_live_the_revolution
+		x = 6
+		y = 5
+		prerequisite = { focus = RIG_repression_as_initial_stabilization focus = RIG_defense_of_civil_liberties }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+	
+focus = {
+	id = RIG_general_will_made_manifest
+	icon = GFX_goal_generic_national_unity
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_long_live_the_revolution
+	x = -21
+	y = 6
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_radical_reconstruction
+	icon = GFX_goal_generic_political_pressure
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -3
+	y = 1
+	prerequisite = { focus = RIG_general_will_made_manifest }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_destroy_counter_revolutionaries
+	icon = GFX_goal_generic_propaganda
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -1
+	y = 1
+	prerequisite = { focus = RIG_general_will_made_manifest }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_unite_the_jacobin_club
+	icon = GFX_goal_support_communism
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 1
+	y = 1
+	prerequisite = { focus = RIG_general_will_made_manifest }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_rigan_revolutionary_army
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 3
+	y = 1
+	prerequisite = { focus = RIG_general_will_made_manifest }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_firm_directing_hand
+	icon = GFX_goal_generic_position_armies
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -6
+	y = 2
+	prerequisite = { focus = RIG_radical_reconstruction }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_coordinated_construction_projects
+	icon = GFX_goal_generic_improve_relations
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -4
+	y = 2
+	prerequisite = { focus = RIG_radical_reconstruction }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_civil_equality_measures
+	icon = GFX_goal_generic_dangerous_deal
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -2
+	y = 2
+	prerequisite = { focus = RIG_radical_reconstruction focus = RIG_destroy_counter_revolutionaries }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_intensify_war_on_religion
+	icon = GFX_goal_generic_national_unity
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 0
+	y = 2
+	prerequisite = { focus = RIG_destroy_counter_revolutionaries focus = RIG_unite_the_jacobin_club }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_efficient_bureaucracy
+	icon = GFX_goal_generic_political_pressure
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 2
+	y = 2
+	prerequisite = { focus = RIG_unite_the_jacobin_club focus = RIG_rigan_revolutionary_army }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_intensify_fervour
+	icon = GFX_goal_generic_propaganda
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 4
+	y = 2
+	prerequisite = { focus = RIG_rigan_revolutionary_army }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_20th_century_skirmishers
+	icon = GFX_goal_support_communism
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 6
+	y = 2
+	prerequisite = { focus = RIG_rigan_revolutionary_army }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_annihilate_gluttony
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -5
+	y = 3
+	prerequisite = { focus = RIG_firm_directing_hand focus = RIG_coordinated_construction_projects }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_formalize_the_assignat_currency
+	icon = GFX_goal_generic_position_armies
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -3
+	y = 3
+	prerequisite = { focus = RIG_coordinated_construction_projects focus = RIG_civil_equality_measures }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_jacobins_walk_alone
+	icon = GFX_goal_generic_improve_relations
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -1
+	y = 3
+	prerequisite = { focus = RIG_civil_equality_measures focus = RIG_intensify_war_on_religion }
+	mutually_exclusive = { focus = RIG_friends_of_the_revolution }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_friends_of_the_revolution
+	icon = GFX_goal_generic_dangerous_deal
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 1
+	y = 3
+	prerequisite = { focus = RIG_intensify_war_on_religion focus = RIG_efficient_bureaucracy }
+	mutually_exclusive = { focus = RIG_jacobins_walk_alone }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_expand_conscription
+	icon = GFX_goal_generic_national_unity
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 3
+	y = 3
+	prerequisite = { focus = RIG_efficient_bureaucracy focus = RIG_intensify_fervour }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_streamline_communcations
+	icon = GFX_goal_generic_political_pressure
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 5
+	y = 3
+	prerequisite = { focus = RIG_intensify_fervour focus = RIG_20th_century_skirmishers }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_save_the_peasantry
+	icon = GFX_goal_generic_propaganda
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -6
+	y = 4
+	prerequisite = { focus = RIG_annihilate_gluttony }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_destroy_political_decadence
+	icon = GFX_goal_support_communism
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -4
+	y = 4
+	prerequisite = { focus = RIG_annihilate_gluttony focus = RIG_formalize_the_assignat_currency }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_tyranny_of_the_friends_of_freedom
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -2
+	y = 4
+	prerequisite = { focus = RIG_formalize_the_assignat_currency focus = RIG_jacobins_walk_alone }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_empower_secret_police
+	icon = GFX_goal_generic_position_armies
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 0
+	y = 4
+	prerequisite = { focus = RIG_jacobins_walk_alone focus = RIG_friends_of_the_revolution }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_a_new_united_front
+	icon = GFX_goal_generic_improve_relations
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 2
+	y = 4
+	prerequisite = { focus = RIG_friends_of_the_revolution focus = RIG_expand_conscription }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_spearhead_to_victory
+	icon = GFX_goal_generic_dangerous_deal
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 4
+	y = 4
+	prerequisite = { focus = RIG_expand_conscription focus = RIG_streamline_communcations }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_free_rifle_clubs
+	icon = GFX_goal_generic_national_unity
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 6
+	y = 4
+	prerequisite = { focus = RIG_streamline_communcations }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_success_of_jacobinomics
+	icon = GFX_goal_generic_political_pressure
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -5
+	y = 5
+	prerequisite = { focus = RIG_save_the_peasantry focus = RIG_destroy_political_decadence }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_education_revolution
+	icon = GFX_goal_generic_propaganda
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -3
+	y = 5
+	prerequisite = { focus = RIG_destroy_political_decadence focus = RIG_tyranny_of_the_friends_of_freedom }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_the_eternal_republic
+	icon = GFX_goal_support_communism
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = -1
+	y = 5
+	prerequisite = { focus = RIG_tyranny_of_the_friends_of_freedom focus = RIG_empower_secret_police }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_arms_against_tyranny
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 1
+	y = 5
+	prerequisite = { focus = RIG_empower_secret_police focus = RIG_a_new_united_front }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_professional_officer_corps
+	icon = GFX_goal_generic_position_armies
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 3
+	y = 5
+	prerequisite = { focus = RIG_a_new_united_front focus = RIG_spearhead_to_victory }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_the_will_to_win
+	icon = GFX_goal_generic_improve_relations
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 5
+	y = 5
+	prerequisite = { focus = RIG_spearhead_to_victory focus = RIG_free_rifle_clubs }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_republic_of_virtue
+	icon = GFX_goal_generic_dangerous_deal
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 0
+	y = 6
+	prerequisite = { focus = RIG_the_eternal_republic focus = RIG_arms_against_tyranny }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_general_will_to_liberate_europe
+	icon = GFX_goal_generic_national_unity
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_general_will_made_manifest
+	x = 0
+	y = 7
+	prerequisite = { focus = RIG_republic_of_virtue }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+# ===== FLAMES OF REVOLUTION (Anarchist path) =====
+focus = {
+	id = RIG_flames_of_revolution
+	icon = GFX_goal_generic_national_unity
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_long_live_the_revolution
+	x = -7
+	y = 6
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_the_blooming_communes
+	icon = GFX_goal_generic_political_pressure
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -3
+	y = 1
+	prerequisite = { focus = RIG_flames_of_revolution }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_anti_capitalist_idealism
+	icon = GFX_goal_generic_propaganda
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -1
+	y = 1
+	prerequisite = { focus = RIG_flames_of_revolution }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_the_destruction_of_the_system
+	icon = GFX_goal_support_communism
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 1
+	y = 1
+	prerequisite = { focus = RIG_flames_of_revolution }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_the_fight_against_fascism
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 3
+	y = 1
+	prerequisite = { focus = RIG_flames_of_revolution }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_kill_private_property
+	icon = GFX_goal_generic_position_armies
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -6
+	y = 2
+	prerequisite = { focus = RIG_the_blooming_communes }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_will_to_build_big
+	icon = GFX_goal_generic_improve_relations
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -4
+	y = 2
+	prerequisite = { focus = RIG_the_blooming_communes }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_propaganda_beyond_borders
+	icon = GFX_goal_generic_dangerous_deal
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -2
+	y = 2
+	prerequisite = { focus = RIG_the_blooming_communes focus = RIG_anti_capitalist_idealism }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_the_free_soviets
+	icon = GFX_goal_generic_national_unity
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 0
+	y = 2
+	prerequisite = { focus = RIG_anti_capitalist_idealism focus = RIG_the_destruction_of_the_system }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_destruction_of_currency
+	icon = GFX_goal_generic_political_pressure
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 2
+	y = 2
+	prerequisite = { focus = RIG_the_destruction_of_the_system focus = RIG_the_fight_against_fascism }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_citizenry_in_the_struggle
+	icon = GFX_goal_generic_propaganda
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 4
+	y = 2
+	prerequisite = { focus = RIG_the_fight_against_fascism }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_peoples_defense_militias
+	icon = GFX_goal_support_communism
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 6
+	y = 2
+	prerequisite = { focus = RIG_the_fight_against_fascism }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_destroy_wage_labor
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -5
+	y = 3
+	prerequisite = { focus = RIG_kill_private_property focus = RIG_will_to_build_big }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_local_initiative_of_mutual_aid
+	icon = GFX_goal_generic_position_armies
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -3
+	y = 3
+	prerequisite = { focus = RIG_will_to_build_big focus = RIG_propaganda_beyond_borders }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_peasants_carry_the_sky
+	icon = GFX_goal_generic_improve_relations
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -1
+	y = 3
+	prerequisite = { focus = RIG_propaganda_beyond_borders focus = RIG_the_free_soviets }
+	mutually_exclusive = { focus = RIG_urban_heartlands_primacy }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_urban_heartlands_primacy
+	icon = GFX_goal_generic_dangerous_deal
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 1
+	y = 3
+	prerequisite = { focus = RIG_the_free_soviets focus = RIG_destruction_of_currency }
+	mutually_exclusive = { focus = RIG_peasants_carry_the_sky }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_rebel_girl
+	icon = GFX_goal_generic_national_unity
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 3
+	y = 3
+	prerequisite = { focus = RIG_destruction_of_currency focus = RIG_citizenry_in_the_struggle }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_insurrection_against_the_siege
+	icon = GFX_goal_generic_political_pressure
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 5
+	y = 3
+	prerequisite = { focus = RIG_citizenry_in_the_struggle focus = RIG_peoples_defense_militias }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_enhance_supralocal_coordination
+	icon = GFX_goal_generic_propaganda
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -6
+	y = 4
+	prerequisite = { focus = RIG_destroy_wage_labor }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_distribution_based_on_need
+	icon = GFX_goal_support_communism
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -4
+	y = 4
+	prerequisite = { focus = RIG_destroy_wage_labor focus = RIG_local_initiative_of_mutual_aid }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_empowered_peasant_localism
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -2
+	y = 4
+	prerequisite = { focus = RIG_local_initiative_of_mutual_aid focus = RIG_peasants_carry_the_sky }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_all_in_the_reconstruction
+	icon = GFX_goal_generic_position_armies
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 0
+	y = 4
+	prerequisite = { focus = RIG_peasants_carry_the_sky focus = RIG_urban_heartlands_primacy }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_industrial_syndicates
+	icon = GFX_goal_generic_improve_relations
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 2
+	y = 4
+	prerequisite = { focus = RIG_urban_heartlands_primacy focus = RIG_rebel_girl }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_tachankas_inspiration
+	icon = GFX_goal_generic_dangerous_deal
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 4
+	y = 4
+	prerequisite = { focus = RIG_rebel_girl focus = RIG_insurrection_against_the_siege }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_free_rifle_clubs_flames
+	icon = GFX_goal_generic_national_unity
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 6
+	y = 4
+	prerequisite = { focus = RIG_insurrection_against_the_siege }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_innovations_of_the_anarchist_minds
+	icon = GFX_goal_generic_political_pressure
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -5
+	y = 5
+	prerequisite = { focus = RIG_enhance_supralocal_coordination focus = RIG_distribution_based_on_need }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_no_one_left_behind
+	icon = GFX_goal_generic_propaganda
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -3
+	y = 5
+	prerequisite = { focus = RIG_distribution_based_on_need focus = RIG_empowered_peasant_localism }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_peoples_direct_democracy
+	icon = GFX_goal_support_communism
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = -1
+	y = 5
+	prerequisite = { focus = RIG_empowered_peasant_localism focus = RIG_all_in_the_reconstruction }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_no_parties_no_centralization
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 1
+	y = 5
+	prerequisite = { focus = RIG_all_in_the_reconstruction focus = RIG_industrial_syndicates }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_elected_officers
+	icon = GFX_goal_generic_position_armies
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 3
+	y = 5
+	prerequisite = { focus = RIG_industrial_syndicates focus = RIG_tachankas_inspiration }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_all_for_revolution
+	icon = GFX_goal_generic_improve_relations
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 5
+	y = 5
+	prerequisite = { focus = RIG_tachankas_inspiration focus = RIG_free_rifle_clubs_flames }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_the_people_have_had_enough
+	icon = GFX_goal_generic_dangerous_deal
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 0
+	y = 6
+	prerequisite = { focus = RIG_peoples_direct_democracy focus = RIG_no_parties_no_centralization }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+ 
+focus = {
+	id = RIG_proclamation_to_the_peoples_of_the_world
+	icon = GFX_goal_generic_national_unity
+	cost = 3   # 3 weeks
+	relative_position_id = RIG_flames_of_revolution
+	x = 0
+	y = 7
+	prerequisite = { focus = RIG_the_people_have_had_enough }
+	available_if_capitulated = yes
+	completion_reward = {
+		# placeholder
+	}
+}
+
+
+	focus = {
+		id = RIG_no_to_tyranny
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		x = 40
+		y = 0
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_ban_the_national_revolutionaries
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -1
+		y = 1
+		prerequisite = { focus = RIG_no_to_tyranny }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_new_constitution
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 1
+		y = 1
+		prerequisite = { focus = RIG_no_to_tyranny }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_transition_to_civilian_rule
+		icon = GFX_goal_support_democracy
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 2
+		prerequisite = { focus = RIG_ban_the_national_revolutionaries }
+		prerequisite = { focus = RIG_new_constitution }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_res_publica
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 3
+		prerequisite = { focus = RIG_transition_to_civilian_rule }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_lex_duodecim_tabularum
+		icon = GFX_goal_generic_position_armies
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -2
+		y = 4
+		prerequisite = { focus = RIG_res_publica }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_scaling_the_capitoline_hill
+		icon = GFX_goal_generic_improve_relations
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 4
+		prerequisite = { focus = RIG_res_publica }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_senatus_riganus
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 2
+		y = 4
+		prerequisite = { focus = RIG_res_publica }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_valeria_horatia
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -3
+		y = 5
+		prerequisite = { focus = RIG_lex_duodecim_tabularum }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_lex_villia_annalis
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -1
+		y = 5
+		prerequisite = { focus = RIG_scaling_the_capitoline_hill }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_mos_maiorum_romae
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 1
+		y = 5
+		prerequisite = { focus = RIG_scaling_the_capitoline_hill }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_leges_licinian_sextian
+		icon = GFX_goal_support_democracy
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 3
+		y = 5
+		prerequisite = { focus = RIG_senatus_riganus }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_lex_hortensia
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -2
+		y = 6
+		prerequisite = { focus = RIG_valeria_horatia focus = RIG_lex_villia_annalis }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_constitutio_romana_reviviscentis
+		icon = GFX_goal_generic_position_armies
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 6
+		prerequisite = { focus = RIG_lex_villia_annalis focus = RIG_mos_maiorum_romae }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_leges_de_magistratibus
+		icon = GFX_goal_generic_improve_relations
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 2
+		y = 6
+		prerequisite = { focus = RIG_mos_maiorum_romae focus = RIG_leges_licinian_sextian }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_res_militaris
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -3
+		y = 7
+		prerequisite = { focus = RIG_constitutio_romana_reviviscentis }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_tribuni_plebis
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -1
+		y = 7
+		prerequisite = { focus = RIG_constitutio_romana_reviviscentis }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_ordo_censores
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 1
+		y = 7
+		prerequisite = { focus = RIG_constitutio_romana_reviviscentis }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_civitas_rigana
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 3
+		y = 7
+		prerequisite = { focus = RIG_constitutio_romana_reviviscentis }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_viae_riganenses
+		icon = GFX_goal_support_democracy
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -4
+		y = 8
+		prerequisite = { focus = RIG_res_militaris }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_cura_annonae
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -2
+		y = 8
+		prerequisite = { focus = RIG_res_militaris focus = RIG_tribuni_plebis }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_concordia_ordinum
+		icon = GFX_goal_generic_position_armies
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 8
+		prerequisite = { focus = RIG_tribuni_plebis focus = RIG_ordo_censores }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_aquae_et_viae
+		icon = GFX_goal_generic_improve_relations
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 2
+		y = 8
+		prerequisite = { focus = RIG_ordo_censores focus = RIG_civitas_rigana }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_socii_et_foederati
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 4
+		y = 8
+		prerequisite = { focus = RIG_civitas_rigana }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_aerarium_militare
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -5
+		y = 9
+		prerequisite = { focus = RIG_viae_riganenses }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_cohors_nova
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -3
+		y = 9
+		prerequisite = { focus = RIG_viae_riganenses focus = RIG_cura_annonae }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_lex_sempronia_agraria
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -1
+		y = 9
+		prerequisite = { focus = RIG_cura_annonae focus = RIG_concordia_ordinum }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_tribucta_et_vectigalia
+		icon = GFX_goal_support_democracy
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 1
+		y = 9
+		prerequisite = { focus = RIG_concordia_ordinum focus = RIG_aquae_et_viae }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_coloniae_deductae
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 3
+		y = 9
+		prerequisite = { focus = RIG_aquae_et_viae focus = RIG_socii_et_foederati }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_provinciae_riganae
+		icon = GFX_goal_generic_position_armies
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 5
+		y = 9
+		prerequisite = { focus = RIG_socii_et_foederati }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_reformationes_marianae
+		icon = GFX_goal_generic_improve_relations
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -4
+		y = 10
+		prerequisite = { focus = RIG_aerarium_militare focus = RIG_cohors_nova }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_publicani
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -2
+		y = 10
+		prerequisite = { focus = RIG_cohors_nova focus = RIG_lex_sempronia_agraria }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_senatus_populusque_riganus
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 10
+		prerequisite = { focus = RIG_lex_sempronia_agraria focus = RIG_tribucta_et_vectigalia }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_cursus_honorum
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 2
+		y = 10
+		prerequisite = { focus = RIG_tribucta_et_vectigalia focus = RIG_coloniae_deductae }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_cloaca_maxima
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 4
+		y = 10
+		prerequisite = { focus = RIG_coloniae_deductae focus = RIG_provinciae_riganae }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_aquila_legionis
+		icon = GFX_goal_support_democracy
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -3
+		y = 11
+		prerequisite = { focus = RIG_reformationes_marianae focus = RIG_publicani }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_dea_roma
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -1
+		y = 11
+		prerequisite = { focus = RIG_senatus_populusque_riganus }
+		mutually_exclusive = { focus = RIG_fides_vetus }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_fides_vetus
+		icon = GFX_goal_generic_position_armies
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 1
+		y = 11
+		prerequisite = { focus = RIG_senatus_populusque_riganus }
+		mutually_exclusive = { focus = RIG_dea_roma }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_foedus_aeternum
+		icon = GFX_goal_generic_improve_relations
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 3
+		y = 11
+		prerequisite = { focus = RIG_cursus_honorum focus = RIG_cloaca_maxima }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_clientela
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -2
+		y = 12
+		prerequisite = { focus = RIG_aquila_legionis focus = RIG_dea_roma }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_bellum_iustum
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 12
+		prerequisite = { focus = RIG_dea_roma focus = RIG_fides_vetus }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_symphonia_rigana
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 2
+		y = 12
+		prerequisite = { focus = RIG_fides_vetus focus = RIG_foedus_aeternum }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_annona_militaris
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -4
+		y = 13
+		prerequisite = { focus = RIG_aquila_legionis }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_vince_viam_succinum
+		icon = GFX_goal_support_democracy
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -2
+		y = 13
+		prerequisite = { focus = RIG_clientela }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_mare_nostrum
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 13
+		prerequisite = { focus = RIG_bellum_iustum }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_britannia_subacta
+		icon = GFX_goal_generic_position_armies
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 2
+		y = 13
+		prerequisite = { focus = RIG_symphonia_rigana }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_provinciae_novae
+		icon = GFX_goal_generic_improve_relations
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 4
+		y = 13
+		prerequisite = { focus = RIG_foedus_aeternum }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_castra_aeterna
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -5
+		y = 14
+		prerequisite = { focus = RIG_annona_militaris }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_dilectus_perpetuus
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -3
+		y = 14
+		prerequisite = { focus = RIG_annona_militaris focus = RIG_vince_viam_succinum }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_germania_capta
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -1
+		y = 14
+		prerequisite = { focus = RIG_vince_viam_succinum focus = RIG_mare_nostrum }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_trans_danubium
+		icon = GFX_goal_generic_propaganda
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 1
+		y = 14
+		prerequisite = { focus = RIG_mare_nostrum focus = RIG_britannia_subacta }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_riganizatio
+		icon = GFX_goal_support_democracy
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 3
+		y = 14
+		prerequisite = { focus = RIG_britannia_subacta focus = RIG_provinciae_novae }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_divide_et_impera
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 5
+		y = 14
+		prerequisite = { focus = RIG_provinciae_novae }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_pacificatio_occidenti
+		icon = GFX_goal_generic_position_armies
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 15
+		prerequisite = { focus = RIG_germania_capta focus = RIG_trans_danubium }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_hispania_recepta
+		icon = GFX_goal_generic_improve_relations
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = -1
+		y = 16
+		prerequisite = { focus = RIG_pacificatio_occidenti }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_illyricum_pacatum
+		icon = GFX_goal_generic_dangerous_deal
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 1
+		y = 16
+		prerequisite = { focus = RIG_pacificatio_occidenti }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_bellum_magnum_in_oriente
+		icon = GFX_goal_generic_national_unity
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 17
+		prerequisite = { focus = RIG_hispania_recepta focus = RIG_illyricum_pacatum }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+	focus = {
+		id = RIG_pax_europaea
+		icon = GFX_goal_generic_political_pressure
+		cost = 3   # 3 weeks
+		relative_position_id = RIG_no_to_tyranny
+		x = 0
+		y = 18
+		prerequisite = { focus = RIG_bellum_magnum_in_oriente }
+		available_if_capitulated = yes
+		completion_reward = {
+			# placeholder
+		}
+	}
+ 
+}
+ 

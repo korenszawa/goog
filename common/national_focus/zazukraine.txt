@@ -632,7 +632,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_newgen_soldiers
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_money_for_equipment
 		x = -2
 		y = 1
 		
@@ -660,12 +660,26 @@ ai_will_do = {
 					add_idea = ZAZ_mr_fake1
 				}
 			}
+			
+				add_to_variable = { UKR_mod_starteff = 0.05 }
+				add_to_variable = { UKR_mod_convert = 0.05 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_reorg_army_fake
+					add_idea = ZAZ_reorg_army_fake1
+				}
+			}
+			
+				add_to_variable = { ZAZ_re_army_org_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }
 		}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = ZAZ_professionalism
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_little_entente
 		x = -1
 		y = 1
 		
@@ -687,12 +701,31 @@ ai_will_do = {
 
 
 		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_gsf_fake
+					add_idea = ZAZ_gsf_fake1
+				}
+			}
+				add_to_variable = { UKR_gs_maxplan = 0.05 }
+				add_to_variable = { UKR_gs_planspeed = 0.05 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_reorg_army_fake
+					add_idea = ZAZ_reorg_army_fake1
+				}
+			}
+			
+				add_to_variable = { ZAZ_re_army_org_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }		
 		}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = ZAZ_motorization
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_purchase_mechanized_equipment
 		x = 0
 		y = 1
 		
@@ -710,13 +743,38 @@ ai_will_do = {
 		available_if_capitulated = no
 
 		completion_reward = {
-			country_event = { id = zazu_event.1 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_afu_fake2
+					add_idea = ZAZ_afu_fake3
+				}
+			}
+			
+			add_to_variable = { UKR_af_speed = 0.05 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_gsf_fake1
+					add_idea = ZAZ_gsf_fake2
+				}
+			}
+			add_to_variable = { UKR_gs_orglossmoving = -0.05 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_reorg_army_fake
+					add_idea = ZAZ_reorg_army_fake1
+				}
+			}
+			
+				add_to_variable = { ZAZ_re_army_org_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }		
 		}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = ZAZ_elite_soldiers
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_PRC_equipment_from_copper_coins
 		x = 0
 		y = 1
 		
@@ -744,6 +802,19 @@ ai_will_do = {
 					add_idea = ZAZ_afu_fake1
 				}
 			}
+				add_to_variable = { UKR_af_mintrain = 0.1 }
+				add_to_variable = { UKR_af_xp = 0.1 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_reorg_army_fake
+					add_idea = ZAZ_reorg_army_fake1
+				}
+			}
+			
+				add_to_variable = { ZAZ_re_army_org_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }		
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -771,13 +842,20 @@ ai_will_do = {
 
 
 		completion_reward = {
-			country_event = { id = zazu_event.1 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_afu_fake1
+					add_idea = ZAZ_afu_fake2
+				}
+			}
+			add_to_variable = { UKR_af_armor_atk = 0.05 }
+			add_to_variable = { UKR_af_armor_def = 0.05 }
 		}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = ZAZ_paramilitary
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_support_the_left_right
 		x = 2
 		y = 1
 		
@@ -799,8 +877,13 @@ ai_will_do = {
 
 
 		completion_reward = {
-			add_to_variable = {ZAZ_re_core_att = 0.05}
-			add_to_variable = {ZAZ_re_core_def = 0.05}
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_sof_fake
+					add_idea = ZAZ_sof_fake1
+				}
+			}
+				add_to_variable = { UKR_sof_cap = 0.1 }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -828,7 +911,313 @@ ai_will_do = {
 
 
 		completion_reward = {
-			country_event = { id = zazu_event.1 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_mr_fake1
+					add_idea = ZAZ_mr_fake2
+				}
+			}
+			
+				add_to_variable = { UKR_mod_bunker = 0.05 }
+				add_to_variable = { UKR_mod_antiair = 0.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_elite_comms
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_fortress_ukraine }
+		relative_position_id = ZAZ_fortress_ukraine
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_gsf_fake4
+					add_idea = ZAZ_gsf_fake5
+				}
+			}		
+			add_to_variable = { UKR_gs_planspeed = 0.05 }	
+			add_to_variable = { UKR_gs_coord = 0.025 }	
+		
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_lightning_war
+		icon = GFX_focus_SWE_lynx_armored_car
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_motorization }
+		prerequisite = { focus = ZAZ_ukrainian_hussars }
+		relative_position_id = ZAZ_motorization
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_gsf_fake3
+					add_idea = ZAZ_gsf_fake4
+				}
+			}			
+			add_to_variable = { UKR_gs_supply = -0.05 }	
+			add_to_variable = { UKR_gs_reinforce = 0.05 }	
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_destruction
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_lightning_war }
+		prerequisite = { focus = ZAZ_command_and_control }
+		relative_position_id = ZAZ_lightning_war
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_sof_fake2
+					add_idea = ZAZ_sof_fake3
+				}
+			}
+			add_to_variable = { UKR_sof_terrain = 0.05 }	
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_reorg_army_fake
+					add_idea = ZAZ_reorg_army_fake1
+				}
+			}
+			
+				add_to_variable = { ZAZ_re_army_org_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }			
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_arsenal_of_kyiv
+		icon = GFX_focus_SWE_let_fly_all_guns
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_recon_experts }
+		prerequisite = { focus = ZAZ_command_and_control }
+		relative_position_id = ZAZ_command_and_control
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_mr_fake2
+					add_idea = ZAZ_mr_fake3
+				}
+			}
+			
+				add_to_variable = { UKR_mod_arms = 0.1 }
+				add_to_variable = { UKR_mod_convert = 0.05 }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_reorg_army_fake
+					add_idea = ZAZ_reorg_army_fake1
+				}
+			}
+			
+				add_to_variable = { ZAZ_re_army_org_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }		
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_command_and_control
+		icon = GFX_focus_CZE_army_reform
+		x = 0
+		y = 2
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_professionalism }
+		prerequisite = { focus = ZAZ_fortress_ukraine }
+		relative_position_id = ZAZ_ukrainian_hussars
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_gsf_fake2
+					add_idea = ZAZ_gsf_fake3
+				}
+			}
+			add_to_variable = { UKR_gs_supply = -0.05 }	
+			add_to_variable = { UKR_gs_org = 0.05 }	
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_reorg_army_fake
+					add_idea = ZAZ_reorg_army_fake1
+				}
+			}
+			
+				add_to_variable = { ZAZ_re_army_org_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }					
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_recon_experts
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_ukrainian_hussars }
+		prerequisite = { focus = ZAZ_elite_comms }
+		relative_position_id = ZAZ_elite_comms
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_sof_fake1
+					add_idea = ZAZ_sof_fake2
+				}
+			}
+			add_to_variable = { UKR_sof_recon = 0.05 }	
+			add_to_variable = { UKR_sof_initiative = 0.05 }		
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_reorg_army_fake
+					add_idea = ZAZ_reorg_army_fake1
+				}
+			}
+			
+				add_to_variable = { ZAZ_re_army_org_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
+				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }			
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_all_at_the_ready
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_destruction }
+		prerequisite = { focus = ZAZ_arsenal_of_kyiv }
+		relative_position_id = ZAZ_destruction
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {	
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_afu_fake3
+					add_idea = ZAZ_afu_fake4
+				}
+			}
+			
+			add_to_variable = { UKR_af_atk = 0.05 }
+			add_to_variable = { UKR_af_def = 0.05 }
+			remove_dynamic_modifier = { modifier = ZAZ_reorganizing_army }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -1753,6 +2142,81 @@ ai_will_do = {
 		cost = 4
 		prerequisite = { focus = ZAZ_mindboggling_experiment }
 		relative_position_id = ZAZ_mindboggling_experiment
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_about_us
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 2
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_mindboggling_experiment }
+		relative_position_id = ZAZ_mindboggling_experiment
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_incinerate_the_past
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_about_us }
+		relative_position_id = ZAZ_about_us
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_rolling_stones
+		icon = GFX_focus_ZAZ_begin_statue
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_incinerate_the_past }
+		relative_position_id = ZAZ_incinerate_the_past
 		available = {	
 		}		
 		bypass = {
