@@ -74,6 +74,26 @@ ZAZ_GREATUKRAINE = {
     color = rgb { 22 1 76 }
     color_ui = rgb { 22  1  76 }
 }
+ZAZ_zazukraine_technate = {
+    color = rgb { 22 1 76 }
+    color_ui = rgb { 22  1  76 }
+}
+ZAZ_zazukraine_futurist = {
+    color = rgb { 22 1 76 }
+    color_ui = rgb { 22  1  76 }
+}
+ZAZ_zazukraine_sobornist = {
+    color = rgb { 22 1 76 }
+    color_ui = rgb { 22  1  76 }
+}
+ZAZ_final_technate = {
+    color = rgb { 152 181 189 }
+    color_ui = rgb { 152 181 189 }
+}
+ZAZ_final_futurist = {
+    color = rgb { 99 84 102 }
+    color_ui = rgb { 99 84 102 }
+}
 
 OVO_novgorod = {
 	color = rgb { 32 8 92 }

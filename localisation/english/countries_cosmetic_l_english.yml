@@ -1,5 +1,30 @@
 ﻿l_english:
 
+
+ ZAZ_zazukraine_technate:0 "Calculated Ukrainian Functional Union"
+ ZAZ_zazukraine_technate_DEF:0 "The Calculated Ukrainian Functional Union"
+ ZAZ_zazukraine_technate_ADJ:0 "Ukrainian"
+
+ ZAZ_zazukraine_futurist:0 "Accelerant of the Velocity State"
+ ZAZ_zazukraine_futurist_DEF:0 "The Accelerant of the Velocity State"
+ ZAZ_zazukraine_futurist_ADJ:0 "Ukrainian"
+
+ ZAZ_zazukraine_sobornist:0 "Ukrainian Sobornist Blood-State"
+ ZAZ_zazukraine_sobornist_DEF:0 "The Ukrainian Sobornist Blood-State"
+ ZAZ_zazukraine_sobornist_ADJ:0 "Ukrainian"
+ 
+ ZAZ_zazukraine_futurist:0 "Accelerant of the Velocity State"
+ ZAZ_zazukraine_futurist_DEF:0 "The Accelerant of the Velocity State"
+ ZAZ_zazukraine_futurist_ADJ:0 "Ukrainian"
+ 
+ ZAZ_final_technate:0 "Directed Technate of Humanity"
+ ZAZ_final_technate_DEF:0 "The Directed Technate of Humanity"
+ ZAZ_final_technate_ADJ:0 "Human"
+ 
+ ZAZ_final_futurist:0 "Planetary Accelerant of the Ever-New"
+ ZAZ_final_futurist_DEF:0 "The Planetary Accelerant of the Ever-New"
+ ZAZ_final_futurist_ADJ:0 "Human"
+ 
  ### - AFGHANISTAN - ###
 
  #REPUBLIC
@@ -22081,6 +22106,7 @@
  
  ZIM_neutrality_autonomy_collaboration_governmentn:0 "$OVERLORDADJ$ Southern $NONIDEOLOGY$"
  ZIM_neutrality_autonomy_collaboration_governmentn_DEF:0 "the $OVERLORDADJ$ Southern $NONIDEOLOGY$" 
+ 
  
  
  
