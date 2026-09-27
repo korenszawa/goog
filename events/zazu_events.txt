@@ -3000,20 +3000,12 @@ country_event = {
     }
     
     option = {
-        name = zazu_event.800.a
-        
-        set_country_flag = ZAZ_economic_crisis_active
-        
-        # Store as WHOLE NUMBERS: 30 = 30%, 11 = 11%, 1200 = 1200%
-        set_variable = { ZAZ_poverty = 30 }
-        set_variable = { ZAZ_unemployment = 11 }
-        set_variable = { ZAZ_inflation = 1200 }
-        
-        add_dynamic_modifier = { modifier = ZAZ_poverty_effects }
-        add_dynamic_modifier = { modifier = ZAZ_unemployment_effects }
-        add_dynamic_modifier = { modifier = ZAZ_inflation_effects }
-        
-        custom_effect_tooltip = ZAZ_economic_crisis_tooltip
+        name = "She decided to cower in fear, fading away in the dust storm."
+		custom_effect_tooltip = "You will continue playing as Zazu when the war ends."
+    }
+    option = {
+        name = "She decided to be the change that she wants to see."
+		custom_effect_tooltip = "You will tag switch to Don-Kuban Union after the war ends."
     }
 }
 

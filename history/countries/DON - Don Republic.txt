@@ -9,6 +9,7 @@ set_technology = {
 	tech_mountaineers = 1
 	infantry_weapons = 1
 	infantry_weapons1 = 1
+	load_focus_tree = donkuban_typhon_focus
 	
 }
 set_variable = { DON_active_toggle = 1 }

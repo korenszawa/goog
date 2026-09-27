@@ -45,6 +45,42 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
+	name = "GFX_focus_ZAZ_experiment"
+	texturefile = "gfx/interface/goals/focus_ZAZ_experiment.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_the_end_has_come"
+	texturefile = "gfx/interface/goals/focus_ZAZ_the_end_has_come.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_witch_prophecy"
+	texturefile = "gfx/interface/goals/focus_ZAZ_witch_prophecy.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_deciding_fates"
+	texturefile = "gfx/interface/goals/focus_ZAZ_deciding_fates.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_world_on_the_line"
+	texturefile = "gfx/interface/goals/focus_ZAZ_world_on_the_line.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_from_the_ashes"
+	texturefile = "gfx/interface/goals/focus_ZAZ_from_the_ashes.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
 	name = "GFX_focus_RUS_A_Great_Leap_Forward"
 	texturefile = "gfx/interface/goals/RUS_A_Great_Leap_Forward.png"	
 	legacy_lazy_load = no

@@ -3380,7 +3380,7 @@ ai_will_do = {	factor = 1	}
 	}
 	focus = {
 		id = DON_yeysk_design_bureau
-		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		icon = GFX_focus_CZE_build_infantry
 		x = -4
 		y = 1
 		
@@ -4688,7 +4688,7 @@ focus_tree = {
 		factor = 0
 		
 		modifier = {
-			add = 11
+			add = 44
 			tag = DON
 		}
 	}

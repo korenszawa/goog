@@ -5,7 +5,7 @@
 		factor = 0
 		
 		modifier = {
-			add = 16
+			add = 55
 			tag = ZAZ
 		}
 	}
@@ -2010,7 +2010,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_mindboggling_experiment
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_ZAZ_experiment
 		x = 0
 		y = 1
 		
@@ -2293,6 +2293,58 @@ ai_will_do = {
 		prerequisite = { focus = ZAZ_hieroglyphic }
 		prerequisite = { focus = ZAZ_everywhere }
 		relative_position_id = ZAZ_everywhere
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_future_finality
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_every_neuron }
+		prerequisite = { focus = ZAZ_everythingism }
+		prerequisite = { focus = ZAZ_rolling_stones }
+		relative_position_id = ZAZ_everythingism
+		available = {	
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_chvddie_save_evrasia
+			has_completed_focus = ZAZ_future_is_fascism
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_happily_ever_after
+		icon = GFX_focus_ZAZ_begin_statue
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_future_finality }
+		relative_position_id = ZAZ_future_finality
 		available = {	
 		}		
 		bypass = {
@@ -3060,6 +3112,432 @@ ai_will_do = {
 		cost = 4
 		prerequisite = { focus = ZAZ_intensify_baltic_operations }
 		relative_position_id = ZAZ_intensify_baltic_operations
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	focus = {
+		id = ZAZ_theendhascome
+		icon = GFX_focus_ZAZ_the_end_has_come
+		x = 12
+		y = 0
+		
+		cost = 3
+		relative_position_id = ZAZ_empire
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_witch_and_prophecy
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = 0
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_theendhascome
+		prerequisite = { focus = ZAZ_theendhascome }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_deciding_fates
+		icon = GFX_focus_ZAZ_deciding_fates
+		x = -1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_witch_and_prophecy
+		prerequisite = { focus = ZAZ_witch_and_prophecy }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_world_on_the_line
+		icon = GFX_focus_ZAZ_world_on_the_line
+		x = 1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_witch_and_prophecy
+		prerequisite = { focus = ZAZ_witch_and_prophecy }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_from_the_ashes
+		icon = GFX_focus_ZAZ_from_the_ashes
+		x = 0
+		y = 2
+		
+		cost = 3
+		relative_position_id = ZAZ_witch_and_prophecy
+		prerequisite = { focus = ZAZ_world_on_the_line }
+		prerequisite = { focus = ZAZ_deciding_fates }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_legends_intertwined
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = 0
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_from_the_ashes
+		prerequisite = { focus = ZAZ_from_the_ashes }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_end_of_reasoning
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = -3
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_legends_intertwined
+		prerequisite = { focus = ZAZ_legends_intertwined }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_carnage_and_pain
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = -1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_legends_intertwined
+		prerequisite = { focus = ZAZ_legends_intertwined }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_feral_sense_of_dominance
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = 1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_legends_intertwined
+		prerequisite = { focus = ZAZ_legends_intertwined }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_blood_melts_into_rain
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = 3
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_legends_intertwined
+		prerequisite = { focus = ZAZ_legends_intertwined }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_clash_of_history
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = -1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_carnage_and_pain
+		prerequisite = { focus = ZAZ_carnage_and_pain }
+		prerequisite = { focus = ZAZ_end_of_reasoning }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_blood_sweat_tears
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = -1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_feral_sense_of_dominance
+		prerequisite = { focus = ZAZ_feral_sense_of_dominance }
+		prerequisite = { focus = ZAZ_carnage_and_pain }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_the_changing_world
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = -1
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_blood_melts_into_rain
+		prerequisite = { focus = ZAZ_blood_melts_into_rain }
+		prerequisite = { focus = ZAZ_feral_sense_of_dominance }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_through_the_years
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = -2
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_the_changing_world
+		prerequisite = { focus = ZAZ_the_changing_world }
+		prerequisite = { focus = ZAZ_clash_of_history }
+		prerequisite = { focus = ZAZ_blood_melts_into_rain }
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+		completion_reward = {
+			country_event = { id = zazu_event.1 }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = ZAZ_hundred_years_war
+		icon = GFX_focus_ZAZ_witch_prophecy
+		x = 0
+		y = 1
+		
+		cost = 3
+		relative_position_id = ZAZ_through_the_years
+		prerequisite = { focus = ZAZ_through_the_years }
 
 		available = {	
 		}		
