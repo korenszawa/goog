@@ -1,3 +1,10 @@
+ZAZ_kaleidoscope_category = {
+	icon = generic_political_support
+	priority = 16
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_kaleidoscope_dc_active }
+	visible_when_empty = yes
+}
 ZAZ_mansion_of_old_cards = {
 	icon = generic_political_support
 	picture = decision_cat_generic_mefo_bills

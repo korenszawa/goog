@@ -1,5 +1,6 @@
 add_namespace = zazu_event
 add_namespace = zazukraine_event
+add_namespace = futurist_event
 
 
 
@@ -2996,16 +2997,24 @@ country_event = {
     }
     
     mean_time_to_happen = {
-        days = 1000
+        days = 100000
     }
     
     option = {
-        name = "She decided to cower in fear, fading away in the dust storm."
+        name = "She decided to cower in fear, fading away in the ash storm."
 		custom_effect_tooltip = "You will continue playing as Zazu when the war ends."
     }
     option = {
         name = "She decided to be the change that she wants to see."
 		custom_effect_tooltip = "You will tag switch to Don-Kuban Union after the war ends."
+    }
+    option = {
+        name = "She decided to go out, guns blazing."
+		custom_effect_tooltip = "You will tag switch to Muscovy after the war ends."
+    }
+    option = {
+        name = "She decided to make a long journey East."
+		custom_effect_tooltip = "You will tag switch to Siberia after the war ends."
     }
 }
 
@@ -3038,5 +3047,18 @@ country_event = {
 			value = 10
 		}
 		add_dynamic_modifier = { modifier = ZAZ_factionalist_modifiers }
+	}
+}
+country_event = {
+	id = futurist_event.1
+	title = futurist_event.1.t
+	desc = futurist_event.1.d
+	picture = GFX_report_event_french_tanks
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "A new world begins here!"
 	}
 }

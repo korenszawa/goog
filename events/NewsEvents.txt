@@ -11377,3 +11377,53 @@ news_event = {
 		}
 	}
 }
+news_event = {
+	id = news.1111
+	title = news.1111.t
+	desc = news.1111.desc
+	picture = GFX_news_event_nuke
+	
+	major = yes
+	fire_for_sender = yes
+	fire_only_once = yes
+    trigger = {
+        ZAZ = {
+            has_country_flag = DON_riga_fucked
+			NOT = {
+				has_country_flag = DON_riga_fucked_wegetit
+			}
+        }
+    }
+	
+	option = {
+		name = "Behold!"
+		ZAZ = {
+			set_country_flag = DON_riga_fucked_wegetit
+		}
+	}
+}
+news_event = {
+	id = news.1112
+	title = news.1112.t
+	desc = news.1112.desc
+	picture = GFX_news_event_nuke
+	
+	major = yes
+	fire_for_sender = yes
+	fire_only_once = yes
+    trigger = {
+        ZAZ = {
+            has_country_flag = DON_riga_fucked
+			NOT = {
+				has_country_flag = DON_riga_fucked_wegetit
+			}
+        }
+    }
+	
+	option = {
+		name = "Suffocate in the ashes"
+		ZAZ = {
+			set_country_flag = DON_riga_fucked_wegetit
+		}
+	}
+}

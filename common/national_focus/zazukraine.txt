@@ -2030,12 +2030,29 @@ ai_will_do = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_stability = -0.5
+			add_manpower = -50000
+			add_popularity = {
+				ideology = fascism
+				popularity = -0.25
+			}			
+			custom_effect_tooltip = ZAZ_kaleidoscope_dc_tt
+			set_country_flag = ZAZ_kaleidoscope_dc_active
+					add_to_variable = {
+						var = ZAZ_kaleidoscope_fragments
+						value = 1
+						tooltip = ZAZ_kaleidoscope_fragment_1_tt
+					}
+			swap_ideas = {
+				remove_idea = ZAZ_all_eyes_on_zazu4
+				add_idea = ZAZ_looking_glass
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = ZAZ_elysium
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_ZAZ_flaming_abode
 		x = -2
 		y = 1
 		
@@ -2055,6 +2072,15 @@ ai_will_do = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+					add_to_variable = {
+						var = ZAZ_kaleidoscope_fragments
+						value = 1
+						tooltip = ZAZ_kaleidoscope_fragment_1_tt
+					}
+			swap_ideas = {
+				remove_idea = ZAZ_ukraine_meritocracy4
+				add_idea = ZAZ_take_the_past
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -2109,33 +2135,8 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
-		id = ZAZ_elysium
-		icon = GFX_focus_ZAZ_begin_statue
-		x = 0
-		y = 1
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_mindboggling_experiment }
-		relative_position_id = ZAZ_mindboggling_experiment
-		available = {	
-		}		
-		bypass = {
-		}
-		allow_branch = {
-			has_country_flag = ZAZ_chvddie_save_evrasia
-			has_completed_focus = ZAZ_future_is_fascism
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-		}
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
 		id = ZAZ_aeiou
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_ZAZ_paradigm_hyperworld
 		x = 0
 		y = 1
 		
@@ -2155,12 +2156,22 @@ ai_will_do = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+					add_to_variable = {
+						var = ZAZ_kaleidoscope_fragments
+						value = 1
+						tooltip = ZAZ_kaleidoscope_fragment_1_tt
+					}
+			swap_ideas = {
+				remove_idea = ZAZ_technocrats_in_government
+				add_idea = ZAZ_shut_your_eyes
+			}
+			custom_effect_tooltip = ZAZ_aeiou_tt
 		}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = ZAZ_about_us
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_ZAZ_nothing_about_us_1
 		x = 2
 		y = 1
 		
@@ -2180,6 +2191,22 @@ ai_will_do = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+					add_to_variable = {
+						var = ZAZ_kaleidoscope_fragments
+						value = 1
+						tooltip = ZAZ_kaleidoscope_fragment_1_tt
+					}
+					add_to_variable = {
+						var = ZAZ_maelstrom_potency
+						value = 1
+						tooltip = ZAZ_maelstrom_potency_1_tt
+					}
+					add_political_power = 40
+					custom_effect_tooltip = ZAZ_unlock_decision_encroachment_tt
+			swap_ideas = {
+				remove_idea = ZAZ_revived_ukraine_culture2
+				add_idea = ZAZ_realize
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -2205,6 +2232,16 @@ ai_will_do = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			ZAZ = {
+			all_owned_state = {
+				add_extra_state_shared_building_slots = -1
+				add_building_construction = {
+					type = infrastructure
+					level = -1
+					instant_build = yes
+					}
+				}
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}

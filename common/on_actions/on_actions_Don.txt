@@ -433,6 +433,11 @@ on_daily_ZAZ = {
 				add_to_variable = { ZAZ_kaleidoscope_index = 1 }
 				modulo_variable = { var = ZAZ_kaleidoscope_index value = 100 }
 			}
+			else_if = {
+				limit = { has_country_flag = ZAZ_kaleidoscope_dc_active }
+				add_to_variable = { ZAZ_kaleidoscope_index = 1 }
+				modulo_variable = { var = ZAZ_kaleidoscope_index value = 100 }
+			}
 		}
 	}	
 }

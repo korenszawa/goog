@@ -1,3 +1,56 @@
+ZAZ_kaleidoscope_category = {
+
+ZAZ_mark_of_apotheosis = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_kaleidoscope_dc_active }
+	available = {
+		check_variable = { ZAZ_kaleidoscope_fragments = 100 }
+	}
+	cost = 50
+	days_remove = 60
+	fire_only_once = yes
+ 
+	complete_effect = {
+		add_ideas = ZAZ_kaleidoscope
+		}
+	}
+ZAZ_riknul = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_aeiou
+		}
+	available = {
+	}
+	cost = 50
+	days_remove = 25
+	fire_only_once = yes
+ 
+	complete_effect = {
+		add_stability = 0.05
+		add_war_support = 0.05
+		set_province_name = {
+			id = 525
+			name = "Rik Nul"
+			}
+			set_victory_points = {
+				province = 525
+				value = 100
+			}
+			1070 = {
+				set_state_name = "Rik Nul"
+			}
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 1
+					tooltip = ZAZ_kaleidoscope_fragment_1_tt
+				}
+			country_event = { id = futurist_event.1 }
+		}
+	}
+}
 ZAZ_mansion_of_old_cards = {
 
 ZAZ_favor_military = {
