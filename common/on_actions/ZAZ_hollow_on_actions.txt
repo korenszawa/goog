@@ -1,0 +1,13 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = ZAZ_hollow_rolled } }
+				random_country = {
+					limit = { is_ai = no }
+					ZAZ_hollow_game_start = yes
+				}
+			}
+		}
+	}
+}

@@ -1,46 +1,382 @@
-YAK_eurasian_foundations = {
+YAK_passionarity_category = {
 
-	YAK_chukotka = {
-	
-		icon = GFX_decision_category_infiltration
-		
-		cost = 20
-		fire_only_once = yes
-		days_remove = 10
-		targets = {
-			state = 822
+	# ===== Channel the Ideal (one at a time, shared 45-day cooldown) =====
+	YAK_pas_ideal_sword = {
+		icon = decision_generic_political_discourse
+		cost = 40
+		visible = {
+			has_country_flag = YAK_passion_active
+			NOT = { check_variable = { YAK_pas_ideal = 1 } }
 		}
-		state_target = yes
+		fire_only_once = no
 		available = {
-			has_completed_focus = YAK_left2
+			NOT = { has_country_flag = YAK_pas_ideal_cd }
 		}
 		complete_effect = {
-			822 = {
-				add_dynamic_modifier = { modifier = YAK_cultural_zone } 
+			custom_effect_tooltip = YAK_pas_ideal_sword_tt
+			hidden_effect = {
+				set_variable = { YAK_pas_ideal = 1 }
+				set_country_flag = { flag = YAK_pas_ideal_cd days = 45 value = 1 }
+				YAK_pas_update = yes
 			}
-			875 = {
-				add_dynamic_modifier = { modifier = YAK_cultural_zone } 
-			}
-		}	
-	}
-	YAK_kamchatka = {
-	
-		icon = GFX_decision_category_infiltration
-		
-		cost = 20
-		fire_only_once = yes
-		days_remove = 10
-		targets = {
-			state = 637
 		}
-		state_target = yes
+		ai_will_do = { factor = 0 }
+	}
+
+	YAK_pas_ideal_hearth = {
+		icon = decision_generic_political_discourse
+		cost = 40
+		visible = {
+			has_country_flag = YAK_passion_active
+			NOT = { check_variable = { YAK_pas_ideal = 2 } }
+		}
+		fire_only_once = no
 		available = {
-			has_completed_focus = YAK_left2
+			NOT = { has_country_flag = YAK_pas_ideal_cd }
 		}
 		complete_effect = {
-			637 = {
-				add_dynamic_modifier = { modifier = YAK_cultural_zone } 
+			custom_effect_tooltip = YAK_pas_ideal_hearth_tt
+			hidden_effect = {
+				set_variable = { YAK_pas_ideal = 2 }
+				set_country_flag = { flag = YAK_pas_ideal_cd days = 45 value = 1 }
+				YAK_pas_update = yes
 			}
-		}	
+		}
+		ai_will_do = { factor = 0 }
 	}
+
+	YAK_pas_ideal_sky = {
+		icon = decision_generic_political_discourse
+		cost = 40
+		visible = {
+			has_country_flag = YAK_passion_active
+			NOT = { check_variable = { YAK_pas_ideal = 3 } }
+			has_completed_focus = YAK_tengris_mandate    # rename to your focus id
+		}
+		fire_only_once = no
+		available = {
+			NOT = { has_country_flag = YAK_pas_ideal_cd }
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_pas_ideal_sky_tt
+			hidden_effect = {
+				set_variable = { YAK_pas_ideal = 3 }
+				set_country_flag = { flag = YAK_pas_ideal_cd days = 45 value = 1 }
+				YAK_pas_update = yes
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== stoke the fire =====
+	YAK_pas_kindle = {
+		icon = decision_generic_political_discourse
+		cost = 30
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = no
+		days_re_enable = 30
+		complete_effect = {
+			add_to_variable = { var = YAK_passion value = 8 tooltip = YAK_pas_p_up8_tt }
+			add_stability = -0.02
+			hidden_effect = { YAK_pas_settle = yes }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 0 NOT = { check_variable = { YAK_passion < 40 } } }
+		}
+	}
+
+	YAK_pas_banners = {
+		icon = decision_generic_political_discourse
+		cost = 25
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = no
+		days_re_enable = 45
+		complete_effect = {
+			add_to_variable = { var = YAK_passion value = 6 tooltip = YAK_pas_p_up6_tt }
+			add_to_variable = { var = YAK_dross value = 3 tooltip = YAK_pas_d_up3_tt }
+			hidden_effect = { YAK_pas_settle = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0 NOT = { check_variable = { YAK_passion < 50 } } }
+		}
+	}
+
+	# ===== bank the fire =====
+	YAK_pas_quiet = {
+		icon = decision_generic_political_discourse
+		cost = 25
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = no
+		days_re_enable = 30
+		complete_effect = {
+			add_to_variable = { var = YAK_passion value = -12 tooltip = YAK_pas_p_down12_tt }
+			add_stability = 0.03
+			hidden_effect = { YAK_pas_settle = yes }
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = { factor = 0 NOT = { check_variable = { YAK_passion > 74 } } }
+		}
+	}
+
+	YAK_pas_feast = {
+		icon = decision_generic_political_discourse
+		cost = 35
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = no
+		days_re_enable = 45
+		complete_effect = {
+			add_to_variable = { var = YAK_passion value = -8 tooltip = YAK_pas_p_down8_tt }
+			add_to_variable = { var = YAK_dross value = -5 tooltip = YAK_pas_d_down5_tt }
+			hidden_effect = { YAK_pas_settle = yes }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 0 NOT = { check_variable = { YAK_dross > 40 } } }
+		}
+	}
+
+	# ===== deal with the Dross =====
+	YAK_pas_cleanse = {
+		icon = decision_generic_political_discourse
+		cost = 50
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = no
+		days_re_enable = 60
+		complete_effect = {
+			add_to_variable = { var = YAK_dross value = -15 tooltip = YAK_pas_d_down15_tt }
+			add_stability = -0.04
+			hidden_effect = { YAK_pas_settle = yes }
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = { factor = 0 NOT = { check_variable = { YAK_dross > 55 } } }
+		}
+	}
+
+	YAK_pas_frontier = {
+		icon = decision_generic_political_discourse
+		cost = 40
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = no
+		days_re_enable = 90
+		complete_effect = {
+			add_to_variable = { var = YAK_dross value = -10 tooltip = YAK_pas_d_down10_tt }
+			add_timed_idea = { idea = YAK_pas_frontier_idea days = 60 }
+			hidden_effect = { YAK_pas_settle = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0 NOT = { check_variable = { YAK_dross > 30 } } }
+		}
+	}
+
+	# ===== after a Breakdown =====
+	YAK_pas_inertia_rites = {
+		icon = decision_generic_political_discourse
+		cost = 30
+		visible = {
+			has_country_flag = YAK_passion_active
+			has_country_flag = YAK_pas_broken
+		}
+		fire_only_once = no
+		days_re_enable = 30
+		complete_effect = {
+			add_to_variable = { var = YAK_passion value = 10 tooltip = YAK_pas_p_up10_tt }
+			add_to_variable = { var = YAK_dross value = -5 tooltip = YAK_pas_d_down5_tt }
+			hidden_effect = {
+				clr_country_flag = YAK_pas_broken
+				YAK_pas_settle = yes
+			}
+		}
+		ai_will_do = { factor = 5 }
+	}
+
+	# ===== Great Deeds: Rise or higher, one at a time, each once =====
+	YAK_pas_deed_winter_march = {
+		icon = decision_generic_operation
+		cost = 60
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = yes
+		days_remove = 60
+		available = {
+			NOT = { check_variable = { YAK_pas_phase < 3 } }
+			NOT = { has_country_flag = YAK_pas_deed_active }
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_pas_deed_start_tt
+			hidden_effect = { set_country_flag = YAK_pas_deed_active }
+		}
+		remove_effect = {
+			clr_country_flag = YAK_pas_deed_active
+			add_to_variable = { var = YAK_passion value = 8 tooltip = YAK_pas_p_up8_tt }
+			add_to_variable = { var = YAK_pas_legends value = 1 tooltip = YAK_pas_legend_up1_tt }
+			army_experience = 10
+			hidden_effect = {
+				YAK_pas_settle = yes
+				country_event = { id = yak_passion_event.8 }
+			}
+		}
+		ai_will_do = { factor = 5 }
+	}
+
+	YAK_pas_deed_long_hunt = {
+		icon = decision_generic_operation
+		cost = 45
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = yes
+		days_remove = 45
+		available = {
+			NOT = { check_variable = { YAK_pas_phase < 3 } }
+			NOT = { has_country_flag = YAK_pas_deed_active }
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_pas_deed_start_tt
+			hidden_effect = { set_country_flag = YAK_pas_deed_active }
+		}
+		remove_effect = {
+			clr_country_flag = YAK_pas_deed_active
+			add_to_variable = { var = YAK_passion value = 6 tooltip = YAK_pas_p_up6_tt }
+			add_to_variable = { var = YAK_pas_legends value = 1 tooltip = YAK_pas_legend_up1_tt }
+			add_to_variable = { var = YAK_dross value = -5 tooltip = YAK_pas_d_down5_tt }
+			hidden_effect = {
+				YAK_pas_settle = yes
+				country_event = { id = yak_passion_event.9 }
+			}
+		}
+		ai_will_do = { factor = 5 }
+	}
+
+	YAK_pas_deed_lena_oath = {
+		icon = decision_generic_operation
+		cost = 50
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = yes
+		days_remove = 30
+		available = {
+			NOT = { check_variable = { YAK_pas_phase < 3 } }
+			NOT = { has_country_flag = YAK_pas_deed_active }
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_pas_deed_start_tt
+			hidden_effect = { set_country_flag = YAK_pas_deed_active }
+		}
+		remove_effect = {
+			clr_country_flag = YAK_pas_deed_active
+			add_to_variable = { var = YAK_passion value = 10 tooltip = YAK_pas_p_up10_tt }
+			add_to_variable = { var = YAK_pas_legends value = 1 tooltip = YAK_pas_legend_up1_tt }
+			add_war_support = 0.03
+			hidden_effect = {
+				YAK_pas_settle = yes
+				country_event = { id = yak_passion_event.10 }
+			}
+		}
+		ai_will_do = { factor = 5 }
+	}
+
+	YAK_pas_deed_border_posts = {
+		icon = decision_generic_operation
+		cost = 70
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = yes
+		days_remove = 45
+		available = {
+			NOT = { check_variable = { YAK_pas_phase < 3 } }
+			NOT = { has_country_flag = YAK_pas_deed_active }
+			has_war = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_pas_deed_start_tt
+			hidden_effect = { set_country_flag = YAK_pas_deed_active }
+		}
+		remove_effect = {
+			clr_country_flag = YAK_pas_deed_active
+			add_to_variable = { var = YAK_passion value = 12 tooltip = YAK_pas_p_up12_tt }
+			add_to_variable = { var = YAK_pas_legends value = 1 tooltip = YAK_pas_legend_up1_tt }
+			army_experience = 15
+			hidden_effect = {
+				YAK_pas_settle = yes
+				country_event = { id = yak_passion_event.11 }
+			}
+		}
+		ai_will_do = { factor = 5 }
+	}
+
+	YAK_pas_deed_memory_keepers = {
+		icon = decision_generic_operation
+		cost = 40
+		visible = {
+			has_country_flag = YAK_passion_active
+		}
+		fire_only_once = yes
+		days_remove = 90
+		available = {
+			NOT = { check_variable = { YAK_pas_phase < 3 } }
+			NOT = { has_country_flag = YAK_pas_deed_active }
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_pas_deed_start_tt
+			hidden_effect = { set_country_flag = YAK_pas_deed_active }
+		}
+		remove_effect = {
+			clr_country_flag = YAK_pas_deed_active
+			add_to_variable = { var = YAK_passion value = 5 tooltip = YAK_pas_p_up5_tt }
+			add_to_variable = { var = YAK_pas_legends value = 2 tooltip = YAK_pas_legend_up2_tt }
+			hidden_effect = {
+				YAK_pas_settle = yes
+				country_event = { id = yak_passion_event.12 }
+			}
+		}
+		ai_will_do = { factor = 5 }
+	}
+
 }
+
+YAK_thaw_category = {
+ 
+	# the one decision here: the army and the economy are ready, so light the Beacon
+	YAK_thaw_light_beacon = {
+		icon = decision_generic_operation
+		cost = 150
+		fire_only_once = yes
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+		}
+		available = {
+			NOT = { check_variable = { YAK_readiness < 85 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_thaw_light_beacon_tt
+			hidden_effect = {
+				set_country_flag = YAK_beacon_lit
+				country_event = { id = yak_thaw_event.11 }
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+ 
+}
+ 

@@ -1,0 +1,91 @@
+# true in THIS save once The Hallowed Man has been worked with. Any tag, any scope.
+ZAZ_has_hollowed = {
+	has_global_flag = ZAZ_ach_hollowed
+}
+
+# true only for the country that did it in this save
+ZAZ_did_hollowed = {
+	has_country_flag = ZAZ_hallowed_worked
+}
+
+# true if the player has EVER earned Hollowed, including in earlier campaigns with this modset.
+# "mod" must match the unique_id in common/achievements/ZAZ_achievements.txt.
+ZAZ_earned_hollowed_ever = {
+	has_completed_custom_achievement = {
+		mod = hearts_of_zazu_achievements
+		achievement = ZAZ_hollowed
+	}
+}
+
+# true if the player has EVER earned Le Trou
+ZAZ_earned_le_trou_ever = {
+	has_completed_custom_achievement = {
+		mod = hearts_of_zazu_achievements
+		achievement = ZAZ_le_trou
+	}
+}
+
+# true for the whole run once the Hollow category is active
+ZAZ_hollow_is_active = {
+	has_global_flag = ZAZ_hollow_active
+}
+
+# country scope: fights on Zazukraine's side (ZAZ, its subjects, or its faction)
+ZAZ_front_is_zazu_side = {
+	OR = {
+		tag = ZAZ
+		is_subject_of = ZAZ
+		is_in_faction_with = ZAZ
+	}
+}
+
+# country scope: fights on Jasper's side (YAK, its subjects, or its faction)
+ZAZ_front_is_jasper_side = {
+	OR = {
+		tag = YAK
+		is_subject_of = YAK
+		is_in_faction_with = YAK
+	}
+}
+
+# state scope: objective tiers
+ZAZ_front_is_highest = {
+	OR = {
+		state = 574
+		state = 219
+		state = 195
+		state = 217
+		state = 1070
+	}
+}
+
+ZAZ_front_is_high = {
+	OR = {
+		state = 571
+		state = 570
+		state = 408
+		state = 206
+		state = 808
+		state = 249
+		state = 653
+		state = 566
+		state = 563
+		state = 218
+		state = 227
+		state = 221
+	}
+}
+
+ZAZ_front_is_objective = {
+	OR = {
+		ZAZ_front_is_highest = yes
+		ZAZ_front_is_high = yes
+	}
+}
+
+# the war is still on
+ZAZ_front_war_ongoing = {
+	country_exists = ZAZ
+	country_exists = YAK
+	ZAZ = { has_war_with = YAK }
+}

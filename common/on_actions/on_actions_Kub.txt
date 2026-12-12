@@ -217,5 +217,16 @@ set_variable = { KUB_disp_res_infra = KUB_res_infra }         multiply_variable 
         }
     }
 }
-
+	on_weekly_ZAZ = {
+		effect = {
+			if = {
+				limit = { has_country_flag = ZAZ_portalna_active }
+				add_to_variable = {
+					var = ZAZ_procuration
+					value = ZAZ_procuration_weekly
+					tooltip = ZAZ_procuration_weekly_gain_tt
+				}
+			}
+		}
+	}
 }

@@ -4962,6 +4962,241 @@ UKR_antirussian_revolt = {
 				production_speed_arms_factory_factor = 0.1
 			}
 		}
+		ZAZ_ukraine_meritocracy5 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_lack_of_resource_penalty_factor = 0.15
+				supply_consumption_factor = 0.1
+				production_factory_efficiency_gain_factor = -0.05
+				line_change_production_efficiency_factor = 0.1
+				min_export = -0.15
+				war_support_factor = 0.075
+				stability_factor = -0.05
+				industrial_capacity_factory = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				army_org_factor = 0.05
+				unit_upkeep_attrition_factor = 0.05
+				consumer_goods_factor = -0.1
+				army_morale_factor = 0.05
+				production_speed_industrial_complex_factor = -0.05
+				production_speed_arms_factory_factor = 0.15
+			}
+		}
+		
+		
+		ZAZ_contempt_awe = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_lack_of_resource_penalty_factor = 0.15
+				supply_consumption_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				min_export = -0.15
+				war_support_factor = 0.075
+				stability_factor = -0.1
+				industrial_capacity_factory = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				army_org_factor = 0.05
+				unit_upkeep_attrition_factor = 0.05
+				consumer_goods_factor = -0.1
+				army_morale_factor = 0.05
+				production_speed_industrial_complex_factor = -0.1
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+		
+		ZAZ_contempt_awe1 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_lack_of_resource_penalty_factor = 0.15
+				supply_consumption_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				min_export = -0.1
+				war_support_factor = 0.075
+				stability_factor = -0.05
+				industrial_capacity_factory = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				army_org_factor = 0.05
+				unit_upkeep_attrition_factor = 0.05
+				consumer_goods_factor = -0.1
+				army_morale_factor = 0.05
+				production_speed_industrial_complex_factor = -0.05
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+		ZAZ_contempt_awe2 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_lack_of_resource_penalty_factor = 0.15
+				supply_consumption_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				min_export = -0.05
+				war_support_factor = 0.1
+				industrial_capacity_factory = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				army_org_factor = 0.05
+				unit_upkeep_attrition_factor = 0.05
+				consumer_goods_factor = -0.1
+				army_morale_factor = 0.05
+				production_speed_industrial_complex_factor = -0.05
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+		ZAZ_contempt_awe3 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_lack_of_resource_penalty_factor = 0.15
+				supply_consumption_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				war_support_factor = 0.1
+				industrial_capacity_factory = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				army_org_factor = 0.05
+				consumer_goods_factor = -0.1
+				army_morale_factor = 0.05
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+		ZAZ_contempt_awe4 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_lack_of_resource_penalty_factor = 0.1
+				supply_consumption_factor = 0.05
+				line_change_production_efficiency_factor = 0.1
+				war_support_factor = 0.1
+				industrial_capacity_factory = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				army_org_factor = 0.05
+				consumer_goods_factor = -0.1
+				army_morale_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+		ZAZ_contempt_awe5 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				line_change_production_efficiency_factor = 0.1
+				war_support_factor = 0.1
+				industrial_capacity_factory = 0.15
+				production_factory_start_efficiency_factor = 0.1
+				army_org_factor = 0.05
+				consumer_goods_factor = -0.1
+				army_morale_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+		
+		
+		ZAZ_ultramilitarization_idea = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				training_time_army_factor = -0.1
+				training_time_factor = -0.1
+			}
+		}
 		ZAZ_take_the_past = {
 			picture = the_war_to_end_all_wars
 		
@@ -4995,6 +5230,63 @@ UKR_antirussian_revolt = {
 				production_speed_arms_factory_factor = 0.1
 			}
 		}
+		ZAZ_take_the_past1 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_lack_of_resource_penalty_factor = 0.1
+				monthly_population = -0.4
+				supply_consumption_factor = 0.05
+				line_change_production_efficiency_factor = 0.1
+				min_export = -0.05
+				war_support_factor = 0.075
+				stability_factor = -0.1
+				industrial_capacity_factory = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				army_org_factor = 0.05
+				consumer_goods_factor = -0.1
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+		ZAZ_take_the_past2 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_lack_of_resource_penalty_factor = 0.1
+				supply_consumption_factor = 0.05
+				line_change_production_efficiency_factor = 0.1
+				war_support_factor = 0.075
+				industrial_capacity_factory = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				army_org_factor = 0.05
+				consumer_goods_factor = -0.1
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
 		ZAZ_technocrats_in_government = {
 			picture = the_war_to_end_all_wars
 		
@@ -5014,6 +5306,26 @@ UKR_antirussian_revolt = {
 				research_speed_factor = 0.05
 				political_power_factor = -0.1
 				consumer_goods_factor = 0.025
+			}
+		}
+		ZAZ_technocrats_in_government1 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.075
+				consumer_goods_factor = 0.05
 			}
 		}
 		ZAZ_revived_ukraine_culture = {
@@ -5081,6 +5393,32 @@ UKR_antirussian_revolt = {
 				army_core_attack_factor = 0.075
 				surrender_limit = 0.15
 				war_support_factor = 0.075
+			}
+		}
+		ZAZ_revived_ukraine_culture3 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				party_popularity_stability_factor = 0.15
+				production_factory_max_efficiency_factor = 0.05
+				army_core_attack_factor = 0.1
+				surrender_limit = 0.15
+				war_support_factor = 0.075
+				experience_gain_army_factor = 0.05
+				experience_gain_army_unit_factor = 0.05
+				enemy_operative_detection_chance_factor = 0.1
 			}
 		}
 		ZAZ_ramp_up_security = {
@@ -5185,6 +5523,27 @@ UKR_antirussian_revolt = {
 				consumer_goods_factor = -0.05
 			}
 		}
+		ZAZ_shut_your_eyes1 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.05
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.15
+			}
+		}
 		ZAZ_realize = {
 			picture = the_war_to_end_all_wars
 		
@@ -5207,6 +5566,107 @@ UKR_antirussian_revolt = {
 				political_power_factor = 0.15
 				drift_defence_factor = -0.15
 				breakthrough_factor = 0.15
+			}
+		}
+		ZAZ_realize1 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = -0.3
+				monthly_population = -2.25
+				stability_factor = -0.6
+				political_power_factor = 0.25
+				drift_defence_factor = -0.15
+				breakthrough_factor = 0.15
+			}
+		}
+		ZAZ_realize2 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = -0.3
+				monthly_population = -0.25
+				stability_factor = -0.35
+				political_power_factor = 0.3
+				drift_defence_factor = -0.15
+				breakthrough_factor = 0.15
+			}
+		}
+		ZAZ_realize3 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = -0.15
+				monthly_population = -0.15
+				stability_factor = -0.15
+				political_power_factor = 0.3
+				breakthrough_factor = 0.15
+			}
+		}
+		ZAZ_vozhd_idea = {
+			picture = generic_purge
+		
+			allowed = {
+				tag = ZAZ
+			}
+
+
+			available = {
+			}
+			
+			cancel = {		
+			}
+
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.05
+				drift_defence_factor  = 0.1
+				stability_weekly_factor  = -0.001
 			}
 		}
 ZAZ_kaleidoscope = {
@@ -5317,6 +5777,56 @@ ZAZ_kaleidoscope = {
 					max_planning = 0.1
 				}
 				custom_modifier_tooltip = ZAZ_kaleidoscope_tt
+			}
+		}
+		
+		
+		
+		YAK_pas_frontier_idea = {
+			picture = generic_construction   ### Hi lol
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		YAK_mil_surge_1 = {
+			picture = war_economy  
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.05
+				training_time_factor = -0.08
+			}
+		}
+		YAK_mil_surge_2 = {
+			picture = war_economy   
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.06
+				training_time_factor = -0.1
+			}
+		}
+		YAK_mil_surge_3 = {
+			picture = war_economy   
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.08
+				training_time_factor = -0.12
+			}
+		}
+		YAK_mil_surge_4 = {
+			picture = war_economy   
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.1
+				training_time_factor = -0.15
+			}
+		}
+		YAK_mil_surge_5 = {
+			picture = war_economy
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				training_time_factor = -0.2
 			}
 		}
 		YAK_nothing1 = {
@@ -5821,6 +6331,22 @@ YAK_armory_haul = {
         industrial_capacity_factory = 0.15
     }
 }
+
+	YAK_westward_push = {
+			picture = generic_production_bonus 
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				terrain_penalty_reduction = 0.25
+				supply_factor = 0.20
+				ai_focus_aggressive_factor = 0.75
+				ai_focus_peaceful_factor = -1
+				ai_desired_divisions_factor = 0.2
+				supply_node_range = 0.1
+				army_attack_factor = 0.15
+			}
+		}
 	
 		KAL_russian_immigrants = {
 			picture = prc_low_popular_support3
@@ -7067,6 +7593,146 @@ YAK_armory_haul = {
 				army_attack_factor = 0.2
 				breakthrough_factor = 0.3
 				land_night_attack = 0.5
+			}
+		}
+		
+	ZAZ_pathei_mathos_idea = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.05
+				war_stability_factor = -0.05
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		
+	ZAZ_weekly_procuration = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				custom_modifier_tooltip = ZAZ_weekly_procuration_tt
+			}
+		}
+	ZAZ_life_liberty_idea = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				stability_weekly_factor = 0.001
+				production_speed_infrastructure_factor = 0.075
+				supply_factor = 0.05
+			}
+		}
+	ZAZ_victory_idea = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				war_support_weekly_factor = 0.001
+				army_org_factor = 0.05
+				terrain_penalty_reduction = 0.05
+			}
+		}
+	ZAZ_pathei_mathos_idea = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				stability_factor = -0.05
+				war_stability_factor = -0.05
+				production_speed_buildings_factor = -0.05
+				political_power_factor = -0.05
+			}
+		}
+	}
+	economy = {
+ 
+		ZAZ_perma_mobilization = {
+			picture = war_economy         
+ 
+			allowed = { original_tag = ZAZ }
+			visible = { 
+				has_idea = ZAZ_perma_mobilization
+			}
+			available = { has_completed_focus = ZAZ_perma_mob }
+ 
+			cost = 150
+			level = 6                       
+			removal_cost = -1
+			default = no
+			can_be_randomly_selected = no
+			ai_will_do = { factor = 0 }  
+ 
+			modifier = {
+				consumer_goods_expected_value = 0.25
+				conscription = -0.01
+				conversion_cost_civ_to_mil_factor = -0.6
+				conversion_cost_mil_to_civ_factor = -0.6
+				min_export = -0.25
+				war_support_factor = 0.05
+				stability_factor = -0.15
+			}
+		}
+		ZAZ_perma_mobilization1 = {
+			picture = war_economy         
+ 
+			allowed = { original_tag = ZAZ }
+			visible = { 
+				has_idea = ZAZ_perma_mobilization1
+			}
+			available = { has_country_flag = ZAZ_perma_mob_restricted }
+ 
+			cost = 150
+			level = 6                       
+			removal_cost = -1
+			default = no
+			can_be_randomly_selected = no
+			ai_will_do = { factor = 0 }  
+ 
+			modifier = {
+				consumer_goods_expected_value = 0.2
+				conscription = -0.008
+				conversion_cost_civ_to_mil_factor = -0.4
+				conversion_cost_mil_to_civ_factor = -0.4
+				min_export = -0.225
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				war_support_factor = 0.1
+				stability_factor = -0.10
+			}
+		}
+		ZAZ_perma_mobilization2 = {
+			picture = war_economy         
+ 
+			allowed = { original_tag = ZAZ }
+			visible = { 
+				has_idea = ZAZ_perma_mobilization2
+			}
+			available = { has_country_flag = ZAZ_perma_mob_restricted }
+ 
+			cost = 150
+			level = 6                       
+			removal_cost = -1
+			default = no
+			can_be_randomly_selected = no
+			ai_will_do = { factor = 0 }  
+ 
+			modifier = {
+				consumer_goods_expected_value = 0.2
+				conscription = -0.0075
+				conversion_cost_civ_to_mil_factor = -0.25
+				conversion_cost_mil_to_civ_factor = -0.25
+				min_export = -0.2
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				production_speed_buildings_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				war_support_factor = 0.10
+				stability_factor = -0.10
 			}
 		}
 	}

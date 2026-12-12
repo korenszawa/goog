@@ -1,4 +1,16 @@
 unique_id = hearts_of_zazu_achievements
+ZAZ_saikai = {
+    possible = {
+        difficulty > 1
+        has_start_date < 1936.01.02
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+        original_tag = ZAZ
+    }
+
+    happened = {
+    }
+}
 HoZ_the_boss = {
     possible = {
         difficulty > 1
@@ -9,7 +21,20 @@ HoZ_the_boss = {
     }
 
     happened = {
-#TEST#         has_completed_focus = ZAZ_placehold
+		has_completed_focus = ZAZ_new_order
+    }
+}
+HoZ_the_self_nowhere_to_be_found = {
+    possible = {
+        difficulty > 1
+        has_start_date < 1936.01.02
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+        original_tag = ZAZ
+    }
+
+    happened = {
+		has_completed_focus = ZAZ_wading_dream
     }
 }
 HoZ_ashes = {
@@ -22,9 +47,23 @@ HoZ_ashes = {
     }
 
     happened = {
-#TEST#         has_completed_focus = DON_memento_mori
+		has_completed_focus = DON_memento_mori
     }
 }
+HoZ_unification = {
+    possible = {
+        difficulty > 1
+        has_start_date < 1936.01.02
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+        original_tag = ZAZ
+    }
+
+    happened = {
+		has_completed_focus = ZAZ_ukraine_empire
+    }
+}
+
 HoZ_tricolor = {
     possible = {
         difficulty > 1
@@ -35,6 +74,25 @@ HoZ_tricolor = {
     }
 
     happened = {
-#TEST#         has_completed_focus = KUB_ecstacy_touch_liberty
+		has_completed_focus = KUB_ecstacy_touch_liberty
+    }
+}
+
+ZAZ_hollowed = {
+    possible = {
+        always = yes
+    }
+
+    happened = {
+		has_global_flag = ZAZ_ach_hollowed
+    }
+}
+ZAZ_le_trou = {
+    possible = {
+        always = yes
+    }
+
+    happened = {
+		has_global_flag = ZAZ_ach_le_trou
     }
 }

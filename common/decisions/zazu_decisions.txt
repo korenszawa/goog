@@ -1,3 +1,3993 @@
+ZAZ_enkephalin_category = {
+
+	ZAZ_lob_rules = {
+		icon = decision_generic_political_discourse
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_lob_rules_tt
+			hidden_effect = {
+				country_event = { id = enkephalin_event.6 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_lob_build_records = {
+		icon = decision_generic_construction
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_lob_wing_containment
+			NOT = { has_country_flag = ZAZ_lob_wing_records }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 60 } }
+			NOT = { check_variable = { ZAZ_lob_depth < 2 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_lob_build_records_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 60 tooltip = ZAZ_lob_enk_spend_tt }
+				ZAZ_lob_open_records = yes
+				set_variable = { ZAZ_lob_last_wing = 2 }
+				country_event = { id = enkephalin_event.5 }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_lob_build_training = {
+		icon = decision_generic_construction
+		cost = 75
+		fire_only_once = yes
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_lob_wing_records
+			NOT = { has_country_flag = ZAZ_lob_wing_training }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 120 } }
+			NOT = { check_variable = { ZAZ_lob_depth < 3 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_lob_build_training_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 120 tooltip = ZAZ_lob_enk_spend_tt }
+				ZAZ_lob_open_training = yes
+				set_variable = { ZAZ_lob_last_wing = 3 }
+				country_event = { id = enkephalin_event.5 }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_lob_build_safety = {
+		icon = decision_generic_construction
+		cost = 100
+		fire_only_once = yes
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_lob_wing_training
+			NOT = { has_country_flag = ZAZ_lob_wing_safety }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 200 } }
+			NOT = { check_variable = { ZAZ_lob_depth < 4 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_lob_build_safety_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 200 tooltip = ZAZ_lob_enk_spend_tt }
+				ZAZ_lob_open_safety = yes
+				set_variable = { ZAZ_lob_last_wing = 4 }
+				country_event = { id = enkephalin_event.5 }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_lob_build_extraction = {
+		icon = decision_generic_construction
+		cost = 125
+		fire_only_once = yes
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_lob_wing_safety
+			NOT = { has_country_flag = ZAZ_lob_wing_extraction }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 300 } }
+			NOT = { check_variable = { ZAZ_lob_depth < 5 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_lob_build_extraction_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 300 tooltip = ZAZ_lob_enk_spend_tt }
+				ZAZ_lob_open_extraction = yes
+				set_variable = { ZAZ_lob_last_wing = 5 }
+				country_event = { id = enkephalin_event.5 }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_lob_build_central = {
+		icon = decision_generic_construction
+		cost = 150
+		fire_only_once = yes
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_lob_wing_extraction
+			NOT = { has_country_flag = ZAZ_lob_wing_central }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 450 } }
+			NOT = { check_variable = { ZAZ_lob_depth < 6 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_lob_build_central_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 450 tooltip = ZAZ_lob_enk_spend_tt }
+				ZAZ_lob_open_central = yes
+				set_variable = { ZAZ_lob_last_wing = 6 }
+				country_event = { id = enkephalin_event.5 }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_hallowed_work = {
+		icon = decision_generic_operation
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_lob_wing_central
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_hallowed_work_tt
+			hidden_effect = {
+				set_country_flag = ZAZ_hallowed_worked
+				set_global_flag = ZAZ_ach_hollowed
+				country_event = { id = hollow_event.1 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	ZAZ_abn_onesin_work = {
+		icon = decision_generic_operation
+		cost = 3
+		fire_only_once = no
+		days_re_enable = 5
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_onesin_contained
+			NOT = { has_country_flag = ZAZ_abn_onesin_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_onesin_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 1 }
+				set_temp_variable = { abn_energy = 5 }
+				set_temp_variable = { abn_u = ZAZ_abn_onesin_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_onesin_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_onesin_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_onesin_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_onesin_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 1 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_onesin_breached
+						set_variable = { ZAZ_lob_last_breach = 1 }
+						set_temp_variable = { abn_tier = 1 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_onesin_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_fairy_work = {
+		icon = decision_generic_operation
+		cost = 3
+		fire_only_once = no
+		days_re_enable = 5
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_fairy_contained
+			NOT = { has_country_flag = ZAZ_abn_fairy_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_fairy_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 1 }
+				set_temp_variable = { abn_energy = 5 }
+				set_temp_variable = { abn_u = ZAZ_abn_fairy_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_fairy_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_fairy_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_fairy_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_fairy_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 2 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_fairy_breached
+						set_variable = { ZAZ_lob_last_breach = 2 }
+						set_temp_variable = { abn_tier = 1 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_fairy_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_punbird_work = {
+		icon = decision_generic_operation
+		cost = 5
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_punbird_contained
+			NOT = { has_country_flag = ZAZ_abn_punbird_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_punbird_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 2 }
+				set_temp_variable = { abn_energy = 8 }
+				set_temp_variable = { abn_u = ZAZ_abn_punbird_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_punbird_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_punbird_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_punbird_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_punbird_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 3 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_punbird_breached
+						set_variable = { ZAZ_lob_last_breach = 3 }
+						set_temp_variable = { abn_tier = 2 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_punbird_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_oldlady_work = {
+		icon = decision_generic_operation
+		cost = 5
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_oldlady_contained
+			NOT = { has_country_flag = ZAZ_abn_oldlady_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_oldlady_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 2 }
+				set_temp_variable = { abn_energy = 8 }
+				set_temp_variable = { abn_u = ZAZ_abn_oldlady_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_oldlady_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_oldlady_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_oldlady_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_oldlady_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 4 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_oldlady_breached
+						set_variable = { ZAZ_lob_last_breach = 4 }
+						set_temp_variable = { abn_tier = 2 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_oldlady_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_letters_work = {
+		icon = decision_generic_operation
+		cost = 5
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_letters_contained
+			NOT = { has_country_flag = ZAZ_abn_letters_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_letters_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 2 }
+				set_temp_variable = { abn_energy = 8 }
+				set_temp_variable = { abn_u = ZAZ_abn_letters_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_letters_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_letters_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_letters_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_letters_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 5 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_letters_breached
+						set_variable = { ZAZ_lob_last_breach = 5 }
+						set_temp_variable = { abn_tier = 2 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_letters_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_butterflies_work = {
+		icon = decision_generic_operation
+		cost = 8
+		fire_only_once = no
+		days_re_enable = 9
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_butterflies_contained
+			NOT = { has_country_flag = ZAZ_abn_butterflies_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_butterflies_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 3 }
+				set_temp_variable = { abn_energy = 11 }
+				set_temp_variable = { abn_u = ZAZ_abn_butterflies_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_butterflies_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_butterflies_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_butterflies_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_butterflies_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 6 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_butterflies_breached
+						set_variable = { ZAZ_lob_last_breach = 6 }
+						set_temp_variable = { abn_tier = 3 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_butterflies_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_coats_work = {
+		icon = decision_generic_operation
+		cost = 8
+		fire_only_once = no
+		days_re_enable = 9
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_coats_contained
+			NOT = { has_country_flag = ZAZ_abn_coats_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_coats_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 3 }
+				set_temp_variable = { abn_energy = 11 }
+				set_temp_variable = { abn_u = ZAZ_abn_coats_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_coats_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_coats_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_coats_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_coats_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 7 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_coats_breached
+						set_variable = { ZAZ_lob_last_breach = 7 }
+						set_temp_variable = { abn_tier = 3 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_coats_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_teddy_work = {
+		icon = decision_generic_operation
+		cost = 8
+		fire_only_once = no
+		days_re_enable = 9
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_teddy_contained
+			NOT = { has_country_flag = ZAZ_abn_teddy_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_teddy_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 3 }
+				set_temp_variable = { abn_energy = 11 }
+				set_temp_variable = { abn_u = ZAZ_abn_teddy_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_teddy_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_teddy_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_teddy_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_teddy_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 8 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_teddy_breached
+						set_variable = { ZAZ_lob_last_breach = 8 }
+						set_temp_variable = { abn_tier = 3 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_teddy_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_snowqueen_work = {
+		icon = decision_generic_operation
+		cost = 8
+		fire_only_once = no
+		days_re_enable = 9
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_snowqueen_contained
+			NOT = { has_country_flag = ZAZ_abn_snowqueen_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_snowqueen_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 3 }
+				set_temp_variable = { abn_energy = 11 }
+				set_temp_variable = { abn_u = ZAZ_abn_snowqueen_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_snowqueen_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_snowqueen_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_snowqueen_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_snowqueen_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 9 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_snowqueen_breached
+						set_variable = { ZAZ_lob_last_breach = 9 }
+						set_temp_variable = { abn_tier = 3 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_snowqueen_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_freischutz_work = {
+		icon = decision_generic_operation
+		cost = 8
+		fire_only_once = no
+		days_re_enable = 9
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_freischutz_contained
+			NOT = { has_country_flag = ZAZ_abn_freischutz_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_freischutz_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 3 }
+				set_temp_variable = { abn_energy = 11 }
+				set_temp_variable = { abn_u = ZAZ_abn_freischutz_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_freischutz_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_freischutz_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_freischutz_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_freischutz_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 10 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_freischutz_breached
+						set_variable = { ZAZ_lob_last_breach = 10 }
+						set_temp_variable = { abn_tier = 3 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_freischutz_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_choir_work = {
+		icon = decision_generic_operation
+		cost = 12
+		fire_only_once = no
+		days_re_enable = 10
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_choir_contained
+			NOT = { has_country_flag = ZAZ_abn_choir_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_choir_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 4 }
+				set_temp_variable = { abn_energy = 15 }
+				set_temp_variable = { abn_u = ZAZ_abn_choir_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_choir_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_choir_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_choir_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_choir_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 11 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_choir_breached
+						set_variable = { ZAZ_lob_last_breach = 11 }
+						set_temp_variable = { abn_tier = 4 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_choir_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_bigbird_work = {
+		icon = decision_generic_operation
+		cost = 12
+		fire_only_once = no
+		days_re_enable = 10
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_bigbird_contained
+			NOT = { has_country_flag = ZAZ_abn_bigbird_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_bigbird_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 4 }
+				set_temp_variable = { abn_energy = 15 }
+				set_temp_variable = { abn_u = ZAZ_abn_bigbird_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_bigbird_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_bigbird_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_bigbird_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_bigbird_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 12 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_bigbird_breached
+						set_variable = { ZAZ_lob_last_breach = 12 }
+						set_temp_variable = { abn_tier = 4 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_bigbird_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_judgebird_work = {
+		icon = decision_generic_operation
+		cost = 12
+		fire_only_once = no
+		days_re_enable = 10
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_judgebird_contained
+			NOT = { has_country_flag = ZAZ_abn_judgebird_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_judgebird_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 4 }
+				set_temp_variable = { abn_energy = 15 }
+				set_temp_variable = { abn_u = ZAZ_abn_judgebird_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_judgebird_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_judgebird_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_judgebird_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_judgebird_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 13 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_judgebird_breached
+						set_variable = { ZAZ_lob_last_breach = 13 }
+						set_temp_variable = { abn_tier = 4 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_judgebird_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_snowwhite_work = {
+		icon = decision_generic_operation
+		cost = 12
+		fire_only_once = no
+		days_re_enable = 10
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_snowwhite_contained
+			NOT = { has_country_flag = ZAZ_abn_snowwhite_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_snowwhite_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 4 }
+				set_temp_variable = { abn_energy = 15 }
+				set_temp_variable = { abn_u = ZAZ_abn_snowwhite_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_snowwhite_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_snowwhite_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_snowwhite_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_snowwhite_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 14 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_snowwhite_breached
+						set_variable = { ZAZ_lob_last_breach = 14 }
+						set_temp_variable = { abn_tier = 4 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_snowwhite_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_queen_work = {
+		icon = decision_generic_operation
+		cost = 12
+		fire_only_once = no
+		days_re_enable = 10
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_queen_contained
+			NOT = { has_country_flag = ZAZ_abn_queen_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_queen_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 4 }
+				set_temp_variable = { abn_energy = 15 }
+				set_temp_variable = { abn_u = ZAZ_abn_queen_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { OR = { has_country_flag = ZAZ_abn_onesin_breached has_country_flag = ZAZ_abn_fairy_breached has_country_flag = ZAZ_abn_punbird_breached has_country_flag = ZAZ_abn_oldlady_breached has_country_flag = ZAZ_abn_letters_breached has_country_flag = ZAZ_abn_butterflies_breached has_country_flag = ZAZ_abn_coats_breached has_country_flag = ZAZ_abn_teddy_breached has_country_flag = ZAZ_abn_snowqueen_breached has_country_flag = ZAZ_abn_freischutz_breached has_country_flag = ZAZ_abn_choir_breached has_country_flag = ZAZ_abn_bigbird_breached has_country_flag = ZAZ_abn_judgebird_breached has_country_flag = ZAZ_abn_snowwhite_breached has_country_flag = ZAZ_abn_nothing_breached has_country_flag = ZAZ_abn_bluestar_breached } } set_temp_variable = { abn_bonus = 15 } }
+				if = { limit = { has_country_flag = ZAZ_abn_queen_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_queen_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_queen_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_queen_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 15 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_queen_breached
+						set_variable = { ZAZ_lob_last_breach = 15 }
+						set_temp_variable = { abn_tier = 4 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_queen_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_nothing_work = {
+		icon = decision_generic_operation
+		cost = 18
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_nothing_contained
+			NOT = { has_country_flag = ZAZ_abn_nothing_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_nothing_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 5 }
+				set_temp_variable = { abn_energy = 22 }
+				set_temp_variable = { abn_u = ZAZ_abn_nothing_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_nothing_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_nothing_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_nothing_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_nothing_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 16 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_nothing_breached
+						set_variable = { ZAZ_lob_last_breach = 16 }
+						set_temp_variable = { abn_tier = 5 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_nothing_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_bluestar_work = {
+		icon = decision_generic_operation
+		cost = 18
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_bluestar_contained
+			NOT = { has_country_flag = ZAZ_abn_bluestar_breached }
+		}
+		available = { check_variable = { ZAZ_lob_staff > 0 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_bluestar_work_tt
+			hidden_effect = {
+				set_temp_variable = { abn_tier = 5 }
+				set_temp_variable = { abn_energy = 22 }
+				set_temp_variable = { abn_u = ZAZ_abn_bluestar_understanding }
+				set_temp_variable = { abn_meltdown = 0 }
+				set_temp_variable = { abn_bonus = 0 }
+				if = { limit = { has_country_flag = ZAZ_abn_bluestar_meltdown } set_temp_variable = { abn_meltdown = 1 } }
+				ZAZ_lob_resolve_work = yes
+				if = {
+					limit = { check_variable = { work_result = 1 } }
+					if = {
+						limit = { check_variable = { ZAZ_abn_bluestar_understanding < 4 } }
+						add_to_variable = { var = ZAZ_abn_bluestar_understanding value = 1 tooltip = ZAZ_lob_understand_tt }
+						if = {
+							limit = { check_variable = { ZAZ_abn_bluestar_understanding > 3 } }
+							set_variable = { ZAZ_lob_last_ego = 17 }
+							country_event = { id = enkephalin_event.2 }
+						}
+					}
+				}
+				else = {
+					set_temp_variable = { br_chance = abn_tier }
+					multiply_temp_variable = { br_chance = 10 }
+					if = { limit = { check_variable = { abn_meltdown = 1 } } add_to_temp_variable = { br_chance = 15 } }
+					if = { limit = { has_country_flag = ZAZ_lob_wing_safety } subtract_from_temp_variable = { br_chance = 5 } }
+					ZAZ_lob_roll_d20 = yes
+					if = {
+						limit = { check_variable = { ZAZ_lob_roll < br_chance } }
+						set_country_flag = ZAZ_abn_bluestar_breached
+						set_variable = { ZAZ_lob_last_breach = 17 }
+						set_temp_variable = { abn_tier = 5 }
+						ZAZ_lob_breach_cost = yes
+						country_event = { id = enkephalin_event.1 }
+					}
+				}
+				clr_country_flag = ZAZ_abn_bluestar_meltdown
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== re-containment =====
+	ZAZ_abn_onesin_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_onesin_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 15 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_onesin_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 15 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_onesin_breached
+				if = { limit = { check_variable = { ZAZ_abn_onesin_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_onesin_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_fairy_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_fairy_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 15 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_fairy_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 15 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_fairy_breached
+				if = { limit = { check_variable = { ZAZ_abn_fairy_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_fairy_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_punbird_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_punbird_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 20 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_punbird_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 20 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_punbird_breached
+				if = { limit = { check_variable = { ZAZ_abn_punbird_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_punbird_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_oldlady_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_oldlady_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 20 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_oldlady_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 20 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_oldlady_breached
+				if = { limit = { check_variable = { ZAZ_abn_oldlady_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_oldlady_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_letters_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_letters_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 20 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_letters_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 20 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_letters_breached
+				if = { limit = { check_variable = { ZAZ_abn_letters_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_letters_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_butterflies_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_butterflies_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 30 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_butterflies_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 30 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_butterflies_breached
+				if = { limit = { check_variable = { ZAZ_abn_butterflies_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_butterflies_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_coats_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_coats_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 30 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_coats_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 30 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_coats_breached
+				if = { limit = { check_variable = { ZAZ_abn_coats_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_coats_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_teddy_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_teddy_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 30 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_teddy_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 30 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_teddy_breached
+				if = { limit = { check_variable = { ZAZ_abn_teddy_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_teddy_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_snowqueen_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_snowqueen_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 30 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_snowqueen_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 30 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_snowqueen_breached
+				if = { limit = { check_variable = { ZAZ_abn_snowqueen_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_snowqueen_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_freischutz_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_freischutz_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 30 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_freischutz_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 30 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_freischutz_breached
+				if = { limit = { check_variable = { ZAZ_abn_freischutz_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_freischutz_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_choir_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_choir_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 40 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_choir_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 40 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_choir_breached
+				if = { limit = { check_variable = { ZAZ_abn_choir_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_choir_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_bigbird_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_bigbird_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 40 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_bigbird_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 40 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_bigbird_breached
+				if = { limit = { check_variable = { ZAZ_abn_bigbird_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_bigbird_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_judgebird_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_judgebird_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 40 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_judgebird_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 40 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_judgebird_breached
+				if = { limit = { check_variable = { ZAZ_abn_judgebird_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_judgebird_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_snowwhite_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_snowwhite_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 40 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_snowwhite_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 40 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_snowwhite_breached
+				if = { limit = { check_variable = { ZAZ_abn_snowwhite_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_snowwhite_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_queen_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_queen_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 40 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_queen_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 40 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_queen_breached
+				if = { limit = { check_variable = { ZAZ_abn_queen_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_queen_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_nothing_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_nothing_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 60 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_nothing_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 60 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_nothing_breached
+				if = { limit = { check_variable = { ZAZ_abn_nothing_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_nothing_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_abn_bluestar_recontain = {
+		icon = decision_generic_form_nation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+			has_country_flag = ZAZ_abn_bluestar_breached
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_enk < 60 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_abn_bluestar_recontain_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_enk value = 60 tooltip = ZAZ_lob_enk_spend_tt }
+				clr_country_flag = ZAZ_abn_bluestar_breached
+				if = { limit = { check_variable = { ZAZ_abn_bluestar_understanding > 0 } } subtract_from_variable = { var = ZAZ_abn_bluestar_understanding value = 1 tooltip = ZAZ_lob_understand_loss_tt } }
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== staff =====
+	ZAZ_lob_recruit = {
+		icon = decision_generic_political_discourse
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+		}
+		available = { check_variable = { ZAZ_lob_staff < 100 } }
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_lob_recruit_tt
+			hidden_effect = {
+				if = {
+					limit = { has_country_flag = ZAZ_lob_wing_training }
+					add_to_variable = { var = ZAZ_lob_staff value = 40 tooltip = ZAZ_lob_staff_gain_tt }
+				}
+				else = {
+					add_to_variable = { var = ZAZ_lob_staff value = 25 tooltip = ZAZ_lob_staff_gain_tt }
+				}
+				ZAZ_lob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+}
+
+ZAZ_institutions_category = {
+
+	ZAZ_establish_sixeyes = {
+		icon = decision_generic_political_discourse
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			NOT = { has_country_flag = ZAZ_inst_sixeyes_active }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_tech_adj < ZAZ_inst_establish_cost } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_establish_sixeyes_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_tech_adj value = ZAZ_inst_establish_cost tooltip = ZAZ_inst_adj_spend_tt }
+				set_country_flag = ZAZ_inst_sixeyes_active
+				set_variable = { ZAZ_inst_sixeyes_level = 1 }
+				set_variable = { ZAZ_inst_sixeyes_exp = 0 }
+				add_to_temp_variable = { ZAZ_institutions_established = 1 }
+				ZAZ_inst_update = yes
+				force_update_dynamic_modifier = yes
+				country_event = { id = institutions_event.2 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_establish_mid = {
+		icon = decision_generic_political_discourse
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			NOT = { has_country_flag = ZAZ_inst_mid_active }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_tech_adj < ZAZ_inst_establish_cost } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_establish_mid_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_tech_adj value = ZAZ_inst_establish_cost tooltip = ZAZ_inst_adj_spend_tt }
+				set_country_flag = ZAZ_inst_mid_active
+				set_variable = { ZAZ_inst_mid_level = 1 }
+				set_variable = { ZAZ_inst_mid_exp = 0 }
+				add_to_temp_variable = { ZAZ_institutions_established = 1 }
+				ZAZ_inst_update = yes
+				force_update_dynamic_modifier = yes
+				country_event = { id = institutions_event.2 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_establish_gaze = {
+		icon = decision_generic_political_discourse
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			NOT = { has_country_flag = ZAZ_inst_gaze_active }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_tech_adj < ZAZ_inst_establish_cost } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_establish_gaze_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_tech_adj value = ZAZ_inst_establish_cost tooltip = ZAZ_inst_adj_spend_tt }
+				set_country_flag = ZAZ_inst_gaze_active
+				set_variable = { ZAZ_inst_gaze_level = 1 }
+				set_variable = { ZAZ_inst_gaze_exp = 0 }
+				add_to_temp_variable = { ZAZ_institutions_established = 1 }
+				ZAZ_inst_update = yes
+				force_update_dynamic_modifier = yes
+				country_event = { id = institutions_event.2 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_establish_laev = {
+		icon = decision_generic_political_discourse
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			NOT = { has_country_flag = ZAZ_inst_laev_active }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_tech_adj < ZAZ_inst_establish_cost } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_establish_laev_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_tech_adj value = ZAZ_inst_establish_cost tooltip = ZAZ_inst_adj_spend_tt }
+				set_country_flag = ZAZ_inst_laev_active
+				set_variable = { ZAZ_inst_laev_level = 1 }
+				set_variable = { ZAZ_inst_laev_exp = 0 }
+				add_to_temp_variable = { ZAZ_institutions_established = 1 }
+				ZAZ_inst_update = yes
+				force_update_dynamic_modifier = yes
+				country_event = { id = institutions_event.2 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_expand_mss = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mss_active
+			check_variable = { ZAZ_inst_mss_level < 5 }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_inst_mss_exp < ZAZ_inst_mss_lvlcost } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_expand_mss_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_inst_mss_exp value = ZAZ_inst_mss_lvlcost tooltip = ZAZ_inst_xp_spend_tt }
+				add_to_variable = { var = ZAZ_inst_mss_level value = 1 tooltip = ZAZ_inst_level_tt }
+				ZAZ_inst_update = yes
+				force_update_dynamic_modifier = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_expand_sixeyes = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_sixeyes_active
+			check_variable = { ZAZ_inst_sixeyes_level < 5 }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_inst_sixeyes_exp < ZAZ_inst_sixeyes_lvlcost } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_expand_sixeyes_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_inst_sixeyes_exp value = ZAZ_inst_sixeyes_lvlcost tooltip = ZAZ_inst_xp_spend_tt }
+				add_to_variable = { var = ZAZ_inst_sixeyes_level value = 1 tooltip = ZAZ_inst_level_tt }
+				ZAZ_inst_update = yes
+				force_update_dynamic_modifier = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_expand_mid = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mid_active
+			check_variable = { ZAZ_inst_mid_level < 5 }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_inst_mid_exp < ZAZ_inst_mid_lvlcost } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_expand_mid_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_inst_mid_exp value = ZAZ_inst_mid_lvlcost tooltip = ZAZ_inst_xp_spend_tt }
+				add_to_variable = { var = ZAZ_inst_mid_level value = 1 tooltip = ZAZ_inst_level_tt }
+				ZAZ_inst_update = yes
+				force_update_dynamic_modifier = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_expand_gaze = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_gaze_active
+			check_variable = { ZAZ_inst_gaze_level < 5 }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_inst_gaze_exp < ZAZ_inst_gaze_lvlcost } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_expand_gaze_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_inst_gaze_exp value = ZAZ_inst_gaze_lvlcost tooltip = ZAZ_inst_xp_spend_tt }
+				add_to_variable = { var = ZAZ_inst_gaze_level value = 1 tooltip = ZAZ_inst_level_tt }
+				ZAZ_inst_update = yes
+				force_update_dynamic_modifier = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_expand_laev = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_laev_active
+			check_variable = { ZAZ_inst_laev_level < 5 }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_inst_laev_exp < ZAZ_inst_laev_lvlcost } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_expand_laev_tt
+			hidden_effect = {
+				subtract_from_variable = { var = ZAZ_inst_laev_exp value = ZAZ_inst_laev_lvlcost tooltip = ZAZ_inst_xp_spend_tt }
+				add_to_variable = { var = ZAZ_inst_laev_level value = 1 tooltip = ZAZ_inst_level_tt }
+				ZAZ_inst_update = yes
+				force_update_dynamic_modifier = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_mss_op_sweep = {
+		icon = decision_generic_operation
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 10
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mss_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_mss_op_sweep_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 75 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 10 }
+					set_temp_variable = { inst_level = ZAZ_inst_mss_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_mss_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 1 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_mss_op_interrogate = {
+		icon = decision_generic_operation
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mss_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_mss_op_interrogate_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 65 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 16 }
+					set_temp_variable = { inst_level = ZAZ_inst_mss_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_mss_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 1 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_mss_grand_conspiracy = {
+		icon = decision_generic_operation
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mss_active
+			check_variable = { ZAZ_inst_mss_level > 1 }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_mss_grand_conspiracy_start_tt
+		}
+		days_remove = 60
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_mss_grand_conspiracy_tt
+			hidden_effect = {
+				set_temp_variable = { xp = 60 }
+				set_temp_variable = { inst_level = ZAZ_inst_mss_level }
+				ZAZ_inst_scale_xp = yes
+				add_to_variable = { var = ZAZ_inst_mss_exp value = xp tooltip = ZAZ_inst_xp_tt }
+				add_stability = 0.03
+				country_event = { id = institutions_event.1 }
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== Six Eyes Service: operations =====
+	ZAZ_sixeyes_op_audit = {
+		icon = decision_generic_operation
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 10
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_sixeyes_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_sixeyes_op_audit_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 75 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 10 }
+					set_temp_variable = { inst_level = ZAZ_inst_sixeyes_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_sixeyes_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 1 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_sixeyes_op_short = {
+		icon = decision_generic_operation
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_sixeyes_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_sixeyes_op_short_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 60 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 18 }
+					set_temp_variable = { inst_level = ZAZ_inst_sixeyes_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_sixeyes_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 1 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== Six Eyes Service: grand mission (timed) =====
+	ZAZ_sixeyes_grand_exchange = {
+		icon = decision_generic_operation
+		cost = 60
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_sixeyes_active
+			check_variable = { ZAZ_inst_sixeyes_level > 1 }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_sixeyes_grand_exchange_start_tt
+		}
+		days_remove = 60
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_sixeyes_grand_exchange_tt
+			hidden_effect = {
+				set_temp_variable = { xp = 60 }
+				set_temp_variable = { inst_level = ZAZ_inst_sixeyes_level }
+				ZAZ_inst_scale_xp = yes
+				add_to_variable = { var = ZAZ_inst_sixeyes_exp value = xp tooltip = ZAZ_inst_xp_tt }
+				add_offsite_building = { type = industrial_complex level = 1 }
+				country_event = { id = institutions_event.3 }
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== Main Intelligence Directorate: operations =====
+	ZAZ_mid_op_blueprints = {
+		icon = decision_generic_operation
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 12
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mid_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_mid_op_blueprints_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 70 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 12 }
+					set_temp_variable = { inst_level = ZAZ_inst_mid_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_mid_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 1 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_mid_op_discredit = {
+		icon = decision_generic_operation
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 16
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mid_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_mid_op_discredit_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 60 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 18 }
+					set_temp_variable = { inst_level = ZAZ_inst_mid_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_mid_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 1 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== Main Intelligence Directorate: grand mission (timed) =====
+	ZAZ_mid_grand_mirrorforge = {
+		icon = decision_generic_operation
+		cost = 70
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mid_active
+			check_variable = { ZAZ_inst_mid_level > 1 }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_mid_grand_mirrorforge_start_tt
+		}
+		days_remove = 75
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_mid_grand_mirrorforge_tt
+			hidden_effect = {
+				set_temp_variable = { xp = 70 }
+				set_temp_variable = { inst_level = ZAZ_inst_mid_level }
+				ZAZ_inst_scale_xp = yes
+				add_to_variable = { var = ZAZ_inst_mid_exp value = xp tooltip = ZAZ_inst_xp_tt }
+				add_tech_bonus = { name = ZAZ_mid_grand_bonus bonus = 1.0 uses = 1 category = infantry_weapons }
+				country_event = { id = institutions_event.4 }
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== The Gaze Service: operations =====
+	ZAZ_gaze_op_informant = {
+		icon = decision_generic_operation
+		cost = 10
+		fire_only_once = no
+		days_re_enable = 10
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_gaze_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_gaze_op_informant_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 75 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 10 }
+					set_temp_variable = { inst_level = ZAZ_inst_gaze_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_gaze_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 1 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_gaze_op_mole = {
+		icon = decision_generic_operation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 18
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_gaze_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_gaze_op_mole_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 55 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 20 }
+					set_temp_variable = { inst_level = ZAZ_inst_gaze_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_gaze_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 1 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== The Gaze Service: grand mission (timed) =====
+	ZAZ_gaze_grand_web = {
+		icon = decision_generic_operation
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_gaze_active
+			check_variable = { ZAZ_inst_gaze_level > 1 }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_gaze_grand_web_start_tt
+		}
+		days_remove = 90
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_gaze_grand_web_tt
+			hidden_effect = {
+				set_temp_variable = { xp = 80 }
+				set_temp_variable = { inst_level = ZAZ_inst_gaze_level }
+				ZAZ_inst_scale_xp = yes
+				add_to_variable = { var = ZAZ_inst_gaze_exp value = xp tooltip = ZAZ_inst_xp_tt }
+				add_to_variable = { var = ZAZ_tech_adj value = 15 tooltip = ZAZ_inst_adj_tt }
+				country_event = { id = institutions_event.5 }
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== Lævateinn Service: operations =====
+	ZAZ_laev_op_mark = {
+		icon = decision_generic_operation
+		cost = 15
+		fire_only_once = no
+		days_re_enable = 12
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_laev_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_laev_op_mark_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 70 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 12 }
+					set_temp_variable = { inst_level = ZAZ_inst_laev_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_laev_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 1 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_laev_op_silence = {
+		icon = decision_generic_operation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 16
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_laev_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_laev_op_silence_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 55 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 20 }
+					set_temp_variable = { inst_level = ZAZ_inst_laev_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_laev_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 1 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== Lævateinn Service: grand mission (timed) =====
+	ZAZ_laev_grand_longknife = {
+		icon = decision_generic_operation
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_laev_active
+			check_variable = { ZAZ_inst_laev_level > 1 }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_laev_grand_longknife_start_tt
+		}
+		days_remove = 60
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_laev_grand_longknife_tt
+			hidden_effect = {
+				set_temp_variable = { xp = 75 }
+				set_temp_variable = { inst_level = ZAZ_inst_laev_level }
+				ZAZ_inst_scale_xp = yes
+				add_to_variable = { var = ZAZ_inst_laev_exp value = xp tooltip = ZAZ_inst_xp_tt }
+				army_experience = 25
+				add_war_support = 0.03
+				country_event = { id = institutions_event.6 }
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== joint operations: need several Institutions, pay each of them =====
+	ZAZ_joint_dragnet = {
+		icon = decision_generic_operation
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 21
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mss_active
+			has_country_flag = ZAZ_inst_sixeyes_active
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_joint_dragnet_tt
+			hidden_effect = {
+				set_temp_variable = { op_succ = 70 }
+				ZAZ_inst_roll_d20 = yes
+				if = {
+					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
+					set_temp_variable = { xp = 20 }
+					set_temp_variable = { inst_level = ZAZ_inst_mss_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_mss_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					set_temp_variable = { xp = 20 }
+					set_temp_variable = { inst_level = ZAZ_inst_sixeyes_level }
+					ZAZ_inst_scale_xp = yes
+					add_to_variable = { var = ZAZ_inst_sixeyes_exp value = xp tooltip = ZAZ_inst_xp_tt }
+					add_to_variable = { var = ZAZ_tech_adj value = 3 tooltip = ZAZ_inst_adj_tt }
+				}
+				ZAZ_inst_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# =================================================================
+	# ZAZU-CANON OPERATIONS: plan, pick a canon country, then begin
+	# =================================================================
+
+	ZAZ_mss_canon_plan = {
+		icon = decision_generic_political_discourse
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mss_active
+			NOT = { has_country_flag = ZAZ_canon_planning }
+			NOT = { has_country_flag = ZAZ_mss_canon_running }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_mss_canon_plan_tt
+			hidden_effect = {
+				set_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_planner = 1 }
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_sixeyes_canon_plan = {
+		icon = decision_generic_political_discourse
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_sixeyes_active
+			NOT = { has_country_flag = ZAZ_canon_planning }
+			NOT = { has_country_flag = ZAZ_sixeyes_canon_running }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_sixeyes_canon_plan_tt
+			hidden_effect = {
+				set_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_planner = 2 }
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_mid_canon_plan = {
+		icon = decision_generic_political_discourse
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_mid_active
+			NOT = { has_country_flag = ZAZ_canon_planning }
+			NOT = { has_country_flag = ZAZ_mid_canon_running }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_mid_canon_plan_tt
+			hidden_effect = {
+				set_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_planner = 3 }
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_gaze_canon_plan = {
+		icon = decision_generic_political_discourse
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_gaze_active
+			NOT = { has_country_flag = ZAZ_canon_planning }
+			NOT = { has_country_flag = ZAZ_gaze_canon_running }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_gaze_canon_plan_tt
+			hidden_effect = {
+				set_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_planner = 4 }
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_laev_canon_plan = {
+		icon = decision_generic_political_discourse
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_inst_laev_active
+			NOT = { has_country_flag = ZAZ_canon_planning }
+			NOT = { has_country_flag = ZAZ_laev_canon_running }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_laev_canon_plan_tt
+			hidden_effect = {
+				set_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_planner = 5 }
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_OVO = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = OVO
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 1 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_KBK = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = KBK
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 2 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_KAL = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = KAL
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 3 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_DON = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = DON
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 4 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_KOM = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = KOM
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 5 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_YAM = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = YAM
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 6 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_KHA = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = KHA
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 7 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_LAT = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = LAT
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 8 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_EST = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = EST
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 9 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_CIN = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = CIN
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 10 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_TAY = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = TAY
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 11 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_YAK = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = YAK
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 12 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_FER = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = FER
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 13 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_pick_TAT = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 0 }
+			country_exists = TAT
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_pick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 14 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_don_russians = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 4 }
+			check_variable = { ZAZ_canon_don = 0 }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_don_russians_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_don = 1 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_don_kuban = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 4 }
+			check_variable = { ZAZ_canon_don = 0 }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_don_kuban_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_don = 2 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_don_cossacks = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick = 4 }
+			check_variable = { ZAZ_canon_don = 0 }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_don_cossacks_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_don = 3 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_mss_canon_begin = {
+		icon = decision_generic_operation
+		cost = 40
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_planner = 1 }
+			check_variable = { ZAZ_canon_pick > 0 }
+			OR = {
+				NOT = { check_variable = { ZAZ_canon_pick = 4 } }
+				check_variable = { ZAZ_canon_don > 0 }
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_mss_canon_begin_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_mss_target = ZAZ_canon_pick }
+				set_variable = { ZAZ_canon_mss_don = ZAZ_canon_don }
+				set_country_flag = ZAZ_mss_canon_running
+				clr_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+				activate_mission = ZAZ_mss_canon_mission
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_sixeyes_canon_begin = {
+		icon = decision_generic_operation
+		cost = 60
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_planner = 2 }
+			check_variable = { ZAZ_canon_pick > 0 }
+			OR = {
+				NOT = { check_variable = { ZAZ_canon_pick = 4 } }
+				check_variable = { ZAZ_canon_don > 0 }
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_sixeyes_canon_begin_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_sixeyes_target = ZAZ_canon_pick }
+				set_variable = { ZAZ_canon_sixeyes_don = ZAZ_canon_don }
+				set_country_flag = ZAZ_sixeyes_canon_running
+				clr_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+				activate_mission = ZAZ_sixeyes_canon_mission
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_mid_canon_begin = {
+		icon = decision_generic_operation
+		cost = 60
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_planner = 3 }
+			check_variable = { ZAZ_canon_pick > 0 }
+			OR = {
+				NOT = { check_variable = { ZAZ_canon_pick = 4 } }
+				check_variable = { ZAZ_canon_don > 0 }
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_mid_canon_begin_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_mid_target = ZAZ_canon_pick }
+				set_variable = { ZAZ_canon_mid_don = ZAZ_canon_don }
+				set_country_flag = ZAZ_mid_canon_running
+				clr_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+				activate_mission = ZAZ_mid_canon_mission
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_gaze_canon_begin = {
+		icon = decision_generic_operation
+		cost = 50
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_planner = 4 }
+			check_variable = { ZAZ_canon_pick > 0 }
+			OR = {
+				NOT = { check_variable = { ZAZ_canon_pick = 4 } }
+				check_variable = { ZAZ_canon_don > 0 }
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_gaze_canon_begin_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_gaze_target = ZAZ_canon_pick }
+				set_variable = { ZAZ_canon_gaze_don = ZAZ_canon_don }
+				set_country_flag = ZAZ_gaze_canon_running
+				clr_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+				activate_mission = ZAZ_gaze_canon_mission
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_laev_canon_begin = {
+		icon = decision_generic_operation
+		cost = 75
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_planner = 5 }
+			check_variable = { ZAZ_canon_pick > 0 }
+			OR = {
+				NOT = { check_variable = { ZAZ_canon_pick = 4 } }
+				check_variable = { ZAZ_canon_don > 0 }
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_laev_canon_begin_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_laev_target = ZAZ_canon_pick }
+				set_variable = { ZAZ_canon_laev_don = ZAZ_canon_don }
+				set_country_flag = ZAZ_laev_canon_running
+				clr_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+				activate_mission = ZAZ_laev_canon_mission
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_repick = {
+		icon = decision_generic_form_nation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+			check_variable = { ZAZ_canon_pick > 0 }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_repick_tt
+			hidden_effect = {
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_canon_cancel = {
+		icon = decision_generic_form_nation
+		cost = 0
+		fire_only_once = no
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_country_flag = ZAZ_canon_planning
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_canon_cancel_tt
+			hidden_effect = {
+				clr_country_flag = ZAZ_canon_planning
+				set_variable = { ZAZ_canon_pick = 0 }
+				set_variable = { ZAZ_canon_don = 0 }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_mss_canon_mission = {
+		icon = decision_generic_operation
+		activation = { always = no }
+		available = { always = no }
+		days_mission_timeout = 45
+		is_good = yes
+		fire_only_once = no
+		timeout_effect = {
+			custom_effect_tooltip = ZAZ_mss_canon_mission_tt
+			hidden_effect = {
+				clr_country_flag = ZAZ_mss_canon_running
+				set_temp_variable = { canon_inst = 1 }
+				set_temp_variable = { canon_base = 70 }
+				set_temp_variable = { canon_exp = 5 }
+				set_temp_variable = { canon_idx = ZAZ_canon_mss_target }
+				set_temp_variable = { canon_don = ZAZ_canon_mss_don }
+				ZAZ_canon_resolve = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_sixeyes_canon_mission = {
+		icon = decision_generic_operation
+		activation = { always = no }
+		available = { always = no }
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = no
+		timeout_effect = {
+			custom_effect_tooltip = ZAZ_sixeyes_canon_mission_tt
+			hidden_effect = {
+				clr_country_flag = ZAZ_sixeyes_canon_running
+				set_temp_variable = { canon_inst = 2 }
+				set_temp_variable = { canon_base = 65 }
+				set_temp_variable = { canon_exp = 10 }
+				set_temp_variable = { canon_idx = ZAZ_canon_sixeyes_target }
+				set_temp_variable = { canon_don = ZAZ_canon_sixeyes_don }
+				ZAZ_canon_resolve = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_mid_canon_mission = {
+		icon = decision_generic_operation
+		activation = { always = no }
+		available = { always = no }
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = no
+		timeout_effect = {
+			custom_effect_tooltip = ZAZ_mid_canon_mission_tt
+			hidden_effect = {
+				clr_country_flag = ZAZ_mid_canon_running
+				set_temp_variable = { canon_inst = 3 }
+				set_temp_variable = { canon_base = 60 }
+				set_temp_variable = { canon_exp = 10 }
+				set_temp_variable = { canon_idx = ZAZ_canon_mid_target }
+				set_temp_variable = { canon_don = ZAZ_canon_mid_don }
+				ZAZ_canon_resolve = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_gaze_canon_mission = {
+		icon = decision_generic_operation
+		activation = { always = no }
+		available = { always = no }
+		days_mission_timeout = 75
+		is_good = yes
+		fire_only_once = no
+		timeout_effect = {
+			custom_effect_tooltip = ZAZ_gaze_canon_mission_tt
+			hidden_effect = {
+				clr_country_flag = ZAZ_gaze_canon_running
+				set_temp_variable = { canon_inst = 4 }
+				set_temp_variable = { canon_base = 70 }
+				set_temp_variable = { canon_exp = 8 }
+				set_temp_variable = { canon_idx = ZAZ_canon_gaze_target }
+				set_temp_variable = { canon_don = ZAZ_canon_gaze_don }
+				ZAZ_canon_resolve = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_laev_canon_mission = {
+		icon = decision_generic_operation
+		activation = { always = no }
+		available = { always = no }
+		days_mission_timeout = 45
+		is_good = yes
+		fire_only_once = no
+		timeout_effect = {
+			custom_effect_tooltip = ZAZ_laev_canon_mission_tt
+			hidden_effect = {
+				clr_country_flag = ZAZ_laev_canon_running
+				set_temp_variable = { canon_inst = 5 }
+				set_temp_variable = { canon_base = 50 }
+				set_temp_variable = { canon_exp = 20 }
+				set_temp_variable = { canon_idx = ZAZ_canon_laev_target }
+				set_temp_variable = { canon_don = ZAZ_canon_laev_don }
+				ZAZ_canon_resolve = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
+ 
+ 
+
+
+ZAZ_sobornist_category = {
+
+
+	ZAZ_thread_corrosion_into_normalcy = {
+		icon = decision_generic_political_discourse
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			has_country_flag = ZAZ_sobornist_active
+			NOT = { has_country_flag = ZAZ_sobornist_ended }
+			has_completed_focus = ZAZ_ultramilitarization
+		}
+		available = {
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = ZAZ_pathei_mathos_idea
+				days = 160
+			}
+			if = {
+				limit = {
+					has_idea = ZAZ_perma_mobilization
+				}
+				swap_ideas = {
+					remove_idea = ZAZ_perma_mobilization
+					add_idea = ZAZ_perma_mobilization1
+				}
+			}
+			if = {
+				limit = {
+					has_idea = ZAZ_perma_mobilization1
+				}
+				swap_ideas = {
+					remove_idea = ZAZ_perma_mobilization1
+					add_idea = ZAZ_perma_mobilization2
+				}
+			}
+			if = {
+				limit = {
+					has_idea = ZAZ_pathei_mathos
+				}
+				add_stability = -0.1
+				add_political_power = -80
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_sob_all_hands_on_deck = {
+		icon = decision_generic_political_discourse
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 30
+		days_remove = 50
+		visible = {
+			has_country_flag = ZAZ_sobornist_active
+			NOT = { has_country_flag = ZAZ_sobornist_ended }
+			has_completed_focus = ZAZ_domestic_industry
+		}
+		available = {
+			check_variable = { ZAZ_sob_severance < 100 }
+		}
+		modifier = {
+			production_speed_arms_factory_factor = 0.15
+			production_speed_industrial_complex_factor = -0.1
+			consumer_goods_expected_value = -0.075
+			production_speed_air_base_factor = 0.1
+		}
+		complete_effect = {
+			set_country_flag = ZAZ_military_parades_active
+		}
+		remove_effect = {
+			clr_country_flag = ZAZ_military_parades_active
+		}
+		ai_will_do = { factor =1 }
+	}
+
+	ZAZ_sob_escalate_equipment_output = {
+		icon = decision_generic_political_discourse
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 30
+		days_remove = 75
+		visible = {
+			has_country_flag = ZAZ_sobornist_active
+			NOT = { has_country_flag = ZAZ_sobornist_ended }
+			has_completed_focus = ZAZ_domestic_industry
+		}
+		available = {
+			check_variable = { ZAZ_sob_severance < 100 }
+		}
+		modifier = {
+			industrial_capacity_factory = 0.1
+			monthly_population = -0.1
+			party_popularity_stability_factor  = -0.075
+		}
+		complete_effect = {
+			set_country_flag = ZAZ_sob_eeo_active
+		}
+		remove_effect = {
+			clr_country_flag = ZAZ_sob_eeo_active
+		}
+		ai_will_do = { factor =1 }
+	}
+
+	ZAZ_sob_switch_enchanted = {
+		icon = decision_generic_political_discourse
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			has_country_flag = ZAZ_sobornist_active
+			NOT = { has_country_flag = ZAZ_sobornist_ended }
+			has_completed_focus = ZAZ_purity_state
+			NOT = { check_variable = { ZAZ_lunacy_trend = 2 } }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_lunacy_trend = 2 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_sob_switch_enchanted_tt
+			hidden_effect = {
+				set_variable = { ZAZ_lunacy_trend = 2 }
+				ZAZ_sob_do_switch = yes
+			}
+		}
+		ai_will_do = { factor =1 }
+	}
+
+	ZAZ_sob_switch_efflorescence = {
+		icon = decision_generic_political_discourse
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			has_country_flag = ZAZ_sobornist_active
+			NOT = { has_country_flag = ZAZ_sobornist_ended }
+			has_completed_focus = ZAZ_warrior_culture
+			NOT = { check_variable = { ZAZ_lunacy_trend = 3 } }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_lunacy_trend = 3 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_sob_switch_efflorescence_tt
+			hidden_effect = {
+				set_variable = { ZAZ_lunacy_trend = 3 }
+				ZAZ_sob_do_switch = yes
+			}
+		}
+		ai_will_do = { factor =1 }
+	}
+	
+	
+	ZAZ_sob_military_parades = {
+		icon = decision_generic_political_discourse
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 20
+		days_remove = 50
+		visible = {
+			has_country_flag = ZAZ_sobornist_active
+			NOT = { has_country_flag = ZAZ_sobornist_ended }
+			has_completed_focus = ZAZ_glory_heroes 
+		}
+		available = {
+			check_variable = { ZAZ_sob_severance < 100 }
+			has_command_power > 14
+		}
+		modifier = {
+			war_support_weekly = 0.003
+			command_power_gain_mult = 0.1
+			experience_gain_army = 0.15
+		}
+		complete_effect = {
+			set_country_flag = ZAZ_military_parades_active
+		}
+		remove_effect = {
+			clr_country_flag = ZAZ_military_parades_active
+		}
+		ai_will_do = { factor =1 }
+	}
+	
+
+	ZAZ_sob_fill_the_reserves = {
+		icon = decision_generic_political_discourse
+		cost = 30
+		fire_only_once = no
+		days_re_enable = 30
+		days_remove = 60
+		visible = {
+			has_country_flag = ZAZ_sobornist_active
+			NOT = { has_country_flag = ZAZ_sobornist_ended }
+			has_completed_focus = ZAZ_ultramilitarization 
+		}
+		available = {
+			check_variable = { ZAZ_sob_severance < 100 }
+		}
+		modifier = {
+			stability_weekly = -0.003
+			weekly_manpower = 1000
+			production_factory_max_efficiency_factor = 0.05
+			production_factory_efficiency_gain_factor = 0.05
+		}
+		complete_effect = {
+			set_country_flag = ZAZ_FTR_active
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = ZAZ_FTR_decision_overheat
+				value = 1
+			}
+			clr_country_flag = ZAZ_FTR_active
+			if = {
+				limit = {
+						check_variable = {
+							ZAZ_FTR_decision_overheat > 2
+						}
+					}
+				add_to_variable = {
+					var = ZAZ_FTR_decision_overheat
+					value = 1
+					tooltip = ZAZ_st_pace_0_35
+					}			
+				}
+			}
+		ai_will_do = { factor = 1 }
+	}
+	
+	ZAZ_sponsor_traditional_family = {
+		icon = decision_generic_political_discourse
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 30
+		days_remove = 60
+		visible = {
+			has_country_flag = ZAZ_sobornist_active
+			NOT = { has_country_flag = ZAZ_sobornist_ended }
+			has_completed_focus = ZAZ_glory_family
+		}
+		modifier = {
+			stability_weekly = 0.002
+			monthly_population = 0.2
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_sob_family_mult_tt
+			hidden_effect = {
+				set_country_flag = ZAZ_sob_family_sponsored
+				ZAZ_sob_update = yes
+			}
+			if = {
+				limit = {
+					has_country_flag = ZAZ_FTR_active
+				}
+				add_to_variable = {
+					var = ZAZ_sob_virulence
+					value = -5
+					tooltip = ZAZ_sob_virulence_less_5
+				}
+				add_stability = -0.05
+		}
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = ZAZ_sob_family_sponsored
+				ZAZ_sob_update = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	ZAZ_sob_switch_progress = {
+		icon = decision_generic_political_discourse
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 60
+		visible = {
+			has_country_flag = ZAZ_sobornist_active
+			NOT = { has_country_flag = ZAZ_sobornist_ended }
+			NOT = { check_variable = { ZAZ_lunacy_trend = 1 } }
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_lunacy_trend = 1 } }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_sob_switch_progress_tt
+			hidden_effect = {
+				set_variable = { ZAZ_lunacy_trend = 1 }
+				ZAZ_sob_do_switch = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+		}
+	}
+}
+
+# love slop decision categories
+# common/decisions/
+ZAZ_portalna_category = {
+
+	# ===== focus toggles: choose which component receives your investments =====
+	ZAZ_portal_toggle_frame = {
+		icon = decision_generic_construction
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		visible = {
+			has_country_flag = ZAZ_portalna_active
+			NOT = { has_country_flag = ZAZ_portal_frame_done }
+		}
+		available = {
+			NOT = { has_country_flag = ZAZ_portal_focus_frame }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_portal_toggle_frame_tt
+			hidden_effect = {
+				set_country_flag = ZAZ_portal_focus_frame
+				clr_country_flag = ZAZ_portal_focus_fields
+				clr_country_flag = ZAZ_portal_focus_beams
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_toggle_fields = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		visible = {
+			has_country_flag = ZAZ_portalna_active
+			NOT = { has_country_flag = ZAZ_portal_fields_done }
+		}
+		available = {
+			NOT = { has_country_flag = ZAZ_portal_focus_fields }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_portal_toggle_fields_tt
+			hidden_effect = {
+				set_country_flag = ZAZ_portal_focus_fields
+				clr_country_flag = ZAZ_portal_focus_frame
+				clr_country_flag = ZAZ_portal_focus_beams
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_toggle_beams = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		visible = {
+			has_country_flag = ZAZ_portalna_active
+			NOT = { has_country_flag = ZAZ_portal_beams_done }
+		}
+		available = {
+			NOT = { has_country_flag = ZAZ_portal_focus_beams }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_portal_toggle_beams_tt
+			hidden_effect = {
+				set_country_flag = ZAZ_portal_focus_beams
+				clr_country_flag = ZAZ_portal_focus_frame
+				clr_country_flag = ZAZ_portal_focus_fields
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== Frame: investments =====
+	ZAZ_portal_frame_invest_5 = {
+		icon = decision_generic_construction
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_portal_focus_frame
+			NOT = { has_country_flag = ZAZ_portal_frame_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 4 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -5
+				tooltip = ZAZ_portal_spend_5_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_frame
+				value = 5
+				tooltip = ZAZ_portal_frame_5_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_frame_invest_10 = {
+		icon = decision_generic_construction
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_portal_focus_frame
+			NOT = { has_country_flag = ZAZ_portal_frame_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 9 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -10
+				tooltip = ZAZ_portal_spend_10_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_frame
+				value = 10
+				tooltip = ZAZ_portal_frame_10_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_frame_invest_15 = {
+		icon = decision_generic_construction
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 21
+		visible = {
+			has_country_flag = ZAZ_portal_focus_frame
+			NOT = { has_country_flag = ZAZ_portal_frame_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 14 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -15
+				tooltip = ZAZ_portal_spend_15_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_frame
+				value = 15
+				tooltip = ZAZ_portal_frame_15_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_frame_invest_20 = {
+		icon = decision_generic_construction
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 28
+		visible = {
+			has_country_flag = ZAZ_portal_focus_frame
+			NOT = { has_country_flag = ZAZ_portal_frame_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 19 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -20
+				tooltip = ZAZ_portal_spend_20_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_frame
+				value = 20
+				tooltip = ZAZ_portal_frame_20_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_frame_invest_25 = {
+		icon = decision_generic_construction
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 35
+		visible = {
+			has_country_flag = ZAZ_portal_focus_frame
+			NOT = { has_country_flag = ZAZ_portal_frame_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 24 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -25
+				tooltip = ZAZ_portal_spend_25_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_frame
+				value = 25
+				tooltip = ZAZ_portal_frame_25_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== Immobility Fields: investments =====
+	ZAZ_portal_fields_invest_5 = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_portal_focus_fields
+			NOT = { has_country_flag = ZAZ_portal_fields_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 4 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -5
+				tooltip = ZAZ_portal_spend_5_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_fields
+				value = 5
+				tooltip = ZAZ_portal_fields_5_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_fields_invest_10 = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_portal_focus_fields
+			NOT = { has_country_flag = ZAZ_portal_fields_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 9 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -10
+				tooltip = ZAZ_portal_spend_10_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_fields
+				value = 10
+				tooltip = ZAZ_portal_fields_10_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_fields_invest_15 = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 21
+		visible = {
+			has_country_flag = ZAZ_portal_focus_fields
+			NOT = { has_country_flag = ZAZ_portal_fields_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 14 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -15
+				tooltip = ZAZ_portal_spend_15_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_fields
+				value = 15
+				tooltip = ZAZ_portal_fields_15_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_fields_invest_20 = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 28
+		visible = {
+			has_country_flag = ZAZ_portal_focus_fields
+			NOT = { has_country_flag = ZAZ_portal_fields_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 19 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -20
+				tooltip = ZAZ_portal_spend_20_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_fields
+				value = 20
+				tooltip = ZAZ_portal_fields_20_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_fields_invest_25 = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 35
+		visible = {
+			has_country_flag = ZAZ_portal_focus_fields
+			NOT = { has_country_flag = ZAZ_portal_fields_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 24 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -25
+				tooltip = ZAZ_portal_spend_25_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_fields
+				value = 25
+				tooltip = ZAZ_portal_fields_25_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# ===== Beams: investments =====
+	ZAZ_portal_beams_invest_5 = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 7
+		visible = {
+			has_country_flag = ZAZ_portal_focus_beams
+			NOT = { has_country_flag = ZAZ_portal_beams_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 4 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -5
+				tooltip = ZAZ_portal_spend_5_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_beams
+				value = 5
+				tooltip = ZAZ_portal_beams_5_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_beams_invest_10 = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 14
+		visible = {
+			has_country_flag = ZAZ_portal_focus_beams
+			NOT = { has_country_flag = ZAZ_portal_beams_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 9 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -10
+				tooltip = ZAZ_portal_spend_10_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_beams
+				value = 10
+				tooltip = ZAZ_portal_beams_10_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_beams_invest_15 = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 21
+		visible = {
+			has_country_flag = ZAZ_portal_focus_beams
+			NOT = { has_country_flag = ZAZ_portal_beams_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 14 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -15
+				tooltip = ZAZ_portal_spend_15_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_beams
+				value = 15
+				tooltip = ZAZ_portal_beams_15_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_beams_invest_20 = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 28
+		visible = {
+			has_country_flag = ZAZ_portal_focus_beams
+			NOT = { has_country_flag = ZAZ_portal_beams_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 19 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -20
+				tooltip = ZAZ_portal_spend_20_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_beams
+				value = 20
+				tooltip = ZAZ_portal_beams_20_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_portal_beams_invest_25 = {
+		icon = decision_generic_operation
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 35
+		visible = {
+			has_country_flag = ZAZ_portal_focus_beams
+			NOT = { has_country_flag = ZAZ_portal_beams_done }
+		}
+		available = {
+			check_variable = { ZAZ_procuration > 24 }
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = ZAZ_procuration
+				value = -25
+				tooltip = ZAZ_portal_spend_25_tt
+			}
+			add_to_variable = {
+				var = ZAZ_portal_beams
+				value = 25
+				tooltip = ZAZ_portal_beams_25_tt
+			}
+			ZAZ_portalna_update = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_proc_op_lapaz = {
+		icon = decision_generic_operation
+		cost = 50
+		days_remove = 28
+		fire_only_once = no
+		days_re_enable = 90
+		state_target = yes
+		targets = { 302 }
+		on_map_mode = map_and_decisions_view
+		ai_will_do = { factor = 1 }
+		visible = {
+			has_country_flag = ZAZ_portalna_active
+			NOT = { has_country_flag = ZAZ_portalna_complete }
+		}
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_proc_op_lapaz_tt
+			hidden_effect = {
+				ZAZ_proc_update_chances = yes
+				set_variable = { ZAZ_proc_op_last = 302 }
+				ZAZ_proc_d100 = yes
+				if = {
+					limit = { check_variable = { proc_roll < ZAZ_proc_op_chance_302 } }
+					set_variable = { ZAZ_proc_op_last_gain = ZAZ_proc_op_reward_302 }
+					add_to_variable = { var = ZAZ_procuration value = ZAZ_proc_op_reward_302 tooltip = ZAZ_proc_op_gain_tt }
+					country_event = { id = portalna_event.6 }
+				}
+				else = {
+					add_to_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_proc_op_salvage_tt }
+					add_stability = -0.02
+					country_event = { id = portalna_event.7 }
+				}
+			}
+		}
+	}
+
+	ZAZ_proc_op_natal = {
+		icon = decision_generic_operation
+		cost = 50
+		days_remove = 28
+		fire_only_once = no
+		days_re_enable = 90
+		state_target = yes
+		targets = { state = 719 }
+		on_map_mode = map_and_decisions_view
+		ai_will_do = { factor = 1 }
+		visible = {
+			has_country_flag = ZAZ_portalna_active
+			NOT = { has_country_flag = ZAZ_portalna_complete }
+		}
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_proc_op_natal_tt
+			hidden_effect = {
+				ZAZ_proc_update_chances = yes
+				set_variable = { ZAZ_proc_op_last = 719 }
+				ZAZ_proc_d100 = yes
+				if = {
+					limit = { check_variable = { proc_roll < ZAZ_proc_op_chance_719 } }
+					set_variable = { ZAZ_proc_op_last_gain = ZAZ_proc_op_reward_719 }
+					add_to_variable = { var = ZAZ_procuration value = ZAZ_proc_op_reward_719 tooltip = ZAZ_proc_op_gain_tt }
+					country_event = { id = portalna_event.6 }
+				}
+				else = {
+					add_to_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_proc_op_salvage_tt }
+					add_stability = -0.02
+					country_event = { id = portalna_event.7 }
+				}
+			}
+		}
+	}
+
+	ZAZ_proc_op_orissa = {
+		icon = decision_generic_operation
+		cost = 50
+		days_remove = 28
+		fire_only_once = no
+		days_re_enable = 90
+		state_target = yes
+		targets = { state = 426 }
+		on_map_mode = map_and_decisions_view
+		ai_will_do = { factor = 1 }
+		visible = {
+			has_country_flag = ZAZ_portalna_active
+			NOT = { has_country_flag = ZAZ_portalna_complete }
+		}
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_proc_op_orissa_tt
+			hidden_effect = {
+				ZAZ_proc_update_chances = yes
+				set_variable = { ZAZ_proc_op_last = 426 }
+				ZAZ_proc_d100 = yes
+				if = {
+					limit = { check_variable = { proc_roll < ZAZ_proc_op_chance_426 } }
+					set_variable = { ZAZ_proc_op_last_gain = ZAZ_proc_op_reward_426 }
+					add_to_variable = { var = ZAZ_procuration value = ZAZ_proc_op_reward_426 tooltip = ZAZ_proc_op_gain_tt }
+					country_event = { id = portalna_event.6 }
+				}
+				else = {
+					add_to_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_proc_op_salvage_tt }
+					add_stability = -0.02
+					country_event = { id = portalna_event.7 }
+				}
+			}
+		}
+	}
+
+	ZAZ_proc_op_guangzhou = {
+		icon = decision_generic_operation
+		cost = 50
+		days_remove = 28
+		fire_only_once = no
+		days_re_enable = 90
+		state_target = yes
+		targets = { state = 592 }
+		on_map_mode = map_and_decisions_view
+		ai_will_do = { factor = 1 }
+		visible = {
+			has_country_flag = ZAZ_portalna_active
+			NOT = { has_country_flag = ZAZ_portalna_complete }
+		}
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_proc_op_guangzhou_tt
+			hidden_effect = {
+				ZAZ_proc_update_chances = yes
+				set_variable = { ZAZ_proc_op_last = 592 }
+				ZAZ_proc_d100 = yes
+				if = {
+					limit = { check_variable = { proc_roll < ZAZ_proc_op_chance_592 } }
+					set_variable = { ZAZ_proc_op_last_gain = ZAZ_proc_op_reward_592 }
+					add_to_variable = { var = ZAZ_procuration value = ZAZ_proc_op_reward_592 tooltip = ZAZ_proc_op_gain_tt }
+					country_event = { id = portalna_event.6 }
+				}
+				else = {
+					add_to_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_proc_op_salvage_tt }
+					add_stability = -0.02
+					country_event = { id = portalna_event.7 }
+				}
+			}
+		}
+	}
+
+	ZAZ_epac_experiment = {
+		icon = decision_generic_operation
+		cost = 35
+		days_remove = 28
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = ZAZ_portalna_active
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_epac_unlocked }
+		}
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_epac_experiment_tt
+			hidden_effect = { ZAZ_epac_try = yes }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_epac_convert = {
+		icon = decision_generic_operation
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = ZAZ_epac_unlocked
+			has_country_flag = ZAZ_enkephalin_active
+		}
+		available = {
+			check_variable = { ZAZ_enk > 19 }
+		}
+		complete_effect = {
+			custom_effect_tooltip = ZAZ_epac_convert_tt
+			country_event = { id = portalna_event.10 } 
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
 ZAZ_kaleidoscope_category = {
 
 ZAZ_mark_of_apotheosis = {
@@ -5,14 +3995,115 @@ ZAZ_mark_of_apotheosis = {
 	allowed = { original_tag = ZAZ }
 	visible = { has_country_flag = ZAZ_kaleidoscope_dc_active }
 	available = {
-		check_variable = { ZAZ_kaleidoscope_fragments = 100 }
+		check_variable = { ZAZ_kaleidoscope_fragments > 100 }
+		has_completed_focus = ZAZ_future_finality
 	}
-	cost = 50
-	days_remove = 60
+	cost = 150
 	fire_only_once = yes
  
 	complete_effect = {
+		country_event = { id = futurist_event.999 }
 		add_ideas = ZAZ_kaleidoscope
+		clr_country_flag = ZAZ_kaleidoscope_dc_active
+		}
+	}
+ZAZ_encroachment_decision = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_about_us
+		}
+	available = {
+	}
+	cost = 30
+	days_remove = 45
+	fire_only_once = no
+	days_re_enable = 50
+	modifier = {
+		monthly_population = -0.2
+		production_speed_buildings_factor = -0.05
+		industrial_capacity_factory = -0.05
+		weekly_manpower = -500
+		drift_defence_factor = 0.25
+	}
+	complete_effect = {
+		add_stability = -0.05
+		}
+	remove_effect = {
+			add_stability = 0.1
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 1
+					tooltip = ZAZ_kaleidoscope_fragment_1_tt
+				}
+					add_to_variable = {
+						var = ZAZ_maelstrom_potency
+						value = -1
+						tooltip = ZAZ_maelstrom_potency_less1_tt
+					}
+		}
+	}
+ZAZ_overwork_artists = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_hieroglyphic
+		}
+	available = {
+	}
+	cost = 25
+	days_remove = 45
+	fire_only_once = no
+	days_re_enable = 50
+	modifier = {
+		monthly_population = -0.1
+		political_power_gain = -0.15
+		drift_defence_factor = -0.1
+		research_speed_factor = -0.15
+	}
+	complete_effect = {
+		add_stability = -0.1
+		}
+	remove_effect = {
+			add_stability = 0.125
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 2
+					tooltip = ZAZ_kaleidoscope_fragment_2_tt
+				}
+		}
+	}
+ZAZ_conquer_nature = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_everywhere
+		}
+	available = {
+	}
+	cost = 30
+	days_remove = 60
+	fire_only_once = no
+	days_re_enable = 50
+	modifier = {
+		monthly_population = -0.15
+		production_speed_buildings_factor = -0.15
+		weekly_manpower = -100
+		global_building_slots_factor = -0.15
+	}
+	complete_effect = {
+		add_stability = -0.05
+		}
+	remove_effect = {
+			add_stability = 0.075
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 1
+					tooltip = ZAZ_kaleidoscope_fragment_1_tt
+				}
 		}
 	}
 ZAZ_riknul = {
@@ -24,11 +4115,11 @@ ZAZ_riknul = {
 		}
 	available = {
 	}
-	cost = 50
-	days_remove = 25
+	cost = 100
+	days_remove = 30
 	fire_only_once = yes
  
-	complete_effect = {
+	remove_effect = {
 		add_stability = 0.05
 		add_war_support = 0.05
 		set_province_name = {
@@ -41,6 +4132,7 @@ ZAZ_riknul = {
 			}
 			1070 = {
 				set_state_name = "Rik Nul"
+				increase_state_category = yes
 			}
 				add_to_variable = {
 					var = ZAZ_kaleidoscope_fragments
@@ -48,6 +4140,199 @@ ZAZ_riknul = {
 					tooltip = ZAZ_kaleidoscope_fragment_1_tt
 				}
 			country_event = { id = futurist_event.1 }
+		}
+	}
+ZAZ_dynamogorod = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_aeiou
+		}
+	available = {
+	}
+	cost = 40
+	days_remove = 30
+	fire_only_once = yes
+ 
+	remove_effect = {
+		add_war_support = 0.05
+		set_province_name = {
+			id = 418
+			name = "Dynamogorod"
+			}
+			set_victory_points = {
+				province = 418
+				value = 50
+			}
+			221 = {
+				set_state_name = "Dynamogorod"
+				increase_state_category = yes
+			}
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 1
+					tooltip = ZAZ_kaleidoscope_fragment_1_tt
+				}
+			country_event = { id = futurist_event.2 }
+		}
+	}
+ZAZ_electropolis = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_aeiou
+		}
+	available = {
+	}
+	cost = 50
+	days_remove = 30
+	fire_only_once = yes
+ 
+	remove_effect = {
+		add_stability = 0.05
+		add_war_support = 0.05
+		set_province_name = {
+			id = 11437
+			name = "Electropolis"
+			}
+			set_victory_points = {
+				province = 11437
+				value = 50
+			}
+			225 = {
+				set_state_name = "Electropolis"
+				increase_state_category = yes
+			}
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 1
+					tooltip = ZAZ_kaleidoscope_fragment_1_tt
+				}
+			country_event = { id = futurist_event.3 }
+		}
+	}
+ZAZ_marinettigrad = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_aeiou
+		}
+	available = {
+	}
+	cost = 50
+	days_remove = 30
+	fire_only_once = yes
+ 
+	remove_effect = {
+		add_stability = 0.05
+		add_war_support = 0.05
+		set_province_name = {
+			id = 418
+			name = "Marinettigrad"
+			}
+			set_victory_points = {
+				province = 418
+				value = 50
+			}
+			221 = {
+				set_state_name = "Marinettigrad"
+				increase_state_category = yes
+			}
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 1
+					tooltip = ZAZ_kaleidoscope_fragment_1_tt
+				}
+			country_event = { id = futurist_event.4 }
+		}
+	}
+ZAZ_nationwide_festivals = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_prometheus
+		}
+	available = {
+	}
+	cost = 40
+	days_remove = 60
+	fire_only_once = no
+	days_re_enable = 70
+ 
+	remove_effect = {
+		}
+	}
+ZAZ_spur_cultural_acceleration = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_hieroglyphic
+		}
+	available = {
+	}
+	cost = 50
+	days_remove = 30
+	fire_only_once = yes
+ 
+	remove_effect = {
+	
+		}
+	}
+ZAZ_excavate_the_underworld = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_everywhere
+		}
+	available = {
+	}
+	cost = 75
+	days_remove = 30
+	fire_only_once = yes
+ 
+	remove_effect = {
+	
+		}
+	}
+ZAZ_quaternary_sector = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_hieroglyphic
+		}
+	available = {
+	}
+	cost = 50
+	days_remove = 30
+	fire_only_once = yes
+ 
+	remove_effect = {
+	
+		}
+	}
+ZAZ_accelerate_urbanization = {
+	icon = GFX_decision_ZAZ_faction_military
+	allowed = { original_tag = ZAZ }
+	visible = { 
+		has_country_flag = ZAZ_kaleidoscope_dc_active 
+		has_completed_focus = ZAZ_hieroglyphic
+		}
+	available = {
+	}
+	cost = 50
+	days_remove = 30
+	fire_only_once = no
+	days_re_enable = 75
+ 
+	remove_effect = {
+	
 		}
 	}
 }

@@ -1,7 +1,7 @@
 spriteTypes = {
 	spriteType = {
-		name = "poland_triumphant_event_image"
-		texturefile = "gfx/event_pictures/news_event_pnrg_002.dds"
+		name = "GFX_report_event_hollow"
+		texturefile = "gfx/event_pictures/ZAZ_hollow.png"
 	}	
 	
 	spriteType = {

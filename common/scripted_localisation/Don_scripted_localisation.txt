@@ -659,3 +659,276 @@ defined_text = {
 	}
 	text = { localization_key = ZAZ_kal_99 }
 }
+
+defined_text = {
+	name = GetQliphoth
+	text = { trigger = { check_variable = { ZAZ_qliphoth < 34 } } localization_key = ZAZ_qli_low_txt }
+	text = { trigger = { check_variable = { ZAZ_qliphoth < 67 } } localization_key = ZAZ_qli_mid_txt }
+	text = { localization_key = ZAZ_qli_high_txt }
+}
+defined_text = {
+	name = GetLobStaff
+	text = { trigger = { check_variable = { ZAZ_lob_staff < 34 } } localization_key = ZAZ_staff_low_txt }
+	text = { trigger = { check_variable = { ZAZ_lob_staff < 67 } } localization_key = ZAZ_staff_mid_txt }
+	text = { localization_key = ZAZ_staff_high_txt }
+}
+defined_text = {
+	name = GetLobLastBreach
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 1 } } localization_key = ZAZ_abn_onesin_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 2 } } localization_key = ZAZ_abn_fairy_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 3 } } localization_key = ZAZ_abn_punbird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 4 } } localization_key = ZAZ_abn_oldlady_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 5 } } localization_key = ZAZ_abn_letters_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 6 } } localization_key = ZAZ_abn_butterflies_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 7 } } localization_key = ZAZ_abn_coats_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 8 } } localization_key = ZAZ_abn_teddy_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 9 } } localization_key = ZAZ_abn_snowqueen_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 10 } } localization_key = ZAZ_abn_freischutz_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 11 } } localization_key = ZAZ_abn_choir_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 12 } } localization_key = ZAZ_abn_bigbird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 13 } } localization_key = ZAZ_abn_judgebird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 14 } } localization_key = ZAZ_abn_snowwhite_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 15 } } localization_key = ZAZ_abn_queen_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 16 } } localization_key = ZAZ_abn_nothing_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 17 } } localization_key = ZAZ_abn_bluestar_name }
+	text = { localization_key = ZAZ_abn_unknown_name }
+}
+defined_text = {
+	name = GetLobLastEgo
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 1 } } localization_key = ZAZ_abn_onesin_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 2 } } localization_key = ZAZ_abn_fairy_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 3 } } localization_key = ZAZ_abn_punbird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 4 } } localization_key = ZAZ_abn_oldlady_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 5 } } localization_key = ZAZ_abn_letters_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 6 } } localization_key = ZAZ_abn_butterflies_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 7 } } localization_key = ZAZ_abn_coats_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 8 } } localization_key = ZAZ_abn_teddy_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 9 } } localization_key = ZAZ_abn_snowqueen_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 10 } } localization_key = ZAZ_abn_freischutz_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 11 } } localization_key = ZAZ_abn_choir_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 12 } } localization_key = ZAZ_abn_bigbird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 13 } } localization_key = ZAZ_abn_judgebird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 14 } } localization_key = ZAZ_abn_snowwhite_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 15 } } localization_key = ZAZ_abn_queen_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 16 } } localization_key = ZAZ_abn_nothing_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 17 } } localization_key = ZAZ_abn_bluestar_name }
+	text = { localization_key = ZAZ_abn_unknown_name }
+}
+defined_text = {
+	name = GetLobLastWing
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 1 } } localization_key = ZAZ_lob_wing_containment_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 2 } } localization_key = ZAZ_lob_wing_records_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 3 } } localization_key = ZAZ_lob_wing_training_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 4 } } localization_key = ZAZ_lob_wing_safety_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 5 } } localization_key = ZAZ_lob_wing_extraction_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 6 } } localization_key = ZAZ_lob_wing_central_name }
+	text = { localization_key = ZAZ_lob_wing_containment_name }
+}
+defined_text = {
+	name = GetLobNextWing
+	text = { trigger = { check_variable = { ZAZ_lob_facilities = 1 } } localization_key = ZAZ_lob_next_records_txt }
+	text = { trigger = { check_variable = { ZAZ_lob_facilities = 2 } } localization_key = ZAZ_lob_next_training_txt }
+	text = { trigger = { check_variable = { ZAZ_lob_facilities = 3 } } localization_key = ZAZ_lob_next_safety_txt }
+	text = { trigger = { check_variable = { ZAZ_lob_facilities = 4 } } localization_key = ZAZ_lob_next_extraction_txt }
+	text = { trigger = { check_variable = { ZAZ_lob_facilities = 5 } } localization_key = ZAZ_lob_next_central_txt }
+	text = { localization_key = ZAZ_lob_next_done_txt }
+}
+
+defined_text = {
+	name = GetSobVirulence
+	text = {
+		trigger = { check_variable = { ZAZ_sob_virulence < 30 } }
+		localization_key = ZAZ_sob_vir_low_txt
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_sob_virulence < 60 } }
+		localization_key = ZAZ_sob_vir_mid_txt
+	}
+	text = { localization_key = ZAZ_sob_vir_high_txt }
+}
+
+defined_text = {
+	name = GetSobTemperance
+	text = {
+		trigger = { check_variable = { ZAZ_sob_temperance < 34 } }
+		localization_key = ZAZ_sob_tem_low_txt
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_sob_temperance < 67 } }
+		localization_key = ZAZ_sob_tem_mid_txt
+	}
+	text = { localization_key = ZAZ_sob_tem_high_txt }
+}
+
+defined_text = {
+	name = GetSobPotency
+	text = {
+		trigger = { check_variable = { ZAZ_sob_potency < 4 } }
+		localization_key = ZAZ_sob_pot_low_txt
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_sob_potency < 8 } }
+		localization_key = ZAZ_sob_pot_mid_txt
+	}
+	text = { localization_key = ZAZ_sob_pot_high_txt }
+}
+
+defined_text = {
+	name = GetSobLunacyTrend
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 1 } }
+		localization_key = ZAZ_lunacy_trend_1_name
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 2 } }
+		localization_key = ZAZ_lunacy_trend_2_name
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 3 } }
+		localization_key = ZAZ_lunacy_trend_3_name
+	}
+	text = { localization_key = ZAZ_lunacy_trend_none_name }
+}
+
+defined_text = {
+	name = GetSobLunacyDesc
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 1 } }
+		localization_key = ZAZ_lunacy_trend_1_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 2 } }
+		localization_key = ZAZ_lunacy_trend_2_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 3 } }
+		localization_key = ZAZ_lunacy_trend_3_desc
+	}
+	text = { localization_key = ZAZ_lunacy_trend_none_desc }
+}
+
+defined_text = {
+	name = GetMinistryFocus
+	text = {
+		trigger = { check_variable = { ZAZ_institutions_established = 1 } }
+		localization_key = ZAZ_established_inst_1_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_institutions_established = 2 } }
+		localization_key = ZAZ_established_inst_2_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_institutions_established = 3 } }
+		localization_key = ZAZ_established_inst_3_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_institutions_established = 4 } }
+		localization_key = ZAZ_established_inst_4_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_institutions_established = 5 } }
+		localization_key = ZAZ_established_inst_5_desc
+	}
+	text = { localization_key = ZAZ_established_inst_0_desc }
+}
+
+defined_text = {
+	name = GetInst_mss
+	text = { trigger = { has_country_flag = ZAZ_inst_mss_active } localization_key = ZAZ_inst_mss_on_txt }
+	text = { localization_key = ZAZ_inst_mss_off_txt }
+}
+defined_text = {
+	name = GetInst_sixeyes
+	text = { trigger = { has_country_flag = ZAZ_inst_sixeyes_active } localization_key = ZAZ_inst_sixeyes_on_txt }
+	text = { localization_key = ZAZ_inst_sixeyes_off_txt }
+}
+defined_text = {
+	name = GetInst_mid
+	text = { trigger = { has_country_flag = ZAZ_inst_mid_active } localization_key = ZAZ_inst_mid_on_txt }
+	text = { localization_key = ZAZ_inst_mid_off_txt }
+}
+defined_text = {
+	name = GetInst_gaze
+	text = { trigger = { has_country_flag = ZAZ_inst_gaze_active } localization_key = ZAZ_inst_gaze_on_txt }
+	text = { localization_key = ZAZ_inst_gaze_off_txt }
+}
+defined_text = {
+	name = GetInst_laev
+	text = { trigger = { has_country_flag = ZAZ_inst_laev_active } localization_key = ZAZ_inst_laev_on_txt }
+	text = { localization_key = ZAZ_inst_laev_off_txt }
+}
+
+# common/scripted_localisation/
+defined_text = {
+	name = GetYakPasPhase
+	text = { trigger = { check_variable = { YAK_pas_phase = 1 } } localization_key = YAK_pas_phase_name_1 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 2 } } localization_key = YAK_pas_phase_name_2 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 3 } } localization_key = YAK_pas_phase_name_3 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 4 } } localization_key = YAK_pas_phase_name_4 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 5 } } localization_key = YAK_pas_phase_name_5 }
+	text = { localization_key = YAK_pas_phase_name_2 }
+}
+defined_text = {
+	name = GetYakPasPhaseDesc
+	text = { trigger = { check_variable = { YAK_pas_phase = 1 } } localization_key = YAK_pas_phase_desc_1 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 2 } } localization_key = YAK_pas_phase_desc_2 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 3 } } localization_key = YAK_pas_phase_desc_3 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 4 } } localization_key = YAK_pas_phase_desc_4 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 5 } } localization_key = YAK_pas_phase_desc_5 }
+	text = { localization_key = YAK_pas_phase_desc_2 }
+}
+defined_text = {
+	name = GetYakPasIdeal
+	text = { trigger = { check_variable = { YAK_pas_ideal = 1 } } localization_key = YAK_pas_ideal_name_1 }
+	text = { trigger = { check_variable = { YAK_pas_ideal = 2 } } localization_key = YAK_pas_ideal_name_2 }
+	text = { trigger = { check_variable = { YAK_pas_ideal = 3 } } localization_key = YAK_pas_ideal_name_3 }
+	text = { localization_key = YAK_pas_ideal_name_1 }
+}
+defined_text = {
+	name = GetYakPasFever
+	text = { trigger = { check_variable = { YAK_pas_phase = 5 } } localization_key = YAK_pas_fever_on }
+	text = { localization_key = YAK_pas_fever_off }
+}
+defined_text = {
+	name = GetYakPasBroken
+	text = { trigger = { has_country_flag = YAK_pas_broken } localization_key = YAK_pas_broken_on }
+	text = { localization_key = YAK_pas_broken_off }
+}
+defined_text = {
+	name = GetYakEcoName
+	text = { trigger = { check_variable = { YAK_eco_level = 0 } } localization_key = YAK_eco_name_0 }
+	text = { trigger = { check_variable = { YAK_eco_level = 1 } } localization_key = YAK_eco_name_1 }
+	text = { trigger = { check_variable = { YAK_eco_level = 2 } } localization_key = YAK_eco_name_2 }
+	text = { trigger = { check_variable = { YAK_eco_level = 3 } } localization_key = YAK_eco_name_3 }
+	text = { trigger = { check_variable = { YAK_eco_level = 4 } } localization_key = YAK_eco_name_4 }
+	text = { trigger = { check_variable = { YAK_eco_level = 5 } } localization_key = YAK_eco_name_5 }
+	text = { localization_key = YAK_eco_name_0 }
+}
+defined_text = {
+	name = GetYakMilName
+	text = { trigger = { check_variable = { YAK_mil_level = 0 } } localization_key = YAK_mil_name_0 }
+	text = { trigger = { check_variable = { YAK_mil_level = 1 } } localization_key = YAK_mil_name_1 }
+	text = { trigger = { check_variable = { YAK_mil_level = 2 } } localization_key = YAK_mil_name_2 }
+	text = { trigger = { check_variable = { YAK_mil_level = 3 } } localization_key = YAK_mil_name_3 }
+	text = { trigger = { check_variable = { YAK_mil_level = 4 } } localization_key = YAK_mil_name_4 }
+	text = { trigger = { check_variable = { YAK_mil_level = 5 } } localization_key = YAK_mil_name_5 }
+	text = { localization_key = YAK_mil_name_0 }
+}
+defined_text = {
+	name = GetYakEcoNext
+	text = { trigger = { check_variable = { YAK_eco_points < 10 } } localization_key = YAK_next_10_txt }
+	text = { trigger = { check_variable = { YAK_eco_points < 20 } } localization_key = YAK_next_20_txt }
+	text = { trigger = { check_variable = { YAK_eco_points < 30 } } localization_key = YAK_next_30_txt }
+	text = { trigger = { check_variable = { YAK_eco_points < 40 } } localization_key = YAK_next_40_txt }
+	text = { trigger = { check_variable = { YAK_eco_points < 50 } } localization_key = YAK_next_50_txt }
+	text = { localization_key = YAK_next_max_txt }
+}
+defined_text = {
+	name = GetYakMilNext
+	text = { trigger = { check_variable = { YAK_mil_points < 10 } } localization_key = YAK_next_10_txt }
+	text = { trigger = { check_variable = { YAK_mil_points < 20 } } localization_key = YAK_next_20_txt }
+	text = { trigger = { check_variable = { YAK_mil_points < 30 } } localization_key = YAK_next_30_txt }
+	text = { trigger = { check_variable = { YAK_mil_points < 40 } } localization_key = YAK_next_40_txt }
+	text = { trigger = { check_variable = { YAK_mil_points < 50 } } localization_key = YAK_next_50_txt }
+	text = { localization_key = YAK_next_max_txt }
+}

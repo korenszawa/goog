@@ -37,19 +37,6 @@ TFA_medieval_state_idea = {
         coordination_bonus  = TFA_coordination_bonus
         drift_defence_factor  = TFA_drift_defence_factor
 }
-####################################################################
-# MANSION OF OLD CARDS - Factional support systems for ZAZ
-# Path in mod: common/dynamic_modifiers/ZAZ_mansion_factions.txt
-#
-# Support scale: 0-100, midpoint 50.
-#   > 50 = faction is pleased -> positive modifiers
-#   < 50 = faction is slighted -> negative modifiers
-# Each faction's 3 modifier lines read a single scaled variable
-# ZAZ_<faction>_mod = (support - 50) / 500
-#   support 100 -> +0.10 (+10%)   support 0 -> -0.10 (-10%)
-# Divisor 500 is the tuning knob. Split into per-line variables if
-# a single modifier needs its own magnitude.
-####################################################################
 
 ZAZ_factionalist_modifiers = {
 	enable = { has_country_flag = ZAZ_mansion_active }
@@ -68,7 +55,85 @@ ZAZ_factionalist_modifiers = {
 	army_experience_gain_factor = ZAZ_futurist_mod
 	air_experience_gain_factor = ZAZ_futurist_mod
 }
+ZAZ_maelstroms_maestro = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_pp_unstable_government
 
+	stability_factor = ZAZ_mael_stability_factor
+	war_support_factor = ZAZ_mael_war_support_factor
+	political_power_factor = ZAZ_mael_political_power_factor
+	party_popularity_stability_factor = ZAZ_mael_party_popularity_stability_factor
+	drift_defence_factor = ZAZ_mael_drift_defence_factor
+	stability_weekly_factor = ZAZ_mael_stability_weekly_factor
+	war_support_weekly_factor = ZAZ_mael_war_support_weekly_factor
+	opinion_gain_monthly_factor = ZAZ_mael_opinion_gain_monthly_factor
+	trade_opinion_factor = ZAZ_mael_trade_opinion_factor
+	enemy_justify_war_goal_time = ZAZ_mael_enemy_justify_war_goal_time
+	faction_trade_opinion_factor = ZAZ_mael_faction_trade_opinion_factor
+	send_volunteer_factor = ZAZ_mael_send_volunteer_factor
+	industrial_capacity_factory = ZAZ_mael_industrial_capacity_factory
+	industrial_capacity_dockyard = ZAZ_mael_industrial_capacity_dockyard
+	production_speed_buildings_factor = ZAZ_mael_production_speed_buildings_factor
+	production_factory_efficiency_gain_factor = ZAZ_mael_production_factory_efficiency_gain_factor
+	production_factory_max_efficiency_factor = ZAZ_mael_production_factory_max_efficiency_factor
+	production_factory_start_efficiency_factor = ZAZ_mael_production_factory_start_efficiency_factor
+	line_change_production_efficiency_factor = ZAZ_mael_line_change_production_efficiency_factor
+	local_resources_factor = ZAZ_mael_local_resources_factor
+	research_speed_factor = ZAZ_mael_research_speed_factor
+	monthly_population = ZAZ_mael_monthly_population
+	industry_repair_factor = ZAZ_mael_industry_repair_factor
+	industry_free_repair_factor = ZAZ_mael_industry_free_repair_factor
+	production_oil_factor = ZAZ_mael_production_oil_factor
+	license_production_speed = ZAZ_mael_license_production_speed
+	equipment_conversion_speed = ZAZ_mael_equipment_conversion_speed
+	equipment_capture_factor = ZAZ_mael_equipment_capture_factor
+	nuclear_production_factor = ZAZ_mael_nuclear_production_factor
+	special_project_speed_factor = ZAZ_mael_special_project_speed_factor
+	research_sharing_per_country_bonus_factor = ZAZ_mael_research_sharing_per_country_bonus_factor
+	base_fuel_gain_factor = ZAZ_mael_base_fuel_gain_factor
+	fuel_gain_factor = ZAZ_mael_fuel_gain_factor
+	fuel_gain_factor_from_states = ZAZ_mael_fuel_gain_factor_from_states
+	max_fuel_factor = ZAZ_mael_max_fuel_factor
+	army_fuel_capacity_factor = ZAZ_mael_army_fuel_capacity_factor
+	supply_factor = ZAZ_mael_supply_factor
+	static_anti_air_damage_factor = ZAZ_mael_static_anti_air_damage_factor
+	army_org_factor = ZAZ_mael_army_org_factor
+	army_morale_factor = ZAZ_mael_army_morale_factor
+	army_attack_factor = ZAZ_mael_army_attack_factor
+	army_defence_factor = ZAZ_mael_army_defence_factor
+	army_speed_factor = ZAZ_mael_army_speed_factor
+
+	consumer_goods_factor = ZAZ_mael_consumer_goods_factor
+	production_lack_of_resource_penalty_factor = ZAZ_mael_production_lack_of_resource_penalty_factor
+	conversion_cost_civ_to_mil_factor = ZAZ_mael_conversion_cost_civ_to_mil_factor
+	factory_energy_consumption = ZAZ_mael_factory_energy_consumption
+	supply_consumption_factor = ZAZ_mael_supply_consumption_factor
+	attrition = ZAZ_mael_attrition
+	winter_attrition_factor = ZAZ_mael_winter_attrition_factor
+	heat_attrition_factor = ZAZ_mael_heat_attrition_factor
+	truck_attrition_factor = ZAZ_mael_truck_attrition_factor
+	naval_attrition = ZAZ_mael_naval_attrition
+	army_fuel_consumption_factor = ZAZ_mael_army_fuel_consumption_factor
+	air_fuel_consumption_factor = ZAZ_mael_air_fuel_consumption_factor
+	navy_fuel_consumption_factor = ZAZ_mael_navy_fuel_consumption_factor
+	justify_war_goal_time = ZAZ_mael_justify_war_goal_time
+	justify_war_goal_when_in_major_war_time = ZAZ_mael_justify_war_goal_when_in_major_war_time
+	guarantee_cost = ZAZ_mael_guarantee_cost
+	embargo_cost_factor = ZAZ_mael_embargo_cost_factor
+	improve_relations_maintain_cost_factor = ZAZ_mael_improve_relations_maintain_cost_factor
+	political_advisor_cost_factor = ZAZ_mael_political_advisor_cost_factor
+	unit_leader_as_advisor_cp_cost_factor = ZAZ_mael_unit_leader_as_advisor_cp_cost_factor
+	equipment_upgrade_xp_cost = ZAZ_mael_equipment_upgrade_xp_cost
+	license_purchase_cost = ZAZ_mael_license_purchase_cost
+	industry_air_damage_factor = ZAZ_mael_industry_air_damage_factor
+	generate_wargoal_tension = ZAZ_mael_generate_wargoal_tension
+	join_faction_tension = ZAZ_mael_join_faction_tension
+	guarantee_tension = ZAZ_mael_guarantee_tension
+	lend_lease_tension = ZAZ_mael_lend_lease_tension
+	civil_war_involvement_tension = ZAZ_mael_civil_war_involvement_tension
+	send_volunteers_tension = ZAZ_mael_send_volunteers_tension
+	embargo_threshold_factor = ZAZ_mael_embargo_threshold_factor
+}
 ZAZ_balticgerman_resurgence = { #state modifier
 	enable = { always = yes}
 	icon = GFX_modifiers_GER_socialist_movement
@@ -1174,3 +1239,81 @@ DON_zazu_oversight_pressure = {
     political_power_factor = DON_susp_pp
     stability_factor = DON_susp_stab
 }
+ZAZ_sobornist_revolution = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_pp_unstable_government
+
+	# Virulence
+	war_support_factor = ZAZ_sob_ws
+	conscription_factor = ZAZ_sob_conscript
+	# Temperance (and low Virulence for stability)
+	stability_factor = ZAZ_sob_stab
+	resistance_activity = ZAZ_sob_resist
+	opinion_gain_monthly_factor = ZAZ_sob_opinion
+	# Severance
+	army_morale_factor = ZAZ_sob_morale
+	political_power_factor = ZAZ_sob_pp
+	research_speed_factor = ZAZ_sob_research
+}
+ZAZ_enkephalin_facility = {
+	enable = { always = yes }
+	icon = GFX_idea_zaz_decimated_industry
+
+	research_speed_factor = ZAZ_lob_research
+	political_power_factor = ZAZ_lob_pp
+	war_support_factor = ZAZ_lob_ws
+	stability_factor = ZAZ_lob_stab
+	production_speed_buildings_factor = ZAZ_lob_construct
+	industrial_capacity_factory = ZAZ_lob_factory
+	army_morale_factor = ZAZ_lob_morale
+	conscription_factor = ZAZ_lob_conscript
+}
+
+ZAZ_spinning_web = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_spy_coup
+
+	stability_factor = ZAZ_web_stab
+	war_support_factor = ZAZ_web_ws
+	production_speed_buildings_factor = ZAZ_web_construct
+	consumer_goods_factor = ZAZ_web_consumer
+	research_speed_factor = ZAZ_web_research
+	decryption_factor = ZAZ_web_decrypt
+	political_power_factor = ZAZ_web_pp
+}
+ZAZ_canon_drain = {
+	icon = GFX_idea_generic_economic_crisis
+	consumer_goods_factor = 0.05
+	production_speed_buildings_factor = -0.10
+}
+ZAZ_canon_discredit = {
+	icon = GFX_idea_generic_research_slowdown
+	research_speed_factor = -0.10
+}
+ZAZ_canon_unrest = {
+	icon = GFX_idea_generic_civil_unrest
+	stability_factor = -0.08
+	war_support_factor = -0.05
+}
+ZAZ_canon_decapitated = {
+	icon = GFX_idea_generic_political_turmoil
+	political_power_factor = -0.25
+	stability_factor = -0.05
+}
+YAK_passionarity = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_economic_crisis    
+ 
+	army_morale_factor = YAK_pas_morale
+	war_support_factor = YAK_pas_ws
+	conscription_factor = YAK_pas_consc
+	army_attack_factor = YAK_pas_attack
+	army_org_factor = YAK_pas_org
+	production_speed_buildings_factor = YAK_pas_build
+	industrial_capacity_factory = YAK_pas_factory
+	political_power_factor = YAK_pas_pp
+	stability_factor = YAK_pas_stab
+	production_factory_max_efficiency_factor = YAK_pas_maxeff
+	consumer_goods_factor = YAK_pas_consumer
+}
+ 

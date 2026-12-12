@@ -1,0 +1,88 @@
+# Hollow category description. Stage 0 on activation, then +1 every 182 days up to 3
+defined_text = {
+	name = GetHollowText
+	text = {
+		trigger = { check_variable = { global.ZAZ_hollow_stage = 3 } }
+		localization_key = ZAZ_hollow_stage3_txt
+	}
+	text = {
+		trigger = { check_variable = { global.ZAZ_hollow_stage = 2 } }
+		localization_key = ZAZ_hollow_stage2_txt
+	}
+	text = {
+		trigger = { check_variable = { global.ZAZ_hollow_stage = 1 } }
+		localization_key = ZAZ_hollow_stage1_txt
+	}
+	text = {
+		localization_key = ZAZ_hollow_stage0_txt
+	}
+}
+defined_text = {
+	name = GetPortalFrame
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_frame_done }
+		localization_key = ZAZ_portal_frame_done_txt
+	}
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_frame }
+		localization_key = ZAZ_portal_frame_focus_txt
+	}
+	text = {
+		localization_key = ZAZ_portal_frame_idle_txt
+	}
+}
+defined_text = {
+	name = GetPortalFields
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_fields_done }
+		localization_key = ZAZ_portal_fields_done_txt
+	}
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_fields }
+		localization_key = ZAZ_portal_fields_focus_txt
+	}
+	text = {
+		localization_key = ZAZ_portal_fields_idle_txt
+	}
+}
+defined_text = {
+	name = GetPortalBeams
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_beams_done }
+		localization_key = ZAZ_portal_beams_done_txt
+	}
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_beams }
+		localization_key = ZAZ_portal_beams_focus_txt
+	}
+	text = {
+		localization_key = ZAZ_portal_beams_idle_txt
+	}
+}
+defined_text = {
+	name = GetPortalFocus
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_frame }
+		localization_key = ZAZ_portal_focus_frame_txt
+	}
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_fields }
+		localization_key = ZAZ_portal_focus_fields_txt
+	}
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_beams }
+		localization_key = ZAZ_portal_focus_beams_txt
+	}
+	text = {
+		localization_key = ZAZ_portal_focus_none_txt
+	}
+}
+
+# name of the last Procuration Operation target (for portalna_event.6 and .7)
+defined_text = {
+	name = GetProcOpState
+	text = { trigger = { check_variable = { ZAZ_proc_op_last = 302 } } localization_key = ZAZ_proc_state_302 }
+	text = { trigger = { check_variable = { ZAZ_proc_op_last = 719 } } localization_key = ZAZ_proc_state_719 }
+	text = { trigger = { check_variable = { ZAZ_proc_op_last = 426 } } localization_key = ZAZ_proc_state_426 }
+	text = { localization_key = ZAZ_proc_state_592 }
+}

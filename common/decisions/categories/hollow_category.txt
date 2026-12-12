@@ -1,0 +1,7 @@
+ZAZ_hollow_category = {
+	priority = 99
+	visible_when_empty = yes
+	visible = {
+		has_global_flag = ZAZ_hollow_active
+	}
+}

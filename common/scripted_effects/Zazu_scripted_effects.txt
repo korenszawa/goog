@@ -26,6 +26,1285 @@ KUB_united_opposition_decays = {
 		}
 	}
 }
+
+
+ZAZ_zazukraine_initiate = {
+
+			ZAZ = {
+				white_peace = SOV
+				set_country_flag = ZAZ_zazukraine_formed
+				set_variable = { var = UKR_mod_arms value = -0.1 }
+				set_variable = { var = UKR_mod_starteff value = -0.05 }
+				set_variable = { var = UKR_mod_consc value = 0.05 }
+				set_variable = { var = UKR_mod_convert value = -0.1 }
+				set_variable = { var = UKR_mod_bunker value = 0.1 }
+				
+				set_variable = { var = UKR_gs_maxplan value = -0.05 }
+				set_variable = { var = UKR_gs_planspeed value = -0.05 }
+				set_variable = { var = UKR_gs_cp value = 0.1 }
+				set_variable = { var = UKR_gs_supply value = 0.1 }
+				set_variable = { var = UKR_gs_decrypt value = 0.1 }
+				set_variable = { var = UKR_gs_org value = -0.05 }
+				
+				set_variable = { var = UKR_af_atk value = -0.05 }
+				set_variable = { var = UKR_af_def value = -0.05 }
+				set_variable = { var = UKR_af_morale value = 0.05 }
+				set_variable = { var = UKR_af_atkcore value = 0.1 }
+				set_variable = { var = UKR_af_defcore value = 0.1 }
+				set_variable = { var = UKR_af_train value = 0.15 }
+				set_variable = { var = UKR_af_xp value = -0.1 }
+				
+				set_variable = { var = UKR_sof_cap value = -0.1 }
+				set_variable = { var = UKR_sof_oos value = -0.1 }
+				set_variable = { var = UKR_sof_paradrop value = -0.15 }
+				set_variable = { var = UKR_sof_terrain value = -0.05 }
+			}
+			UKR = {
+				white_peace = SOV
+			}
+			BLR = {
+				white_peace = SOV
+			}
+			TAT = {
+				white_peace = SOV
+			}
+			BSK = {
+				white_peace = SOV
+			}
+			ARM = {
+				white_peace = SOV
+			}
+			BYA = {
+				white_peace = SOV
+			}
+			ZAZ = {
+			}
+			766 = {
+				remove_core_of = UKR
+			}
+			73 = {
+				remove_core_of = UKR
+			}
+			80 = {
+				remove_core_of = UKR
+			}
+			97 = {
+				remove_core_of = BLR
+			}
+			SOV = {
+				dismantle_faction = yes
+			}
+			release = BLR
+			release = UKR
+			release = TAT
+			release = ARM
+			release = BYA
+			release = BSK
+			release = ALT
+			release = KAR
+			release = MEL
+			release = CHU
+			release = KOM
+			release = UDM
+			release = DAG
+			release = YAK
+			release = FER
+			release = KHA
+			release = GEO
+			release = AZR
+			release = FIN
+			release = ROM
+			DAG = {
+				add_ideas = DAG_emirate
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			BYA = {
+				add_ideas = BYA_resources
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			ALT = {
+				add_ideas = ALT_pale_horse
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			KAR = {
+				add_ideas = KAR_freedom
+				add_ideas = KAR_pro_finland
+				load_focus_tree = generic_focus
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			AZR = {
+				add_ideas = AZR_exploited
+				add_ideas = AZR_whispers
+				add_ideas = AZR_baron_without_oil
+				add_ideas = AZR_low_army_loyalty
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			ARM = {
+				add_ideas = ARM_military_state
+				add_ideas = ARM_expel_the_turk
+				add_ideas = ARM_survival
+				add_ideas = ARM_weak_economy
+				add_ideas = limited_conscription
+				add_ideas = low_economic_mobilisation
+				load_focus_tree = armenia_postwar_focus
+				add_popularity = {
+					ideology = fascism
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = fascism
+					elections_allowed = no
+				}
+			}
+			TAT = {
+				add_to_variable = { TAT_consumergoods = 0.2 }
+				add_to_variable = { TAT_production_factory_max_efficiency_factor = 0.05 }
+				add_to_variable = { TAT_production_factory_efficiency_gain_factor = -0.05 }
+				add_to_variable = { TAT_production_factory_start_efficiency_factor = 0.05 }
+				add_to_variable = { TAT_line_change_production_efficiency_factor = -0.1 }
+				add_to_variable = { TAT_industrial_capacity_factory = -0.2 }
+				add_to_variable = { TAT_production_lack_of_resource_penalty_factor = 0.15 }
+				add_to_variable = { TAT_buildspeed = -0.15 }
+				add_to_variable = { TAT_monthly_population = -0.1 }
+				add_dynamic_modifier = { modifier = TAT_reorganization }
+				load_focus_tree = tatarstan_wins
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = DAG
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = GEO
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = AZR
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = KAR
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = ALT
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = UDM
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = CHU
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = MEL
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = ARM
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = TAT
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = BSK
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = BYA
+					end_wars = yes
+				}
+			}
+			KAR = {
+				transfer_state = 213
+			}
+			213 = {
+				add_core_of = KAR
+			}
+			CHU = {
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.2
+				}
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = no
+				}
+			}
+			ZAZ = {
+				set_autonomy = {
+					target = CHU
+					autonomous_state = autonomy_dominion
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+			UDM = {
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.2
+				}
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = no
+				}
+			}
+			ZAZ = {
+				set_autonomy = {
+					target = UDM
+					autonomous_state = autonomy_dominion
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+			MEL = {
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.2
+				}
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = no
+				}
+			}
+			ZAZ = {
+				set_autonomy = {
+					target = MEL
+					autonomous_state = autonomy_dominion
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+			TAT = {
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.2
+				}
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = no
+				}
+			}
+			ZAZ = {
+				set_autonomy = {
+					target = TAT
+					autonomous_state = autonomy_dominion
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+			BSK = {
+				add_ideas = BSK_south_ural
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.2
+				}
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = no
+				}
+			}
+			ZAZ = {
+				set_autonomy = {
+					target = BSK
+					autonomous_state = autonomy_dominion
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+			UKR = {
+				every_owned_state = {
+					add_core_of = ZAZ
+				}
+			}
+			ZAZ = {
+				annex_country = { target = UKR transfer_troops = yes }
+			}
+			if = {
+				limit = {
+					ZAZ = { owns_state = 202 }
+				}
+				ZAZ = {
+					set_capital = {
+						state = 202
+						remember_old_capital = no
+					}
+				}
+			}
+			ZAZ = {
+				transfer_state = 137
+			}
+			137 = {
+				add_core_of = ZAZ
+			}
+
+			###NOVGOROD DISTRICT###
+			OVO = {
+				transfer_state = 195
+				transfer_state = 208
+				transfer_state = 263
+				transfer_state = 264
+				transfer_state = 244
+				transfer_state = 209
+				transfer_state = 210
+				transfer_state = 246
+				transfer_state = 247
+				load_focus_tree = generic_focus
+				add_ideas = OVO_ruin
+				set_cosmetic_tag = OVO_novgorod
+				every_owned_state = {
+					add_core_of = OVO
+				}
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = OVO
+					end_wars = yes
+				}
+			}
+
+			###RASPBERRY UKRAINE###
+			DON = {
+				transfer_state = 218
+				transfer_state = 234
+				transfer_state = 235
+				transfer_state = 238
+				transfer_state = 245
+				transfer_state = 1048
+				transfer_state = 1066
+				transfer_state = 1067
+				set_cosmetic_tag = DON_pink
+				add_ideas = DON_tripartite_deadlock
+				add_ideas = DON_postwar_devastation
+				add_ideas = DON_zazu_oversight
+				add_ideas = DON_blood_debt
+				add_ideas = DON_ukrainian_wave
+				add_ideas = DON_cossack_host_reformed
+				add_ideas = disarmed_nation
+				add_ideas = limited_exports
+				set_variable = { var = DON_ukrainian_influence value = 33 }
+				set_variable = { var = DON_russian_influence value = 33 }
+				set_variable = { var = DON_cossack_influence value = 33 }
+				set_variable = { var = DON_ukrainian_loyalty value = 33 }
+				set_variable = { var = DON_russian_loyalty value = 33 }
+				set_variable = { var = DON_cossack_loyalty value = 33 }
+				set_variable = { var = DON_ukrainian_hawkishness value = 33 }
+				set_variable = { var = DON_russian_hawkishness value = 33 }
+				set_variable = { var = DON_cossack_hawkishness value = 33 }
+				set_variable = { var = DON_council_power value = 75 }
+				add_dynamic_modifier = { modifier = DON_tripartite_status }
+				load_focus_tree = donkuban_focus
+				every_owned_state = {
+					add_core_of = DON
+				}
+				set_popularities = {
+					democratic = 1
+					neutrality = 93
+					fascism = 1
+					communism = 5
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+				set_party_name = {
+					ideology = neutrality
+					long_name = "Tripartite Council - Interim Administration"
+					name = "Tripartite Council"
+				}
+				set_party_name = {
+					ideology = democratic
+					long_name = "Second Kuban Military Council"
+					name = "KMC"
+				}
+				set_party_name = {
+					ideology = communism
+					long_name = "Soviet Remnants"
+					name = "Soviets"
+				}
+				set_party_name = {
+					ideology = fascism
+					long_name = "Resistance of the Almighty Don"
+					name = "DR"
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = DON
+					end_wars = yes
+				}
+			}
+
+			ZAZ = {
+				transfer_state = 240
+			}
+			240 = {
+				add_core_of = ZAZ
+			}
+			KBK = {
+				transfer_state = 220
+				transfer_state = 224
+				transfer_state = 222
+				transfer_state = 223
+				transfer_state = 205
+				transfer_state = 242
+				transfer_state = 243
+				transfer_state = 351
+				transfer_state = 400
+				transfer_state = 252
+				transfer_state = 219
+				transfer_state = 254
+				transfer_state = 255
+				transfer_state = 260
+				transfer_state = 248
+				transfer_state = 253
+				transfer_state = 257
+				transfer_state = 258
+				transfer_state = 1025
+				set_cosmetic_tag = KBK_moscow
+				add_country_leader_role = {
+					character = KBK_rigby2
+					promote_leader = yes
+					country_leader = {
+						expire = "1965.1.1"
+						ideology = moderatism
+						traits = {
+							man_of_the_nation
+						}
+					}
+				}
+				every_owned_state = {
+					remove_building = {
+						type = infrastructure
+						level = 1
+					}
+				}
+				add_to_variable = { KBK_consumer_goods_factor = 0.6 }
+				add_to_variable = { KBK_monthly_population = -0.25 }
+				add_to_variable = { KBK_industrial_capacity_factory = -0.25 }
+				add_to_variable = { KBK_buildspeed = -0.6 }
+				add_to_variable = { KBK_local_resources = -0.25 }
+				add_to_variable = { KBK_st = -0.50 }
+				add_to_variable = { KBK_production_factory_max_efficiency_factor = -0.4 }
+				add_to_variable = { KBK_local_factory_sabotage = 0.1 }
+				add_to_variable = { KBK_required_garrison_factor = 0.15 }
+				add_to_variable = { KBK_resistance_activity = 0.15 }
+				add_to_variable = { KBK_resistance_target = 0.3 }
+				add_to_variable = { KBK_supply_consumption_factor = 0.25 }
+				add_to_variable = { KBK_root_out_resistance_effectiveness_factor = -0.2 }
+				add_to_variable = { KBK_war_support_factor = -0.50 }
+				add_to_variable = { KBK_local_manpower = -0.2 }
+				add_to_variable = { KBK_political_power_gain = -0.25 }
+				add_to_variable = { KBK_initiative_factor = -0.1 }
+				add_to_variable = { KBK_experience_loss_factor = 0.25 }
+				add_to_variable = { KBK_army_org_factor = -0.25 }
+				add_to_variable = { KBK_attrition = 0.3 }
+				add_to_variable = { KBK_army_defence_factor = -0.20 }
+				add_to_variable = { KBK_army_attack_factor = -0.20 }
+				add_to_variable = { KBK_army_speed_factor = -0.20 }
+				add_to_variable = { KBK_training_time_army_factor = 1 }
+				add_to_variable = { KBK_experience_gain_army_factor = -0.5 }
+				add_to_variable = { KBK_army_fuel_consumption_factor = 0.5 }
+				add_dynamic_modifier = { modifier = KBK_between_abyss_and_hell }
+				add_dynamic_modifier = { modifier = KBK_debt }
+				add_dynamic_modifier = { modifier = KBK_the_crumbling_pillars }
+				add_dynamic_modifier = { modifier = KBK_indefensible_self_defense_force }
+				load_focus_tree = kbk_postwar_focus
+				inherit_technology = ZAZ
+				set_popularities = {
+					democratic = 12
+					neutrality = 49
+					communism = 36
+					fascism = 3
+				}
+				set_party_name = {
+					ideology = neutrality
+					long_name = "Rigby's Reconstruction Authority"
+					name = RRA
+				}
+				set_party_name = {
+					ideology = communism
+					long_name = "Communist Resistance"
+					name = Resistance
+				}
+				set_party_name = {
+					ideology = democratic
+					long_name = "Democratic Resistance"
+					name = Resistance
+				}
+				set_party_name = {
+					ideology = fascism
+					long_name = "Liberal Democratic Party of Muscovy"
+					name = LDPM
+				}
+				every_owned_state = {
+					add_resistance = 30
+				}
+				219 = {
+					add_core_of = KBK
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			KBK = {
+				division_template = {
+					name = "Muscovy Self Defense Forces"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+					support = {
+					}
+				}
+			}
+			219 = {
+				create_unit = {
+					division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
+					owner = KBK
+					count = 2
+				}
+			}
+			257 = {
+				create_unit = {
+					division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
+					owner = KBK
+					count = 1
+				}
+			}
+			252 = {
+				create_unit = {
+					division = "division_template = \"Muscovy Self Defense Forces\" start_experience_factor = 0.3 start_equipment_factor = 0.2"
+					owner = KBK
+					count = 1
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = KBK
+					end_wars = yes
+				}
+			}
+
+			###YELLOW UKRAINE###
+			KAL = {
+				transfer_state = 237
+				transfer_state = 217
+				transfer_state = 236
+				transfer_state = 265
+				transfer_state = 829
+				transfer_state = 239
+				transfer_state = 401
+				transfer_state = 250
+				transfer_state = 251
+				set_cosmetic_tag = KAL_yellow
+				add_ideas = KAL_volga
+				load_focus_tree = yellow_focus
+				set_capital = {
+					state = 239
+					remember_old_capital = no
+				}
+				every_owned_state = {
+					add_core_of = KAL
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = KAL
+					end_wars = yes
+				}
+			}
+
+			###CAUCASUS DISTRICT###
+			CIN = {
+				transfer_state = 821
+				transfer_state = 828
+				transfer_state = 834
+				transfer_state = 827
+				transfer_state = 233
+				transfer_state = 1043
+				transfer_state = 232
+				transfer_state = 1023
+				set_cosmetic_tag = CIN_district
+				add_ideas = CIN_melting
+				every_owned_state = {
+					add_core_of = CIN
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = CIN
+					end_wars = yes
+				}
+			}
+
+			###NORTHERN ZONE###
+			KOM = {
+				transfer_state = 880
+				transfer_state = 879
+				transfer_state = 214
+				transfer_state = 825
+				set_cosmetic_tag = KOM_north
+				add_ideas = KOM_arctic
+				load_focus_tree = generic_focus
+				set_capital = {
+					state = 214
+					remember_old_capital = no
+				}
+				every_owned_state = {
+					add_core_of = KOM
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = KOM
+					end_wars = yes
+				}
+			}
+
+			###URAL ZONE###
+			TAY = {
+				transfer_state = 398
+				transfer_state = 573
+				transfer_state = 653
+				transfer_state = 580
+				transfer_state = 579
+				transfer_state = 581
+				set_cosmetic_tag = TAY_ural
+				add_ideas = TAY_duty
+				every_owned_state = {
+					add_core_of = TAY
+				}
+				set_capital = {
+					state = 653
+					remember_old_capital = no
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = TAY
+					end_wars = yes
+				}
+			}
+
+			###GREY UKRAINE###
+			YAM = {
+				transfer_state = 572
+				transfer_state = 582
+				transfer_state = 583
+				transfer_state = 590
+				transfer_state = 882
+				transfer_state = 571
+				transfer_state = 403
+				set_cosmetic_tag = YAM_grey
+				add_ideas = YAM_middle
+				load_focus_tree = generic_focus
+				every_owned_state = {
+					add_core_of = YAM
+				}
+				set_capital = {
+					state = 571
+					remember_old_capital = no
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = YAM
+					end_wars = yes
+				}
+			}
+
+			###SIBERIA FEDERATION###
+			KHA = {
+				transfer_state = 568
+				transfer_state = 567
+				transfer_state = 566
+				transfer_state = 565
+				transfer_state = 575
+				transfer_state = 576
+				transfer_state = 878
+				transfer_state = 570
+				transfer_state = 578
+				transfer_state = 516
+				transfer_state = 577
+				transfer_state = 824
+				add_ideas = KHA_many
+				set_cosmetic_tag = KHA_siberia
+				every_owned_state = {
+					add_core_of = KHA
+				}
+				set_capital = {
+					state = 570
+					remember_old_capital = no
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = KHA
+					end_wars = yes
+				}
+			}
+
+			###YAKUT DISTRICT###
+			YAK = {
+				transfer_state = 562
+				transfer_state = 874
+				transfer_state = 637
+				transfer_state = 822
+				transfer_state = 875
+				set_cosmetic_tag = YAK_sakha
+				add_ideas = YAK_nothing
+				every_owned_state = {
+					add_core_of = YAK
+				}
+				inherit_technology = ZAZ
+			}
+			ZAZ = {
+				puppet = {
+					target = YAK
+					end_wars = yes
+				}
+			}
+
+			###GREEN UKRAINE###
+			FER = {
+				set_cosmetic_tag = FER_green_ukraine
+				add_ideas = FER_amur
+				set_capital = {
+					state = 408
+					remember_old_capital = no
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = FER
+					end_wars = yes
+				}
+			}
+
+			###RIGA FREE CITY###
+			EST = {
+				transfer_state = 808
+				transfer_state = 1019
+				set_cosmetic_tag = EST_riga
+				add_ideas = EST_city
+				every_owned_state = {
+					add_core_of = EST
+				}
+				load_focus_tree = generic_focus
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = EST
+					end_wars = yes
+				}
+			}
+
+			###BALTIC UNION###
+			LAT = {
+				transfer_state = 810
+				transfer_state = 12
+				transfer_state = 1017
+				transfer_state = 1018
+				transfer_state = 191
+				transfer_state = 13
+				transfer_state = 813
+				transfer_state = 812
+				transfer_state = 811
+				transfer_state = 809
+				transfer_state = 190
+				transfer_state = 815
+				transfer_state = 189
+				transfer_state = 784
+				transfer_state = 11
+				transfer_state = 814
+				transfer_state = 188
+				set_cosmetic_tag = LAT_balticzone
+				add_ideas = LAT_forest
+				every_owned_state = {
+					add_core_of = LAT
+				}
+				load_focus_tree = generic_focus
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = LAT
+					end_wars = yes
+				}
+			}
+
+			###CENTRAL ASIA###
+			KAZ = {
+				transfer_state = 406
+				transfer_state = 407
+				transfer_state = 652
+				transfer_state = 402
+				transfer_state = 587
+				transfer_state = 404
+				transfer_state = 881
+				transfer_state = 589
+				transfer_state = 588
+				transfer_state = 586
+				add_ideas = KAZ_reckoning
+				load_focus_tree = generic_focus
+				every_owned_state = {
+					add_core_of = KAZ
+				}
+			}
+			KKP = {
+				transfer_state = 823
+				transfer_state = 831
+				add_ideas = TMS_chaos
+			}
+			KHI = {
+				transfer_state = 832
+				add_ideas = TMS_chaos
+			}
+			TMS = {
+				transfer_state = 584
+				add_ideas = TMS_chaos
+			}
+			BUK = {
+				transfer_state = 830
+				add_ideas = TMS_chaos
+			}
+			UZB = {
+				transfer_state = 585
+				transfer_state = 405
+				add_ideas = TMS_chaos
+			}
+			TAJ = {
+				transfer_state = 742
+				add_ideas = TMS_chaos
+			}
+			KYR = {
+				transfer_state = 732
+				add_ideas = TMS_chaos
+			}
+			ZAZ = {
+				load_focus_tree = zazu_ukraine_focus
+				add_to_variable = { ZAZ_re_army_org_factor = -0.5 }
+				add_to_variable = { ZAZ_re_army_strength_factor = -0.5 }
+				add_to_variable = { ZAZ_re_army_morale_factor = -0.5 }
+				add_to_variable = { ZAZ_re_army_org_regain = -0.5 }
+				add_to_variable = { ZAZ_resistance_activity = 0.25 }
+				add_to_variable = { ZAZ_occupation_conscription_factor = -0.25 }
+				add_to_variable = { ZAZ_occupation_weekly_manpower = -1000 }
+				add_to_variable = { ZAZ_re_consumer_goods_factor = 0.5 }
+				add_to_variable = { ZAZ_re_production_lack_of_resource_penalty_factor = 0.25 }
+				add_to_variable = { ZAZ_re_industrial_capacity_dockyard = -0.25 }
+				add_to_variable = { ZAZ_re_industrial_capacity_factory = -0.25 }
+				add_to_variable = { ZAZ_re_production_factory_efficiency_gain_factor = -0.15 }
+				add_to_variable = { ZAZ_re_production_factory_max_efficiency_factor = -0.175 }
+				add_to_variable = { ZAZ_re_production_factory_start_efficiency_factor = -0.2 }
+				add_to_variable = { ZAZ_re_line_change_production_efficiency_factor = -0.125 }
+				add_dynamic_modifier = { modifier = ZAZ_reorganizing_army }
+				add_dynamic_modifier = { modifier = ZAZ_occupation_burden }
+				add_dynamic_modifier = { modifier = ZAZ_transitioning_economy }
+				if = { limit = { has_dynamic_modifier = { modifier = ZAZ_army_spirit } } remove_dynamic_modifier = { modifier = ZAZ_army_spirit } }
+				if = { limit = { has_dynamic_modifier = { modifier = ZAZ_airforce_spirit } } remove_dynamic_modifier = { modifier = ZAZ_airforce_spirit } }
+				country_event = { id = zazu_event.23 }
+				add_ideas = ZAZ_all_eyes_on_zazu
+			}
+			set_province_name = {
+				id = 3151
+				name = "Petliurask"
+			}
+			set_province_name = {
+				id = 3529
+				name = "Vynnychenkograd"
+			}
+			set_province_name = {
+				id = 6474
+				name = "Donetsk"
+			}
+			BLR = {
+				remove_ideas = {
+					UKR_for_freedom2
+					UKR_to_the_last
+				}
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.4
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+			}
+			TMS = {
+				division_template = {
+					name = "Central Asian Infantry"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+					}
+				}
+			}
+			UZB = {
+				division_template = {
+					name = "Central Asian Infantry"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+					}
+				}
+			}
+			KYR = {
+				division_template = {
+					name = "Central Asian Infantry"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+					}
+				}
+			}
+			TAJ = {
+				division_template = {
+					name = "Central Asian Infantry"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+					}
+				}
+			}
+			BUK = {
+				division_template = {
+					name = "Central Asian Infantry"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+					}
+				}
+			}
+			KKP = {
+				division_template = {
+					name = "Central Asian Infantry"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+					}
+				}
+			}
+			KHI = {
+				division_template = {
+					name = "Central Asian Infantry"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+					}
+				}
+			}
+			584 = {
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = TMS
+					count = 4
+				}
+			}
+			831 = {
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = KKP
+					count = 4
+				}
+			}
+			830 = {
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = BUK
+					count = 4
+				}
+			}
+			832 = {
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = KHI
+					count = 4
+				}
+			}
+			405 = {
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = UZB
+					count = 5
+				}
+			}
+			585 = {
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = UZB
+					count = 5
+				}
+			}
+			742 = {
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = TAJ
+					count = 4
+				}
+			}
+			732 = {
+				create_unit = {
+					division = "division_template = \"Central Asian Infantry\" start_experience_factor = 0.2 start_equipment_factor = 1"
+					owner = KYR
+					count = 4
+				}
+			}
+			TMS = {
+				puppet = {
+					target = KKP
+					end_wars = no
+				}
+			}
+			TMS = {
+				set_autonomy = {
+					target = KKP
+					autonomous_state = autonomy_dominion
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+			BUK = {
+				puppet = {
+					target = KHI
+					end_wars = no
+				}
+			}
+			BUK = {
+				set_autonomy = {
+					target = KHI
+					autonomous_state = autonomy_dominion
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+			TMS = {
+				create_faction = "Republican Front"
+				set_politics = {
+					ruling_party = democratic
+				}
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.2
+				}
+			}
+			KKP = {
+				set_politics = {
+					ruling_party = democratic
+				}
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.2
+				}
+			}
+			BUK = {
+				create_faction = "Jadidist Front"
+				set_politics = {
+					ruling_party = neutrality
+				}
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.2
+				}
+			}
+			KHI = {
+				set_politics = {
+					ruling_party = neutrality
+				}
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.2
+				}
+			}
+			UZB = {
+				create_faction = "Reclamation Front"
+				set_politics = {
+					ruling_party = fascism
+				}
+				add_popularity = {
+					ideology = fascism
+					popularity = 0.2
+				}
+			}
+			TAJ = {
+				create_faction = "Confederal Front"
+				set_politics = {
+					ruling_party = neutrality
+				}
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.2
+				}
+			}
+			KYR = {
+				create_faction = "People's Front"
+				set_politics = {
+					ruling_party = communism
+				}
+				add_popularity = {
+					ideology = communism
+					popularity = 0.2
+				}
+			}
+		}
+
+
+
 ZAZ_strength_of_UIA = {
 	add_to_variable = {
 		var = ZAZ_ukranian_partisan_strength
@@ -356,4 +1635,2569 @@ ZAZ_initialize_mansion = {
 	add_dynamic_modifier = { modifier = ZAZ_faction_fundamentalist }
 	add_dynamic_modifier = { modifier = ZAZ_faction_futurist }
 }
+
+ZAZ_maestro_recompute = {
+	if = {
+		limit = { check_variable = { ZAZ_maelstrom_potency < 0 } }
+		set_variable = { ZAZ_maelstrom_potency = 0 }
+	}
+	set_variable = { ZAZ_maestro_pos = ZAZ_maelstrom_potency }
+	multiply_variable = { ZAZ_maestro_pos = 0.05 }
+	set_variable = { ZAZ_maestro_neg = ZAZ_maestro_pos }
+	multiply_variable = { ZAZ_maestro_neg = -1 }
+	# display copy for category text: whole-number percentage
+	set_variable = { ZAZ_maestro_pct = ZAZ_maelstrom_potency }
+	multiply_variable = { ZAZ_maestro_pct = 5 }
+}
+
+ZAZ_maestro_init = {
+	if = {
+		limit = { NOT = { has_variable = ZAZ_maelstrom_potency } }
+		set_variable = { ZAZ_maelstrom_potency = 0 }
+	}
+	set_variable = { ZAZ_maestro_pos = 0 }
+	set_variable = { ZAZ_maestro_neg = 0 }
+	set_variable = { ZAZ_maestro_pct = 0 }
+	add_dynamic_modifier = { modifier = ZAZ_maelstroms_maestro }
+	ZAZ_maestro_recompute = yes
+	force_update_dynamic_modifier = yes
+}
+
+ZAZ_sob_apply_trend = {
+	if = {
+		limit = { check_variable = { ZAZ_lunacy_trend = 1 } }   # "The will of progress"
+		set_variable = { ZAZ_sob_trend_sev_weekly = 0.25 }
+		set_variable = { ZAZ_sob_trend_sev_bypass = 0.5 }
+		set_variable = { ZAZ_sob_trend_tem_weekly = -0.2 }      # a reduction, so it never adds to pace
+		set_variable = { ZAZ_sob_trend_tem_bypass = 1 }
+		set_variable = { ZAZ_sob_trend_vir_weekly = 0 }
+		set_variable = { ZAZ_sob_trend_tem_monthly = 0 }
+		set_variable = { ZAZ_sob_trend_vir_monthly = 0 }
+	}
+	if = {
+		limit = { check_variable = { ZAZ_lunacy_trend = 2 } }   # "Enchanted Sacrifice"
+		set_variable = { ZAZ_sob_trend_sev_weekly = 0.4 }
+		set_variable = { ZAZ_sob_trend_sev_bypass = 0.25 }
+		set_variable = { ZAZ_sob_trend_tem_weekly = 0.25 }
+		set_variable = { ZAZ_sob_trend_tem_bypass = 0 }
+		set_variable = { ZAZ_sob_trend_vir_weekly = -1 }
+		set_variable = { ZAZ_sob_trend_tem_monthly = 0 }
+		set_variable = { ZAZ_sob_trend_vir_monthly = 0 }
+	}
+	if = {
+		limit = { check_variable = { ZAZ_lunacy_trend = 3 } }   # "Efflorescence of Empire"
+		set_variable = { ZAZ_sob_trend_sev_weekly = 0.5 }
+		set_variable = { ZAZ_sob_trend_sev_bypass = 0.25 }      # three-quarters of Severance counts toward pace
+		set_variable = { ZAZ_sob_trend_tem_weekly = 0.4 }
+		set_variable = { ZAZ_sob_trend_tem_bypass = 0.5 }       # half of Temperance counts toward pace
+		set_variable = { ZAZ_sob_trend_vir_weekly = 0 }
+		set_variable = { ZAZ_sob_trend_tem_monthly = 0 }
+		set_variable = { ZAZ_sob_trend_vir_monthly = 0 }
+	}
+}
+
+# ---- passive application helpers ------------------------------------------
+# Expects temp vars: sob_amt (change already scaled by potency), sob_byp (pace bypass).
+ZAZ_sob_trend_add_severance = {
+	if = {
+		limit = { check_variable = { sob_amt > 0 } }
+		multiply_temp_variable = { sob_amt = ZAZ_sob_mult }
+		set_temp_variable = { sob_ex = sob_amt }
+		multiply_temp_variable = { sob_ex = sob_byp }
+		add_to_variable = { var = ZAZ_sob_pace_exempt value = sob_ex }
+	}
+	if = {
+		limit = { NOT = { check_variable = { sob_amt = 0 } } }
+		add_to_variable = { var = ZAZ_sob_severance value = sob_amt tooltip = ZAZ_sob_trend_sev_tt }
+	}
+}
+ZAZ_sob_trend_add_temperance = {
+	if = {
+		limit = { check_variable = { sob_amt > 0 } }
+		set_temp_variable = { sob_ex = sob_amt }
+		multiply_temp_variable = { sob_ex = sob_byp }
+		add_to_variable = { var = ZAZ_sob_pace_exempt value = sob_ex }
+	}
+	if = {
+		limit = { NOT = { check_variable = { sob_amt = 0 } } }
+		add_to_variable = { var = ZAZ_sob_temperance value = sob_amt tooltip = ZAZ_sob_trend_tem_tt }
+	}
+}
+
+# Weekly trend tick (call from on_weekly_ZAZ). Every rate is scaled by potency.
+ZAZ_sob_trend_tick_weekly = {
+	set_temp_variable = { sob_v = ZAZ_sob_trend_vir_weekly }
+	multiply_temp_variable = { sob_v = ZAZ_sob_potency_factor }
+	if = {
+		limit = { NOT = { check_variable = { sob_v = 0 } } }
+		add_to_variable = { var = ZAZ_sob_virulence value = sob_v tooltip = ZAZ_sob_trend_vir_tt }
+	}
+	set_temp_variable = { sob_amt = ZAZ_sob_trend_sev_weekly }
+	multiply_temp_variable = { sob_amt = ZAZ_sob_potency_factor }
+	set_temp_variable = { sob_byp = ZAZ_sob_trend_sev_bypass }
+	ZAZ_sob_trend_add_severance = yes
+	set_temp_variable = { sob_amt = ZAZ_sob_trend_tem_weekly }
+	multiply_temp_variable = { sob_amt = ZAZ_sob_potency_factor }
+	set_temp_variable = { sob_byp = ZAZ_sob_trend_tem_bypass }
+	ZAZ_sob_trend_add_temperance = yes
+}
+
+ZAZ_sob_trend_tick_monthly = {
+	set_temp_variable = { sob_v = ZAZ_sob_trend_vir_monthly }
+	multiply_temp_variable = { sob_v = ZAZ_sob_potency_factor }
+	if = {
+		limit = { NOT = { check_variable = { sob_v = 0 } } }
+		add_to_variable = { var = ZAZ_sob_virulence value = sob_v tooltip = ZAZ_sob_trend_vir_tt }
+	}
+	set_temp_variable = { sob_amt = ZAZ_sob_trend_tem_monthly }
+	multiply_temp_variable = { sob_amt = ZAZ_sob_potency_factor }
+	set_temp_variable = { sob_byp = ZAZ_sob_trend_tem_bypass }
+	ZAZ_sob_trend_add_temperance = yes
+}
+
+ZAZ_sob_do_switch = {
+	add_to_variable = { var = ZAZ_sob_potency value = -2 tooltip = ZAZ_sob_potency_switch_tt }
+	clamp_variable = { var = ZAZ_sob_potency min = 0 max = 10 }
+	ZAZ_sob_apply_trend = yes
+	ZAZ_sob_update = yes
+	force_update_dynamic_modifier = yes
+}
+
+ZAZ_sob_monthly_potency = {
+	if = {
+		limit = { check_variable = { ZAZ_sob_pace > ZAZ_sob_threshold } }
+		add_to_variable = { var = ZAZ_sob_potency value = -1 tooltip = ZAZ_sob_potency_down_tt }
+	}
+	else = {
+		if = {
+			limit = { check_variable = { ZAZ_sob_potency < 10 } }
+			add_to_variable = { var = ZAZ_sob_potency value = 1 tooltip = ZAZ_sob_potency_up_tt }
+		}
+	}
+	clamp_variable = { var = ZAZ_sob_potency min = 0 max = 10 }
+}
+
+ZAZ_sobornist_init = {
+	set_country_flag = ZAZ_sobornist_active
+	set_variable = { ZAZ_sob_virulence = 90 }
+	set_variable = { ZAZ_sob_severance = 0 }
+	set_variable = { ZAZ_sob_temperance = 30 }
+	set_variable = { ZAZ_lunacy_trend = 1 }
+	set_variable = { ZAZ_sob_potency = 10 }
+	set_variable = { ZAZ_sob_threshold = 6 }
+	set_variable = { ZAZ_sob_sev_prev = 0 }
+	set_variable = { ZAZ_sob_tem_prev = 30 }
+	set_variable = { ZAZ_sob_pace = 0 }
+	set_variable = { ZAZ_sob_pace_exempt = 0 }
+	set_variable = { ZAZ_sob_mult = 1 }
+	set_variable = { ZAZ_sob_trend_sev_weekly = 0 }
+	set_variable = { ZAZ_sob_trend_tem_weekly = 0 }
+	set_variable = { ZAZ_sob_trend_vir_weekly = 0 }
+	set_variable = { ZAZ_sob_trend_tem_monthly = 0 }
+	set_variable = { ZAZ_sob_trend_vir_monthly = 0 }
+	set_variable = { ZAZ_sob_trend_sev_bypass = 0 }
+	set_variable = { ZAZ_sob_trend_tem_bypass = 0 }
+	set_variable = { ZAZ_sob_trend_sev_eff = 0 }
+	set_variable = { ZAZ_sob_trend_tem_eff = 0 }
+	set_variable = { ZAZ_sob_trend_vir_eff = 0 }
+	set_variable = { ZAZ_sob_potency_factor = 0 }
+	set_variable = { ZAZ_sob_potency_pct = 0 }
+	set_variable = { ZAZ_sob_ws = 0 }
+	set_variable = { ZAZ_sob_conscript = 0 }
+	set_variable = { ZAZ_sob_stab = 0 }
+	set_variable = { ZAZ_sob_resist = 0 }
+	set_variable = { ZAZ_sob_opinion = 0 }
+	set_variable = { ZAZ_sob_morale = 0 }
+	set_variable = { ZAZ_sob_pp = 0 }
+	set_variable = { ZAZ_sob_research = 0 }
+	set_variable = { ZAZ_sob_d_ws = 0 }
+	set_variable = { ZAZ_sob_d_conscript = 0 }
+	set_variable = { ZAZ_sob_d_stab = 0 }
+	set_variable = { ZAZ_sob_d_resist = 0 }
+	set_variable = { ZAZ_sob_d_opinion = 0 }
+	set_variable = { ZAZ_sob_d_morale = 0 }
+	set_variable = { ZAZ_sob_d_pp = 0 }
+	set_variable = { ZAZ_sob_d_research = 0 }
+	ZAZ_sob_apply_trend = yes
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = ZAZ_sobornist_revolution } } }
+		add_dynamic_modifier = { modifier = ZAZ_sobornist_revolution }
+	}
+	ZAZ_sob_update = yes
+	force_update_dynamic_modifier = yes
+}
+
+# Severance gain from a DECISION (counts toward pace in full). Set sob_base first.
+ZAZ_sob_gain_severance = {
+	set_temp_variable = { sob_gain = sob_base }
+	multiply_temp_variable = { sob_gain = ZAZ_sob_mult }
+	add_to_variable = {
+		var = ZAZ_sob_severance
+		value = sob_gain
+		tooltip = ZAZ_sob_sev_up_tt
+	}
+}
+
+# Monthly Virulence drift when the ST pace ran over. Resets the monthly snapshots
+# and the pace-exempt accumulator for the new month.
+ZAZ_sob_monthly_drift = {
+	if = {
+		limit = { check_variable = { ZAZ_sob_pace > ZAZ_sob_threshold } }
+		set_temp_variable = { sob_drift = ZAZ_sob_pace }
+		subtract_from_temp_variable = { sob_drift = ZAZ_sob_threshold }
+		multiply_temp_variable = { sob_drift = -0.8 }
+		if = {
+			limit = { check_variable = { sob_drift < -12 } }
+			set_temp_variable = { sob_drift = -12 }
+		}
+		add_to_variable = {
+			var = ZAZ_sob_virulence
+			value = sob_drift
+			tooltip = ZAZ_sob_drift_tt
+		}
+	}
+	set_variable = { ZAZ_sob_sev_prev = ZAZ_sob_severance }
+	set_variable = { ZAZ_sob_tem_prev = ZAZ_sob_temperance }
+	set_variable = { ZAZ_sob_pace_exempt = 0 }
+}
+
+ZAZ_sob_update = {
+	if = {
+		limit = {
+			has_country_flag = ZAZ_sobornist_active
+			NOT = { has_country_flag = ZAZ_sobornist_ended }
+		}
+		clamp_variable = { var = ZAZ_sob_virulence min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_sob_severance min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_sob_temperance min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_sob_potency min = 0 max = 10 }
+
+		# Lunacy Potency -> efficiency factor (0..1) and percent
+		set_variable = { ZAZ_sob_potency_factor = ZAZ_sob_potency }
+		divide_variable = { ZAZ_sob_potency_factor = 10 }
+		set_variable = { ZAZ_sob_potency_pct = ZAZ_sob_potency }
+		multiply_variable = { ZAZ_sob_potency_pct = 10 }
+
+		# Severance multiplier = 0.5 + Temperance / 100
+		set_variable = { ZAZ_sob_mult = ZAZ_sob_temperance }
+		divide_variable = { ZAZ_sob_mult = 100 }
+		add_to_variable = { var = ZAZ_sob_mult value = 0.5 tooltip = ZAZ_sob_internal_tt }
+
+		# effective weekly trend rates for display (potency-scaled; Severance also x mult)
+		set_variable = { ZAZ_sob_trend_sev_eff = ZAZ_sob_trend_sev_weekly }
+		if = {
+			limit = { check_variable = { ZAZ_sob_trend_sev_eff > 0 } }
+			multiply_variable = { ZAZ_sob_trend_sev_eff = ZAZ_sob_mult }
+		}
+		multiply_variable = { ZAZ_sob_trend_sev_eff = ZAZ_sob_potency_factor }
+		set_variable = { ZAZ_sob_trend_tem_eff = ZAZ_sob_trend_tem_weekly }
+		multiply_variable = { ZAZ_sob_trend_tem_eff = ZAZ_sob_potency_factor }
+		set_variable = { ZAZ_sob_trend_vir_eff = ZAZ_sob_trend_vir_weekly }
+		multiply_variable = { ZAZ_sob_trend_vir_eff = ZAZ_sob_potency_factor }
+
+		# pace this month = positive rises in Severance + Temperance, minus the exempt share
+		set_temp_variable = { sob_d_sev = ZAZ_sob_severance }
+		subtract_from_temp_variable = { sob_d_sev = ZAZ_sob_sev_prev }
+		if = {
+			limit = { check_variable = { sob_d_sev < 0 } }
+			set_temp_variable = { sob_d_sev = 0 }
+		}
+		set_temp_variable = { sob_d_tem = ZAZ_sob_temperance }
+		subtract_from_temp_variable = { sob_d_tem = ZAZ_sob_tem_prev }
+		if = {
+			limit = { check_variable = { sob_d_tem < 0 } }
+			set_temp_variable = { sob_d_tem = 0 }
+		}
+		set_variable = { ZAZ_sob_pace = sob_d_sev }
+		add_to_variable = { var = ZAZ_sob_pace value = sob_d_tem tooltip = ZAZ_sob_internal_tt }
+		subtract_from_variable = { ZAZ_sob_pace = ZAZ_sob_pace_exempt }
+		clamp_variable = { var = ZAZ_sob_pace min = 0 max = 999 }
+
+		# modifier values
+		set_variable = { ZAZ_sob_ws = ZAZ_sob_virulence }
+		multiply_variable = { ZAZ_sob_ws = 0.002 }
+		set_variable = { ZAZ_sob_conscript = ZAZ_sob_virulence }
+		multiply_variable = { ZAZ_sob_conscript = 0.0015 }
+		set_variable = { ZAZ_sob_stab = ZAZ_sob_temperance }
+		multiply_variable = { ZAZ_sob_stab = -0.003 }
+		set_temp_variable = { sob_low_vir = 100 }
+		subtract_from_temp_variable = { sob_low_vir = ZAZ_sob_virulence }
+		multiply_temp_variable = { sob_low_vir = -0.002 }
+		add_to_variable = { var = ZAZ_sob_stab value = sob_low_vir tooltip = ZAZ_sob_internal_tt }
+		set_variable = { ZAZ_sob_resist = ZAZ_sob_temperance }
+		multiply_variable = { ZAZ_sob_resist = 0.003 }
+		set_variable = { ZAZ_sob_opinion = ZAZ_sob_temperance }
+		multiply_variable = { ZAZ_sob_opinion = -0.003 }
+		set_variable = { ZAZ_sob_morale = ZAZ_sob_severance }
+		multiply_variable = { ZAZ_sob_morale = 0.0015 }
+		set_variable = { ZAZ_sob_pp = ZAZ_sob_severance }
+		multiply_variable = { ZAZ_sob_pp = 0.001 }
+		set_variable = { ZAZ_sob_research = ZAZ_sob_severance }
+		multiply_variable = { ZAZ_sob_research = -0.001 }
+		set_variable = { ZAZ_sob_d_ws = ZAZ_sob_ws }
+		multiply_variable = { ZAZ_sob_d_ws = 100 }
+		set_variable = { ZAZ_sob_d_conscript = ZAZ_sob_conscript }
+		multiply_variable = { ZAZ_sob_d_conscript = 100 }
+		set_variable = { ZAZ_sob_d_stab = ZAZ_sob_stab }
+		multiply_variable = { ZAZ_sob_d_stab = 100 }
+		set_variable = { ZAZ_sob_d_resist = ZAZ_sob_resist }
+		multiply_variable = { ZAZ_sob_d_resist = 100 }
+		set_variable = { ZAZ_sob_d_opinion = ZAZ_sob_opinion }
+		multiply_variable = { ZAZ_sob_d_opinion = 100 }
+		set_variable = { ZAZ_sob_d_morale = ZAZ_sob_morale }
+		multiply_variable = { ZAZ_sob_d_morale = 100 }
+		set_variable = { ZAZ_sob_d_pp = ZAZ_sob_pp }
+		multiply_variable = { ZAZ_sob_d_pp = 100 }
+		set_variable = { ZAZ_sob_d_research = ZAZ_sob_research }
+		multiply_variable = { ZAZ_sob_d_research = 100 }
+
+		# end states
+		if = {
+			limit = {
+				check_variable = { ZAZ_sob_severance > 99.9 }
+				NOT = { has_country_flag = ZAZ_sob_severance_complete }
+			}
+			set_country_flag = ZAZ_sob_severance_complete
+			country_event = { id = sobornist_event.1 }
+		}
+		if = {
+			limit = { check_variable = { ZAZ_sob_virulence < 0.5 } }
+			set_country_flag = ZAZ_sobornist_ended
+			country_event = { id = sobornist_event.2 }
+		}
+		force_update_dynamic_modifier = yes
+	}
+		if = {
+			limit = { has_country_flag = ZAZ_sob_family_sponsored }
+			multiply_variable = { ZAZ_sob_mult = 0.85 }
+		}
+}
+
+
+
+ZAZ_lob_open_containment = {
+	set_country_flag = ZAZ_lob_wing_containment
+	add_to_variable = { ZAZ_lob_facilities = 1 }
+	set_country_flag = ZAZ_abn_onesin_contained
+	set_variable = { ZAZ_abn_onesin_understanding = 0 }
+	clr_country_flag = ZAZ_abn_onesin_meltdown
+	clr_country_flag = ZAZ_abn_onesin_breached
+	set_country_flag = ZAZ_abn_fairy_contained
+	set_variable = { ZAZ_abn_fairy_understanding = 0 }
+	clr_country_flag = ZAZ_abn_fairy_meltdown
+	clr_country_flag = ZAZ_abn_fairy_breached
+	set_country_flag = ZAZ_abn_punbird_contained
+	set_variable = { ZAZ_abn_punbird_understanding = 0 }
+	clr_country_flag = ZAZ_abn_punbird_meltdown
+	clr_country_flag = ZAZ_abn_punbird_breached
+}
+
+ZAZ_lob_open_records = {
+	set_country_flag = ZAZ_lob_wing_records
+	add_to_variable = { ZAZ_lob_facilities = 1 }
+	set_country_flag = ZAZ_abn_oldlady_contained
+	set_variable = { ZAZ_abn_oldlady_understanding = 0 }
+	clr_country_flag = ZAZ_abn_oldlady_meltdown
+	clr_country_flag = ZAZ_abn_oldlady_breached
+	set_country_flag = ZAZ_abn_letters_contained
+	set_variable = { ZAZ_abn_letters_understanding = 0 }
+	clr_country_flag = ZAZ_abn_letters_meltdown
+	clr_country_flag = ZAZ_abn_letters_breached
+	set_country_flag = ZAZ_abn_butterflies_contained
+	set_variable = { ZAZ_abn_butterflies_understanding = 0 }
+	clr_country_flag = ZAZ_abn_butterflies_meltdown
+	clr_country_flag = ZAZ_abn_butterflies_breached
+}
+
+ZAZ_lob_open_training = {
+	set_country_flag = ZAZ_lob_wing_training
+	add_to_variable = { ZAZ_lob_facilities = 1 }
+	set_country_flag = ZAZ_abn_coats_contained
+	set_variable = { ZAZ_abn_coats_understanding = 0 }
+	clr_country_flag = ZAZ_abn_coats_meltdown
+	clr_country_flag = ZAZ_abn_coats_breached
+	set_country_flag = ZAZ_abn_teddy_contained
+	set_variable = { ZAZ_abn_teddy_understanding = 0 }
+	clr_country_flag = ZAZ_abn_teddy_meltdown
+	clr_country_flag = ZAZ_abn_teddy_breached
+	set_country_flag = ZAZ_abn_snowqueen_contained
+	set_variable = { ZAZ_abn_snowqueen_understanding = 0 }
+	clr_country_flag = ZAZ_abn_snowqueen_meltdown
+	clr_country_flag = ZAZ_abn_snowqueen_breached
+}
+
+ZAZ_lob_open_safety = {
+	set_country_flag = ZAZ_lob_wing_safety
+	add_to_variable = { ZAZ_lob_facilities = 1 }
+	set_country_flag = ZAZ_abn_freischutz_contained
+	set_variable = { ZAZ_abn_freischutz_understanding = 0 }
+	clr_country_flag = ZAZ_abn_freischutz_meltdown
+	clr_country_flag = ZAZ_abn_freischutz_breached
+	set_country_flag = ZAZ_abn_choir_contained
+	set_variable = { ZAZ_abn_choir_understanding = 0 }
+	clr_country_flag = ZAZ_abn_choir_meltdown
+	clr_country_flag = ZAZ_abn_choir_breached
+	set_country_flag = ZAZ_abn_bigbird_contained
+	set_variable = { ZAZ_abn_bigbird_understanding = 0 }
+	clr_country_flag = ZAZ_abn_bigbird_meltdown
+	clr_country_flag = ZAZ_abn_bigbird_breached
+}
+
+ZAZ_lob_open_extraction = {
+	set_country_flag = ZAZ_lob_wing_extraction
+	add_to_variable = { ZAZ_lob_facilities = 1 }
+	set_country_flag = ZAZ_abn_judgebird_contained
+	set_variable = { ZAZ_abn_judgebird_understanding = 0 }
+	clr_country_flag = ZAZ_abn_judgebird_meltdown
+	clr_country_flag = ZAZ_abn_judgebird_breached
+	set_country_flag = ZAZ_abn_snowwhite_contained
+	set_variable = { ZAZ_abn_snowwhite_understanding = 0 }
+	clr_country_flag = ZAZ_abn_snowwhite_meltdown
+	clr_country_flag = ZAZ_abn_snowwhite_breached
+	set_country_flag = ZAZ_abn_queen_contained
+	set_variable = { ZAZ_abn_queen_understanding = 0 }
+	clr_country_flag = ZAZ_abn_queen_meltdown
+	clr_country_flag = ZAZ_abn_queen_breached
+}
+
+ZAZ_lob_open_central = {
+	set_country_flag = ZAZ_lob_wing_central
+	add_to_variable = { ZAZ_lob_facilities = 1 }
+	set_country_flag = ZAZ_abn_nothing_contained
+	set_variable = { ZAZ_abn_nothing_understanding = 0 }
+	clr_country_flag = ZAZ_abn_nothing_meltdown
+	clr_country_flag = ZAZ_abn_nothing_breached
+	set_country_flag = ZAZ_abn_bluestar_contained
+	set_variable = { ZAZ_abn_bluestar_understanding = 0 }
+	clr_country_flag = ZAZ_abn_bluestar_meltdown
+	clr_country_flag = ZAZ_abn_bluestar_breached
+}
+
+ZAZ_enkephalin_init = {
+	set_country_flag = ZAZ_enkephalin_active
+	set_variable = { ZAZ_enk = 0 }
+	set_variable = { ZAZ_enk_month = 0 }
+	set_variable = { ZAZ_enk_quota = 30 }
+	set_variable = { ZAZ_lob_strikes = 0 }
+	set_variable = { ZAZ_qliphoth = 10 }
+	set_variable = { ZAZ_lob_depth = 1 }
+	set_variable = { ZAZ_lob_staff = 100 }
+	set_variable = { ZAZ_lob_facilities = 0 }
+	set_variable = { ZAZ_lob_u_total = 0 }
+	set_variable = { ZAZ_lob_last_breach = 0 }
+	set_variable = { ZAZ_lob_last_ego = 0 }
+	set_variable = { ZAZ_lob_last_wing = 1 }
+	set_variable = { ZAZ_lob_roll = 0 }
+	set_variable = { ZAZ_lob_last_roll = 0 }
+	set_variable = { ZAZ_lob_last_chance = 0 }
+	set_variable = { ZAZ_lob_last_yield = 0 }
+	clr_country_flag = ZAZ_lob_wing_containment
+	clr_country_flag = ZAZ_lob_wing_records
+	clr_country_flag = ZAZ_lob_wing_training
+	clr_country_flag = ZAZ_lob_wing_safety
+	clr_country_flag = ZAZ_lob_wing_extraction
+	clr_country_flag = ZAZ_lob_wing_central
+	clr_country_flag = ZAZ_abn_onesin_contained
+	clr_country_flag = ZAZ_abn_onesin_meltdown
+	clr_country_flag = ZAZ_abn_onesin_breached
+	set_variable = { ZAZ_abn_onesin_understanding = 0 }
+	clr_country_flag = ZAZ_abn_fairy_contained
+	clr_country_flag = ZAZ_abn_fairy_meltdown
+	clr_country_flag = ZAZ_abn_fairy_breached
+	set_variable = { ZAZ_abn_fairy_understanding = 0 }
+	clr_country_flag = ZAZ_abn_punbird_contained
+	clr_country_flag = ZAZ_abn_punbird_meltdown
+	clr_country_flag = ZAZ_abn_punbird_breached
+	set_variable = { ZAZ_abn_punbird_understanding = 0 }
+	clr_country_flag = ZAZ_abn_oldlady_contained
+	clr_country_flag = ZAZ_abn_oldlady_meltdown
+	clr_country_flag = ZAZ_abn_oldlady_breached
+	set_variable = { ZAZ_abn_oldlady_understanding = 0 }
+	clr_country_flag = ZAZ_abn_letters_contained
+	clr_country_flag = ZAZ_abn_letters_meltdown
+	clr_country_flag = ZAZ_abn_letters_breached
+	set_variable = { ZAZ_abn_letters_understanding = 0 }
+	clr_country_flag = ZAZ_abn_butterflies_contained
+	clr_country_flag = ZAZ_abn_butterflies_meltdown
+	clr_country_flag = ZAZ_abn_butterflies_breached
+	set_variable = { ZAZ_abn_butterflies_understanding = 0 }
+	clr_country_flag = ZAZ_abn_coats_contained
+	clr_country_flag = ZAZ_abn_coats_meltdown
+	clr_country_flag = ZAZ_abn_coats_breached
+	set_variable = { ZAZ_abn_coats_understanding = 0 }
+	clr_country_flag = ZAZ_abn_teddy_contained
+	clr_country_flag = ZAZ_abn_teddy_meltdown
+	clr_country_flag = ZAZ_abn_teddy_breached
+	set_variable = { ZAZ_abn_teddy_understanding = 0 }
+	clr_country_flag = ZAZ_abn_snowqueen_contained
+	clr_country_flag = ZAZ_abn_snowqueen_meltdown
+	clr_country_flag = ZAZ_abn_snowqueen_breached
+	set_variable = { ZAZ_abn_snowqueen_understanding = 0 }
+	clr_country_flag = ZAZ_abn_freischutz_contained
+	clr_country_flag = ZAZ_abn_freischutz_meltdown
+	clr_country_flag = ZAZ_abn_freischutz_breached
+	set_variable = { ZAZ_abn_freischutz_understanding = 0 }
+	clr_country_flag = ZAZ_abn_choir_contained
+	clr_country_flag = ZAZ_abn_choir_meltdown
+	clr_country_flag = ZAZ_abn_choir_breached
+	set_variable = { ZAZ_abn_choir_understanding = 0 }
+	clr_country_flag = ZAZ_abn_bigbird_contained
+	clr_country_flag = ZAZ_abn_bigbird_meltdown
+	clr_country_flag = ZAZ_abn_bigbird_breached
+	set_variable = { ZAZ_abn_bigbird_understanding = 0 }
+	clr_country_flag = ZAZ_abn_judgebird_contained
+	clr_country_flag = ZAZ_abn_judgebird_meltdown
+	clr_country_flag = ZAZ_abn_judgebird_breached
+	set_variable = { ZAZ_abn_judgebird_understanding = 0 }
+	clr_country_flag = ZAZ_abn_snowwhite_contained
+	clr_country_flag = ZAZ_abn_snowwhite_meltdown
+	clr_country_flag = ZAZ_abn_snowwhite_breached
+	set_variable = { ZAZ_abn_snowwhite_understanding = 0 }
+	clr_country_flag = ZAZ_abn_queen_contained
+	clr_country_flag = ZAZ_abn_queen_meltdown
+	clr_country_flag = ZAZ_abn_queen_breached
+	set_variable = { ZAZ_abn_queen_understanding = 0 }
+	clr_country_flag = ZAZ_abn_nothing_contained
+	clr_country_flag = ZAZ_abn_nothing_meltdown
+	clr_country_flag = ZAZ_abn_nothing_breached
+	set_variable = { ZAZ_abn_nothing_understanding = 0 }
+	clr_country_flag = ZAZ_abn_bluestar_contained
+	clr_country_flag = ZAZ_abn_bluestar_meltdown
+	clr_country_flag = ZAZ_abn_bluestar_breached
+	set_variable = { ZAZ_abn_bluestar_understanding = 0 }
+	set_variable = { ZAZ_lob_research = 0 }
+	set_variable = { ZAZ_lob_d_research = 0 }
+	set_variable = { ZAZ_lob_g_research = 0 }
+	set_variable = { ZAZ_lob_pp = 0 }
+	set_variable = { ZAZ_lob_d_pp = 0 }
+	set_variable = { ZAZ_lob_g_pp = 0 }
+	set_variable = { ZAZ_lob_ws = 0 }
+	set_variable = { ZAZ_lob_d_ws = 0 }
+	set_variable = { ZAZ_lob_g_ws = 0 }
+	set_variable = { ZAZ_lob_stab = 0 }
+	set_variable = { ZAZ_lob_d_stab = 0 }
+	set_variable = { ZAZ_lob_g_stab = 0 }
+	set_variable = { ZAZ_lob_construct = 0 }
+	set_variable = { ZAZ_lob_d_construct = 0 }
+	set_variable = { ZAZ_lob_g_construct = 0 }
+	set_variable = { ZAZ_lob_factory = 0 }
+	set_variable = { ZAZ_lob_d_factory = 0 }
+	set_variable = { ZAZ_lob_g_factory = 0 }
+	set_variable = { ZAZ_lob_morale = 0 }
+	set_variable = { ZAZ_lob_d_morale = 0 }
+	set_variable = { ZAZ_lob_g_morale = 0 }
+	set_variable = { ZAZ_lob_conscript = 0 }
+	set_variable = { ZAZ_lob_d_conscript = 0 }
+	set_variable = { ZAZ_lob_g_conscript = 0 }
+	ZAZ_lob_open_containment = yes
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = ZAZ_enkephalin_facility } } }
+		add_dynamic_modifier = { modifier = ZAZ_enkephalin_facility }
+	}
+	ZAZ_lob_update = yes
+	force_update_dynamic_modifier = yes
+}
+
+# ---- uniform roll 0..95 in steps of 5 (random_list, no random keyword) ----
+ZAZ_lob_roll_d20 = {
+	random_list = {
+		1 = { set_variable = { ZAZ_lob_roll = 0 } }
+		1 = { set_variable = { ZAZ_lob_roll = 5 } }
+		1 = { set_variable = { ZAZ_lob_roll = 10 } }
+		1 = { set_variable = { ZAZ_lob_roll = 15 } }
+		1 = { set_variable = { ZAZ_lob_roll = 20 } }
+		1 = { set_variable = { ZAZ_lob_roll = 25 } }
+		1 = { set_variable = { ZAZ_lob_roll = 30 } }
+		1 = { set_variable = { ZAZ_lob_roll = 35 } }
+		1 = { set_variable = { ZAZ_lob_roll = 40 } }
+		1 = { set_variable = { ZAZ_lob_roll = 45 } }
+		1 = { set_variable = { ZAZ_lob_roll = 50 } }
+		1 = { set_variable = { ZAZ_lob_roll = 55 } }
+		1 = { set_variable = { ZAZ_lob_roll = 60 } }
+		1 = { set_variable = { ZAZ_lob_roll = 65 } }
+		1 = { set_variable = { ZAZ_lob_roll = 70 } }
+		1 = { set_variable = { ZAZ_lob_roll = 75 } }
+		1 = { set_variable = { ZAZ_lob_roll = 80 } }
+		1 = { set_variable = { ZAZ_lob_roll = 85 } }
+		1 = { set_variable = { ZAZ_lob_roll = 90 } }
+		1 = { set_variable = { ZAZ_lob_roll = 95 } }
+	}
+}
+
+# ---- resolve one work shift. Temp in: abn_tier, abn_energy, abn_u, abn_meltdown. Temp out: work_result ----
+ZAZ_lob_resolve_work = {
+	set_temp_variable = { work_succ = 55 }
+	set_temp_variable = { work_tp = abn_tier }
+	subtract_from_temp_variable = { work_tp = 1 }
+	multiply_temp_variable = { work_tp = 9 }
+	subtract_from_temp_variable = { work_succ = work_tp }
+	set_temp_variable = { work_ub = abn_u }
+	multiply_temp_variable = { work_ub = 8 }
+	add_to_temp_variable = { work_succ = work_ub }
+	set_temp_variable = { work_sf = ZAZ_lob_staff }
+	subtract_from_temp_variable = { work_sf = 100 }
+	divide_temp_variable = { work_sf = 5 }
+	add_to_temp_variable = { work_succ = work_sf }
+	if = { limit = { has_country_flag = ZAZ_lob_wing_records } add_to_temp_variable = { work_succ = 5 } }
+	add_to_temp_variable = { work_succ = abn_bonus }
+	if = { limit = { check_variable = { work_succ < 5 } } set_temp_variable = { work_succ = 5 } }
+	if = { limit = { check_variable = { work_succ > 95 } } set_temp_variable = { work_succ = 95 } }
+
+	ZAZ_lob_roll_d20 = yes
+	set_variable = { ZAZ_lob_last_roll = ZAZ_lob_roll }
+	set_variable = { ZAZ_lob_last_chance = work_succ }
+	set_variable = { ZAZ_lob_last_yield = 0 }
+	if = {
+		limit = { check_variable = { ZAZ_lob_roll < work_succ } }
+		set_temp_variable = { work_result = 1 }
+		set_temp_variable = { work_yield = abn_energy }
+		set_temp_variable = { wy_u = abn_u }
+		multiply_temp_variable = { wy_u = 0.1 }
+		add_to_temp_variable = { wy_u = 1 }
+		multiply_temp_variable = { work_yield = wy_u }
+		if = { limit = { check_variable = { abn_meltdown = 1 } } multiply_temp_variable = { work_yield = 1.5 } }
+		if = { limit = { has_country_flag = ZAZ_lob_wing_extraction } multiply_temp_variable = { work_yield = 1.15 } }
+		set_variable = { ZAZ_lob_last_yield = work_yield }
+		add_to_variable = { var = ZAZ_enk value = work_yield tooltip = ZAZ_lob_enk_gain_tt }
+		add_to_variable = { var = ZAZ_enk_month value = work_yield tooltip = ZAZ_lob_enk_gain_tt }
+		if = {
+			limit = { has_country_flag = ZAZ_lob_wing_central }
+			add_to_variable = { var = ZAZ_procuration value = 0.4 tooltip = ZAZ_lob_proc_tt }
+		}
+		else = {
+			add_to_variable = { var = ZAZ_procuration value = 0.2 tooltip = ZAZ_lob_proc_tt }
+		}
+		add_to_variable = { var = ZAZ_qliphoth value = 1 tooltip = ZAZ_lob_qli_work_tt }
+	}
+	else = {
+		set_temp_variable = { work_result = 0 }
+		set_temp_variable = { q_add = abn_tier }
+		multiply_temp_variable = { q_add = 3 }
+		add_to_variable = { var = ZAZ_qliphoth value = q_add tooltip = ZAZ_lob_qli_fail_tt }
+	}
+	clamp_variable = { var = ZAZ_qliphoth min = 0 max = 100 }
+}
+
+ZAZ_lob_breach_cost = {
+	set_temp_variable = { staff_loss = abn_tier }
+	multiply_temp_variable = { staff_loss = 5 }
+	if = { limit = { has_country_flag = ZAZ_lob_wing_training } multiply_temp_variable = { staff_loss = 0.5 } }
+	subtract_from_variable = { var = ZAZ_lob_staff value = staff_loss tooltip = ZAZ_lob_staff_loss_tt }
+	clamp_variable = { var = ZAZ_lob_staff min = 0 max = 100 }
+	if = { limit = { check_variable = { abn_tier > 3 } } add_stability = -0.03 }
+}
+
+ZAZ_lob_meltdown_roll = {
+	random_list = {
+		60 = { }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_onesin_contained NOT = { has_country_flag = ZAZ_abn_onesin_breached } NOT = { has_country_flag = ZAZ_abn_onesin_meltdown } } set_country_flag = ZAZ_abn_onesin_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_fairy_contained NOT = { has_country_flag = ZAZ_abn_fairy_breached } NOT = { has_country_flag = ZAZ_abn_fairy_meltdown } } set_country_flag = ZAZ_abn_fairy_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_punbird_contained NOT = { has_country_flag = ZAZ_abn_punbird_breached } NOT = { has_country_flag = ZAZ_abn_punbird_meltdown } } set_country_flag = ZAZ_abn_punbird_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_oldlady_contained NOT = { has_country_flag = ZAZ_abn_oldlady_breached } NOT = { has_country_flag = ZAZ_abn_oldlady_meltdown } } set_country_flag = ZAZ_abn_oldlady_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_letters_contained NOT = { has_country_flag = ZAZ_abn_letters_breached } NOT = { has_country_flag = ZAZ_abn_letters_meltdown } } set_country_flag = ZAZ_abn_letters_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_butterflies_contained NOT = { has_country_flag = ZAZ_abn_butterflies_breached } NOT = { has_country_flag = ZAZ_abn_butterflies_meltdown } } set_country_flag = ZAZ_abn_butterflies_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_coats_contained NOT = { has_country_flag = ZAZ_abn_coats_breached } NOT = { has_country_flag = ZAZ_abn_coats_meltdown } } set_country_flag = ZAZ_abn_coats_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_teddy_contained NOT = { has_country_flag = ZAZ_abn_teddy_breached } NOT = { has_country_flag = ZAZ_abn_teddy_meltdown } } set_country_flag = ZAZ_abn_teddy_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_snowqueen_contained NOT = { has_country_flag = ZAZ_abn_snowqueen_breached } NOT = { has_country_flag = ZAZ_abn_snowqueen_meltdown } } set_country_flag = ZAZ_abn_snowqueen_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_freischutz_contained NOT = { has_country_flag = ZAZ_abn_freischutz_breached } NOT = { has_country_flag = ZAZ_abn_freischutz_meltdown } } set_country_flag = ZAZ_abn_freischutz_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_choir_contained NOT = { has_country_flag = ZAZ_abn_choir_breached } NOT = { has_country_flag = ZAZ_abn_choir_meltdown } } set_country_flag = ZAZ_abn_choir_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_bigbird_contained NOT = { has_country_flag = ZAZ_abn_bigbird_breached } NOT = { has_country_flag = ZAZ_abn_bigbird_meltdown } } set_country_flag = ZAZ_abn_bigbird_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_judgebird_contained NOT = { has_country_flag = ZAZ_abn_judgebird_breached } NOT = { has_country_flag = ZAZ_abn_judgebird_meltdown } } set_country_flag = ZAZ_abn_judgebird_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_snowwhite_contained NOT = { has_country_flag = ZAZ_abn_snowwhite_breached } NOT = { has_country_flag = ZAZ_abn_snowwhite_meltdown } } set_country_flag = ZAZ_abn_snowwhite_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_queen_contained NOT = { has_country_flag = ZAZ_abn_queen_breached } NOT = { has_country_flag = ZAZ_abn_queen_meltdown } } set_country_flag = ZAZ_abn_queen_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_nothing_contained NOT = { has_country_flag = ZAZ_abn_nothing_breached } NOT = { has_country_flag = ZAZ_abn_nothing_meltdown } } set_country_flag = ZAZ_abn_nothing_meltdown } }
+		5 = { if = { limit = { has_country_flag = ZAZ_abn_bluestar_contained NOT = { has_country_flag = ZAZ_abn_bluestar_breached } NOT = { has_country_flag = ZAZ_abn_bluestar_meltdown } } set_country_flag = ZAZ_abn_bluestar_meltdown } }
+	}
+}
+
+ZAZ_lob_weekly = {
+	set_temp_variable = { melt_count = 0 }
+	if = { limit = { has_country_flag = ZAZ_abn_onesin_meltdown } add_to_variable = { ZAZ_qliphoth = 2 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_fairy_meltdown } add_to_variable = { ZAZ_qliphoth = 2 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_punbird_meltdown } add_to_variable = { ZAZ_qliphoth = 2 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_oldlady_meltdown } add_to_variable = { ZAZ_qliphoth = 2 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_letters_meltdown } add_to_variable = { ZAZ_qliphoth = 2 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_butterflies_meltdown } add_to_variable = { ZAZ_qliphoth = 2 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_coats_meltdown } add_to_variable = { ZAZ_qliphoth = 2 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_teddy_meltdown } add_to_variable = { ZAZ_qliphoth = 2 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_snowqueen_meltdown } add_to_variable = { ZAZ_qliphoth = 2 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_freischutz_meltdown } add_to_variable = { ZAZ_qliphoth = 2 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_choir_meltdown } add_to_variable = { ZAZ_qliphoth = 3 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_bigbird_meltdown } add_to_variable = { ZAZ_qliphoth = 3 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_judgebird_meltdown } add_to_variable = { ZAZ_qliphoth = 3 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_snowwhite_meltdown } add_to_variable = { ZAZ_qliphoth = 3 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_queen_meltdown } add_to_variable = { ZAZ_qliphoth = 3 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_nothing_meltdown } add_to_variable = { ZAZ_qliphoth = 3 } add_to_temp_variable = { melt_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_abn_bluestar_meltdown } add_to_variable = { ZAZ_qliphoth = 3 } add_to_temp_variable = { melt_count = 1 } }
+	if = {
+		limit = { check_variable = { melt_count < 1 } }
+		if = {
+			limit = { has_country_flag = ZAZ_lob_wing_safety }
+			subtract_from_variable = { ZAZ_qliphoth = 2 }
+		}
+		else = {
+			subtract_from_variable = { ZAZ_qliphoth = 1 }
+		}
+	}
+	# Queen of Hatred grows restless when there is no evil loose to fight
+	if = {
+		limit = {
+			has_country_flag = ZAZ_abn_queen_contained
+			NOT = { has_country_flag = ZAZ_abn_queen_breached }
+			NOT = { has_country_flag = ZAZ_abn_queen_meltdown }
+			NOT = { OR = { has_country_flag = ZAZ_abn_onesin_breached has_country_flag = ZAZ_abn_fairy_breached has_country_flag = ZAZ_abn_punbird_breached has_country_flag = ZAZ_abn_oldlady_breached has_country_flag = ZAZ_abn_letters_breached has_country_flag = ZAZ_abn_butterflies_breached has_country_flag = ZAZ_abn_coats_breached has_country_flag = ZAZ_abn_teddy_breached has_country_flag = ZAZ_abn_snowqueen_breached has_country_flag = ZAZ_abn_freischutz_breached has_country_flag = ZAZ_abn_choir_breached has_country_flag = ZAZ_abn_bigbird_breached has_country_flag = ZAZ_abn_judgebird_breached has_country_flag = ZAZ_abn_snowwhite_breached has_country_flag = ZAZ_abn_nothing_breached has_country_flag = ZAZ_abn_bluestar_breached } }
+		}
+		random_list = {
+			75 = { }
+			25 = { set_country_flag = ZAZ_abn_queen_meltdown }
+		}
+	}
+	
+	ZAZ_lob_meltdown_roll = yes
+	if = { limit = { has_country_flag = ZAZ_lob_wing_training } ZAZ_lob_meltdown_roll = yes }
+	if = { limit = { has_country_flag = ZAZ_lob_wing_extraction } ZAZ_lob_meltdown_roll = yes }
+	# containment crisis: the most dangerous Abnormality in meltdown breaches, then the pressure falls. Never ends the run.
+	if = {
+		limit = { check_variable = { ZAZ_qliphoth > 79 } }
+		if = {
+			limit = { has_country_flag = ZAZ_abn_nothing_meltdown NOT = { has_country_flag = ZAZ_abn_nothing_breached } }
+			set_country_flag = ZAZ_abn_nothing_breached
+			clr_country_flag = ZAZ_abn_nothing_meltdown
+			set_variable = { ZAZ_lob_last_breach = 16 }
+			set_temp_variable = { abn_tier = 5 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_bluestar_meltdown NOT = { has_country_flag = ZAZ_abn_bluestar_breached } }
+			set_country_flag = ZAZ_abn_bluestar_breached
+			clr_country_flag = ZAZ_abn_bluestar_meltdown
+			set_variable = { ZAZ_lob_last_breach = 17 }
+			set_temp_variable = { abn_tier = 5 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_choir_meltdown NOT = { has_country_flag = ZAZ_abn_choir_breached } }
+			set_country_flag = ZAZ_abn_choir_breached
+			clr_country_flag = ZAZ_abn_choir_meltdown
+			set_variable = { ZAZ_lob_last_breach = 11 }
+			set_temp_variable = { abn_tier = 4 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_bigbird_meltdown NOT = { has_country_flag = ZAZ_abn_bigbird_breached } }
+			set_country_flag = ZAZ_abn_bigbird_breached
+			clr_country_flag = ZAZ_abn_bigbird_meltdown
+			set_variable = { ZAZ_lob_last_breach = 12 }
+			set_temp_variable = { abn_tier = 4 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_judgebird_meltdown NOT = { has_country_flag = ZAZ_abn_judgebird_breached } }
+			set_country_flag = ZAZ_abn_judgebird_breached
+			clr_country_flag = ZAZ_abn_judgebird_meltdown
+			set_variable = { ZAZ_lob_last_breach = 13 }
+			set_temp_variable = { abn_tier = 4 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_snowwhite_meltdown NOT = { has_country_flag = ZAZ_abn_snowwhite_breached } }
+			set_country_flag = ZAZ_abn_snowwhite_breached
+			clr_country_flag = ZAZ_abn_snowwhite_meltdown
+			set_variable = { ZAZ_lob_last_breach = 14 }
+			set_temp_variable = { abn_tier = 4 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_queen_meltdown NOT = { has_country_flag = ZAZ_abn_queen_breached } }
+			set_country_flag = ZAZ_abn_queen_breached
+			clr_country_flag = ZAZ_abn_queen_meltdown
+			set_variable = { ZAZ_lob_last_breach = 15 }
+			set_temp_variable = { abn_tier = 4 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_butterflies_meltdown NOT = { has_country_flag = ZAZ_abn_butterflies_breached } }
+			set_country_flag = ZAZ_abn_butterflies_breached
+			clr_country_flag = ZAZ_abn_butterflies_meltdown
+			set_variable = { ZAZ_lob_last_breach = 6 }
+			set_temp_variable = { abn_tier = 3 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_coats_meltdown NOT = { has_country_flag = ZAZ_abn_coats_breached } }
+			set_country_flag = ZAZ_abn_coats_breached
+			clr_country_flag = ZAZ_abn_coats_meltdown
+			set_variable = { ZAZ_lob_last_breach = 7 }
+			set_temp_variable = { abn_tier = 3 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_teddy_meltdown NOT = { has_country_flag = ZAZ_abn_teddy_breached } }
+			set_country_flag = ZAZ_abn_teddy_breached
+			clr_country_flag = ZAZ_abn_teddy_meltdown
+			set_variable = { ZAZ_lob_last_breach = 8 }
+			set_temp_variable = { abn_tier = 3 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_snowqueen_meltdown NOT = { has_country_flag = ZAZ_abn_snowqueen_breached } }
+			set_country_flag = ZAZ_abn_snowqueen_breached
+			clr_country_flag = ZAZ_abn_snowqueen_meltdown
+			set_variable = { ZAZ_lob_last_breach = 9 }
+			set_temp_variable = { abn_tier = 3 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_freischutz_meltdown NOT = { has_country_flag = ZAZ_abn_freischutz_breached } }
+			set_country_flag = ZAZ_abn_freischutz_breached
+			clr_country_flag = ZAZ_abn_freischutz_meltdown
+			set_variable = { ZAZ_lob_last_breach = 10 }
+			set_temp_variable = { abn_tier = 3 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_punbird_meltdown NOT = { has_country_flag = ZAZ_abn_punbird_breached } }
+			set_country_flag = ZAZ_abn_punbird_breached
+			clr_country_flag = ZAZ_abn_punbird_meltdown
+			set_variable = { ZAZ_lob_last_breach = 3 }
+			set_temp_variable = { abn_tier = 2 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_oldlady_meltdown NOT = { has_country_flag = ZAZ_abn_oldlady_breached } }
+			set_country_flag = ZAZ_abn_oldlady_breached
+			clr_country_flag = ZAZ_abn_oldlady_meltdown
+			set_variable = { ZAZ_lob_last_breach = 4 }
+			set_temp_variable = { abn_tier = 2 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_letters_meltdown NOT = { has_country_flag = ZAZ_abn_letters_breached } }
+			set_country_flag = ZAZ_abn_letters_breached
+			clr_country_flag = ZAZ_abn_letters_meltdown
+			set_variable = { ZAZ_lob_last_breach = 5 }
+			set_temp_variable = { abn_tier = 2 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_onesin_meltdown NOT = { has_country_flag = ZAZ_abn_onesin_breached } }
+			set_country_flag = ZAZ_abn_onesin_breached
+			clr_country_flag = ZAZ_abn_onesin_meltdown
+			set_variable = { ZAZ_lob_last_breach = 1 }
+			set_temp_variable = { abn_tier = 1 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_abn_fairy_meltdown NOT = { has_country_flag = ZAZ_abn_fairy_breached } }
+			set_country_flag = ZAZ_abn_fairy_breached
+			clr_country_flag = ZAZ_abn_fairy_meltdown
+			set_variable = { ZAZ_lob_last_breach = 2 }
+			set_temp_variable = { abn_tier = 1 }
+			ZAZ_lob_breach_cost = yes
+			country_event = { id = enkephalin_event.1 }
+		}
+		subtract_from_variable = { ZAZ_qliphoth = 30 }
+	}
+	clamp_variable = { var = ZAZ_qliphoth min = 0 max = 100 }
+	ZAZ_lob_update = yes
+}
+
+# ---- monthly quota (called from on_monthly_ZAZ) ----
+ZAZ_lob_monthly_quota = {
+	if = {
+		limit = { NOT = { check_variable = { ZAZ_enk_month < ZAZ_enk_quota } } }
+		# --- quota met ---
+		add_to_variable = { ZAZ_lob_depth = 1 }
+		add_to_variable = { ZAZ_enk_quota = 15 }
+		clamp_variable = { var = ZAZ_enk_quota min = 30 max = 180 }
+		set_variable = { ZAZ_lob_strikes = 0 }
+		add_stability = 0.02
+		if = {
+			limit = { has_country_flag = ZAZ_lob_wing_central }
+			add_to_variable = { var = ZAZ_enk value = 20 tooltip = ZAZ_lob_enk_gain_tt }
+			add_to_variable = { var = ZAZ_procuration value = 4 tooltip = ZAZ_lob_proc_tt }
+			add_political_power = 40
+		}
+		else = {
+			add_to_variable = { var = ZAZ_enk value = 10 tooltip = ZAZ_lob_enk_gain_tt }
+			add_to_variable = { var = ZAZ_procuration value = 2 tooltip = ZAZ_lob_proc_tt }
+			add_political_power = 20
+		}
+		country_event = { id = enkephalin_event.3 }
+	}
+	else = {
+		# near miss: three quarters of the quota or more costs nothing and is not a strike
+		set_temp_variable = { qm4 = ZAZ_enk_month }
+		multiply_temp_variable = { qm4 = 4 }
+		set_temp_variable = { qq3 = ZAZ_enk_quota }
+		multiply_temp_variable = { qq3 = 3 }
+		if = {
+			limit = { NOT = { check_variable = { qm4 < qq3 } } }
+			country_event = { id = enkephalin_event.13 }
+		}
+		else = {
+			add_to_variable = { ZAZ_lob_strikes = 1 }
+			# strike 1 is only a warning; strike 2 costs 2%, strike 3 and later 3%
+			if = {
+				limit = { check_variable = { ZAZ_lob_strikes = 2 } }
+				add_stability = -0.02
+			}
+			else_if = {
+				limit = { check_variable = { ZAZ_lob_strikes > 2 } }
+				add_stability = -0.03
+			}
+			# the Board relents after repeated misses: the quota eases by 10 (never below 30)
+			if = {
+				limit = { check_variable = { ZAZ_lob_strikes > 1 } }
+				subtract_from_variable = { ZAZ_enk_quota = 10 }
+				clamp_variable = { var = ZAZ_enk_quota min = 30 max = 180 }
+			}
+			country_event = { id = enkephalin_event.4 }
+		}
+	}
+	set_variable = { ZAZ_enk_month = 0 }
+	ZAZ_lob_update = yes
+}
+
+# ---- recompute meters, gifts, the facility modifier and display values ----
+ZAZ_lob_update = {
+	if = {
+		limit = {
+			has_country_flag = ZAZ_enkephalin_active
+			NOT = { has_country_flag = ZAZ_enkephalin_ended }
+		}
+		clamp_variable = { var = ZAZ_qliphoth min = 0 max = 100 }
+		clamp_variable = { var = ZAZ_lob_staff min = 0 max = 100 }
+		if = { limit = { check_variable = { ZAZ_enk < 0 } } set_variable = { ZAZ_enk = 0 } }
+
+		set_variable = { ZAZ_lob_u_total = 0 }
+		set_variable = { ZAZ_lob_g_research = 0 }
+		set_variable = { ZAZ_lob_g_pp = 0 }
+		set_variable = { ZAZ_lob_g_ws = 0 }
+		set_variable = { ZAZ_lob_g_stab = 0 }
+		set_variable = { ZAZ_lob_g_construct = 0 }
+		set_variable = { ZAZ_lob_g_factory = 0 }
+		set_variable = { ZAZ_lob_g_morale = 0 }
+		set_variable = { ZAZ_lob_g_conscript = 0 }
+		if = {
+			limit = { has_country_flag = ZAZ_abn_onesin_contained NOT = { has_country_flag = ZAZ_abn_onesin_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_onesin_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_onesin_understanding > 3 } } add_to_variable = { ZAZ_lob_g_research = 0.02 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_fairy_contained NOT = { has_country_flag = ZAZ_abn_fairy_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_fairy_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_fairy_understanding > 3 } } add_to_variable = { ZAZ_lob_g_stab = 0.02 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_punbird_contained NOT = { has_country_flag = ZAZ_abn_punbird_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_punbird_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_punbird_understanding > 3 } } add_to_variable = { ZAZ_lob_g_pp = 0.03 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_oldlady_contained NOT = { has_country_flag = ZAZ_abn_oldlady_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_oldlady_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_oldlady_understanding > 3 } } add_to_variable = { ZAZ_lob_g_research = 0.03 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_letters_contained NOT = { has_country_flag = ZAZ_abn_letters_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_letters_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_letters_understanding > 3 } } add_to_variable = { ZAZ_lob_g_ws = 0.03 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_butterflies_contained NOT = { has_country_flag = ZAZ_abn_butterflies_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_butterflies_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_butterflies_understanding > 3 } } add_to_variable = { ZAZ_lob_g_pp = 0.05 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_coats_contained NOT = { has_country_flag = ZAZ_abn_coats_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_coats_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_coats_understanding > 3 } } add_to_variable = { ZAZ_lob_g_conscript = 0.03 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_teddy_contained NOT = { has_country_flag = ZAZ_abn_teddy_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_teddy_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_teddy_understanding > 3 } } add_to_variable = { ZAZ_lob_g_morale = 0.05 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_snowqueen_contained NOT = { has_country_flag = ZAZ_abn_snowqueen_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_snowqueen_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_snowqueen_understanding > 3 } } add_to_variable = { ZAZ_lob_g_construct = 0.05 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_freischutz_contained NOT = { has_country_flag = ZAZ_abn_freischutz_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_freischutz_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_freischutz_understanding > 3 } } add_to_variable = { ZAZ_lob_g_construct = 0.05 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_choir_contained NOT = { has_country_flag = ZAZ_abn_choir_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_choir_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_choir_understanding > 3 } } add_to_variable = { ZAZ_lob_g_ws = 0.05 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_bigbird_contained NOT = { has_country_flag = ZAZ_abn_bigbird_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_bigbird_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_bigbird_understanding > 3 } } add_to_variable = { ZAZ_lob_g_stab = 0.04 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_judgebird_contained NOT = { has_country_flag = ZAZ_abn_judgebird_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_judgebird_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_judgebird_understanding > 3 } } add_to_variable = { ZAZ_lob_g_factory = 0.05 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_snowwhite_contained NOT = { has_country_flag = ZAZ_abn_snowwhite_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_snowwhite_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_snowwhite_understanding > 3 } } add_to_variable = { ZAZ_lob_g_research = 0.05 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_queen_contained NOT = { has_country_flag = ZAZ_abn_queen_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_queen_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_queen_understanding > 3 } } add_to_variable = { ZAZ_lob_g_ws = 0.06 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_nothing_contained NOT = { has_country_flag = ZAZ_abn_nothing_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_nothing_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_nothing_understanding > 3 } } add_to_variable = { ZAZ_lob_g_factory = 0.08 } }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_abn_bluestar_contained NOT = { has_country_flag = ZAZ_abn_bluestar_breached } }
+			add_to_variable = { ZAZ_lob_u_total = ZAZ_abn_bluestar_understanding }
+			if = { limit = { check_variable = { ZAZ_abn_bluestar_understanding > 3 } } add_to_variable = { ZAZ_lob_g_stab = 0.06 } }
+		}
+
+		# base output from overall mastery, depth and Qliphoth
+		set_variable = { ZAZ_lob_research = ZAZ_lob_u_total }
+		multiply_variable = { ZAZ_lob_research = 0.004 }
+		set_variable = { ZAZ_lob_ws = ZAZ_lob_u_total }
+		multiply_variable = { ZAZ_lob_ws = 0.002 }
+		set_variable = { ZAZ_lob_pp = ZAZ_lob_depth }
+		multiply_variable = { ZAZ_lob_pp = 0.02 }
+		if = { limit = { check_variable = { ZAZ_lob_pp > 0.3 } } set_variable = { ZAZ_lob_pp = 0.3 } }
+		set_variable = { ZAZ_lob_stab = ZAZ_qliphoth }
+		multiply_variable = { ZAZ_lob_stab = -0.003 }
+		set_variable = { ZAZ_lob_construct = 0 }
+		set_variable = { ZAZ_lob_factory = 0 }
+		set_variable = { ZAZ_lob_morale = 0 }
+		set_variable = { ZAZ_lob_conscript = 0 }
+		# plus every Gift held
+		add_to_variable = { ZAZ_lob_research = ZAZ_lob_g_research }
+		add_to_variable = { ZAZ_lob_pp = ZAZ_lob_g_pp }
+		add_to_variable = { ZAZ_lob_ws = ZAZ_lob_g_ws }
+		add_to_variable = { ZAZ_lob_stab = ZAZ_lob_g_stab }
+		add_to_variable = { ZAZ_lob_construct = ZAZ_lob_g_construct }
+		add_to_variable = { ZAZ_lob_factory = ZAZ_lob_g_factory }
+		add_to_variable = { ZAZ_lob_morale = ZAZ_lob_g_morale }
+		add_to_variable = { ZAZ_lob_conscript = ZAZ_lob_g_conscript }
+		set_variable = { ZAZ_lob_d_research = ZAZ_lob_research }
+		multiply_variable = { ZAZ_lob_d_research = 100 }
+		set_variable = { ZAZ_lob_d_pp = ZAZ_lob_pp }
+		multiply_variable = { ZAZ_lob_d_pp = 100 }
+		set_variable = { ZAZ_lob_d_ws = ZAZ_lob_ws }
+		multiply_variable = { ZAZ_lob_d_ws = 100 }
+		set_variable = { ZAZ_lob_d_stab = ZAZ_lob_stab }
+		multiply_variable = { ZAZ_lob_d_stab = 100 }
+		set_variable = { ZAZ_lob_d_construct = ZAZ_lob_construct }
+		multiply_variable = { ZAZ_lob_d_construct = 100 }
+		set_variable = { ZAZ_lob_d_factory = ZAZ_lob_factory }
+		multiply_variable = { ZAZ_lob_d_factory = 100 }
+		set_variable = { ZAZ_lob_d_morale = ZAZ_lob_morale }
+		multiply_variable = { ZAZ_lob_d_morale = 100 }
+		set_variable = { ZAZ_lob_d_conscript = ZAZ_lob_conscript }
+		multiply_variable = { ZAZ_lob_d_conscript = 100 }
+
+		force_update_dynamic_modifier = yes
+	}
+}
+
+ZAZ_lob_debug_max_all = {
+	if = {
+		limit = { NOT = { has_country_flag = ZAZ_enkephalin_active } }
+		ZAZ_enkephalin_init = yes
+	}
+	if = { limit = { NOT = { has_country_flag = ZAZ_lob_wing_containment } } ZAZ_lob_open_containment = yes }
+	if = { limit = { NOT = { has_country_flag = ZAZ_lob_wing_records } } ZAZ_lob_open_records = yes }
+	if = { limit = { NOT = { has_country_flag = ZAZ_lob_wing_training } } ZAZ_lob_open_training = yes }
+	if = { limit = { NOT = { has_country_flag = ZAZ_lob_wing_safety } } ZAZ_lob_open_safety = yes }
+	if = { limit = { NOT = { has_country_flag = ZAZ_lob_wing_extraction } } ZAZ_lob_open_extraction = yes }
+	if = { limit = { NOT = { has_country_flag = ZAZ_lob_wing_central } } ZAZ_lob_open_central = yes }
+	set_variable = { ZAZ_abn_onesin_understanding = 4 }
+	clr_country_flag = ZAZ_abn_onesin_breached
+	clr_country_flag = ZAZ_abn_onesin_meltdown
+	set_variable = { ZAZ_abn_fairy_understanding = 4 }
+	clr_country_flag = ZAZ_abn_fairy_breached
+	clr_country_flag = ZAZ_abn_fairy_meltdown
+	set_variable = { ZAZ_abn_punbird_understanding = 4 }
+	clr_country_flag = ZAZ_abn_punbird_breached
+	clr_country_flag = ZAZ_abn_punbird_meltdown
+	set_variable = { ZAZ_abn_oldlady_understanding = 4 }
+	clr_country_flag = ZAZ_abn_oldlady_breached
+	clr_country_flag = ZAZ_abn_oldlady_meltdown
+	set_variable = { ZAZ_abn_letters_understanding = 4 }
+	clr_country_flag = ZAZ_abn_letters_breached
+	clr_country_flag = ZAZ_abn_letters_meltdown
+	set_variable = { ZAZ_abn_butterflies_understanding = 4 }
+	clr_country_flag = ZAZ_abn_butterflies_breached
+	clr_country_flag = ZAZ_abn_butterflies_meltdown
+	set_variable = { ZAZ_abn_coats_understanding = 4 }
+	clr_country_flag = ZAZ_abn_coats_breached
+	clr_country_flag = ZAZ_abn_coats_meltdown
+	set_variable = { ZAZ_abn_teddy_understanding = 4 }
+	clr_country_flag = ZAZ_abn_teddy_breached
+	clr_country_flag = ZAZ_abn_teddy_meltdown
+	set_variable = { ZAZ_abn_snowqueen_understanding = 4 }
+	clr_country_flag = ZAZ_abn_snowqueen_breached
+	clr_country_flag = ZAZ_abn_snowqueen_meltdown
+	set_variable = { ZAZ_abn_freischutz_understanding = 4 }
+	clr_country_flag = ZAZ_abn_freischutz_breached
+	clr_country_flag = ZAZ_abn_freischutz_meltdown
+	set_variable = { ZAZ_abn_choir_understanding = 4 }
+	clr_country_flag = ZAZ_abn_choir_breached
+	clr_country_flag = ZAZ_abn_choir_meltdown
+	set_variable = { ZAZ_abn_bigbird_understanding = 4 }
+	clr_country_flag = ZAZ_abn_bigbird_breached
+	clr_country_flag = ZAZ_abn_bigbird_meltdown
+	set_variable = { ZAZ_abn_judgebird_understanding = 4 }
+	clr_country_flag = ZAZ_abn_judgebird_breached
+	clr_country_flag = ZAZ_abn_judgebird_meltdown
+	set_variable = { ZAZ_abn_snowwhite_understanding = 4 }
+	clr_country_flag = ZAZ_abn_snowwhite_breached
+	clr_country_flag = ZAZ_abn_snowwhite_meltdown
+	set_variable = { ZAZ_abn_queen_understanding = 4 }
+	clr_country_flag = ZAZ_abn_queen_breached
+	clr_country_flag = ZAZ_abn_queen_meltdown
+	set_variable = { ZAZ_abn_nothing_understanding = 4 }
+	clr_country_flag = ZAZ_abn_nothing_breached
+	clr_country_flag = ZAZ_abn_nothing_meltdown
+	set_variable = { ZAZ_abn_bluestar_understanding = 4 }
+	clr_country_flag = ZAZ_abn_bluestar_breached
+	clr_country_flag = ZAZ_abn_bluestar_meltdown
+	set_variable = { ZAZ_qliphoth = 0 }
+	ZAZ_lob_update = yes
+}
+
+
+ZAZ_inst_roll_d20 = {
+	random_list = {
+		1 = { set_variable = { ZAZ_inst_roll = 0 } }
+		1 = { set_variable = { ZAZ_inst_roll = 5 } }
+		1 = { set_variable = { ZAZ_inst_roll = 10 } }
+		1 = { set_variable = { ZAZ_inst_roll = 15 } }
+		1 = { set_variable = { ZAZ_inst_roll = 20 } }
+		1 = { set_variable = { ZAZ_inst_roll = 25 } }
+		1 = { set_variable = { ZAZ_inst_roll = 30 } }
+		1 = { set_variable = { ZAZ_inst_roll = 35 } }
+		1 = { set_variable = { ZAZ_inst_roll = 40 } }
+		1 = { set_variable = { ZAZ_inst_roll = 45 } }
+		1 = { set_variable = { ZAZ_inst_roll = 50 } }
+		1 = { set_variable = { ZAZ_inst_roll = 55 } }
+		1 = { set_variable = { ZAZ_inst_roll = 60 } }
+		1 = { set_variable = { ZAZ_inst_roll = 65 } }
+		1 = { set_variable = { ZAZ_inst_roll = 70 } }
+		1 = { set_variable = { ZAZ_inst_roll = 75 } }
+		1 = { set_variable = { ZAZ_inst_roll = 80 } }
+		1 = { set_variable = { ZAZ_inst_roll = 85 } }
+		1 = { set_variable = { ZAZ_inst_roll = 90 } }
+		1 = { set_variable = { ZAZ_inst_roll = 95 } }
+	}
+}
+
+ZAZ_inst_scale_xp = {
+	set_temp_variable = { xpf = inst_level }
+	subtract_from_temp_variable = { xpf = 1 }
+	multiply_temp_variable = { xpf = 0.25 }
+	add_to_temp_variable = { xpf = 1 }
+	multiply_temp_variable = { xp = xpf }
+}
+
+ZAZ_institutions_init = {
+	set_country_flag = ZAZ_institutions_active
+	set_variable = { ZAZ_tech_adj = 0 }
+	set_variable = { ZAZ_inst_count = 0 }
+	set_variable = { ZAZ_inst_establish_cost = 0 }
+	set_variable = { ZAZ_inst_roll = 0 }
+	set_variable = { ZAZ_inst_mss_exp = 0 }
+	set_variable = { ZAZ_inst_mss_level = 1 }
+	set_variable = { ZAZ_inst_mss_lvlcost = 0 }
+	clr_country_flag = ZAZ_inst_mss_active
+	set_variable = { ZAZ_inst_sixeyes_exp = 0 }
+	set_variable = { ZAZ_inst_sixeyes_level = 1 }
+	set_variable = { ZAZ_inst_sixeyes_lvlcost = 0 }
+	clr_country_flag = ZAZ_inst_sixeyes_active
+	set_variable = { ZAZ_inst_mid_exp = 0 }
+	set_variable = { ZAZ_inst_mid_level = 1 }
+	set_variable = { ZAZ_inst_mid_lvlcost = 0 }
+	clr_country_flag = ZAZ_inst_mid_active
+	set_variable = { ZAZ_inst_gaze_exp = 0 }
+	set_variable = { ZAZ_inst_gaze_level = 1 }
+	set_variable = { ZAZ_inst_gaze_lvlcost = 0 }
+	clr_country_flag = ZAZ_inst_gaze_active
+	set_variable = { ZAZ_inst_laev_exp = 0 }
+	set_variable = { ZAZ_inst_laev_level = 1 }
+	set_variable = { ZAZ_inst_laev_lvlcost = 0 }
+	clr_country_flag = ZAZ_inst_laev_active
+	set_variable = { ZAZ_web_stab = 0 }
+	set_variable = { ZAZ_web_ws = 0 }
+	set_variable = { ZAZ_web_construct = 0 }
+	set_variable = { ZAZ_web_consumer = 0 }
+	set_variable = { ZAZ_web_research = 0 }
+	set_variable = { ZAZ_web_decrypt = 0 }
+	set_variable = { ZAZ_web_pp = 0 }
+	set_variable = { ZAZ_web_d_stab = 0 }
+	set_variable = { ZAZ_web_d_ws = 0 }
+	set_variable = { ZAZ_web_d_construct = 0 }
+	set_variable = { ZAZ_web_d_consumer = 0 }
+	set_variable = { ZAZ_web_d_research = 0 }
+	set_variable = { ZAZ_web_d_decrypt = 0 }
+	set_variable = { ZAZ_web_d_pp = 0 }
+	# the Ministry of State Security is founded for free
+	set_country_flag = ZAZ_inst_mss_active
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = ZAZ_spinning_web } } }
+		add_dynamic_modifier = { modifier = ZAZ_spinning_web }
+	}
+	ZAZ_canon_init = yes
+	ZAZ_inst_update = yes
+	force_update_dynamic_modifier = yes
+}
+
+# ---- weekly Adjustment accrual (called from on_weekly_ZAZ) ----
+ZAZ_inst_weekly = {
+	if = { limit = { has_country_flag = ZAZ_inst_mss_active } add_to_variable = { var = ZAZ_tech_adj value = ZAZ_inst_mss_level tooltip = ZAZ_inst_adj_tt } }
+	if = { limit = { has_country_flag = ZAZ_inst_sixeyes_active } add_to_variable = { var = ZAZ_tech_adj value = ZAZ_inst_sixeyes_level tooltip = ZAZ_inst_adj_tt } }
+	if = { limit = { has_country_flag = ZAZ_inst_mid_active } add_to_variable = { var = ZAZ_tech_adj value = ZAZ_inst_mid_level tooltip = ZAZ_inst_adj_tt } }
+	if = { limit = { has_country_flag = ZAZ_inst_gaze_active } add_to_variable = { var = ZAZ_tech_adj value = ZAZ_inst_gaze_level tooltip = ZAZ_inst_adj_tt } }
+	if = { limit = { has_country_flag = ZAZ_inst_laev_active } add_to_variable = { var = ZAZ_tech_adj value = ZAZ_inst_laev_level tooltip = ZAZ_inst_adj_tt } }
+	ZAZ_inst_update = yes
+}
+
+# ---- recompute counts, costs, the Spinning The Web spirit and all display values ----
+ZAZ_inst_update = {
+	if = {
+		limit = { has_country_flag = ZAZ_institutions_active }
+		if = { limit = { check_variable = { ZAZ_tech_adj < 0 } } set_variable = { ZAZ_tech_adj = 0 } }
+	set_variable = { ZAZ_inst_count = 0 }
+	if = { limit = { has_country_flag = ZAZ_inst_mss_active } add_to_variable = { ZAZ_inst_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_inst_sixeyes_active } add_to_variable = { ZAZ_inst_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_inst_mid_active } add_to_variable = { ZAZ_inst_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_inst_gaze_active } add_to_variable = { ZAZ_inst_count = 1 } }
+	if = { limit = { has_country_flag = ZAZ_inst_laev_active } add_to_variable = { ZAZ_inst_count = 1 } }
+		set_variable = { ZAZ_inst_establish_cost = ZAZ_inst_count }
+		multiply_variable = { ZAZ_inst_establish_cost = 50 }
+		set_variable = { ZAZ_inst_mss_lvlcost = ZAZ_inst_mss_level }
+		multiply_variable = { ZAZ_inst_mss_lvlcost = 40 }
+		set_variable = { ZAZ_inst_sixeyes_lvlcost = ZAZ_inst_sixeyes_level }
+		multiply_variable = { ZAZ_inst_sixeyes_lvlcost = 40 }
+		set_variable = { ZAZ_inst_mid_lvlcost = ZAZ_inst_mid_level }
+		multiply_variable = { ZAZ_inst_mid_lvlcost = 40 }
+		set_variable = { ZAZ_inst_gaze_lvlcost = ZAZ_inst_gaze_level }
+		multiply_variable = { ZAZ_inst_gaze_lvlcost = 40 }
+		set_variable = { ZAZ_inst_laev_lvlcost = ZAZ_inst_laev_level }
+		multiply_variable = { ZAZ_inst_laev_lvlcost = 40 }
+
+		set_variable = { ZAZ_web_stab = 0 }
+		set_variable = { ZAZ_web_ws = 0 }
+		set_variable = { ZAZ_web_construct = 0 }
+		set_variable = { ZAZ_web_consumer = 0 }
+		set_variable = { ZAZ_web_research = 0 }
+		set_variable = { ZAZ_web_decrypt = 0 }
+		set_variable = { ZAZ_web_pp = 0 }
+		if = {
+			limit = { has_country_flag = ZAZ_inst_mss_active }
+			set_temp_variable = { wtmp = ZAZ_inst_mss_level }
+			multiply_temp_variable = { wtmp = 0.02 }
+			add_to_variable = { ZAZ_web_stab = wtmp }
+			set_temp_variable = { wtmp = ZAZ_inst_mss_level }
+			multiply_temp_variable = { wtmp = 0.01 }
+			add_to_variable = { ZAZ_web_ws = wtmp }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_inst_sixeyes_active }
+			set_temp_variable = { wtmp = ZAZ_inst_sixeyes_level }
+			multiply_temp_variable = { wtmp = 0.02 }
+			add_to_variable = { ZAZ_web_construct = wtmp }
+			set_temp_variable = { wtmp = ZAZ_inst_sixeyes_level }
+			multiply_temp_variable = { wtmp = -0.01 }
+			add_to_variable = { ZAZ_web_consumer = wtmp }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_inst_mid_active }
+			set_temp_variable = { wtmp = ZAZ_inst_mid_level }
+			multiply_temp_variable = { wtmp = 0.02 }
+			add_to_variable = { ZAZ_web_research = wtmp }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_inst_gaze_active }
+			set_temp_variable = { wtmp = ZAZ_inst_gaze_level }
+			multiply_temp_variable = { wtmp = 0.05 }
+			add_to_variable = { ZAZ_web_decrypt = wtmp }
+			set_temp_variable = { wtmp = ZAZ_inst_gaze_level }
+			multiply_temp_variable = { wtmp = 0.01 }
+			add_to_variable = { ZAZ_web_pp = wtmp }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_inst_laev_active }
+			set_temp_variable = { wtmp = ZAZ_inst_laev_level }
+			multiply_temp_variable = { wtmp = 0.015 }
+			add_to_variable = { ZAZ_web_ws = wtmp }
+			set_temp_variable = { wtmp = ZAZ_inst_laev_level }
+			multiply_temp_variable = { wtmp = 0.01 }
+			add_to_variable = { ZAZ_web_pp = wtmp }
+		}
+		set_variable = { ZAZ_web_d_stab = ZAZ_web_stab }
+		multiply_variable = { ZAZ_web_d_stab = 100 }
+		set_variable = { ZAZ_web_d_ws = ZAZ_web_ws }
+		multiply_variable = { ZAZ_web_d_ws = 100 }
+		set_variable = { ZAZ_web_d_construct = ZAZ_web_construct }
+		multiply_variable = { ZAZ_web_d_construct = 100 }
+		set_variable = { ZAZ_web_d_consumer = ZAZ_web_consumer }
+		multiply_variable = { ZAZ_web_d_consumer = 100 }
+		set_variable = { ZAZ_web_d_research = ZAZ_web_research }
+		multiply_variable = { ZAZ_web_d_research = 100 }
+		set_variable = { ZAZ_web_d_decrypt = ZAZ_web_decrypt }
+		multiply_variable = { ZAZ_web_d_decrypt = 100 }
+		set_variable = { ZAZ_web_d_pp = ZAZ_web_pp }
+		multiply_variable = { ZAZ_web_d_pp = 100 }
+
+		force_update_dynamic_modifier = yes
+	}
+}
+
+# =====================================================================
+# ZAZU-CANON OPERATIONS
+# Per-target state lives ON THE TARGET COUNTRY:
+#   ZAZ_spy_depth    (0 to 5) how deeply the apparatus is embedded there
+#   ZAZ_spy_exposure (0 to 100) how close that country is to catching us
+# =====================================================================
+ZAZ_canon_init = {
+	clr_country_flag = ZAZ_canon_planning
+	set_variable = { ZAZ_canon_planner = 0 }
+	set_variable = { ZAZ_canon_pick = 0 }
+	set_variable = { ZAZ_canon_don = 0 }
+	set_variable = { ZAZ_canon_last = 0 }
+	set_variable = { ZAZ_canon_last_inst = 0 }
+	set_variable = { ZAZ_canon_last_result = 0 }
+	set_variable = { ZAZ_canon_mss_target = 0 }
+	set_variable = { ZAZ_canon_mss_don = 0 }
+	clr_country_flag = ZAZ_mss_canon_running
+	set_variable = { ZAZ_canon_sixeyes_target = 0 }
+	set_variable = { ZAZ_canon_sixeyes_don = 0 }
+	clr_country_flag = ZAZ_sixeyes_canon_running
+	set_variable = { ZAZ_canon_mid_target = 0 }
+	set_variable = { ZAZ_canon_mid_don = 0 }
+	clr_country_flag = ZAZ_mid_canon_running
+	set_variable = { ZAZ_canon_gaze_target = 0 }
+	set_variable = { ZAZ_canon_gaze_don = 0 }
+	clr_country_flag = ZAZ_gaze_canon_running
+	set_variable = { ZAZ_canon_laev_target = 0 }
+	set_variable = { ZAZ_canon_laev_don = 0 }
+	clr_country_flag = ZAZ_laev_canon_running
+}
+
+ZAZ_canon_resolve = {
+	set_variable = { ZAZ_canon_last = canon_idx }
+	set_variable = { ZAZ_canon_last_inst = canon_inst }
+	set_variable = { ZAZ_canon_last_result = 3 }
+	if = {
+		limit = { check_variable = { canon_idx = 1 } country_exists = OVO }
+		OVO = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 2 } country_exists = KBK }
+		KBK = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 3 } country_exists = KAL }
+		KAL = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 4 } country_exists = DON }
+		DON = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 5 } country_exists = KOM }
+		KOM = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 6 } country_exists = YAM }
+		YAM = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 7 } country_exists = KHA }
+		KHA = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 8 } country_exists = LAT }
+		LAT = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 9 } country_exists = EST }
+		EST = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 10 } country_exists = CIN }
+		CIN = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 11 } country_exists = TAY }
+		TAY = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 12 } country_exists = YAK }
+		YAK = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 13 } country_exists = FER }
+		FER = { ZAZ_canon_hit = yes }
+	}
+	else_if = {
+		limit = { check_variable = { canon_idx = 14 } country_exists = TAT }
+		TAT = { ZAZ_canon_hit = yes }
+	}
+	if = {
+		limit = { check_variable = { ZAZ_canon_last_result = 1 } }
+		country_event = { id = institutions_event.10 }
+	}
+	else_if = {
+		limit = { check_variable = { ZAZ_canon_last_result = 2 } }
+		country_event = { id = institutions_event.11 }
+	}
+	else = {
+		country_event = { id = institutions_event.15 }
+	}
+	ZAZ_inst_update = yes
+}
+
+ZAZ_canon_hit = {
+	# success chance: base + 5 per Web Depth - Exposure / 5, then canon exceptions
+	set_temp_variable = { canon_succ = canon_base }
+	set_temp_variable = { ctmp = ZAZ_spy_depth }
+	multiply_temp_variable = { ctmp = 5 }
+	add_to_temp_variable = { canon_succ = ctmp }
+	set_temp_variable = { ctmp = ZAZ_spy_exposure }
+	divide_temp_variable = { ctmp = 5 }
+	subtract_from_temp_variable = { canon_succ = ctmp }
+	if = { limit = { tag = YAK } subtract_from_temp_variable = { canon_succ = 15 } }
+	if = { limit = { tag = TAT } add_to_temp_variable = { canon_succ = 20 } }
+	if = { limit = { tag = DON check_variable = { canon_don = 2 } } add_to_temp_variable = { canon_succ = 10 } }
+	if = { limit = { tag = DON check_variable = { canon_don = 3 } } subtract_from_temp_variable = { canon_succ = 10 } }
+	if = { limit = { check_variable = { canon_inst = 5 } check_variable = { ZAZ_spy_depth < 2 } } subtract_from_temp_variable = { canon_succ = 20 } }
+	if = { limit = { check_variable = { canon_succ < 5 } } set_temp_variable = { canon_succ = 5 } }
+	if = { limit = { check_variable = { canon_succ > 95 } } set_temp_variable = { canon_succ = 95 } }
+
+	ZAZ_inst_roll_d20 = yes
+	if = {
+		limit = { check_variable = { ZAZ_inst_roll < canon_succ } }
+		ROOT = { set_variable = { ZAZ_canon_last_result = 1 } }
+		# deeper into the target (the Gaze digs twice as fast)
+		add_to_variable = { ZAZ_spy_depth = 1 }
+		if = { limit = { check_variable = { canon_inst = 4 } } add_to_variable = { ZAZ_spy_depth = 1 } }
+		clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 }
+		if = {
+			limit = { tag = TAT }
+			ZAZ_canon_effect_tat = yes
+		}
+		else = {
+			ZAZ_canon_effect_hostile = yes
+		}
+		if = { limit = { tag = DON } ZAZ_canon_effect_don = yes }
+		set_temp_variable = { xp = 40 }
+		if = { limit = { tag = YAK } multiply_temp_variable = { xp = 1.5 } }
+		ROOT = { ZAZ_canon_give_xp = yes }
+	}
+	else = {
+		ROOT = { set_variable = { ZAZ_canon_last_result = 2 } }
+		set_temp_variable = { cexp = canon_exp }
+		if = { limit = { tag = YAK } multiply_temp_variable = { cexp = 2 } }
+		if = { limit = { tag = DON check_variable = { canon_don = 3 } } add_to_temp_variable = { cexp = 5 } }
+		add_to_variable = { ZAZ_spy_exposure = cexp }
+		clamp_variable = { var = ZAZ_spy_exposure min = 0 max = 100 }
+		set_temp_variable = { xp = 10 }
+		ROOT = { ZAZ_canon_give_xp = yes }
+		# blown cover
+		if = {
+			limit = { check_variable = { ZAZ_spy_exposure > 49 } }
+			subtract_from_variable = { ZAZ_spy_exposure = 25 }
+			if = {
+				limit = { tag = YAK }
+				ROOT = {
+					add_stability = -0.03
+					ZAZ_canon_lose_xp = yes
+					country_event = { id = institutions_event.13 }
+				}
+			}
+			else_if = {
+				limit = { tag = TAT }
+				add_opinion_modifier = { target = ROOT modifier = ZAZ_spy_exposed }
+				ROOT = { country_event = { id = institutions_event.14 } }
+			}
+			else = {
+				add_opinion_modifier = { target = ROOT modifier = ZAZ_spy_exposed }
+				ROOT = { country_event = { id = institutions_event.12 } }
+			}
+		}
+	}
+}
+
+ZAZ_canon_effect_hostile = {
+	if = {
+		limit = { check_variable = { canon_inst = 1 } }   # MSS: Turn Their Networks
+		subtract_from_variable = { ZAZ_spy_exposure = 15 }
+		clamp_variable = { var = ZAZ_spy_exposure min = 0 max = 100 }
+		ROOT = { add_stability = 0.02 }
+	}
+	else_if = {
+		limit = { check_variable = { canon_inst = 2 } }   # Six Eyes: Bleed the Treasury
+			if = { limit = { has_dynamic_modifier = { modifier = ZAZ_canon_drain } } remove_dynamic_modifier = { modifier = ZAZ_canon_drain } }
+			add_dynamic_modifier = { modifier = ZAZ_canon_drain days = 180 }
+		ROOT = { add_to_variable = { var = ZAZ_tech_adj value = 8 tooltip = ZAZ_inst_adj_tt } }
+	}
+	else_if = {
+		limit = { check_variable = { canon_inst = 3 } }   # MID: Strip the Arsenals
+			if = { limit = { has_dynamic_modifier = { modifier = ZAZ_canon_discredit } } remove_dynamic_modifier = { modifier = ZAZ_canon_discredit } }
+			add_dynamic_modifier = { modifier = ZAZ_canon_discredit days = 180 }
+		ROOT = { add_tech_bonus = { name = ZAZ_mid_canon_bonus bonus = 0.5 uses = 1 category = artillery } }
+	}
+	else_if = {
+		limit = { check_variable = { canon_inst = 4 } }   # Gaze: Plant a Deep Mole
+		if = {
+			limit = { check_variable = { ZAZ_spy_depth > 2 } }
+				if = { limit = { has_dynamic_modifier = { modifier = ZAZ_canon_unrest } } remove_dynamic_modifier = { modifier = ZAZ_canon_unrest } }
+				add_dynamic_modifier = { modifier = ZAZ_canon_unrest days = 180 }
+		}
+		ROOT = { add_to_variable = { var = ZAZ_tech_adj value = 5 tooltip = ZAZ_inst_adj_tt } }
+	}
+	else_if = {
+		limit = { check_variable = { canon_inst = 5 } }   # Laevateinn: Decapitation Strike
+			if = { limit = { has_dynamic_modifier = { modifier = ZAZ_canon_decapitated } } remove_dynamic_modifier = { modifier = ZAZ_canon_decapitated } }
+			add_dynamic_modifier = { modifier = ZAZ_canon_decapitated days = 180 }
+		add_stability = -0.05
+		ROOT = { add_war_support = 0.02 }
+	}
+}
+
+# ---- TAT exception: a subservient partner, so every operation is oversight, never sabotage ----
+ZAZ_canon_effect_tat = {
+	add_stability = 0.03
+	ROOT = { add_to_variable = { var = ZAZ_tech_adj value = 10 tooltip = ZAZ_inst_adj_tt } }
+	if = {
+		limit = { check_variable = { canon_inst = 4 } }   # the Gaze reaches on into Idel-Ural
+		ROOT = { add_to_variable = { var = ZAZ_tech_adj value = 5 tooltip = ZAZ_inst_adj_tt } }
+	}
+}
+
+# ---- DON exception: tripartite, the chosen community shapes the outcome ----
+ZAZ_canon_effect_don = {
+	if = { limit = { check_variable = { canon_don = 1 } } add_stability = -0.03 }
+	if = { limit = { check_variable = { canon_don = 2 } } ROOT = { add_to_variable = { var = ZAZ_tech_adj value = 5 tooltip = ZAZ_inst_adj_tt } } }
+	if = { limit = { check_variable = { canon_don = 3 } } add_war_support = -0.05 }
+}
+
+# ---- Experience to the organizing Institution (ROOT scope). Temp in: canon_inst, xp ----
+ZAZ_canon_give_xp = {
+	if = {
+		limit = { check_variable = { canon_inst = 1 } }
+		set_temp_variable = { inst_level = ZAZ_inst_mss_level }
+		ZAZ_inst_scale_xp = yes
+		add_to_variable = { var = ZAZ_inst_mss_exp value = xp tooltip = ZAZ_inst_xp_tt }
+	}
+	if = {
+		limit = { check_variable = { canon_inst = 2 } }
+		set_temp_variable = { inst_level = ZAZ_inst_sixeyes_level }
+		ZAZ_inst_scale_xp = yes
+		add_to_variable = { var = ZAZ_inst_sixeyes_exp value = xp tooltip = ZAZ_inst_xp_tt }
+	}
+	if = {
+		limit = { check_variable = { canon_inst = 3 } }
+		set_temp_variable = { inst_level = ZAZ_inst_mid_level }
+		ZAZ_inst_scale_xp = yes
+		add_to_variable = { var = ZAZ_inst_mid_exp value = xp tooltip = ZAZ_inst_xp_tt }
+	}
+	if = {
+		limit = { check_variable = { canon_inst = 4 } }
+		set_temp_variable = { inst_level = ZAZ_inst_gaze_level }
+		ZAZ_inst_scale_xp = yes
+		add_to_variable = { var = ZAZ_inst_gaze_exp value = xp tooltip = ZAZ_inst_xp_tt }
+	}
+	if = {
+		limit = { check_variable = { canon_inst = 5 } }
+		set_temp_variable = { inst_level = ZAZ_inst_laev_level }
+		ZAZ_inst_scale_xp = yes
+		add_to_variable = { var = ZAZ_inst_laev_exp value = xp tooltip = ZAZ_inst_xp_tt }
+	}
+}
+ZAZ_canon_lose_xp = {
+	if = {
+		limit = { check_variable = { canon_inst = 1 } }
+		subtract_from_variable = { var = ZAZ_inst_mss_exp value = 20 tooltip = ZAZ_inst_xp_spend_tt }
+		if = { limit = { check_variable = { ZAZ_inst_mss_exp < 0 } } set_variable = { ZAZ_inst_mss_exp = 0 } }
+	}
+	if = {
+		limit = { check_variable = { canon_inst = 2 } }
+		subtract_from_variable = { var = ZAZ_inst_sixeyes_exp value = 20 tooltip = ZAZ_inst_xp_spend_tt }
+		if = { limit = { check_variable = { ZAZ_inst_sixeyes_exp < 0 } } set_variable = { ZAZ_inst_sixeyes_exp = 0 } }
+	}
+	if = {
+		limit = { check_variable = { canon_inst = 3 } }
+		subtract_from_variable = { var = ZAZ_inst_mid_exp value = 20 tooltip = ZAZ_inst_xp_spend_tt }
+		if = { limit = { check_variable = { ZAZ_inst_mid_exp < 0 } } set_variable = { ZAZ_inst_mid_exp = 0 } }
+	}
+	if = {
+		limit = { check_variable = { canon_inst = 4 } }
+		subtract_from_variable = { var = ZAZ_inst_gaze_exp value = 20 tooltip = ZAZ_inst_xp_spend_tt }
+		if = { limit = { check_variable = { ZAZ_inst_gaze_exp < 0 } } set_variable = { ZAZ_inst_gaze_exp = 0 } }
+	}
+	if = {
+		limit = { check_variable = { canon_inst = 5 } }
+		subtract_from_variable = { var = ZAZ_inst_laev_exp value = 20 tooltip = ZAZ_inst_xp_spend_tt }
+		if = { limit = { check_variable = { ZAZ_inst_laev_exp < 0 } } set_variable = { ZAZ_inst_laev_exp = 0 } }
+	}
+}
+
+YAK_passionarity_init = {
+	set_country_flag = YAK_passion_active
+	set_variable = { YAK_passion = 30 }
+	set_variable = { YAK_dross = 10 }
+	set_variable = { YAK_pas_ideal = 1 }
+	set_variable = { YAK_pas_overheat = 0 }
+	set_variable = { YAK_pas_legends = 0 }
+	set_variable = { YAK_pas_states_snap = num_controlled_states }
+	set_variable = { YAK_pas_morale = 0 }
+	set_variable = { YAK_pas_ws = 0 }
+	set_variable = { YAK_pas_consc = 0 }
+	set_variable = { YAK_pas_attack = 0 }
+	set_variable = { YAK_pas_org = 0 }
+	set_variable = { YAK_pas_build = 0 }
+	set_variable = { YAK_pas_factory = 0 }
+	set_variable = { YAK_pas_pp = 0 }
+	set_variable = { YAK_pas_stab = 0 }
+	set_variable = { YAK_pas_maxeff = 0 }
+	set_variable = { YAK_pas_consumer = 0 }
+	YAK_pas_update = yes
+	set_variable = { YAK_pas_announced = YAK_pas_phase }
+	add_dynamic_modifier = { modifier = YAK_passionarity }
+	force_update_dynamic_modifier = yes
+}
+
+YAK_pas_settle = {
+	clamp_variable = { var = YAK_passion min = 0 max = 100 }
+	clamp_variable = { var = YAK_dross min = 0 max = 100 }
+	YAK_pas_update = yes
+}
+
+YAK_pas_update = {
+	# phase from Passionarity
+	if = { limit = { check_variable = { YAK_passion < 20 } } set_variable = { YAK_pas_phase = 1 } }
+	else_if = { limit = { check_variable = { YAK_passion < 40 } } set_variable = { YAK_pas_phase = 2 } }
+	else_if = { limit = { check_variable = { YAK_passion < 60 } } set_variable = { YAK_pas_phase = 3 } }
+	else_if = { limit = { check_variable = { YAK_passion < 80 } } set_variable = { YAK_pas_phase = 4 } }
+	else = { set_variable = { YAK_pas_phase = 5 } }
+
+	# drive: 0 at 30 Passionarity, 1 at 80, 1.4 at 100, -0.6 at 0
+	set_temp_variable = { drive = YAK_passion }
+	subtract_from_temp_variable = { drive = 30 }
+	divide_temp_variable = { drive = 50 }
+	set_variable = { YAK_pas_d_drive = drive }
+	multiply_variable = { YAK_pas_d_drive = 100 }
+
+	# dross share 0 to 1
+	set_temp_variable = { dshare = YAK_dross }
+	divide_temp_variable = { dshare = 100 }
+
+	# base lines, always on
+	set_variable = { YAK_pas_morale = drive }
+	multiply_variable = { YAK_pas_morale = 0.08 }
+	set_variable = { YAK_pas_ws = drive }
+	multiply_variable = { YAK_pas_ws = 0.08 }
+	set_variable = { YAK_pas_consc = drive }
+	multiply_variable = { YAK_pas_consc = 0.04 }
+	set_variable = { YAK_pas_attack = 0 }
+	set_variable = { YAK_pas_org = 0 }
+	set_variable = { YAK_pas_build = 0 }
+	set_variable = { YAK_pas_factory = 0 }
+	set_variable = { YAK_pas_pp = 0 }
+	set_variable = { YAK_pas_stab = 0 }
+
+	# the chosen Ideal
+	if = {
+		limit = { check_variable = { YAK_pas_ideal = 1 } }
+		set_variable = { YAK_pas_attack = drive }
+		multiply_variable = { YAK_pas_attack = 0.10 }
+		set_variable = { YAK_pas_org = drive }
+		multiply_variable = { YAK_pas_org = 0.06 }
+	}
+	else_if = {
+		limit = { check_variable = { YAK_pas_ideal = 2 } }
+		set_variable = { YAK_pas_build = drive }
+		multiply_variable = { YAK_pas_build = 0.12 }
+		set_variable = { YAK_pas_factory = drive }
+		multiply_variable = { YAK_pas_factory = 0.06 }
+	}
+	else = {
+		set_variable = { YAK_pas_pp = drive }
+		multiply_variable = { YAK_pas_pp = 0.15 }
+		set_variable = { YAK_pas_stab = drive }
+		multiply_variable = { YAK_pas_stab = 0.04 }
+	}
+
+	# Dross drags
+	set_temp_variable = { dline = dshare }
+	multiply_temp_variable = { dline = -0.10 }
+	add_to_variable = { YAK_pas_stab = dline }
+	set_temp_variable = { dline = dshare }
+	multiply_temp_variable = { dline = -0.08 }
+	add_to_variable = { YAK_pas_factory = dline }
+	set_variable = { YAK_pas_maxeff = dshare }
+	multiply_variable = { YAK_pas_maxeff = -0.10 }
+	set_variable = { YAK_pas_consumer = dshare }
+	multiply_variable = { YAK_pas_consumer = 0.05 }
+
+	# the fever
+	if = {
+		limit = { check_variable = { YAK_pas_phase = 5 } }
+		add_to_variable = { YAK_pas_stab = -0.05 }
+		add_to_variable = { YAK_pas_pp = -0.10 }
+		add_to_variable = { YAK_pas_attack = 0.05 }
+	}
+
+	# Readiness share for the Long Thaw (0 to 20)
+	if = { limit = { check_variable = { YAK_pas_phase = 1 } } set_variable = { YAK_passion_ready = 0 } }
+	if = { limit = { check_variable = { YAK_pas_phase = 2 } } set_variable = { YAK_passion_ready = 0 } }
+	if = { limit = { check_variable = { YAK_pas_phase = 3 } } set_variable = { YAK_passion_ready = 12 } }
+	if = { limit = { check_variable = { YAK_pas_phase = 4 } } set_variable = { YAK_passion_ready = 20 } }
+	if = { limit = { check_variable = { YAK_pas_phase = 5 } } set_variable = { YAK_passion_ready = 12 } }
+	if = {
+		limit = { has_country_flag = YAK_thaw_active }
+		YAK_thaw_update = yes
+	}
+	force_update_dynamic_modifier = yes
+}
+
+YAK_pas_announce = {
+	if = {
+		limit = {
+			NOT = { check_variable = { YAK_pas_phase = YAK_pas_announced } }
+			NOT = { has_country_flag = YAK_pas_announce_cd }
+		}
+		set_variable = { YAK_pas_announced = YAK_pas_phase }
+		set_country_flag = { flag = YAK_pas_announce_cd days = 28 value = 1 }
+		if = { limit = { check_variable = { YAK_pas_phase = 1 } } country_event = { id = yak_passion_event.1 } }
+		if = { limit = { check_variable = { YAK_pas_phase = 2 } } country_event = { id = yak_passion_event.2 } }
+		if = { limit = { check_variable = { YAK_pas_phase = 3 } } country_event = { id = yak_passion_event.3 } }
+		if = { limit = { check_variable = { YAK_pas_phase = 4 } } country_event = { id = yak_passion_event.4 } }
+		if = { limit = { check_variable = { YAK_pas_phase = 5 } } country_event = { id = yak_passion_event.5 } }
+	}
+}
+
+
+YAK_pas_weekly = {
+	if = {
+		limit = { has_war = yes }
+		add_to_variable = { var = YAK_passion value = 0.3 }
+	}
+	else = {
+		# peacetime fall: 0.4 a week, 0.05 less per Legend (up to 5 Legends)
+		set_temp_variable = { lgd = YAK_pas_legends }
+		clamp_temp_variable = { var = lgd min = 0 max = 5 }
+		multiply_temp_variable = { lgd = 0.05 }
+		set_temp_variable = { pfall = 0.4 }
+		subtract_from_temp_variable = { pfall = lgd }
+		subtract_from_variable = { YAK_passion = pfall }
+		add_to_variable = { var = YAK_dross value = 0.5 }
+	}
+	# a richer economy breeds idlers: 0.1 Dross a week per Long Thaw Economy level
+	set_temp_variable = { edross = YAK_eco_level }
+	multiply_temp_variable = { edross = 0.1 }
+	add_to_variable = { YAK_dross = edross }
+	if = {
+		limit = { check_variable = { YAK_pas_phase = 1 } }
+		add_to_variable = { var = YAK_dross value = 0.3 }
+	}
+	if = {
+		limit = { check_variable = { YAK_dross > 50 } }
+		subtract_from_variable = { var = YAK_passion value = 0.2 }
+	}
+	if = {
+		limit = { check_variable = { YAK_pas_ideal = 3 } }
+		subtract_from_variable = { var = YAK_dross value = 0.3 }
+	}
+	clamp_variable = { var = YAK_passion min = 0 max = 100 }
+	clamp_variable = { var = YAK_dross min = 0 max = 100 }
+
+	# the fever clock
+	if = {
+		limit = { NOT = { check_variable = { YAK_passion < 80 } } }
+		add_to_variable = { var = YAK_pas_overheat value = 1 }
+	}
+	else = {
+		set_variable = { YAK_pas_overheat = 0 }
+	}
+	if = {
+		limit = { check_variable = { YAK_pas_overheat = 6 } }
+		country_event = { id = yak_passion_event.6 }
+	}
+	if = {
+		limit = { check_variable = { YAK_pas_overheat > 7 } }
+		YAK_pas_breakdown = yes
+	}
+	YAK_pas_update = yes
+	YAK_pas_announce = yes
+}
+
+
+YAK_pas_monthly = {
+	set_temp_variable = { sdiff = num_controlled_states }
+	subtract_from_temp_variable = { sdiff = YAK_pas_states_snap }
+	if = {
+		limit = { check_variable = { sdiff > 0 } }
+		multiply_temp_variable = { sdiff = 3 }
+		clamp_temp_variable = { var = sdiff min = 0 max = 9 }
+		add_to_variable = { YAK_passion = sdiff }
+	}
+	else_if = {
+		limit = { check_variable = { sdiff < 0 } }
+		multiply_temp_variable = { sdiff = 2 }
+		clamp_temp_variable = { var = sdiff min = -6 max = 0 }
+		add_to_variable = { YAK_passion = sdiff }
+	}
+	set_variable = { YAK_pas_states_snap = num_controlled_states }
+	YAK_pas_settle = yes
+}
+
+
+YAK_pas_breakdown = {
+	subtract_from_variable = { var = YAK_passion value = 30 }
+	add_to_variable = { var = YAK_dross value = 15 }
+	add_stability = -0.08
+	set_variable = { YAK_pas_overheat = 0 }
+	set_country_flag = { flag = YAK_pas_broken days = 180 value = 1 }
+	clamp_variable = { var = YAK_passion min = 0 max = 100 }
+	clamp_variable = { var = YAK_dross min = 0 max = 100 }
+	country_event = { id = yak_passion_event.7 }
+}
+
+YAK_thaw_init = {
+	set_country_flag = YAK_thaw_active
+	set_variable = { YAK_eco_points = 0 }
+	set_variable = { YAK_mil_points = 0 }
+	set_variable = { YAK_eco_level = 0 }
+	set_variable = { YAK_mil_level = 0 }
+	set_variable = { YAK_readiness = 0 }
+	set_variable = { YAK_passion_ready = 0 }
+	clr_country_flag = YAK_beacon_lit
+	clr_country_flag = YAK_eco_lv1
+	clr_country_flag = YAK_mil_lv1
+	clr_country_flag = YAK_eco_lv2
+	clr_country_flag = YAK_mil_lv2
+	clr_country_flag = YAK_eco_lv3
+	clr_country_flag = YAK_mil_lv3
+	clr_country_flag = YAK_eco_lv4
+	clr_country_flag = YAK_mil_lv4
+	clr_country_flag = YAK_eco_lv5
+	clr_country_flag = YAK_mil_lv5
+}
+
+YAK_add_eco_points = {
+	add_to_variable = { var = YAK_eco_points value = $AMOUNT$ tooltip = YAK_eco_points_tt }
+	hidden_effect = {
+		clamp_variable = { var = YAK_eco_points min = 0 max = 50 }
+		YAK_thaw_update = yes
+	}
+}
  
+YAK_add_mil_points = {
+	add_to_variable = { var = YAK_mil_points value = $AMOUNT$ tooltip = YAK_mil_points_tt }
+	hidden_effect = {
+		clamp_variable = { var = YAK_mil_points min = 0 max = 50 }
+		YAK_thaw_update = yes
+	}
+}
+ 
+YAK_eco_reward_1 = {
+	add_offsite_building = { type = arms_factory level = 1 }
+	add_offsite_building = { type = industrial_complex level = 1 }
+	country_event = { id = yak_thaw_event.1 }
+}
+ 
+# ---- Economy level 2 reward: Gold and Diamonds ----
+YAK_eco_reward_2 = {
+	add_offsite_building = { type = arms_factory level = 1 }
+	add_offsite_building = { type = industrial_complex level = 1 }
+	country_event = { id = yak_thaw_event.2 }
+}
+ 
+# ---- Economy level 3 reward: Railhead Cities ----
+YAK_eco_reward_3 = {
+	add_offsite_building = { type = arms_factory level = 1 }
+	add_offsite_building = { type = industrial_complex level = 1 }
+	country_event = { id = yak_thaw_event.3 }
+}
+ 
+# ---- Economy level 4 reward: Furnaces Beyond the Circle ----
+YAK_eco_reward_4 = {
+	add_offsite_building = { type = arms_factory level = 1 }
+	add_offsite_building = { type = industrial_complex level = 1 }
+	country_event = { id = yak_thaw_event.4 }
+}
+ 
+# ---- Economy level 5 reward: Heartland Works ----
+YAK_eco_reward_5 = {
+	add_offsite_building = { type = arms_factory level = 1 }
+	add_offsite_building = { type = industrial_complex level = 1 }
+	country_event = { id = yak_thaw_event.5 }
+}
+ 
+# ---- Army level 1 reward: Garrison Regiments ----
+YAK_mil_reward_1 = {
+	army_experience = 10
+	navy_experience = 5
+	air_experience = 5
+	add_timed_idea = { idea = YAK_mil_surge_1 days = 120 }
+	country_event = { id = yak_thaw_event.6 }
+}
+ 
+# ---- Army level 2 reward: Rifle Divisions ----
+YAK_mil_reward_2 = {
+	army_experience = 15
+	navy_experience = 8
+	air_experience = 8
+	add_timed_idea = { idea = YAK_mil_surge_2 days = 120 }
+	country_event = { id = yak_thaw_event.7 }
+}
+ 
+# ---- Army level 3 reward: Winter Corps ----
+YAK_mil_reward_3 = {
+	army_experience = 20
+	navy_experience = 10
+	air_experience = 10
+	add_timed_idea = { idea = YAK_mil_surge_3 days = 120 }
+	country_event = { id = yak_thaw_event.8 }
+}
+ 
+# ---- Army level 4 reward: Mobile Armies ----
+YAK_mil_reward_4 = {
+	army_experience = 25
+	navy_experience = 12
+	air_experience = 12
+	add_timed_idea = { idea = YAK_mil_surge_4 days = 120 }
+	country_event = { id = yak_thaw_event.9 }
+}
+ 
+# ---- Army level 5 reward: Hammer of the Heartland ----
+YAK_mil_reward_5 = {
+	army_experience = 30
+	navy_experience = 15
+	air_experience = 15
+	add_timed_idea = { idea = YAK_mil_surge_5 days = 120 }
+	country_event = { id = yak_thaw_event.10 }
+}
+ 
+# ---- recompute levels, hand out rewards for newly reached levels, recompute Readiness ----
+YAK_thaw_update = {
+	if = {
+		limit = { has_country_flag = YAK_thaw_active }
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_eco_points < 10 } }
+				NOT = { has_country_flag = YAK_eco_lv1 }
+			}
+			set_country_flag = YAK_eco_lv1
+			YAK_eco_reward_1 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_eco_points < 20 } }
+				NOT = { has_country_flag = YAK_eco_lv2 }
+			}
+			set_country_flag = YAK_eco_lv2
+			YAK_eco_reward_2 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_eco_points < 30 } }
+				NOT = { has_country_flag = YAK_eco_lv3 }
+			}
+			set_country_flag = YAK_eco_lv3
+			YAK_eco_reward_3 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_eco_points < 40 } }
+				NOT = { has_country_flag = YAK_eco_lv4 }
+			}
+			set_country_flag = YAK_eco_lv4
+			YAK_eco_reward_4 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_eco_points < 50 } }
+				NOT = { has_country_flag = YAK_eco_lv5 }
+			}
+			set_country_flag = YAK_eco_lv5
+			YAK_eco_reward_5 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_mil_points < 10 } }
+				NOT = { has_country_flag = YAK_mil_lv1 }
+			}
+			set_country_flag = YAK_mil_lv1
+			YAK_mil_reward_1 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_mil_points < 20 } }
+				NOT = { has_country_flag = YAK_mil_lv2 }
+			}
+			set_country_flag = YAK_mil_lv2
+			YAK_mil_reward_2 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_mil_points < 30 } }
+				NOT = { has_country_flag = YAK_mil_lv3 }
+			}
+			set_country_flag = YAK_mil_lv3
+			YAK_mil_reward_3 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_mil_points < 40 } }
+				NOT = { has_country_flag = YAK_mil_lv4 }
+			}
+			set_country_flag = YAK_mil_lv4
+			YAK_mil_reward_4 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_mil_points < 50 } }
+				NOT = { has_country_flag = YAK_mil_lv5 }
+			}
+			set_country_flag = YAK_mil_lv5
+			YAK_mil_reward_5 = yes
+		}
+ 
+		set_variable = { YAK_eco_level = 0 }
+		set_variable = { YAK_mil_level = 0 }
+		if = { limit = { has_country_flag = YAK_eco_lv1 } add_to_variable = { YAK_eco_level = 1 } }
+		if = { limit = { has_country_flag = YAK_mil_lv1 } add_to_variable = { YAK_mil_level = 1 } }
+		if = { limit = { has_country_flag = YAK_eco_lv2 } add_to_variable = { YAK_eco_level = 1 } }
+		if = { limit = { has_country_flag = YAK_mil_lv2 } add_to_variable = { YAK_mil_level = 1 } }
+		if = { limit = { has_country_flag = YAK_eco_lv3 } add_to_variable = { YAK_eco_level = 1 } }
+		if = { limit = { has_country_flag = YAK_mil_lv3 } add_to_variable = { YAK_mil_level = 1 } }
+		if = { limit = { has_country_flag = YAK_eco_lv4 } add_to_variable = { YAK_eco_level = 1 } }
+		if = { limit = { has_country_flag = YAK_mil_lv4 } add_to_variable = { YAK_mil_level = 1 } }
+		if = { limit = { has_country_flag = YAK_eco_lv5 } add_to_variable = { YAK_eco_level = 1 } }
+		if = { limit = { has_country_flag = YAK_mil_lv5 } add_to_variable = { YAK_mil_level = 1 } }
+ 
+		# Readiness: 0.8 per point on either track (40 each), plus up to 20 from the Passionarity phase
+		set_variable = { YAK_readiness = YAK_eco_points }
+		multiply_variable = { YAK_readiness = 0.8 }
+		set_temp_variable = { ready_mil = YAK_mil_points }
+		multiply_temp_variable = { ready_mil = 0.8 }
+		add_to_variable = { YAK_readiness = ready_mil }
+		add_to_variable = { YAK_readiness = YAK_passion_ready }
+		clamp_variable = { var = YAK_readiness min = 0 max = 100 }
+	}
+}
+
+ZAZ_tec_heighten_contempt = {
+	ZAZ = {
+		if = {
+			limit = { has_idea = ZAZ_contempt_awe }
+			custom_effect_tooltip = ZAZ_tec_show_contempt_tt
+			swap_ideas = { remove_idea = ZAZ_contempt_awe add_idea = ZAZ_contempt_awe1 }
+			add_to_variable = { ZAZ_contempt_awe_level = 1 }
+		}
+		else_if = {
+			limit = { has_idea = ZAZ_contempt_awe1 }
+			custom_effect_tooltip = ZAZ_tec_show_contempt_tt
+			swap_ideas = { remove_idea = ZAZ_contempt_awe1 add_idea = ZAZ_contempt_awe2 }
+			add_to_variable = { ZAZ_contempt_awe_level = 1 }
+		}
+		else_if = {
+			limit = { has_idea = ZAZ_contempt_awe2 }
+			custom_effect_tooltip = ZAZ_tec_show_contempt_tt
+			swap_ideas = { remove_idea = ZAZ_contempt_awe2 add_idea = ZAZ_contempt_awe3 }
+			add_to_variable = { ZAZ_contempt_awe_level = 1 }
+		}
+		else_if = {
+			limit = { has_idea = ZAZ_contempt_awe3 }
+			custom_effect_tooltip = ZAZ_tec_show_contempt_tt
+			swap_ideas = { remove_idea = ZAZ_contempt_awe3 add_idea = ZAZ_contempt_awe4 }
+			add_to_variable = { ZAZ_contempt_awe_level = 1 }
+		}
+		else_if = {
+			limit = { has_idea = ZAZ_contempt_awe4 }
+			custom_effect_tooltip = ZAZ_tec_show_contempt_tt
+			swap_ideas = { remove_idea = ZAZ_contempt_awe4 add_idea = ZAZ_contempt_awe5 }
+			add_to_variable = { ZAZ_contempt_awe_level = 1 }
+		}
+		else_if = {
+			limit = { has_idea = ZAZ_contempt_awe5 }
+			custom_effect_tooltip = ZAZ_tec_show_contempt_tt
+			swap_ideas = { remove_idea = ZAZ_contempt_awe5 add_idea = ZAZ_contempt_awe6 }
+			add_to_variable = { ZAZ_contempt_awe_level = 1 }
+		}
+	}
+}
+
+ZAZ_portalna_update = {
+	if = {
+		limit = { check_variable = { ZAZ_portal_frame > 333 } }
+		set_temp_variable = { portal_overflow = ZAZ_portal_frame }
+		add_to_temp_variable = { portal_overflow = -333 }
+		set_variable = { ZAZ_portal_frame = 333 }
+		add_to_variable = {
+			var = ZAZ_procuration
+			value = portal_overflow
+			tooltip = ZAZ_portal_refund_tt
+		}
+	}
+	if = {
+		limit = { check_variable = { ZAZ_portal_fields > 333 } }
+		set_temp_variable = { portal_overflow = ZAZ_portal_fields }
+		add_to_temp_variable = { portal_overflow = -333 }
+		set_variable = { ZAZ_portal_fields = 333 }
+		add_to_variable = {
+			var = ZAZ_procuration
+			value = portal_overflow
+			tooltip = ZAZ_portal_refund_tt
+		}
+	}
+	if = {
+		limit = { check_variable = { ZAZ_portal_beams > 333 } }
+		set_temp_variable = { portal_overflow = ZAZ_portal_beams }
+		add_to_temp_variable = { portal_overflow = -333 }
+		set_variable = { ZAZ_portal_beams = 333 }
+		add_to_variable = {
+			var = ZAZ_procuration
+			value = portal_overflow
+			tooltip = ZAZ_portal_refund_tt
+		}
+	}
+ 
+	if = {
+		limit = {
+			check_variable = { ZAZ_portal_frame > 332 }
+			NOT = { has_country_flag = ZAZ_portal_frame_done }
+		}
+		set_country_flag = ZAZ_portal_frame_done
+		clr_country_flag = ZAZ_portal_focus_frame
+		country_event = { id = portalna_event.2 }
+	}
+	if = {
+		limit = {
+			check_variable = { ZAZ_portal_fields > 332 }
+			NOT = { has_country_flag = ZAZ_portal_fields_done }
+		}
+		set_country_flag = ZAZ_portal_fields_done
+		clr_country_flag = ZAZ_portal_focus_fields
+		country_event = { id = portalna_event.3 }
+	}
+	if = {
+		limit = {
+			check_variable = { ZAZ_portal_beams > 332 }
+			NOT = { has_country_flag = ZAZ_portal_beams_done }
+		}
+		set_country_flag = ZAZ_portal_beams_done
+		clr_country_flag = ZAZ_portal_focus_beams
+		country_event = { id = portalna_event.4 }
+	}
+ 
+	if = {
+		limit = {
+			has_country_flag = ZAZ_portal_frame_done
+			has_country_flag = ZAZ_portal_fields_done
+			has_country_flag = ZAZ_portal_beams_done
+			NOT = { has_country_flag = ZAZ_portalna_complete }
+		}
+		set_country_flag = ZAZ_portalna_complete
+		country_event = { id = portalna_event.5 days = 1 }
+	}
+}
+ 
+# rewards per target (also shown in the decision text)
+ZAZ_proc_set_rewards = {
+	set_variable = { ZAZ_proc_op_reward_302 = 30 }
+	set_variable = { ZAZ_proc_op_reward_719 = 35 }
+	set_variable = { ZAZ_proc_op_reward_426 = 45 }
+	set_variable = { ZAZ_proc_op_reward_592 = 60 }
+}
+ 
+ZAZ_proc_update_chances = {
+	ZAZ_proc_set_rewards = yes
+	set_variable = { ZAZ_proc_inst_bonus = 0 }
+	if = {
+		limit = { has_country_flag = ZAZ_inst_gaze_active }
+		set_temp_variable = { proc_t = ZAZ_inst_gaze_level }
+		multiply_temp_variable = { proc_t = 4 }
+		add_to_variable = { ZAZ_proc_inst_bonus = proc_t }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_laev_active }
+		set_temp_variable = { proc_t = ZAZ_inst_laev_level }
+		multiply_temp_variable = { proc_t = 4 }
+		add_to_variable = { ZAZ_proc_inst_bonus = proc_t }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_mss_active }
+		set_temp_variable = { proc_t = ZAZ_inst_mss_level }
+		multiply_temp_variable = { proc_t = 3 }
+		add_to_variable = { ZAZ_proc_inst_bonus = proc_t }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_mid_active }
+		set_temp_variable = { proc_t = ZAZ_inst_mid_level }
+		multiply_temp_variable = { proc_t = 2 }
+		add_to_variable = { ZAZ_proc_inst_bonus = proc_t }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_sixeyes_active }
+		set_temp_variable = { proc_t = ZAZ_inst_sixeyes_level }
+		multiply_temp_variable = { proc_t = 2 }
+		add_to_variable = { ZAZ_proc_inst_bonus = proc_t }
+	}
+	set_temp_variable = { proc_base = 25 }
+	add_to_temp_variable = { proc_base = ZAZ_proc_inst_bonus }
+ 
+	# La Paz: standard
+	set_variable = { ZAZ_proc_op_chance_302 = proc_base }
+	# Natal: easier
+	set_variable = { ZAZ_proc_op_chance_719 = proc_base }
+	add_to_variable = { ZAZ_proc_op_chance_719 = 5 }
+	# Orissa: harder
+	set_variable = { ZAZ_proc_op_chance_426 = proc_base }
+	add_to_variable = { ZAZ_proc_op_chance_426 = -5 }
+	# Guangzhou: hardest
+	set_variable = { ZAZ_proc_op_chance_592 = proc_base }
+	add_to_variable = { ZAZ_proc_op_chance_592 = -10 }
+ 
+	clamp_variable = { var = ZAZ_proc_op_chance_302 min = 5 max = 95 }
+	clamp_variable = { var = ZAZ_proc_op_chance_719 min = 5 max = 95 }
+	clamp_variable = { var = ZAZ_proc_op_chance_426 min = 5 max = 95 }
+	clamp_variable = { var = ZAZ_proc_op_chance_592 min = 5 max = 95 }
+}
+ 
+# d100 into temp proc_roll (0-99)
+ZAZ_proc_d100 = {
+	random_list = {
+		1 = { set_temp_variable = { proc_roll = 0 } }
+		1 = { set_temp_variable = { proc_roll = 10 } }
+		1 = { set_temp_variable = { proc_roll = 20 } }
+		1 = { set_temp_variable = { proc_roll = 30 } }
+		1 = { set_temp_variable = { proc_roll = 40 } }
+		1 = { set_temp_variable = { proc_roll = 50 } }
+		1 = { set_temp_variable = { proc_roll = 60 } }
+		1 = { set_temp_variable = { proc_roll = 70 } }
+		1 = { set_temp_variable = { proc_roll = 80 } }
+		1 = { set_temp_variable = { proc_roll = 90 } }
+	}
+	random_list = {
+		1 = { add_to_temp_variable = { proc_roll = 0 } }
+		1 = { add_to_temp_variable = { proc_roll = 1 } }
+		1 = { add_to_temp_variable = { proc_roll = 2 } }
+		1 = { add_to_temp_variable = { proc_roll = 3 } }
+		1 = { add_to_temp_variable = { proc_roll = 4 } }
+		1 = { add_to_temp_variable = { proc_roll = 5 } }
+		1 = { add_to_temp_variable = { proc_roll = 6 } }
+		1 = { add_to_temp_variable = { proc_roll = 7 } }
+		1 = { add_to_temp_variable = { proc_roll = 8 } }
+		1 = { add_to_temp_variable = { proc_roll = 9 } }
+	}
+}
+ 
+# ZAZ_proc_run_op = { STATE = 302 REWARD = ZAZ_proc_op_reward_302 }   (country scope)
+ZAZ_proc_run_op = {
+	ZAZ_proc_update_chances = yes
+	set_variable = { ZAZ_proc_op_last = $STATE$ }
+	ZAZ_proc_d100 = yes
+	if = {
+		limit = { check_variable = { proc_roll < ZAZ_proc_op_chance_$STATE$ } }
+		set_variable = { ZAZ_proc_op_last_gain = $REWARD$ }
+		add_to_variable = { var = ZAZ_procuration value = $REWARD$ tooltip = ZAZ_proc_op_gain_tt }
+		country_event = { id = portalna_event.6 }
+	}
+	else = {
+		add_to_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_proc_op_salvage_tt }
+		add_stability = -0.02
+		country_event = { id = portalna_event.7 }
+	}
+}
+ 
+ZAZ_epac_init = {
+	if = {
+		limit = { NOT = { has_country_flag = ZAZ_epac_started } }
+		set_country_flag = ZAZ_epac_started
+		set_variable = { ZAZ_epac_chance = 10 }
+	}
+}
+ 
+ZAZ_epac_try = {
+	ZAZ_epac_init = yes
+	ZAZ_proc_d100 = yes
+	if = {
+		limit = { check_variable = { proc_roll < ZAZ_epac_chance } }
+		set_country_flag = ZAZ_epac_unlocked
+		country_event = { id = portalna_event.9 }
+	}
+	else = {
+		add_to_variable = { ZAZ_epac_chance = 10 }
+		clamp_variable = { var = ZAZ_epac_chance min = 10 max = 100 }
+		country_event = { id = portalna_event.8 }
+	}
+}
+
+ZAZ_epac_do_convert = {
+	add_to_variable = { var = ZAZ_enk value = -$AMOUNT$ tooltip = ZAZ_epac_spend_tt }
+	set_temp_variable = { epac_gain = $AMOUNT$ }
+	multiply_temp_variable = { epac_gain = 1.5 }
+	add_to_variable = { var = ZAZ_procuration value = epac_gain tooltip = ZAZ_epac_gain_tt }
+}
+ 
+ZAZ_epac_convert_all = {
+	set_temp_variable = { epac_gain = ZAZ_enk }
+	multiply_temp_variable = { epac_gain = 1.5 }
+	add_to_variable = { var = ZAZ_procuration value = epac_gain tooltip = ZAZ_epac_gain_tt }
+	set_variable = { ZAZ_enk = 0 }
+}
+
+ZAZ_long_front_start = {
+	if = {
+		limit = { NOT = { has_global_flag = ZAZ_long_front_active } }
+		set_global_flag = ZAZ_long_front_active
+		set_variable = { global.ZAZ_front_momentum = 0 }
+		set_variable = { global.ZAZ_front_held_z = 0 }
+		set_variable = { global.ZAZ_front_held_j = 0 }
+		ZAZ = {
+			set_power_balance = {
+				id = ZAZ_long_front_bop
+				left_side = ZAZ_front_side_jasper
+				right_side = ZAZ_front_side_zazu
+				set_default = yes
+			}
+		}
+		YAK = {
+			set_power_balance = {
+				id = ZAZ_long_front_bop
+				left_side = ZAZ_front_side_jasper
+				right_side = ZAZ_front_side_zazu
+				set_default = yes
+			}
+		}
+		ZAZ_front_tag_all = yes
+		YAK = {
+			if = {
+				limit = { is_ai = yes }
+				add_timed_idea = { idea = YAK_westward_push days = 180 }
+			}
+		}
+	}
+}
+
+# mark who holds each objective at the start
+ZAZ_front_tag_all = {
+		574 = { ZAZ_front_tag_state = yes }
+		219 = { ZAZ_front_tag_state = yes }
+		195 = { ZAZ_front_tag_state = yes }
+		217 = { ZAZ_front_tag_state = yes }
+		1070 = { ZAZ_front_tag_state = yes }
+		571 = { ZAZ_front_tag_state = yes }
+		570 = { ZAZ_front_tag_state = yes }
+		408 = { ZAZ_front_tag_state = yes }
+		206 = { ZAZ_front_tag_state = yes }
+		808 = { ZAZ_front_tag_state = yes }
+		249 = { ZAZ_front_tag_state = yes }
+		653 = { ZAZ_front_tag_state = yes }
+		566 = { ZAZ_front_tag_state = yes }
+		563 = { ZAZ_front_tag_state = yes }
+		218 = { ZAZ_front_tag_state = yes }
+		227 = { ZAZ_front_tag_state = yes }
+		221 = { ZAZ_front_tag_state = yes }
+}
+
+# state scope
+ZAZ_front_tag_state = {
+	clr_state_flag = ZAZ_front_held_z
+	clr_state_flag = ZAZ_front_held_j
+	clr_state_flag = ZAZ_front_flipped
+	if = {
+		limit = { controller = { ZAZ_front_is_zazu_side = yes } }
+		set_state_flag = ZAZ_front_held_z
+		add_to_variable = { var = global.ZAZ_front_held_z value = 1 tooltip = ZAZ_front_held_tt }
+	}
+	else_if = {
+		limit = { controller = { ZAZ_front_is_jasper_side = yes } }
+		set_state_flag = ZAZ_front_held_j
+		add_to_variable = { var = global.ZAZ_front_held_j value = 1 tooltip = ZAZ_front_held_tt }
+	}
+}
+
+# an objective state switched hands
+ZAZ_front_state_changed = {
+	if = {
+		limit = { ZAZ_front_is_objective = yes }
+
+		# if zazukraine takes it
+		if = {
+			limit = {
+				controller = { ZAZ_front_is_zazu_side = yes }
+				NOT = { has_state_flag = ZAZ_front_held_z }
+			}
+			ZAZ_front_set_last = yes
+			if = {
+				limit = { has_state_flag = ZAZ_front_held_j }
+				add_to_variable = { var = global.ZAZ_front_held_j value = -1 tooltip = ZAZ_front_held_tt }
+			}
+			add_to_variable = { var = global.ZAZ_front_held_z value = 1 tooltip = ZAZ_front_held_tt }
+			if = {
+				limit = { ZAZ_front_is_highest = yes }
+				if = { limit = { has_state_flag = ZAZ_front_flipped } ZAZ_front_shift_zazu_highest_small = yes }
+				else = { ZAZ_front_shift_zazu_highest_full = yes }
+			}
+			else = {
+				if = { limit = { has_state_flag = ZAZ_front_flipped } ZAZ_front_shift_zazu_high_small = yes }
+				else = { ZAZ_front_shift_zazu_high_full = yes }
+			}
+			clr_state_flag = ZAZ_front_held_j
+			set_state_flag = ZAZ_front_held_z
+			set_state_flag = ZAZ_front_flipped
+			ZAZ = { country_event = { id = long_front_event.1 } }
+			YAK = { country_event = { id = long_front_event.1 } }
+		}
+
+		# if jaspers side takes it
+		else_if = {
+			limit = {
+				controller = { ZAZ_front_is_jasper_side = yes }
+				NOT = { has_state_flag = ZAZ_front_held_j }
+			}
+			ZAZ_front_set_last = yes
+			if = {
+				limit = { has_state_flag = ZAZ_front_held_z }
+				add_to_variable = { var = global.ZAZ_front_held_z value = -1 tooltip = ZAZ_front_held_tt }
+			}
+			add_to_variable = { var = global.ZAZ_front_held_j value = 1 tooltip = ZAZ_front_held_tt }
+			if = {
+				limit = { ZAZ_front_is_highest = yes }
+				if = { limit = { has_state_flag = ZAZ_front_flipped } ZAZ_front_shift_jasper_highest_small = yes }
+				else = { ZAZ_front_shift_jasper_highest_full = yes }
+			}
+			else = {
+				if = { limit = { has_state_flag = ZAZ_front_flipped } ZAZ_front_shift_jasper_high_small = yes }
+				else = { ZAZ_front_shift_jasper_high_full = yes }
+			}
+			clr_state_flag = ZAZ_front_held_z
+			set_state_flag = ZAZ_front_held_j
+			set_state_flag = ZAZ_front_flipped
+			ZAZ = { country_event = { id = long_front_event.2 } }
+			YAK = { country_event = { id = long_front_event.2 } }
+		}
+	}
+}
+
+# state scope: remember which objective fell (for event text)
+ZAZ_front_set_last = {
+	if = { limit = { state = 574 } set_variable = { global.ZAZ_front_last_state = 574 } }
+	if = { limit = { state = 219 } set_variable = { global.ZAZ_front_last_state = 219 } }
+	if = { limit = { state = 195 } set_variable = { global.ZAZ_front_last_state = 195 } }
+	if = { limit = { state = 217 } set_variable = { global.ZAZ_front_last_state = 217 } }
+	if = { limit = { state = 1070 } set_variable = { global.ZAZ_front_last_state = 1070 } }
+	if = { limit = { state = 571 } set_variable = { global.ZAZ_front_last_state = 571 } }
+	if = { limit = { state = 570 } set_variable = { global.ZAZ_front_last_state = 570 } }
+	if = { limit = { state = 408 } set_variable = { global.ZAZ_front_last_state = 408 } }
+	if = { limit = { state = 206 } set_variable = { global.ZAZ_front_last_state = 206 } }
+	if = { limit = { state = 808 } set_variable = { global.ZAZ_front_last_state = 808 } }
+	if = { limit = { state = 249 } set_variable = { global.ZAZ_front_last_state = 249 } }
+	if = { limit = { state = 653 } set_variable = { global.ZAZ_front_last_state = 653 } }
+	if = { limit = { state = 566 } set_variable = { global.ZAZ_front_last_state = 566 } }
+	if = { limit = { state = 563 } set_variable = { global.ZAZ_front_last_state = 563 } }
+	if = { limit = { state = 218 } set_variable = { global.ZAZ_front_last_state = 218 } }
+	if = { limit = { state = 227 } set_variable = { global.ZAZ_front_last_state = 227 } }
+	if = { limit = { state = 221 } set_variable = { global.ZAZ_front_last_state = 221 } }
+}
+
+# ---- shifts (the same value goes to the global and to both bars) ----
+ZAZ_front_shift_zazu_highest_full = {
+	add_to_variable = { var = global.ZAZ_front_momentum value = 0.15 tooltip = ZAZ_front_momentum_tt }
+	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.15 tooltip_side = ZAZ_front_side_zazu } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.15 tooltip_side = ZAZ_front_side_zazu } }
+}
+
+ZAZ_front_shift_zazu_highest_small = {
+	add_to_variable = { var = global.ZAZ_front_momentum value = 0.06 tooltip = ZAZ_front_momentum_tt }
+	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.06 tooltip_side = ZAZ_front_side_zazu } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.06 tooltip_side = ZAZ_front_side_zazu } }
+}
+
+ZAZ_front_shift_zazu_high_full = {
+	add_to_variable = { var = global.ZAZ_front_momentum value = 0.08 tooltip = ZAZ_front_momentum_tt }
+	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.08 tooltip_side = ZAZ_front_side_zazu } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.08 tooltip_side = ZAZ_front_side_zazu } }
+}
+
+ZAZ_front_shift_zazu_high_small = {
+	add_to_variable = { var = global.ZAZ_front_momentum value = 0.03 tooltip = ZAZ_front_momentum_tt }
+	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.03 tooltip_side = ZAZ_front_side_zazu } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.03 tooltip_side = ZAZ_front_side_zazu } }
+}
+
+ZAZ_front_shift_jasper_highest_full = {
+	add_to_variable = { var = global.ZAZ_front_momentum value = -0.15 tooltip = ZAZ_front_momentum_tt }
+	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.15 tooltip_side = ZAZ_front_side_jasper } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.15 tooltip_side = ZAZ_front_side_jasper } }
+}
+
+ZAZ_front_shift_jasper_highest_small = {
+	add_to_variable = { var = global.ZAZ_front_momentum value = -0.06 tooltip = ZAZ_front_momentum_tt }
+	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.06 tooltip_side = ZAZ_front_side_jasper } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.06 tooltip_side = ZAZ_front_side_jasper } }
+}
+
+ZAZ_front_shift_jasper_high_full = {
+	add_to_variable = { var = global.ZAZ_front_momentum value = -0.08 tooltip = ZAZ_front_momentum_tt }
+	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.08 tooltip_side = ZAZ_front_side_jasper } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.08 tooltip_side = ZAZ_front_side_jasper } }
+}
+
+ZAZ_front_shift_jasper_high_small = {
+	add_to_variable = { var = global.ZAZ_front_momentum value = -0.03 tooltip = ZAZ_front_momentum_tt }
+	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.03 tooltip_side = ZAZ_front_side_jasper } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.03 tooltip_side = ZAZ_front_side_jasper } }
+}
+
+
+# War over
+ZAZ_long_front_end = {
+	if = {
+		limit = { has_global_flag = ZAZ_long_front_active }
+		clr_global_flag = ZAZ_long_front_active
+		if = {
+			limit = { country_exists = YAK }
+			YAK = { remove_ideas = YAK_westward_push }
+		}
+	}
+}

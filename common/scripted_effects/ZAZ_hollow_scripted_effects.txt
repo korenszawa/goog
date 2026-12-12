@@ -1,0 +1,334 @@
+# common/scripted_effects/
+# ============================================================================
+#  THE HOLLOW
+#  After earning Hollowed, every new game rolls a hidden d13 on day 1:
+#    1-5   nothing
+#    6-8   hollow_event.2 "Gazes Beyond Reckoning" on a random day, 1937.01.01 to 1943.12.31
+#    9-12  hollow_event.3 "En Joue" on a random day in the same window
+#    13    Le Trou not yet owned: Le Trou achievement + Hollow category from day 1
+#          Le Trou already owned: hollow_event.4 "Glimmering Sight" (rewards) in the same window
+#  With Le Trou already owned, events .2 and .3 also activate the Hollow category when they fire.
+#  Once active, the category advances one stage every 182 days (3 stages), each with an event.
+#
+#  Timing runs on a hidden clock event (hollow_event.1) that hops between human countries,
+#  weekly, then daily for the last few days, so it survives tag switches and annexations.
+#
+#  Global state:
+#    flag  ZAZ_hollow_rolled          the day-1 roll has happened
+#    flag  ZAZ_hollow_owned_letrou    snapshot on day 1: player already owned Le Trou
+#    flag  ZAZ_ach_le_trou            awards the Le Trou achievement
+#    flag  ZAZ_hollow_active          the Hollow category is visible for the rest of the run
+#    flag  ZAZ_hollow_clock_on        a clock event is queued
+#    var   global.ZAZ_hollow_roll     the d13 result (1-13)
+#    var   global.ZAZ_hollow_fate     pending event: 0 none, 2, 3 or 4
+#    var   global.ZAZ_hollow_fate_days  days until that event
+#    var   global.ZAZ_hollow_stage    0-3, drives the category text
+#    var   global.ZAZ_hollow_stage_days days until the next stage
+#    var   global.ZAZ_hollow_step     days the queued clock event is waiting (7 or 1)
+# ============================================================================
+
+# ---- day 1 entry point (human country scope) ----
+ZAZ_hollow_game_start = {
+	if = {
+		limit = { ZAZ_earned_hollowed_ever = yes }
+		if = {
+			limit = { ZAZ_earned_le_trou_ever = yes }
+			set_global_flag = ZAZ_hollow_owned_letrou
+		}
+		ZAZ_hollow_d13 = yes
+		ZAZ_hollow_resolve = yes
+	}
+	set_global_flag = ZAZ_hollow_rolled
+}
+
+# ---- d13 into global.ZAZ_hollow_roll ----
+ZAZ_hollow_d13 = {
+	random_list = {
+		1 = { set_variable = { global.ZAZ_hollow_roll = 1 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 2 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 3 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 4 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 5 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 6 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 7 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 8 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 9 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 10 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 11 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 12 } }
+		1 = { set_variable = { global.ZAZ_hollow_roll = 13 } }
+	}
+}
+
+# ---- d10 into temp hollow_d (0-9) ----
+ZAZ_hollow_d10 = {
+	random_list = {
+		1 = { set_temp_variable = { hollow_d = 0 } }
+		1 = { set_temp_variable = { hollow_d = 1 } }
+		1 = { set_temp_variable = { hollow_d = 2 } }
+		1 = { set_temp_variable = { hollow_d = 3 } }
+		1 = { set_temp_variable = { hollow_d = 4 } }
+		1 = { set_temp_variable = { hollow_d = 5 } }
+		1 = { set_temp_variable = { hollow_d = 6 } }
+		1 = { set_temp_variable = { hollow_d = 7 } }
+		1 = { set_temp_variable = { hollow_d = 8 } }
+		1 = { set_temp_variable = { hollow_d = 9 } }
+	}
+}
+
+# ---- uniform random day between 1937.01.01 and 1943.12.31 ----
+# HOI4 has no leap years: 1937.01.01 is day 365 after 1936.01.01, and the window is 7 x 365 = 2555 days.
+# Builds a number 0-2999 from digits and re-rolls anything above 2554, so every day is equally likely.
+ZAZ_hollow_roll_day = {
+	set_temp_variable = { hollow_r = 9999 }
+	while_loop_effect = {
+		limit = { check_variable = { hollow_r > 2554 } }
+		random_list = {
+			1 = { set_temp_variable = { hollow_r = 0 } }
+			1 = { set_temp_variable = { hollow_r = 1000 } }
+			1 = { set_temp_variable = { hollow_r = 2000 } }
+		}
+		ZAZ_hollow_d10 = yes
+		multiply_temp_variable = { hollow_d = 100 }
+		add_to_temp_variable = { hollow_r = hollow_d }
+		ZAZ_hollow_d10 = yes
+		multiply_temp_variable = { hollow_d = 10 }
+		add_to_temp_variable = { hollow_r = hollow_d }
+		ZAZ_hollow_d10 = yes
+		add_to_temp_variable = { hollow_r = hollow_d }
+	}
+	set_variable = { global.ZAZ_hollow_fate_days = 365 }
+	add_to_variable = { global.ZAZ_hollow_fate_days = hollow_r }
+}
+
+# ---- act on global.ZAZ_hollow_roll ----
+ZAZ_hollow_resolve = {
+	set_variable = { global.ZAZ_hollow_fate = 0 }
+	if = {
+		limit = { check_variable = { global.ZAZ_hollow_roll < 6 } }
+		# 1-5: nothing this run
+	}
+	else_if = {
+		limit = { check_variable = { global.ZAZ_hollow_roll < 9 } }
+		set_variable = { global.ZAZ_hollow_fate = 2 }
+		ZAZ_hollow_roll_day = yes
+		ZAZ_hollow_clock_start = yes
+	}
+	else_if = {
+		limit = { check_variable = { global.ZAZ_hollow_roll < 13 } }
+		set_variable = { global.ZAZ_hollow_fate = 3 }
+		ZAZ_hollow_roll_day = yes
+		ZAZ_hollow_clock_start = yes
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = ZAZ_hollow_owned_letrou }
+			set_variable = { global.ZAZ_hollow_fate = 4 }
+			ZAZ_hollow_roll_day = yes
+			ZAZ_hollow_clock_start = yes
+		}
+		else = {
+			set_global_flag = ZAZ_ach_le_trou
+			ZAZ_hollow_activate = yes
+		}
+	}
+}
+
+# ---- turn on the Hollow category for the rest of the run ----
+ZAZ_hollow_activate = {
+	if = {
+		limit = { NOT = { has_global_flag = ZAZ_hollow_active } }
+		set_global_flag = ZAZ_hollow_active
+		set_variable = { global.ZAZ_hollow_stage = 0 }
+		set_variable = { global.ZAZ_hollow_stage_days = 182 }
+		ZAZ_hollow_clock_start = yes
+	}
+}
+
+# ---- the pending event arrives (called by the clock) ----
+ZAZ_hollow_fate_arrives = {
+	if = {
+		limit = { check_variable = { global.ZAZ_hollow_fate = 2 } }
+		every_country = { limit = { is_ai = no } country_event = { id = hollow_event.2 } }
+		if = { limit = { has_global_flag = ZAZ_hollow_owned_letrou } ZAZ_hollow_activate = yes }
+	}
+	else_if = {
+		limit = { check_variable = { global.ZAZ_hollow_fate = 3 } }
+		every_country = { limit = { is_ai = no } country_event = { id = hollow_event.3 } }
+		if = { limit = { has_global_flag = ZAZ_hollow_owned_letrou } ZAZ_hollow_activate = yes }
+	}
+	else_if = {
+		limit = { check_variable = { global.ZAZ_hollow_fate = 4 } }
+		every_country = { limit = { is_ai = no } country_event = { id = hollow_event.4 } }
+	}
+	set_variable = { global.ZAZ_hollow_fate = 0 }
+}
+
+# ---- the category moves on a stage (called by the clock) ----
+ZAZ_hollow_next_stage = {
+	add_to_variable = { global.ZAZ_hollow_stage = 1 }
+	if = {
+		limit = { check_variable = { global.ZAZ_hollow_stage < 3 } }
+		set_variable = { global.ZAZ_hollow_stage_days = 182 }
+	}
+	every_country = {
+		limit = { is_ai = no }
+		if = {
+			limit = { check_variable = { global.ZAZ_hollow_stage = 1 } }
+			country_event = { id = hollow_event.5 }
+		}
+		else_if = {
+			limit = { check_variable = { global.ZAZ_hollow_stage = 2 } }
+			country_event = { id = hollow_event.6 }
+		}
+		else = {
+			country_event = { id = hollow_event.7 }
+		}
+	}
+}
+
+# ============================== the clock ==============================
+
+# start the clock if it is not already running
+ZAZ_hollow_clock_start = {
+	if = {
+		limit = { NOT = { has_global_flag = ZAZ_hollow_clock_on } }
+		set_global_flag = ZAZ_hollow_clock_on
+		ZAZ_hollow_clock_continue = yes
+	}
+}
+
+# one tick (run by hollow_event.1): count down, fire what is due, queue the next tick
+ZAZ_hollow_tick = {
+	# time that passed while this tick was queued
+	if = {
+		limit = { check_variable = { global.ZAZ_hollow_fate > 0 } }
+		subtract_from_variable = { global.ZAZ_hollow_fate_days = global.ZAZ_hollow_step }
+	}
+	if = {
+		limit = {
+			has_global_flag = ZAZ_hollow_active
+			check_variable = { global.ZAZ_hollow_stage < 3 }
+		}
+		subtract_from_variable = { global.ZAZ_hollow_stage_days = global.ZAZ_hollow_step }
+	}
+	# stages first, so a category switched on by this tick's event starts a fresh 182 days
+	if = {
+		limit = {
+			has_global_flag = ZAZ_hollow_active
+			check_variable = { global.ZAZ_hollow_stage < 3 }
+			check_variable = { global.ZAZ_hollow_stage_days < 1 }
+		}
+		ZAZ_hollow_next_stage = yes
+	}
+	if = {
+		limit = {
+			check_variable = { global.ZAZ_hollow_fate > 0 }
+			check_variable = { global.ZAZ_hollow_fate_days < 1 }
+		}
+		ZAZ_hollow_fate_arrives = yes
+	}
+	ZAZ_hollow_clock_continue = yes
+}
+
+# pick the next step (7 days, or 1 day when something is due within the week) and queue it
+ZAZ_hollow_clock_continue = {
+	set_variable = { global.ZAZ_hollow_step = 7 }
+	set_temp_variable = { hollow_pending = 0 }
+	if = {
+		limit = { check_variable = { global.ZAZ_hollow_fate > 0 } }
+		set_temp_variable = { hollow_pending = 1 }
+		if = {
+			limit = { check_variable = { global.ZAZ_hollow_fate_days < 7 } }
+			set_variable = { global.ZAZ_hollow_step = 1 }
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = ZAZ_hollow_active
+			check_variable = { global.ZAZ_hollow_stage < 3 }
+		}
+		set_temp_variable = { hollow_pending = 1 }
+		if = {
+			limit = { check_variable = { global.ZAZ_hollow_stage_days < 7 } }
+			set_variable = { global.ZAZ_hollow_step = 1 }
+		}
+	}
+	if = {
+		limit = { check_variable = { hollow_pending = 1 } }
+		if = {
+			limit = { any_country = { is_ai = no } }
+			random_country = {
+				limit = { is_ai = no }
+				ZAZ_hollow_queue_tick = yes
+			}
+		}
+		else = {
+			random_country = {
+				limit = { exists = yes }
+				ZAZ_hollow_queue_tick = yes
+			}
+		}
+	}
+	else = {
+		clr_global_flag = ZAZ_hollow_clock_on
+	}
+}
+
+ZAZ_hollow_queue_tick = {
+	if = {
+		limit = { check_variable = { global.ZAZ_hollow_step = 1 } }
+		country_event = { id = hollow_event.1 days = 1 }
+	}
+	else = {
+		country_event = { id = hollow_event.1 days = 7 }
+	}
+}
+
+ZAZ_hollow_glimmer_rewards = {
+	add_political_power = 200
+	add_stability = 0.10
+	add_war_support = 0.10
+	army_experience = 50
+	navy_experience = 25
+	air_experience = 25
+	add_manpower = 50000
+	add_offsite_building = { type = arms_factory level = 2 }
+	add_offsite_building = { type = industrial_complex level = 2 }
+	add_timed_idea = { 
+		idea = ZAZ_glimmering_sight 
+		days = 365 
+		}
+}
+
+# console: effect ZAZ_hollow_debug_gazes = yes   (and the others below)
+### ZAZ_hollow_debug_letrou gives Le Trou. debug_custom_achievements clears all mod achievements
+
+ZAZ_hollow_debug_force = {
+	set_global_flag = ZAZ_hollow_rolled
+	clr_global_flag = ZAZ_hollow_active
+	set_variable = { global.ZAZ_hollow_stage = 0 }
+	set_variable = { global.ZAZ_hollow_fate = 0 }
+	if = { limit = { always = $OWNED$ } set_global_flag = ZAZ_hollow_owned_letrou }
+	else = { clr_global_flag = ZAZ_hollow_owned_letrou }
+	set_variable = { global.ZAZ_hollow_roll = $ROLL$ }
+	ZAZ_hollow_resolve = yes
+}
+
+ZAZ_hollow_debug_gazes = { ZAZ_hollow_debug_force = { ROLL = 6 OWNED = yes } }
+ZAZ_hollow_debug_enjoue = { ZAZ_hollow_debug_force = { ROLL = 9 OWNED = yes } }
+ZAZ_hollow_debug_glimmer = { ZAZ_hollow_debug_force = { ROLL = 13 OWNED = yes } }
+ZAZ_hollow_debug_letrou = { ZAZ_hollow_debug_force = { ROLL = 13 OWNED = no } }
+
+# bring anything pending to the next tick (within 7 days)
+ZAZ_hollow_debug_skip = {
+	if = {
+		limit = { check_variable = { global.ZAZ_hollow_fate > 0 } }
+		set_variable = { global.ZAZ_hollow_fate_days = 1 }
+	}
+	if = {
+		limit = { has_global_flag = ZAZ_hollow_active }
+		set_variable = { global.ZAZ_hollow_stage_days = 1 }
+	}
+	ZAZ_hollow_clock_start = yes
+}

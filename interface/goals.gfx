@@ -45,8 +45,26 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
+	name = "GFX_decision_category_picture_portalna"
+	texturefile = "gfx/interface/decisions/ZAZ/decision_category_picture_portalna.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_decision_category_picture_sobornist"
+	texturefile = "gfx/interface/decisions/ZAZ/decision_category_picture_sobornist.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
 	name = "GFX_focus_ROM_We_Shall_Raise_Ourselves"
 	texturefile = "gfx/interface/goals/ROM_We_Shall_Raise_Ourselves.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_life_liberty_victory"
+	texturefile = "gfx/interface/goals/focus_ZAZ_life_liberty_victory.png"	
 	legacy_lazy_load = no
 	}
 	
@@ -107,6 +125,120 @@ spriteTypes = {
 	SpriteType = {
 	name = "GFX_focus_ZAZ_paradigm_hyperworld"
 	texturefile = "gfx/interface/goals/ZAZ_paradigm_hyperworld.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_dynamic_hieroglyphic"
+	texturefile = "gfx/interface/goals/ZAZ_dynamic_hieroglyphic.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_here_there"
+	texturefile = "gfx/interface/goals/ZAZ_here_there.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_benevolent"
+	texturefile = "gfx/interface/goals/focus_ZAZ_benevolent.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_revengeance"
+	texturefile = "gfx/interface/goals/focus_ZAZ_revengeance.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_sob_end"
+	texturefile = "gfx/interface/goals/ZAZ_sob_end.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_ascension_beyond"
+	texturefile = "gfx/interface/goals/ZAZ_ascension_beyond.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_ministry"
+	texturefile = "gfx/interface/goals/ZAZ_ministry.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_permeate"
+	texturefile = "gfx/interface/goals/ZAZ_permeate.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_omniscience"
+	texturefile = "gfx/interface/goals/ZAZ_omniscience.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_post_tech"
+	texturefile = "gfx/interface/goals/ZAZ_post_tech.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_post_mortem"
+	texturefile = "gfx/interface/goals/ZAZ_post_mortem.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_cult_knowledge"
+	texturefile = "gfx/interface/goals/ZAZ_cult_knowledge.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_cogs"
+	texturefile = "gfx/interface/goals/ZAZ_cogs.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_new_industrial"
+	texturefile = "gfx/interface/goals/ZAZ_new_industrial.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_weave_corporate"
+	texturefile = "gfx/interface/goals/ZAZ_weave_corporate.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_greatest_story"
+	texturefile = "gfx/interface/goals/ZAZ_greatest_story.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_spires"
+	texturefile = "gfx/interface/goals/ZAZ_spires.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_ZAZ_wading"
+	texturefile = "gfx/interface/goals/ZAZ_wading.png"
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+	name = "GFX_event_ZAZ_ascendance_picture"
+	texturefile = "gfx/event_pictures/ZAZ_ascendance_picture.png"
 	legacy_lazy_load = no
 	}
 	

@@ -239,3 +239,263 @@ country_event = { #If you're reading this, you're going to hell.
 		}
 	}
 }
+# events/
+add_namespace = yak_passion_event
+
+country_event = {
+	id = yak_passion_event.1
+	title = yak_passion_event.1.t
+	desc = yak_passion_event.1.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_passion_event.1.a
+		custom_effect_tooltip = YAK_pas_phase_desc_1
+	}
+}
+
+country_event = {
+	id = yak_passion_event.2
+	title = yak_passion_event.2.t
+	desc = yak_passion_event.2.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_passion_event.2.a
+		custom_effect_tooltip = YAK_pas_phase_desc_2
+	}
+}
+
+country_event = {
+	id = yak_passion_event.3
+	title = yak_passion_event.3.t
+	desc = yak_passion_event.3.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_passion_event.3.a
+		custom_effect_tooltip = YAK_pas_phase_desc_3
+	}
+}
+
+country_event = {
+	id = yak_passion_event.4
+	title = yak_passion_event.4.t
+	desc = yak_passion_event.4.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_passion_event.4.a
+		custom_effect_tooltip = YAK_pas_phase_desc_4
+	}
+}
+
+country_event = {
+	id = yak_passion_event.5
+	title = yak_passion_event.5.t
+	desc = yak_passion_event.5.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_passion_event.5.a
+		custom_effect_tooltip = YAK_pas_phase_desc_5
+	}
+}
+
+country_event = {
+	id = yak_passion_event.6
+	title = yak_passion_event.6.t
+	desc = yak_passion_event.6.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = { name = yak_passion_event.6.a }
+}
+
+country_event = {
+	id = yak_passion_event.7
+	title = yak_passion_event.7.t
+	desc = yak_passion_event.7.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_passion_event.7.a
+		custom_effect_tooltip = YAK_pas_breakdown_tt
+	}
+}
+
+country_event = {
+	id = yak_passion_event.8
+	title = yak_passion_event.8.t
+	desc = yak_passion_event.8.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = { name = yak_passion_event.8.a }
+}
+
+country_event = {
+	id = yak_passion_event.9
+	title = yak_passion_event.9.t
+	desc = yak_passion_event.9.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = { name = yak_passion_event.9.a }
+}
+
+country_event = {
+	id = yak_passion_event.10
+	title = yak_passion_event.10.t
+	desc = yak_passion_event.10.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = { name = yak_passion_event.10.a }
+}
+
+country_event = {
+	id = yak_passion_event.11
+	title = yak_passion_event.11.t
+	desc = yak_passion_event.11.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = { name = yak_passion_event.11.a }
+}
+
+country_event = {
+	id = yak_passion_event.12
+	title = yak_passion_event.12.t
+	desc = yak_passion_event.12.d
+	picture = GFX_report_event_generic_rally    # placeholder
+	is_triggered_only = yes
+	option = { name = yak_passion_event.12.a }
+}
+
+# events/
+add_namespace = yak_thaw_event
+
+country_event = {
+	id = yak_thaw_event.1
+	title = yak_thaw_event.1.t
+	desc = yak_thaw_event.1.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_thaw_event.1.a
+		custom_effect_tooltip = YAK_eco_reward_tt
+	}
+}
+
+country_event = {
+	id = yak_thaw_event.2
+	title = yak_thaw_event.2.t
+	desc = yak_thaw_event.2.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_thaw_event.2.a
+		custom_effect_tooltip = YAK_eco_reward_tt
+	}
+}
+
+country_event = {
+	id = yak_thaw_event.3
+	title = yak_thaw_event.3.t
+	desc = yak_thaw_event.3.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_thaw_event.3.a
+		custom_effect_tooltip = YAK_eco_reward_tt
+	}
+}
+
+country_event = {
+	id = yak_thaw_event.4
+	title = yak_thaw_event.4.t
+	desc = yak_thaw_event.4.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_thaw_event.4.a
+		custom_effect_tooltip = YAK_eco_reward_tt
+	}
+}
+
+country_event = {
+	id = yak_thaw_event.5
+	title = yak_thaw_event.5.t
+	desc = yak_thaw_event.5.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_thaw_event.5.a
+		custom_effect_tooltip = YAK_eco_reward_tt
+	}
+}
+
+country_event = {
+	id = yak_thaw_event.6
+	title = yak_thaw_event.6.t
+	desc = yak_thaw_event.6.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_thaw_event.6.a
+		custom_effect_tooltip = YAK_mil_reward_1_tt
+	}
+}
+
+country_event = {
+	id = yak_thaw_event.7
+	title = yak_thaw_event.7.t
+	desc = yak_thaw_event.7.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_thaw_event.7.a
+		custom_effect_tooltip = YAK_mil_reward_2_tt
+	}
+}
+
+country_event = {
+	id = yak_thaw_event.8
+	title = yak_thaw_event.8.t
+	desc = yak_thaw_event.8.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_thaw_event.8.a
+		custom_effect_tooltip = YAK_mil_reward_3_tt
+	}
+}
+
+country_event = {
+	id = yak_thaw_event.9
+	title = yak_thaw_event.9.t
+	desc = yak_thaw_event.9.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_thaw_event.9.a
+		custom_effect_tooltip = YAK_mil_reward_4_tt
+	}
+}
+
+country_event = {
+	id = yak_thaw_event.10
+	title = yak_thaw_event.10.t
+	desc = yak_thaw_event.10.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = yak_thaw_event.10.a
+		custom_effect_tooltip = YAK_mil_reward_5_tt
+	}
+}
+
+country_event = {
+	id = yak_thaw_event.11
+	title = yak_thaw_event.11.t
+	desc = yak_thaw_event.11.d
+	picture = GFX_report_event_generic_research    # placeholder
+	is_triggered_only = yes
+	option = { name = yak_thaw_event.11.a }
+}

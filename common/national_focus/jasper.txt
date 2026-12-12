@@ -17,7 +17,7 @@ focus_tree = {
 	focus = {
 		id = YAK_arrival
 		icon = GFX_focus_ZAZ_break_the_ice
-		x = 10
+		x = 11
 		y = 1
 		
 		cost = 4
@@ -36,9 +36,33 @@ focus_tree = {
 ai_will_do = { factor = 1 }
 	}
 	focus = {
-		id = YAK_gateway
-		icon = GFX_focus_SOV_reinforce_eastern_naval_bases
-		x = -1
+		id = YAK_reach_recognition
+		icon = GFX_focus_ZAZ_break_the_ice
+		x = 0
+		y = 1
+		
+		cost = 4
+		
+		prerequisite = { focus = YAK_arrival }
+		relative_position_id = YAK_arrival
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			country_event = { id = jasper_event.1 }
+		}
+ai_will_do = { factor = 1 }
+	}
+
+	focus = {
+		id = YAK_industry_siberia
+		icon = GFX_focus_ZAZ_burning_factories
+		x = 5
 		y = 1
 		
 		cost = 4
@@ -47,6 +71,42 @@ ai_will_do = { factor = 1 }
 
 		available = {	
 		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YAK_nothing2
+				add_idea = YAK_econ
+			}
+			hidden_effect = {
+				remove_ideas = YAK_econ
+				add_dynamic_modifier = {modifier = YAK_economy_idea}
+				add_to_variable = {YAK_consumergoods = 0.6}
+				add_to_variable = {YAK_st = -0.4}
+				add_to_variable = {YAK_ws = -0.4}
+				add_to_variable = {YAK_industrial_capacity_factory = -0.7}
+				add_to_variable = {YAK_dock = -0.7}
+				add_to_variable = {YAK_buildspeed = -0.7}
+				add_to_variable = {YAK_production_factory_efficiency_gain_factor = -0.7}
+			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_gateway
+		icon = GFX_focus_SOV_reinforce_eastern_naval_bases
+		x = 1
+		y = 1
+		
+		cost = 4
+
+		available = {	
+		}		
+		prerequisite = { focus = YAK_factory }
+		relative_position_id = YAK_factory
 		bypass = {
 		}
 		cancel_if_invalid = yes
@@ -75,13 +135,14 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_reach_japan
 		icon = GFX_focus_PER_fascist_reach_out_to_japan
-		x = 2
-		y = 1
+		x = 0
+		y = 2
 		
 		cost = 4
-		prerequisite = { focus = YAK_arrival }
-		relative_position_id = YAK_arrival
 
+		cost = 4
+		prerequisite = { focus = YAK_reach_recognition }
+		relative_position_id = YAK_reach_recognition
 		available = {	
 		}		
 		bypass = {
@@ -100,48 +161,14 @@ ai_will_do = { factor = 1 }
 ai_will_do = { factor = 1 }
 	}
 	focus = {
-		id = YAK_refugees
-		icon = GFX_focus_YAK_russian_refugees
+		id = YAK_japanese_recognition
+		icon = GFX_focus_generic_japanese_imperial_glory
 		x = -1
 		y = 1
 		
 		cost = 4
-		prerequisite = { focus = YAK_gateway }
-		relative_position_id = YAK_gateway
-
-		available = {	
-		}		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			563 = {
-				add_manpower = -20000
-			}
-			561 = {
-				add_manpower = -20000
-			}
-			562 = {
-				add_manpower = 20000
-			}
-			574 = {
-				add_manpower = 20000
-			}
-		}
-ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = YAK_japanese_recognition
-		icon = GFX_focus_generic_japanese_imperial_glory
-		x = 1
-		y = 1
-		
-		cost = 4
-		prerequisite = { focus = YAK_gateway }
 		prerequisite = { focus = YAK_reach_japan }
-		relative_position_id = YAK_gateway
+		relative_position_id = YAK_reach_japan
 
 		available = {	
 		}		
@@ -167,11 +194,11 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_reach_usa
 		icon = GFX_focus_YAK_american_recognition
-		x = 0
-		y = 2
+		x = 1
+		y = 1
 		
 		cost = 4
-		prerequisite = { focus = YAK_japanese_recognition }
+		prerequisite = { focus = YAK_reach_japan }
 		relative_position_id = YAK_reach_japan
 
 		available = {	
@@ -192,60 +219,15 @@ ai_will_do = { factor = 1 }
 ai_will_do = { factor = 1 }
 	}
 	focus = {
-		id = YAK_early_forts
-		icon = GFX_focus_NOR_drobak_coastal_fort
+		id = YAK_american_recognition
+		icon = GFX_focus_generic_befriend_usa
 		x = -1
 		y = 1
 		
 		cost = 4
-		prerequisite = { focus = YAK_refugees }
-		relative_position_id = YAK_refugees
-
-		available = {	
-		}		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			country_event = { id = zazu_event.1 }
-		}
-ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = YAK_southern_airbase
-		icon = GFX_focus_PER_perfect_iranian_airforce
-		x = 1
-		y = 1
-		
-		cost = 4
-		prerequisite = { focus = YAK_refugees }
-		relative_position_id = YAK_refugees
-
-		available = {	
-		}		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			country_event = { id = zazu_event.1 }
-		}
-ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = YAK_american_recognition
-		icon = GFX_focus_generic_befriend_usa
-		x = 3
-		y = 1
-		
-		cost = 4
-		prerequisite = { focus = YAK_early_forts }
-		prerequisite = { focus = YAK_southern_airbase }
 		prerequisite = { focus = YAK_reach_usa }
-		relative_position_id = YAK_early_forts
+		prerequisite = { focus = YAK_japanese_recognition }
+		relative_position_id = YAK_reach_usa
 
 		available = {	
 		}		
@@ -273,9 +255,8 @@ ai_will_do = { factor = 1 }
 		y = 1
 		
 		cost = 4
-		prerequisite = { focus = YAK_free }
-		relative_position_id = YAK_free
-		allow_branch = { has_completed_focus = YAK_american_recognition }
+		prerequisite = { focus = YAK_arrival }
+		relative_position_id = YAK_arrival
 
 		available = {	
 		}		
@@ -296,57 +277,15 @@ ai_will_do = { factor = 1 }
 ai_will_do = { factor = 1 }
 	}
 	focus = {
-		id = YAK_free
-		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
-		x = 0
-		y = 1
-		
-		cost = 4
-		prerequisite = { focus = YAK_american_recognition }
-		relative_position_id = YAK_american_recognition
-		allow_branch = { has_completed_focus = YAK_american_recognition }
-
-		available = {	
-			
-		}		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			set_cosmetic_tag = YAK_jasper
-			ZAZ = {
-				set_autonomy = {
-					target = YAK
-					autonomous_state = autonomy_free
-					end_wars = yes
-					end_civil_wars = yes
-				}
-			}
-			YAK = {
-				leave_faction = yes
-			}
-			ZAZ = {
-				add_opinion_modifier = { target = YAK modifier = hostile_status }
-			}
-			YAK = {
-				add_opinion_modifier = { target = ZAZ modifier = hostile_status }
-			}
-		}
-ai_will_do = { factor = 1 }
-	}
-	focus = {
 		id = YAK_left
 		icon = GFX_focus_YAK_eurasianist
 		x = -2
 		y = 1
 		
 		cost = 3
-		prerequisite = { focus = YAK_free }
-		relative_position_id = YAK_free
+		prerequisite = { focus = YAK_reach_recognition }
+		relative_position_id = YAK_reach_recognition
 		mutually_exclusive = { focus = YAK_right }
-		allow_branch = { has_completed_focus = YAK_american_recognition }
 
 		available = {	
 			
@@ -366,13 +305,14 @@ ai_will_do = { factor = 1 }
 				id = YAK_balance_of_power
 				value = -0.05
 			}
+			YAK_passionarity_init = yes
 		}
 ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_left1
 		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
-		x = -1
+		x = -2
 		y = 1
 		
 		cost = 4
@@ -403,12 +343,12 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_left2
 		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
-		x = 2
+		x = 0
 		y = 1
 		
 		cost = 4
-		prerequisite = { focus = YAK_left1 }
-		relative_position_id = YAK_left1
+		prerequisite = { focus = YAK_left }
+		relative_position_id = YAK_left
 
 		available = {	
 			
@@ -439,10 +379,9 @@ ai_will_do = { factor = 1 }
 		y = 1
 		
 		cost = 3
-		prerequisite = { focus = YAK_free }
-		relative_position_id = YAK_free
+		prerequisite = { focus = YAK_reach_recognition }
+		relative_position_id = YAK_reach_recognition
 		mutually_exclusive = { focus = YAK_left }
-		allow_branch = { has_completed_focus = YAK_american_recognition }
 
 		available = {	
 			
@@ -468,7 +407,7 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_right1
 		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
-		x = 1
+		x = 0
 		y = 1
 		
 		cost = 4
@@ -501,12 +440,12 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_right2
 		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
-		x = -2
+		x = 2
 		y = 1
 		
 		cost = 4
-		prerequisite = { focus = YAK_right1 }
-		relative_position_id = YAK_right1
+		prerequisite = { focus = YAK_right }
+		relative_position_id = YAK_right
 
 		available = {	
 			
@@ -527,43 +466,6 @@ ai_will_do = { factor = 1 }
 				value = -0.05
 			}
 			add_political_power = 50
-		}
-ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = YAK_industry_siberia
-		icon = GFX_focus_ZAZ_burning_factories
-		x = 5
-		y = 1
-		
-		cost = 4
-		prerequisite = { focus = YAK_free }
-		relative_position_id = YAK_free
-		allow_branch = { has_completed_focus = YAK_american_recognition }
-
-		available = {	
-		}		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			swap_ideas = {
-				remove_idea = YAK_nothing2
-				add_idea = YAK_econ
-			}
-			hidden_effect = {
-				remove_ideas = YAK_econ
-				add_dynamic_modifier = {modifier = YAK_economy_idea}
-				add_to_variable = {YAK_consumergoods = 0.6}
-				add_to_variable = {YAK_st = -0.4}
-				add_to_variable = {YAK_ws = -0.4}
-				add_to_variable = {YAK_industrial_capacity_factory = -0.7}
-				add_to_variable = {YAK_dock = -0.7}
-				add_to_variable = {YAK_buildspeed = -0.7}
-				add_to_variable = {YAK_production_factory_efficiency_gain_factor = -0.7}
-			}
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -601,7 +503,7 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_gas
 		icon = GFX_focus_YAK_refinery
-		x = -1
+		x = 0
 		y = 2
 		
 		cost = 4
@@ -630,6 +532,28 @@ ai_will_do = { factor = 1 }
 					instant_build = yes
 				}
 			}
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_ice_infrastructure
+		icon = GFX_focus_YAK_refinery
+		x = 1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_gas }
+		prerequisite = { focus = YAK_japan_tools }
+		relative_position_id = YAK_gas
+
+		available = {	
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -686,7 +610,7 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_factory
 		icon = GFX_focus_generic_modernize_industry
-		x = 1
+		x = -1
 		y = 1
 		
 		cost = 4
@@ -720,12 +644,13 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_wide
 		icon = GFX_focus_generic_befriend_usa
-		x = -3
+		x = -1
 		y = 1
 		
 		cost = 4
-		prerequisite = { focus = YAK_old_guard }
-		relative_position_id = YAK_old_guard
+		prerequisite = { focus = YAK_survive }
+		prerequisite = { focus = YAK_air }
+		relative_position_id = YAK_survive
 
 		available = {	
 		}		
@@ -744,18 +669,29 @@ ai_will_do = { factor = 1 }
 				var = YAK_initiative
 				value = 0.05
 			}
+
+			add_to_variable = {
+				var = YAK_ecf
+				value = 0.05
+				tooltip = yak_capture_effect_tt
+			}
+			add_to_variable = {
+				var = YAK_xpgain
+				value = -0.05
+			}
 		}
 ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_call
 		icon = GFX_focus_ZAZ_guard_up
-		x = -2
+		x = 1
 		y = 1
 		
 		cost = 4
-		prerequisite = { focus = YAK_wide }
-		relative_position_id = YAK_wide
+		prerequisite = { focus = YAK_american_planes }
+		prerequisite = { focus = YAK_eternal }
+		relative_position_id = YAK_american_planes
 
 		available = {	
 		}		
@@ -778,44 +714,14 @@ ai_will_do = { factor = 1 }
 ai_will_do = { factor = 1 }
 	}
 	focus = {
-		id = YAK_capture
-		icon = GFX_focus_AFG_against_kabul
-		x = 1
-		y = 1
-		
-		cost = 4
-		prerequisite = { focus = YAK_call }
-		relative_position_id = YAK_call
-
-		available = {	
-		}		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			add_to_variable = {
-				var = YAK_ecf
-				value = 0.05
-				tooltip = yak_capture_effect_tt
-			}
-			add_to_variable = {
-				var = YAK_xpgain
-				value = -0.05
-			}
-		}
-ai_will_do = { factor = 1 }
-	}
-	focus = {
 		id = YAK_air
 		icon = GFX_focus_ZAZ_scramble_bombers
-		x = -1
-		y = 1
+		x = 0
+		y = 2
 		
 		cost = 4
-		prerequisite = { focus = YAK_old_guard }
-		relative_position_id = YAK_old_guard
+		prerequisite = { focus = YAK_american_planes }
+		relative_position_id = YAK_american_planes
 
 		available = {	
 		}		
@@ -837,12 +743,12 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_american_planes
 		icon = GFX_focus_usa_escort_fighters
-		x = -1
-		y = 2
+		x = -2
+		y = 1
 		
 		cost = 4
-		prerequisite = { focus = YAK_air }
-		relative_position_id = YAK_air
+		prerequisite = { focus = YAK_old_guard }
+		relative_position_id = YAK_old_guard
 
 		available = {	
 		}		
@@ -868,8 +774,8 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_eternal
 		icon = GFX_focus_AUS_frontmiliz_focus
-		x = 1
-		y = 2
+		x = 0
+		y = 1
 		
 		cost = 4
 		prerequisite = { focus = YAK_old_guard }
@@ -899,8 +805,8 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_survive
 		icon = GFX_focus_YAK_survive_weather
-		x = 1
-		y = 1
+		x = 0
+		y = 2
 		
 		cost = 4
 		prerequisite = { focus = YAK_eternal }
@@ -930,16 +836,14 @@ ai_will_do = { factor = 1 }
 		id = YAK_bodaybo
 		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
 		x = 0
-		y = 5
+		y = 1
 		
 		cost = 4
-		prerequisite = { focus = YAK_free }
-		prerequisite = { focus = YAK_survive }
-		prerequisite = { focus = YAK_capture }
-		prerequisite = { focus = YAK_american_planes }
-		prerequisite = { focus = YAK_gas }
-		prerequisite = { focus = YAK_left2 focus = YAK_right2 }
-		relative_position_id = YAK_free
+		prerequisite = { focus = YAK_wide }
+		prerequisite = { focus = YAK_american_recognition }
+		prerequisite = { focus = YAK_ice_infrastructure }
+		relative_position_id = YAK_american_recognition
+		
 
 		available = {	
 			
@@ -950,6 +854,24 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			set_cosmetic_tag = YAK_jasper
+			ZAZ = {
+				set_autonomy = {
+					target = YAK
+					autonomous_state = autonomy_free
+					end_wars = yes
+					end_civil_wars = yes
+				}
+			}
+			YAK = {
+				leave_faction = yes
+			}
+			ZAZ = {
+				add_opinion_modifier = { target = YAK modifier = hostile_status }
+			}
+			YAK = {
+				add_opinion_modifier = { target = ZAZ modifier = hostile_status }
+			}
 			565 = {
 				transfer_state_to = YAK
 			}
