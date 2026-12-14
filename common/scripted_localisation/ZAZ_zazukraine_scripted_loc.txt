@@ -1,0 +1,772 @@
+# common/scripted_localisation/
+# Every Zazukraine-phase scripted localisation, grouped by path.
+
+#################################################################
+#  ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
+#################################################################
+
+defined_text = {
+	name = GetSobVirulence
+	text = {
+		trigger = { check_variable = { ZAZ_sob_virulence < 30 } }
+		localization_key = ZAZ_sob_vir_low_txt
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_sob_virulence < 60 } }
+		localization_key = ZAZ_sob_vir_mid_txt
+	}
+	text = { localization_key = ZAZ_sob_vir_high_txt }
+}
+
+defined_text = {
+	name = GetSobTemperance
+	text = {
+		trigger = { check_variable = { ZAZ_sob_temperance < 34 } }
+		localization_key = ZAZ_sob_tem_low_txt
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_sob_temperance < 67 } }
+		localization_key = ZAZ_sob_tem_mid_txt
+	}
+	text = { localization_key = ZAZ_sob_tem_high_txt }
+}
+
+defined_text = {
+	name = GetSobPotency
+	text = {
+		trigger = { check_variable = { ZAZ_sob_potency < 4 } }
+		localization_key = ZAZ_sob_pot_low_txt
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_sob_potency < 8 } }
+		localization_key = ZAZ_sob_pot_mid_txt
+	}
+	text = { localization_key = ZAZ_sob_pot_high_txt }
+}
+
+defined_text = {
+	name = GetSobLunacyTrend
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 1 } }
+		localization_key = ZAZ_lunacy_trend_1_name
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 2 } }
+		localization_key = ZAZ_lunacy_trend_2_name
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 3 } }
+		localization_key = ZAZ_lunacy_trend_3_name
+	}
+	text = { localization_key = ZAZ_lunacy_trend_none_name }
+}
+
+defined_text = {
+	name = GetSobLunacyDesc
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 1 } }
+		localization_key = ZAZ_lunacy_trend_1_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 2 } }
+		localization_key = ZAZ_lunacy_trend_2_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_lunacy_trend = 3 } }
+		localization_key = ZAZ_lunacy_trend_3_desc
+	}
+	text = { localization_key = ZAZ_lunacy_trend_none_desc }
+}
+
+
+#################################################################
+#  FUTURIST ZAZUKRAINE: THE KALEIDOSCOPE
+#################################################################
+
+defined_text = {
+	name = GetKaleidoscope
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 0 } }
+		localization_key = ZAZ_kal_0
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 1 } }
+		localization_key = ZAZ_kal_1
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 2 } }
+		localization_key = ZAZ_kal_2
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 3 } }
+		localization_key = ZAZ_kal_3
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 4 } }
+		localization_key = ZAZ_kal_4
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 5 } }
+		localization_key = ZAZ_kal_5
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 6 } }
+		localization_key = ZAZ_kal_6
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 7 } }
+		localization_key = ZAZ_kal_7
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 8 } }
+		localization_key = ZAZ_kal_8
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 9 } }
+		localization_key = ZAZ_kal_9
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 10 } }
+		localization_key = ZAZ_kal_10
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 11 } }
+		localization_key = ZAZ_kal_11
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 12 } }
+		localization_key = ZAZ_kal_12
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 13 } }
+		localization_key = ZAZ_kal_13
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 14 } }
+		localization_key = ZAZ_kal_14
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 15 } }
+		localization_key = ZAZ_kal_15
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 16 } }
+		localization_key = ZAZ_kal_16
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 17 } }
+		localization_key = ZAZ_kal_17
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 18 } }
+		localization_key = ZAZ_kal_18
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 19 } }
+		localization_key = ZAZ_kal_19
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 20 } }
+		localization_key = ZAZ_kal_20
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 21 } }
+		localization_key = ZAZ_kal_21
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 22 } }
+		localization_key = ZAZ_kal_22
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 23 } }
+		localization_key = ZAZ_kal_23
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 24 } }
+		localization_key = ZAZ_kal_24
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 25 } }
+		localization_key = ZAZ_kal_25
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 26 } }
+		localization_key = ZAZ_kal_26
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 27 } }
+		localization_key = ZAZ_kal_27
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 28 } }
+		localization_key = ZAZ_kal_28
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 29 } }
+		localization_key = ZAZ_kal_29
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 30 } }
+		localization_key = ZAZ_kal_30
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 31 } }
+		localization_key = ZAZ_kal_31
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 32 } }
+		localization_key = ZAZ_kal_32
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 33 } }
+		localization_key = ZAZ_kal_33
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 34 } }
+		localization_key = ZAZ_kal_34
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 35 } }
+		localization_key = ZAZ_kal_35
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 36 } }
+		localization_key = ZAZ_kal_36
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 37 } }
+		localization_key = ZAZ_kal_37
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 38 } }
+		localization_key = ZAZ_kal_38
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 39 } }
+		localization_key = ZAZ_kal_39
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 40 } }
+		localization_key = ZAZ_kal_40
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 41 } }
+		localization_key = ZAZ_kal_41
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 42 } }
+		localization_key = ZAZ_kal_42
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 43 } }
+		localization_key = ZAZ_kal_43
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 44 } }
+		localization_key = ZAZ_kal_44
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 45 } }
+		localization_key = ZAZ_kal_45
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 46 } }
+		localization_key = ZAZ_kal_46
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 47 } }
+		localization_key = ZAZ_kal_47
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 48 } }
+		localization_key = ZAZ_kal_48
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 49 } }
+		localization_key = ZAZ_kal_49
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 50 } }
+		localization_key = ZAZ_kal_50
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 51 } }
+		localization_key = ZAZ_kal_51
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 52 } }
+		localization_key = ZAZ_kal_52
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 53 } }
+		localization_key = ZAZ_kal_53
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 54 } }
+		localization_key = ZAZ_kal_54
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 55 } }
+		localization_key = ZAZ_kal_55
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 56 } }
+		localization_key = ZAZ_kal_56
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 57 } }
+		localization_key = ZAZ_kal_57
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 58 } }
+		localization_key = ZAZ_kal_58
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 59 } }
+		localization_key = ZAZ_kal_59
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 60 } }
+		localization_key = ZAZ_kal_60
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 61 } }
+		localization_key = ZAZ_kal_61
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 62 } }
+		localization_key = ZAZ_kal_62
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 63 } }
+		localization_key = ZAZ_kal_63
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 64 } }
+		localization_key = ZAZ_kal_64
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 65 } }
+		localization_key = ZAZ_kal_65
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 66 } }
+		localization_key = ZAZ_kal_66
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 67 } }
+		localization_key = ZAZ_kal_67
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 68 } }
+		localization_key = ZAZ_kal_68
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 69 } }
+		localization_key = ZAZ_kal_69
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 70 } }
+		localization_key = ZAZ_kal_70
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 71 } }
+		localization_key = ZAZ_kal_71
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 72 } }
+		localization_key = ZAZ_kal_72
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 73 } }
+		localization_key = ZAZ_kal_73
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 74 } }
+		localization_key = ZAZ_kal_74
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 75 } }
+		localization_key = ZAZ_kal_75
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 76 } }
+		localization_key = ZAZ_kal_76
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 77 } }
+		localization_key = ZAZ_kal_77
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 78 } }
+		localization_key = ZAZ_kal_78
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 79 } }
+		localization_key = ZAZ_kal_79
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 80 } }
+		localization_key = ZAZ_kal_80
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 81 } }
+		localization_key = ZAZ_kal_81
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 82 } }
+		localization_key = ZAZ_kal_82
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 83 } }
+		localization_key = ZAZ_kal_83
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 84 } }
+		localization_key = ZAZ_kal_84
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 85 } }
+		localization_key = ZAZ_kal_85
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 86 } }
+		localization_key = ZAZ_kal_86
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 87 } }
+		localization_key = ZAZ_kal_87
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 88 } }
+		localization_key = ZAZ_kal_88
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 89 } }
+		localization_key = ZAZ_kal_89
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 90 } }
+		localization_key = ZAZ_kal_90
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 91 } }
+		localization_key = ZAZ_kal_91
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 92 } }
+		localization_key = ZAZ_kal_92
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 93 } }
+		localization_key = ZAZ_kal_93
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 94 } }
+		localization_key = ZAZ_kal_94
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 95 } }
+		localization_key = ZAZ_kal_95
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 96 } }
+		localization_key = ZAZ_kal_96
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 97 } }
+		localization_key = ZAZ_kal_97
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_kaleidoscope_index = 98 } }
+		localization_key = ZAZ_kal_98
+	}
+	text = { localization_key = ZAZ_kal_99 }
+}
+
+
+#################################################################
+#  TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
+#################################################################
+
+defined_text = {
+	name = GetQliphoth
+	text = { trigger = { check_variable = { ZAZ_qliphoth < 34 } } localization_key = ZAZ_qli_low_txt }
+	text = { trigger = { check_variable = { ZAZ_qliphoth < 67 } } localization_key = ZAZ_qli_mid_txt }
+	text = { localization_key = ZAZ_qli_high_txt }
+}
+
+defined_text = {
+	name = GetLobStaff
+	text = { trigger = { check_variable = { ZAZ_lob_staff < 34 } } localization_key = ZAZ_staff_low_txt }
+	text = { trigger = { check_variable = { ZAZ_lob_staff < 67 } } localization_key = ZAZ_staff_mid_txt }
+	text = { localization_key = ZAZ_staff_high_txt }
+}
+
+defined_text = {
+	name = GetLobLastBreach
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 1 } } localization_key = ZAZ_abn_onesin_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 2 } } localization_key = ZAZ_abn_fairy_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 3 } } localization_key = ZAZ_abn_punbird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 4 } } localization_key = ZAZ_abn_oldlady_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 5 } } localization_key = ZAZ_abn_letters_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 6 } } localization_key = ZAZ_abn_butterflies_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 7 } } localization_key = ZAZ_abn_coats_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 8 } } localization_key = ZAZ_abn_teddy_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 9 } } localization_key = ZAZ_abn_snowqueen_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 10 } } localization_key = ZAZ_abn_freischutz_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 11 } } localization_key = ZAZ_abn_choir_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 12 } } localization_key = ZAZ_abn_bigbird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 13 } } localization_key = ZAZ_abn_judgebird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 14 } } localization_key = ZAZ_abn_snowwhite_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 15 } } localization_key = ZAZ_abn_queen_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 16 } } localization_key = ZAZ_abn_nothing_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_breach = 17 } } localization_key = ZAZ_abn_bluestar_name }
+	text = { localization_key = ZAZ_abn_unknown_name }
+}
+
+defined_text = {
+	name = GetLobLastEgo
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 1 } } localization_key = ZAZ_abn_onesin_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 2 } } localization_key = ZAZ_abn_fairy_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 3 } } localization_key = ZAZ_abn_punbird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 4 } } localization_key = ZAZ_abn_oldlady_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 5 } } localization_key = ZAZ_abn_letters_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 6 } } localization_key = ZAZ_abn_butterflies_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 7 } } localization_key = ZAZ_abn_coats_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 8 } } localization_key = ZAZ_abn_teddy_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 9 } } localization_key = ZAZ_abn_snowqueen_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 10 } } localization_key = ZAZ_abn_freischutz_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 11 } } localization_key = ZAZ_abn_choir_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 12 } } localization_key = ZAZ_abn_bigbird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 13 } } localization_key = ZAZ_abn_judgebird_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 14 } } localization_key = ZAZ_abn_snowwhite_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 15 } } localization_key = ZAZ_abn_queen_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 16 } } localization_key = ZAZ_abn_nothing_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_ego = 17 } } localization_key = ZAZ_abn_bluestar_name }
+	text = { localization_key = ZAZ_abn_unknown_name }
+}
+
+defined_text = {
+	name = GetLobLastWing
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 1 } } localization_key = ZAZ_lob_wing_containment_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 2 } } localization_key = ZAZ_lob_wing_records_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 3 } } localization_key = ZAZ_lob_wing_training_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 4 } } localization_key = ZAZ_lob_wing_safety_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 5 } } localization_key = ZAZ_lob_wing_extraction_name }
+	text = { trigger = { check_variable = { ZAZ_lob_last_wing = 6 } } localization_key = ZAZ_lob_wing_central_name }
+	text = { localization_key = ZAZ_lob_wing_containment_name }
+}
+
+defined_text = {
+	name = GetLobNextWing
+	text = { trigger = { check_variable = { ZAZ_lob_facilities = 1 } } localization_key = ZAZ_lob_next_records_txt }
+	text = { trigger = { check_variable = { ZAZ_lob_facilities = 2 } } localization_key = ZAZ_lob_next_training_txt }
+	text = { trigger = { check_variable = { ZAZ_lob_facilities = 3 } } localization_key = ZAZ_lob_next_safety_txt }
+	text = { trigger = { check_variable = { ZAZ_lob_facilities = 4 } } localization_key = ZAZ_lob_next_extraction_txt }
+	text = { trigger = { check_variable = { ZAZ_lob_facilities = 5 } } localization_key = ZAZ_lob_next_central_txt }
+	text = { localization_key = ZAZ_lob_next_done_txt }
+}
+
+
+#################################################################
+#  TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
+#################################################################
+
+defined_text = {
+	name = GetMinistryFocus
+	text = {
+		trigger = { check_variable = { ZAZ_institutions_established = 1 } }
+		localization_key = ZAZ_established_inst_1_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_institutions_established = 2 } }
+		localization_key = ZAZ_established_inst_2_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_institutions_established = 3 } }
+		localization_key = ZAZ_established_inst_3_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_institutions_established = 4 } }
+		localization_key = ZAZ_established_inst_4_desc
+	}
+	text = {
+		trigger = { check_variable = { ZAZ_institutions_established = 5 } }
+		localization_key = ZAZ_established_inst_5_desc
+	}
+	text = { localization_key = ZAZ_established_inst_0_desc }
+}
+
+defined_text = {
+	name = GetInst_mss
+	text = { trigger = { has_country_flag = ZAZ_inst_mss_active } localization_key = ZAZ_inst_mss_on_txt }
+	text = { localization_key = ZAZ_inst_mss_off_txt }
+}
+
+defined_text = {
+	name = GetInst_sixeyes
+	text = { trigger = { has_country_flag = ZAZ_inst_sixeyes_active } localization_key = ZAZ_inst_sixeyes_on_txt }
+	text = { localization_key = ZAZ_inst_sixeyes_off_txt }
+}
+
+defined_text = {
+	name = GetInst_mid
+	text = { trigger = { has_country_flag = ZAZ_inst_mid_active } localization_key = ZAZ_inst_mid_on_txt }
+	text = { localization_key = ZAZ_inst_mid_off_txt }
+}
+
+defined_text = {
+	name = GetInst_gaze
+	text = { trigger = { has_country_flag = ZAZ_inst_gaze_active } localization_key = ZAZ_inst_gaze_on_txt }
+	text = { localization_key = ZAZ_inst_gaze_off_txt }
+}
+
+defined_text = {
+	name = GetInst_laev
+	text = { trigger = { has_country_flag = ZAZ_inst_laev_active } localization_key = ZAZ_inst_laev_on_txt }
+	text = { localization_key = ZAZ_inst_laev_off_txt }
+}
+
+
+#################################################################
+#  TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
+#################################################################
+
+defined_text = {
+	name = GetPortalFrame
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_frame_done }
+		localization_key = ZAZ_portal_frame_done_txt
+	}
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_frame }
+		localization_key = ZAZ_portal_frame_focus_txt
+	}
+	text = {
+		localization_key = ZAZ_portal_frame_idle_txt
+	}
+}
+
+defined_text = {
+	name = GetPortalFields
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_fields_done }
+		localization_key = ZAZ_portal_fields_done_txt
+	}
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_fields }
+		localization_key = ZAZ_portal_fields_focus_txt
+	}
+	text = {
+		localization_key = ZAZ_portal_fields_idle_txt
+	}
+}
+
+defined_text = {
+	name = GetPortalBeams
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_beams_done }
+		localization_key = ZAZ_portal_beams_done_txt
+	}
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_beams }
+		localization_key = ZAZ_portal_beams_focus_txt
+	}
+	text = {
+		localization_key = ZAZ_portal_beams_idle_txt
+	}
+}
+
+defined_text = {
+	name = GetPortalFocus
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_frame }
+		localization_key = ZAZ_portal_focus_frame_txt
+	}
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_fields }
+		localization_key = ZAZ_portal_focus_fields_txt
+	}
+	text = {
+		trigger = { has_country_flag = ZAZ_portal_focus_beams }
+		localization_key = ZAZ_portal_focus_beams_txt
+	}
+	text = {
+		localization_key = ZAZ_portal_focus_none_txt
+	}
+}
+
+# name of the last Procuration Operation target (for portalna_event.6 and .7)
+defined_text = {
+	name = GetProcOpState
+	text = { trigger = { check_variable = { ZAZ_proc_op_last = 302 } } localization_key = ZAZ_proc_state_302 }
+	text = { trigger = { check_variable = { ZAZ_proc_op_last = 719 } } localization_key = ZAZ_proc_state_719 }
+	text = { trigger = { check_variable = { ZAZ_proc_op_last = 426 } } localization_key = ZAZ_proc_state_426 }
+	text = { localization_key = ZAZ_proc_state_592 }
+}
+
+
+#################################################################
+#  ZAZUKRAINE VS JASPER: THE LONG FRONT (shown to both countries)
+#################################################################
+
+defined_text = {
+	name = GetFrontLastState
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 574 } } localization_key = ZAZ_front_state_574 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 219 } } localization_key = ZAZ_front_state_219 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 195 } } localization_key = ZAZ_front_state_195 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 217 } } localization_key = ZAZ_front_state_217 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 1070 } } localization_key = ZAZ_front_state_1070 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 571 } } localization_key = ZAZ_front_state_571 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 570 } } localization_key = ZAZ_front_state_570 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 408 } } localization_key = ZAZ_front_state_408 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 206 } } localization_key = ZAZ_front_state_206 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 808 } } localization_key = ZAZ_front_state_808 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 249 } } localization_key = ZAZ_front_state_249 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 653 } } localization_key = ZAZ_front_state_653 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 566 } } localization_key = ZAZ_front_state_566 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 563 } } localization_key = ZAZ_front_state_563 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 218 } } localization_key = ZAZ_front_state_218 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 227 } } localization_key = ZAZ_front_state_227 }
+	text = { trigger = { check_variable = { global.ZAZ_front_last_state = 221 } } localization_key = ZAZ_front_state_221 }
+	text = { localization_key = ZAZ_front_state_unknown }
+}
+
+defined_text = {
+	name = GetFrontLeader
+	text = {
+		trigger = { check_variable = { global.ZAZ_front_momentum > 0.24 } }
+		localization_key = ZAZ_front_leader_zazu
+	}
+	text = {
+		trigger = { check_variable = { global.ZAZ_front_momentum < -0.24 } }
+		localization_key = ZAZ_front_leader_jasper
+	}
+	text = { localization_key = ZAZ_front_leader_none }
+}
+
+
+#################################################################
+#  THE HOLLOW (easter egg from the LobCorp Hallowed Man, any country)
+#################################################################
+
+# Hollow category description. Stage 0 on activation, then +1 every 182 days up to 3
+defined_text = {
+	name = GetHollowText
+	text = {
+		trigger = { check_variable = { global.ZAZ_hollow_stage = 3 } }
+		localization_key = ZAZ_hollow_stage3_txt
+	}
+	text = {
+		trigger = { check_variable = { global.ZAZ_hollow_stage = 2 } }
+		localization_key = ZAZ_hollow_stage2_txt
+	}
+	text = {
+		trigger = { check_variable = { global.ZAZ_hollow_stage = 1 } }
+		localization_key = ZAZ_hollow_stage1_txt
+	}
+	text = {
+		localization_key = ZAZ_hollow_stage0_txt
+	}
+}

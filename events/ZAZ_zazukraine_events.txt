@@ -1,0 +1,1090 @@
+# events/
+add_namespace = zazukraine_event
+
+country_event = {
+	id = zazukraine_event.1
+	title = zazukraine_event.1.t
+	desc = zazukraine_event.1.d
+	picture = GFX_report_event_french_tanks
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Let the game begin?"
+		set_country_flag = ZAZ_mansion_active
+		set_variable = {
+			var = ZAZ_military_support
+			value = 60
+		}
+		set_variable = {
+			var = ZAZ_technocrat_support
+			value = 35
+		}
+		set_variable = {
+			var = ZAZ_fundamentalist_support
+			value = 42
+		}
+		set_variable = {
+			var = ZAZ_futurist_support
+			value = 10
+		}
+		add_dynamic_modifier = { modifier = ZAZ_factionalist_modifiers }
+	}
+}
+
+# events/
+add_namespace = futurist_event
+
+country_event = {
+	id = futurist_event.1
+	title = futurist_event.1.t
+	desc = futurist_event.1.d
+	picture = GFX_report_event_french_tanks
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "A new world begins here!"
+	}
+}
+
+country_event = {
+	id = futurist_event.2
+	title = futurist_event.2.t
+	desc = futurist_event.2.d
+	picture = GFX_report_event_french_tanks
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "A new world begins here!"
+	}
+}
+
+country_event = {
+	id = futurist_event.3
+	title = futurist_event.3.t
+	desc = futurist_event.3.d
+	picture = GFX_report_event_french_tanks
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "A new world begins here!"
+			swap_ideas = {
+				remove_idea = ZAZ_realize1
+				add_idea = ZAZ_realize2
+			}
+	}
+}
+
+country_event = {
+	id = futurist_event.4
+	title = futurist_event.4.t
+	desc = futurist_event.4.d
+	picture = GFX_report_event_french_tanks
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "A new world begins here!"
+	}
+}
+
+country_event = {
+	id = futurist_event.444
+	title = futurist_event.444.t
+	desc = futurist_event.444.d
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "A new world begins here!"
+	}
+}
+
+country_event = {
+	id = futurist_event.443
+	title = futurist_event.443.t
+	desc = futurist_event.443.d
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "A new world begins here!"
+	}
+}
+
+country_event = {
+	id = futurist_event.442
+	title = futurist_event.442.t
+	desc = futurist_event.442.d
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "A new world begins here!"
+	}
+}
+
+country_event = {
+	id = futurist_event.333
+	title = futurist_event.333.t
+	desc = futurist_event.333.d
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "The world will never again be the same."
+		country_event = {
+			id = futurist_event.332
+			days = 1
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.332
+	title = futurist_event.332.t
+	desc = futurist_event.332.d
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = futurist_event.332.a
+		country_event = {
+			id = futurist_event.331
+			days = 1
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.331
+	title = futurist_event.331.t
+	desc = futurist_event.331.d
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name =  futurist_event.331.a
+		custom_effect_tooltip = ZAZ_futurist_ending2_tt
+	}
+}
+
+country_event = {
+	id = futurist_event.222
+	title = futurist_event.222.t
+	desc = futurist_event.222.d
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "A new world begins here!"
+	}
+}
+
+country_event = {
+	id = futurist_event.999
+	title = futurist_event.999.t
+	desc = futurist_event.999.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "And I will go, for that will be my greatest reckoning."
+		custom_effect_tooltip = ZAZ_ascendant_event_tt
+		add_stability = -1
+		add_war_support = -1
+		add_political_power = -1000
+		remove_dynamic_modifier = { modifier = ZAZ_maelstroms_maestro }
+		country_event = {
+			id = futurist_event.998
+			days = 11
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.998
+	title = futurist_event.998.t
+	desc = futurist_event.998.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "This is all you've ever wanted, right?"
+		country_event = {
+			id = futurist_event.997
+			days = 11
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.997
+	title = futurist_event.997.t
+	desc = futurist_event.997.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Open that door, Zazu."
+		country_event = {
+			id = futurist_event.996
+			days = 11
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.996
+	title = futurist_event.996.t
+	desc = futurist_event.996.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "You've wronged too many to die peacefully."
+		country_event = {
+			id = futurist_event.995
+			days = 11
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.995
+	title = futurist_event.995.t
+	desc = futurist_event.995.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "futurist_event.995.a"
+		country_event = {
+			id = futurist_event.994
+			days = 11
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.994
+	title = futurist_event.994.t
+	desc = futurist_event.994.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "...I defend my honor and turn it down."
+		add_stability = 0.75
+		add_war_support = 0.75
+		add_political_power = 1000
+		custom_effect_tooltip = ZAZ_return_event_tt
+		country_event = {
+			id = futurist_event.993
+			days = 11
+		}
+	}
+	option = {
+		name = "...I accept its offer, for the good of my people."
+		add_stability = 0.75
+		add_war_support = 0.75
+		add_political_power = 1000
+		custom_effect_tooltip = ZAZ_return1_event_tt
+					add_to_variable = {
+						var = ZAZ_truekaleidoscope_fragments
+						value = 1
+						tooltip = ZAZ_truekaleidoscope_fragment_1_tt
+					}
+		country_event = {
+			id = futurist_event.992
+			days = 11
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.993
+	title = futurist_event.993.t
+	desc = futurist_event.993.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "For that is the Kaleidoscope! The infinite prosperity of the Future!"
+		country_event = {
+			id = futurist_event.991
+			days = 11
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.992
+	title = futurist_event.992.t
+	desc = futurist_event.992.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Here it goes."
+		country_event = {
+			id = futurist_event.990
+			days = 11
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.991
+	title = futurist_event.991.t
+	desc = futurist_event.991.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Here it goes."
+	}
+}
+
+country_event = {
+	id = futurist_event.990
+	title = futurist_event.990.t
+	desc = futurist_event.990.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "And I'll watch it all unfold in my little mental prison cell."
+		set_cosmetic_tag = ZAZ_final_futurist
+		custom_effect_tooltip = ZAZ_dire_tt
+		country_event = {
+			id = futurist_event.988
+			days = 11
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.989
+	title = futurist_event.989.t
+	desc = futurist_event.989.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "And I'll watch it all unfold in my little mental prison cell."
+		set_cosmetic_tag = ZAZ_final_futurist
+		custom_effect_tooltip = ZAZ_dire_tt
+	}
+}
+
+country_event = {
+	id = futurist_event.988
+	title = futurist_event.988.t
+	desc = futurist_event.988.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = futurist_event.988.a
+		country_event = {
+			id = futurist_event.986
+			days = 11
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.986
+	title = futurist_event.986.t
+	desc = futurist_event.986.d
+	picture = GFX_event_ZAZ_ascendance_picture
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = futurist_event.986.a
+		custom_effect_tooltip = faust_event_tt
+		set_country_flag = ZAZ_wtf
+		set_country_flag = ZAZ_wtf_2
+	}
+}
+
+country_event = {
+	id = futurist_event.7778
+	title = futurist_event.7778.t
+	desc = futurist_event.7778.d
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "I saw myself."
+		country_event = {
+			id = futurist_event.7777
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.7777
+	title = futurist_event.7777.t
+	desc = futurist_event.7777.d
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "And I saw myself, dazzled and bewildered through my own million faces."
+		country_event = {
+			id = futurist_event.7776
+		}
+	}
+}
+
+country_event = {
+	id = futurist_event.7776
+	title = futurist_event.7776.t
+	desc = futurist_event.7776.d
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "I better get ready for the day."
+	}
+}
+
+# events/
+add_namespace = hollow_event
+
+country_event = {
+	id = hollow_event.1
+	title = hollow_event.1.t
+	desc = hollow_event.1.d
+	picture = GFX_report_event_hollow
+	is_triggered_only = yes
+	option = {
+		name = "We'll file this under 'deceased Abnormalities,' I guess..."
+		set_global_flag = ZAZ_ach_hollowed
+	}
+}
+
+country_event = {
+	id = hollow_event.2
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		ZAZ_hollow_tick = yes
+	}
+}
+
+country_event = {
+	id = hollow_event.3
+	title = hollow_event.3.t
+	desc = hollow_event.3.d
+	picture = GFX_report_event_hollow
+	is_triggered_only = yes
+	option = {
+		name = hollow_event.3.a
+		if = {
+			limit = { has_global_flag = ZAZ_hollow_owned_letrou }
+			custom_effect_tooltip = ZAZ_hollow_opens_tt
+		}
+	}
+}
+
+country_event = {
+	id = hollow_event.4
+	title = hollow_event.4.t
+	desc = hollow_event.4.d
+	picture = GFX_report_event_hollow
+	is_triggered_only = yes
+	option = {
+		name = hollow_event.4.a
+		if = {
+			limit = { has_global_flag = ZAZ_hollow_owned_letrou }
+			custom_effect_tooltip = ZAZ_hollow_opens_tt
+		}
+	}
+}
+
+country_event = {
+	id = hollow_event.5
+	title = hollow_event.5.t
+	desc = hollow_event.5.d
+	picture = GFX_report_event_hollow
+	is_triggered_only = yes
+	option = {
+		name = hollow_event.4.a
+		ZAZ_hollow_glimmer_rewards = yes
+	}
+}
+
+country_event = {
+	id = hollow_event.6
+	title = hollow_event.6.t
+	desc = hollow_event.6.d
+	picture = GFX_report_event_hollow
+	is_triggered_only = yes
+	option = { name = hollow_event.6.a }
+}
+
+country_event = {
+	id = hollow_event.7
+	title = hollow_event.7.t
+	desc = hollow_event.7.d
+	picture = GFX_report_event_hollow  
+	is_triggered_only = yes
+	option = { name = hollow_event.7.a }
+}
+
+country_event = {
+	id = hollow_event.8
+	title = hollow_event.8.t
+	desc = hollow_event.8.d
+	picture = GFX_report_event_hollow
+	is_triggered_only = yes
+	option = { name = hollow_event.8.a }
+}
+
+# events/
+add_namespace = institutions_event
+
+country_event = {
+	id = institutions_event.2
+	title = institutions_event.2.t
+	desc = institutions_event.2.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.2.a }
+}
+
+country_event = {
+	id = institutions_event.1
+	title = institutions_event.1.t
+	desc = institutions_event.1.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.1.a }
+}
+
+country_event = {
+	id = institutions_event.3
+	title = institutions_event.3.t
+	desc = institutions_event.3.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.3.a }
+}
+
+country_event = {
+	id = institutions_event.4
+	title = institutions_event.4.t
+	desc = institutions_event.4.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.4.a }
+}
+
+country_event = {
+	id = institutions_event.5
+	title = institutions_event.5.t
+	desc = institutions_event.5.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.5.a }
+}
+
+country_event = {
+	id = institutions_event.6
+	title = institutions_event.6.t
+	desc = institutions_event.6.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.6.a }
+}
+
+country_event = {
+	id = institutions_event.10
+	title = institutions_event.10.t
+	desc = institutions_event.10.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.10.a }
+}
+
+country_event = {
+	id = institutions_event.11
+	title = institutions_event.11.t
+	desc = institutions_event.11.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.11.a }
+}
+
+country_event = {
+	id = institutions_event.12
+	title = institutions_event.12.t
+	desc = institutions_event.12.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.12.a }
+}
+
+country_event = {
+	id = institutions_event.13
+	title = institutions_event.13.t
+	desc = institutions_event.13.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.13.a }
+}
+
+country_event = {
+	id = institutions_event.14
+	title = institutions_event.14.t
+	desc = institutions_event.14.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.14.a }
+}
+
+country_event = {
+	id = institutions_event.15
+	title = institutions_event.15.t
+	desc = institutions_event.15.d
+	picture = GFX_report_event_generic_intelligence   
+	is_triggered_only = yes
+	option = { name = institutions_event.15.a }
+}
+
+# events/
+add_namespace = enkephalin_event
+
+country_event = {
+	id = enkephalin_event.1
+	title = enkephalin_event.1.t
+	desc = enkephalin_event.1.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.1.a }
+}
+
+country_event = {
+	id = enkephalin_event.99
+	title = enkephalin_event.99.t
+	desc = enkephalin_event.99.d
+	is_triggered_only = yes
+	option = { 
+		name = "Scary monsters? Is this a joke?"
+		custom_effect_tooltip = ZAZ_unlock_lobcorp
+		ZAZ_enkephalin_init = yes
+		add_political_power = 25
+		}
+}
+
+ 
+country_event = {
+	id = enkephalin_event.2
+	title = enkephalin_event.2.t
+	desc = enkephalin_event.2.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.2.a }
+}
+
+ 
+country_event = {
+	id = enkephalin_event.3
+	title = enkephalin_event.3.t
+	desc = enkephalin_event.3.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.3.a }
+}
+
+ 
+country_event = {
+	id = enkephalin_event.4
+	title = enkephalin_event.4.t
+	desc = enkephalin_event.4.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.4.a }
+}
+
+country_event = {
+	id = enkephalin_event.5
+	title = enkephalin_event.5.t
+	desc = enkephalin_event.5.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.5.a }
+}
+
+ 
+country_event = {
+	id = enkephalin_event.6
+	title = enkephalin_event.6.t
+	desc = enkephalin_event.6.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.6.a  country_event = { id = enkephalin_event.7 } }
+	option = { name = enkephalin_event.6.b  country_event = { id = enkephalin_event.8 } }
+	option = { name = enkephalin_event.6.c  country_event = { id = enkephalin_event.9 } }
+	option = { name = "Page 2" country_event = { id = enkephalin_event.66 } }
+}
+
+country_event = {
+	id = enkephalin_event.66
+	title = enkephalin_event.66.t
+	desc = enkephalin_event.66.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.6.d_opt  country_event = { id = enkephalin_event.10 } }
+	option = { name = enkephalin_event.6.e  country_event = { id = enkephalin_event.11 } }
+	option = { name = enkephalin_event.6.f }
+	option = { name = "Back to page 1" country_event = { id = enkephalin_event.6 } }
+}
+
+ 
+country_event = {
+	id = enkephalin_event.7
+	title = enkephalin_event.7.t
+	desc = enkephalin_event.7.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.7.a  country_event = { id = enkephalin_event.6 } }
+	option = { name = enkephalin_event.7.b }
+}
+
+ 
+country_event = {
+	id = enkephalin_event.8
+	title = enkephalin_event.8.t
+	desc = enkephalin_event.8.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.8.a  country_event = { id = enkephalin_event.6 } }
+	option = { name = enkephalin_event.8.b }
+}
+
+ 
+country_event = {
+	id = enkephalin_event.9
+	title = enkephalin_event.9.t
+	desc = enkephalin_event.9.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.9.a  country_event = { id = enkephalin_event.6 } }
+	option = { name = enkephalin_event.9.b }
+}
+
+ 
+country_event = {
+	id = enkephalin_event.10
+	title = enkephalin_event.10.t
+	desc = enkephalin_event.10.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.10.a  country_event = { id = enkephalin_event.6 } }
+	option = { name = enkephalin_event.10.b }
+}
+
+ 
+country_event = {
+	id = enkephalin_event.11
+	title = enkephalin_event.11.t
+	desc = enkephalin_event.11.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.11.a  country_event = { id = enkephalin_event.6 } }
+	option = { name = enkephalin_event.11.b }
+}
+
+ 
+country_event = {
+	id = enkephalin_event.13
+	title = enkephalin_event.13.t
+	desc = enkephalin_event.13.d
+	picture = GFX_report_event_generic_research    
+	is_triggered_only = yes
+	option = { name = enkephalin_event.13.a }
+}
+
+# events/
+add_namespace = portalna_event
+
+country_event = {
+	id = portalna_event.1
+	title = portalna_event.1.t
+	desc = portalna_event.1.d
+	picture = GFX_report_event_generic_focus_rally   # placeholder picture
+	is_triggered_only = yes
+	fire_only_once = yes
+ 
+	immediate = {
+		set_country_flag = ZAZ_portalna_active
+		set_variable = { ZAZ_procuration = 0 }
+		set_variable = { ZAZ_procuration_weekly = 1 }
+		set_variable = { ZAZ_portal_frame = 0 }
+		set_variable = { ZAZ_portal_fields = 0 }
+		set_variable = { ZAZ_portal_beams = 0 }
+		ZAZ_proc_update_chances = yes
+		ZAZ_epac_init = yes
+	}
+ 
+	option = {
+		name = portalna_event.1.a
+		custom_effect_tooltip = portalna_event.1.tt
+		add_ideas = ZAZ_weekly_procuration
+	}
+}
+
+ 
+country_event = {
+	id = portalna_event.2
+	title = portalna_event.2.t
+	desc = portalna_event.2.d
+	picture = GFX_report_event_generic_focus_rally   # placeholder picture
+	is_triggered_only = yes
+ 
+	option = {
+		name = portalna_event.2.a
+	}
+}
+
+ 
+country_event = {
+	id = portalna_event.3
+	title = portalna_event.3.t
+	desc = portalna_event.3.d
+	picture = GFX_report_event_generic_focus_rally   # placeholder picture
+	is_triggered_only = yes
+ 
+	option = {
+		name = portalna_event.3.a
+	}
+}
+
+ 
+country_event = {
+	id = portalna_event.4
+	title = portalna_event.4.t
+	desc = portalna_event.4.d
+	picture = GFX_report_event_generic_focus_rally   # placeholder picture
+	is_triggered_only = yes
+ 
+	option = {
+		name = portalna_event.4.a
+	}
+}
+
+ 
+country_event = {
+	id = portalna_event.5
+	title = portalna_event.5.t
+	desc = portalna_event.5.d
+	picture = GFX_report_event_generic_focus_rally   # placeholder picture
+	is_triggered_only = yes
+ 
+	option = {
+		name = portalna_event.5.a
+		add_stability = 0.10
+		add_political_power = 150
+	}
+}
+
+ 
+# ---- Procuration Operations ----
+country_event = {
+	id = portalna_event.6
+	title = portalna_event.6.t
+	desc = portalna_event.6.d
+	picture = GFX_report_event_generic_focus_rally   # placeholder picture
+	is_triggered_only = yes
+ 
+	option = {
+		name = portalna_event.6.a
+		custom_effect_tooltip = portalna_event.6.tt
+	}
+}
+
+ 
+country_event = {
+	id = portalna_event.7
+	title = portalna_event.7.t
+	desc = portalna_event.7.d
+	picture = GFX_report_event_generic_focus_rally   # placeholder picture
+	is_triggered_only = yes
+ 
+	option = {
+		name = portalna_event.7.a
+		custom_effect_tooltip = portalna_event.7.tt
+	}
+}
+
+ 
+# ---- EPACP Experimentation ----
+country_event = {
+	id = portalna_event.8
+	title = portalna_event.8.t
+	desc = portalna_event.8.d
+	picture = GFX_report_event_generic_focus_rally   # placeholder picture
+	is_triggered_only = yes
+ 
+	option = {
+		name = portalna_event.8.a
+		custom_effect_tooltip = portalna_event.8.tt
+	}
+}
+
+ 
+country_event = {
+	id = portalna_event.9
+	title = portalna_event.9.t
+	desc = portalna_event.9.d
+	picture = GFX_report_event_generic_focus_rally   # placeholder picture
+	is_triggered_only = yes
+ 
+	option = {
+		name = portalna_event.9.a
+		custom_effect_tooltip = portalna_event.9.tt
+	}
+}
+
+ 
+
+country_event = {
+	id = portalna_event.10
+	title = portalna_event.10.t
+	desc = portalna_event.10.d
+	picture = GFX_report_event_generic_focus_rally   # placeholder picture
+	is_triggered_only = yes
+ 
+	option = {
+		name = portalna_event.10.a
+		trigger = { check_variable = { ZAZ_enk > 19 } }
+		ZAZ_epac_do_convert = { AMOUNT = 20 }
+	}
+	option = {
+		name = portalna_event.10.b
+		trigger = { check_variable = { ZAZ_enk > 49 } }
+		ZAZ_epac_do_convert = { AMOUNT = 50 }
+	}
+	option = {
+		name = portalna_event.10.c
+		trigger = { check_variable = { ZAZ_enk > 99 } }
+		ZAZ_epac_do_convert = { AMOUNT = 100 }
+	}
+	option = {
+		name = portalna_event.10.all
+		trigger = { check_variable = { ZAZ_enk > 0 } }
+		ZAZ_epac_convert_all = yes
+	}
+	option = {
+		name = portalna_event.10.e
+		add_political_power = 25
+	}
+}
+
+# events/
+add_namespace = sobornist_event
+
+country_event = {
+	id = sobornist_event.1
+	title = sobornist_event.1.t
+	desc = sobornist_event.1.d
+	picture = GFX_report_event_generic_focus_rally    
+	is_triggered_only = yes
+
+	option = {
+		name = sobornist_event.1.a
+		custom_effect_tooltip = sobornist_event.1.tt
+	}
+}
+
+country_event = {
+	id = sobornist_event.2
+	title = sobornist_event.2.t
+	desc = sobornist_event.2.d
+	picture = GFX_report_event_generic_focus_rally    
+	is_triggered_only = yes
+
+	option = {
+		name = sobornist_event.2.a
+		add_stability = -0.30
+		add_political_power = -150
+		remove_dynamic_modifier = { modifier = ZAZ_sobornist_revolution }
+		# TODO: Zapata takes power. Swap in your own character and ideology here, for example:
+		# add_country_leader_role = { character = ZAZ_zapata promote_leader = yes country_leader = { ideology = <junta ideology> } }
+		# set_politics = { ruling_party = <junta ideology> elections_allowed = no }
+	}
+}
+
+country_event = {
+	id = sobornist_event.3
+	title = sobornist_event.3.t
+	desc = sobornist_event.3.d
+	picture = GFX_report_event_generic_focus_rally    
+	is_triggered_only = yes
+
+	option = {
+		name = ""
+	}
+}
+
+country_event = {
+	id = sobornist_event.4
+	title = sobornist_event.4.t
+	desc = sobornist_event.4.d
+	picture = GFX_report_event_generic_focus_rally    
+	is_triggered_only = yes
+
+	option = {
+		name = "A thousand years of Ukrainian supremacy... begins now?"
+	}
+}
+
+

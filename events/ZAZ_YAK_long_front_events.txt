@@ -1,0 +1,38 @@
+# events/
+add_namespace = long_front_event
+
+# events/
+
+# .1 Zazukraine's side takes an objective
+country_event = {
+	id = long_front_event.1
+	title = long_front_event.1.t
+	desc = long_front_event.1.d
+	picture = GFX_report_event_generic_army    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = long_front_event.1.a
+		trigger = { original_tag = ZAZ }
+	}
+	option = {
+		name = long_front_event.1.b
+		trigger = { NOT = { original_tag = ZAZ } }
+	}
+}
+
+# .2 Jasper's side takes an objective
+country_event = {
+	id = long_front_event.2
+	title = long_front_event.2.t
+	desc = long_front_event.2.d
+	picture = GFX_report_event_generic_army    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = long_front_event.2.a
+		trigger = { original_tag = YAK }
+	}
+	option = {
+		name = long_front_event.2.b
+		trigger = { NOT = { original_tag = YAK } }
+	}
+}

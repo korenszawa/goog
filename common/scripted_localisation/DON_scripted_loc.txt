@@ -1,0 +1,162 @@
+# common/scripted_localisation/
+
+defined_text = {
+    name = GetDONExecLabel
+    
+    text = {
+        trigger = { has_country_flag = DON_exec_presidency }
+        localization_key = DON_exec_label_presidency
+    }
+    text = {
+        trigger = { has_country_flag = DON_exec_chancellor }
+        localization_key = DON_exec_label_chancellor
+    }
+    text = {
+        trigger = { has_country_flag = DON_exec_commission }
+        localization_key = DON_exec_label_commission
+    }
+    text = {
+        trigger = { always = yes }
+        localization_key = DON_exec_label_council
+    }
+}
+
+defined_text = {
+    name = GetDONUkrainianLoyaltyColored
+    text = {
+        trigger = { check_variable = { DON_ukrainian_loyalty < 30 } }
+        localization_key = DON_ukrainian_loyalty_red
+    }
+    text = {
+        trigger = { check_variable = { DON_ukrainian_loyalty < 60 } }
+        localization_key = DON_ukrainian_loyalty_yellow
+    }
+    text = {
+        trigger = { always = yes }
+        localization_key = DON_ukrainian_loyalty_green
+    }
+}
+
+defined_text = {
+    name = GetDONRussianLoyaltyColored
+    text = {
+        trigger = { check_variable = { DON_russian_loyalty < 30 } }
+        localization_key = DON_russian_loyalty_red
+    }
+    text = {
+        trigger = { check_variable = { DON_russian_loyalty < 60 } }
+        localization_key = DON_russian_loyalty_yellow
+    }
+    text = {
+        trigger = { always = yes }
+        localization_key = DON_russian_loyalty_green
+    }
+}
+
+defined_text = {
+    name = GetDONCossackLoyaltyColored
+    text = {
+        trigger = { check_variable = { DON_cossack_loyalty < 30 } }
+        localization_key = DON_cossack_loyalty_red
+    }
+    text = {
+        trigger = { check_variable = { DON_cossack_loyalty < 60 } }
+        localization_key = DON_cossack_loyalty_yellow
+    }
+    text = {
+        trigger = { always = yes }
+        localization_key = DON_cossack_loyalty_green
+    }
+}
+
+defined_text = {
+name = GetDONActiveLore
+
+    text = { trigger = { check_variable = { DON_active_state = 0 } } localization_key = DON_lore_none }
+    text = { trigger = { check_variable = { DON_active_state = 1 } } localization_key = DON_lore_rostov }
+    text = { trigger = { check_variable = { DON_active_state = 2 } } localization_key = DON_lore_taganrog }
+    text = { trigger = { check_variable = { DON_active_state = 3 } } localization_key = DON_lore_volgodonsk }
+    text = { trigger = { check_variable = { DON_active_state = 4 } } localization_key = DON_lore_novocherkassk }
+    text = { trigger = { check_variable = { DON_active_state = 5 } } localization_key = DON_lore_millerovo }
+    text = { trigger = { check_variable = { DON_active_state = 6 } } localization_key = DON_lore_krasnodar }
+    text = { trigger = { check_variable = { DON_active_state = 7 } } localization_key = DON_lore_novorossiysk }
+    text = {
+        trigger = { check_variable = { DON_active_state = 8 } }
+        localization_key = DON_lore_stavropol
+    }
+}
+
+defined_text = {
+    name = GetDONActiveStats
+
+    text = {
+        trigger = { check_variable = { DON_active_state = 0 } }
+        localization_key = DON_stats_none
+    }
+    text = {
+        trigger = { NOT = { check_variable = { DON_active_state = 0 } } }
+        localization_key = DON_stats_selected
+    }
+}
+
+defined_text = {
+    name = GetDONArmyState
+    text = { trigger = { check_variable = { DON_army_stage = 5 } } localization_key = DON_army_abysmal }
+    text = { trigger = { check_variable = { DON_army_stage = 4 } } localization_key = DON_army_insufficient }
+    text = { trigger = { check_variable = { DON_army_stage = 3 } } localization_key = DON_army_getting_there }
+    text = { trigger = { check_variable = { DON_army_stage = 2 } } localization_key = DON_army_competent }
+    text = { trigger = { check_variable = { DON_army_stage = 1 } } localization_key = DON_army_prepared }
+}
+
+defined_text = {
+    name = GetDONSeatTitle
+    text = { trigger = { check_variable = { DON_seat_of_power = 1 } } localization_key = DON_seat_rotating }
+    text = { trigger = { check_variable = { DON_seat_of_power = 2 } } localization_key = DON_seat_chancellor }
+    text = { trigger = { check_variable = { DON_seat_of_power = 3 } } localization_key = DON_seat_commission }
+    text = { trigger = { check_variable = { DON_seat_of_power = 4 } } localization_key = DON_seat_tripartite }
+}
+
+defined_text = {
+    name = GetDONSeatDesc
+    text = { trigger = { check_variable = { DON_seat_of_power = 1 } } localization_key = DON_seat_rotating_desc }
+    text = { trigger = { check_variable = { DON_seat_of_power = 2 } } localization_key = DON_seat_chancellor_desc }
+    text = { trigger = { check_variable = { DON_seat_of_power = 3 } } localization_key = DON_seat_commission_desc }
+    text = { trigger = { check_variable = { DON_seat_of_power = 4 } } localization_key = DON_seat_tripartite_desc }
+}
+
+defined_text = {
+    name = GetDONBillRule
+    text = { trigger = { has_country_flag = DON_exec_commission } localization_key = DON_bill_rule_commission }
+    text = { trigger = { always = yes } localization_key = DON_bill_rule_delegates }
+}
+
+defined_text = {
+    name = GetDONPlungeWealth
+    text = {
+        trigger = { has_country_flag = DON_descent_active }
+        localization_key = DON_plunge_wealth_active
+    }
+    text = {
+        trigger = { NOT = { has_country_flag = DON_descent_active } }
+        localization_key = DON_plunge_wealth_locked
+    }
+}
+
+defined_text = {
+    name = GetDONPlungeMeter
+    text = {
+        trigger = { has_country_flag = DON_descent_active }
+        localization_key = DON_plunge_meter_descent
+    }
+    text = {
+        trigger = { NOT = { has_country_flag = DON_descent_active } }
+        localization_key = DON_plunge_meter_recon
+    }
+}
+
+defined_text = {
+    name = GetDONChemStatus
+    text = { trigger = { check_variable = { DON_chem_active_project = 1 } } localization_key = DON_chem_status_chemtrails }
+    text = { trigger = { check_variable = { DON_chem_active_project = 2 } } localization_key = DON_chem_status_pesticides }
+    text = { trigger = { check_variable = { DON_chem_active_project = 0 } } localization_key = DON_chem_status_none }
+}

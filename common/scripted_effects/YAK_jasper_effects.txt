@@ -1,0 +1,455 @@
+# common/scripted_effects/
+# Every Jasper scripted effect, grouped by system.
+
+#################################################################
+#  JASPER: THE LONG THAW
+#################################################################
+
+YAK_thaw_init = {
+	set_country_flag = YAK_thaw_active
+	set_variable = { YAK_eco_points = 0 }
+	set_variable = { YAK_mil_points = 0 }
+	set_variable = { YAK_eco_level = 0 }
+	set_variable = { YAK_mil_level = 0 }
+	set_variable = { YAK_readiness = 0 }
+	set_variable = { YAK_passion_ready = 0 }
+	clr_country_flag = YAK_beacon_lit
+	clr_country_flag = YAK_eco_lv1
+	clr_country_flag = YAK_mil_lv1
+	clr_country_flag = YAK_eco_lv2
+	clr_country_flag = YAK_mil_lv2
+	clr_country_flag = YAK_eco_lv3
+	clr_country_flag = YAK_mil_lv3
+	clr_country_flag = YAK_eco_lv4
+	clr_country_flag = YAK_mil_lv4
+	clr_country_flag = YAK_eco_lv5
+	clr_country_flag = YAK_mil_lv5
+}
+
+YAK_add_eco_points = {
+	add_to_variable = { var = YAK_eco_points value = $AMOUNT$ tooltip = YAK_eco_points_tt }
+	hidden_effect = {
+		clamp_variable = { var = YAK_eco_points min = 0 max = 50 }
+		YAK_thaw_update = yes
+	}
+}
+
+YAK_add_mil_points = {
+	add_to_variable = { var = YAK_mil_points value = $AMOUNT$ tooltip = YAK_mil_points_tt }
+	hidden_effect = {
+		clamp_variable = { var = YAK_mil_points min = 0 max = 50 }
+		YAK_thaw_update = yes
+	}
+}
+
+YAK_eco_reward_1 = {
+	add_offsite_building = { type = arms_factory level = 1 }
+	add_offsite_building = { type = industrial_complex level = 1 }
+	country_event = { id = yak_thaw_event.1 }
+}
+
+# ---- Economy level 2 reward: Gold and Diamonds ----
+YAK_eco_reward_2 = {
+	add_offsite_building = { type = arms_factory level = 1 }
+	add_offsite_building = { type = industrial_complex level = 1 }
+	country_event = { id = yak_thaw_event.2 }
+}
+
+# ---- Economy level 3 reward: Railhead Cities ----
+YAK_eco_reward_3 = {
+	add_offsite_building = { type = arms_factory level = 1 }
+	add_offsite_building = { type = industrial_complex level = 1 }
+	country_event = { id = yak_thaw_event.3 }
+}
+
+# ---- Economy level 4 reward: Furnaces Beyond the Circle ----
+YAK_eco_reward_4 = {
+	add_offsite_building = { type = arms_factory level = 1 }
+	add_offsite_building = { type = industrial_complex level = 1 }
+	country_event = { id = yak_thaw_event.4 }
+}
+
+# ---- Economy level 5 reward: Heartland Works ----
+YAK_eco_reward_5 = {
+	add_offsite_building = { type = arms_factory level = 1 }
+	add_offsite_building = { type = industrial_complex level = 1 }
+	country_event = { id = yak_thaw_event.5 }
+}
+
+# ---- Army level 1 reward: Garrison Regiments ----
+YAK_mil_reward_1 = {
+	army_experience = 10
+	navy_experience = 5
+	air_experience = 5
+	add_timed_idea = { idea = YAK_mil_surge_1 days = 120 }
+	country_event = { id = yak_thaw_event.6 }
+}
+
+# ---- Army level 2 reward: Rifle Divisions ----
+YAK_mil_reward_2 = {
+	army_experience = 15
+	navy_experience = 8
+	air_experience = 8
+	add_timed_idea = { idea = YAK_mil_surge_2 days = 120 }
+	country_event = { id = yak_thaw_event.7 }
+}
+
+# ---- Army level 3 reward: Winter Corps ----
+YAK_mil_reward_3 = {
+	army_experience = 20
+	navy_experience = 10
+	air_experience = 10
+	add_timed_idea = { idea = YAK_mil_surge_3 days = 120 }
+	country_event = { id = yak_thaw_event.8 }
+}
+
+# ---- Army level 4 reward: Mobile Armies ----
+YAK_mil_reward_4 = {
+	army_experience = 25
+	navy_experience = 12
+	air_experience = 12
+	add_timed_idea = { idea = YAK_mil_surge_4 days = 120 }
+	country_event = { id = yak_thaw_event.9 }
+}
+
+# ---- Army level 5 reward: Hammer of the Heartland ----
+YAK_mil_reward_5 = {
+	army_experience = 30
+	navy_experience = 15
+	air_experience = 15
+	add_timed_idea = { idea = YAK_mil_surge_5 days = 120 }
+	country_event = { id = yak_thaw_event.10 }
+}
+
+# ---- recompute levels, hand out rewards for newly reached levels, recompute Readiness ----
+YAK_thaw_update = {
+	if = {
+		limit = { has_country_flag = YAK_thaw_active }
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_eco_points < 10 } }
+				NOT = { has_country_flag = YAK_eco_lv1 }
+			}
+			set_country_flag = YAK_eco_lv1
+			YAK_eco_reward_1 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_eco_points < 20 } }
+				NOT = { has_country_flag = YAK_eco_lv2 }
+			}
+			set_country_flag = YAK_eco_lv2
+			YAK_eco_reward_2 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_eco_points < 30 } }
+				NOT = { has_country_flag = YAK_eco_lv3 }
+			}
+			set_country_flag = YAK_eco_lv3
+			YAK_eco_reward_3 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_eco_points < 40 } }
+				NOT = { has_country_flag = YAK_eco_lv4 }
+			}
+			set_country_flag = YAK_eco_lv4
+			YAK_eco_reward_4 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_eco_points < 50 } }
+				NOT = { has_country_flag = YAK_eco_lv5 }
+			}
+			set_country_flag = YAK_eco_lv5
+			YAK_eco_reward_5 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_mil_points < 10 } }
+				NOT = { has_country_flag = YAK_mil_lv1 }
+			}
+			set_country_flag = YAK_mil_lv1
+			YAK_mil_reward_1 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_mil_points < 20 } }
+				NOT = { has_country_flag = YAK_mil_lv2 }
+			}
+			set_country_flag = YAK_mil_lv2
+			YAK_mil_reward_2 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_mil_points < 30 } }
+				NOT = { has_country_flag = YAK_mil_lv3 }
+			}
+			set_country_flag = YAK_mil_lv3
+			YAK_mil_reward_3 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_mil_points < 40 } }
+				NOT = { has_country_flag = YAK_mil_lv4 }
+			}
+			set_country_flag = YAK_mil_lv4
+			YAK_mil_reward_4 = yes
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { YAK_mil_points < 50 } }
+				NOT = { has_country_flag = YAK_mil_lv5 }
+			}
+			set_country_flag = YAK_mil_lv5
+			YAK_mil_reward_5 = yes
+		}
+ 
+		set_variable = { YAK_eco_level = 0 }
+		set_variable = { YAK_mil_level = 0 }
+		if = { limit = { has_country_flag = YAK_eco_lv1 } add_to_variable = { YAK_eco_level = 1 } }
+		if = { limit = { has_country_flag = YAK_mil_lv1 } add_to_variable = { YAK_mil_level = 1 } }
+		if = { limit = { has_country_flag = YAK_eco_lv2 } add_to_variable = { YAK_eco_level = 1 } }
+		if = { limit = { has_country_flag = YAK_mil_lv2 } add_to_variable = { YAK_mil_level = 1 } }
+		if = { limit = { has_country_flag = YAK_eco_lv3 } add_to_variable = { YAK_eco_level = 1 } }
+		if = { limit = { has_country_flag = YAK_mil_lv3 } add_to_variable = { YAK_mil_level = 1 } }
+		if = { limit = { has_country_flag = YAK_eco_lv4 } add_to_variable = { YAK_eco_level = 1 } }
+		if = { limit = { has_country_flag = YAK_mil_lv4 } add_to_variable = { YAK_mil_level = 1 } }
+		if = { limit = { has_country_flag = YAK_eco_lv5 } add_to_variable = { YAK_eco_level = 1 } }
+		if = { limit = { has_country_flag = YAK_mil_lv5 } add_to_variable = { YAK_mil_level = 1 } }
+ 
+		# Readiness: 0.8 per point on either track (40 each), plus up to 20 from the Passionarity phase
+		set_variable = { YAK_readiness = YAK_eco_points }
+		multiply_variable = { YAK_readiness = 0.8 }
+		set_temp_variable = { ready_mil = YAK_mil_points }
+		multiply_temp_variable = { ready_mil = 0.8 }
+		add_to_variable = { YAK_readiness = ready_mil }
+		add_to_variable = { YAK_readiness = YAK_passion_ready }
+		clamp_variable = { var = YAK_readiness min = 0 max = 100 }
+	}
+}
+
+
+#################################################################
+#  EURASIANIST JASPER: PASSIONARITY
+#################################################################
+
+YAK_passionarity_init = {
+	set_country_flag = YAK_passion_active
+	set_variable = { YAK_passion = 30 }
+	set_variable = { YAK_dross = 10 }
+	set_variable = { YAK_pas_ideal = 1 }
+	set_variable = { YAK_pas_overheat = 0 }
+	set_variable = { YAK_pas_legends = 0 }
+	set_variable = { YAK_pas_states_snap = num_controlled_states }
+	set_variable = { YAK_pas_morale = 0 }
+	set_variable = { YAK_pas_ws = 0 }
+	set_variable = { YAK_pas_consc = 0 }
+	set_variable = { YAK_pas_attack = 0 }
+	set_variable = { YAK_pas_org = 0 }
+	set_variable = { YAK_pas_build = 0 }
+	set_variable = { YAK_pas_factory = 0 }
+	set_variable = { YAK_pas_pp = 0 }
+	set_variable = { YAK_pas_stab = 0 }
+	set_variable = { YAK_pas_maxeff = 0 }
+	set_variable = { YAK_pas_consumer = 0 }
+	YAK_pas_update = yes
+	set_variable = { YAK_pas_announced = YAK_pas_phase }
+	add_dynamic_modifier = { modifier = YAK_passionarity }
+	force_update_dynamic_modifier = yes
+}
+
+YAK_pas_settle = {
+	clamp_variable = { var = YAK_passion min = 0 max = 100 }
+	clamp_variable = { var = YAK_dross min = 0 max = 100 }
+	YAK_pas_update = yes
+}
+
+YAK_pas_update = {
+	# phase from Passionarity
+	if = { limit = { check_variable = { YAK_passion < 20 } } set_variable = { YAK_pas_phase = 1 } }
+	else_if = { limit = { check_variable = { YAK_passion < 40 } } set_variable = { YAK_pas_phase = 2 } }
+	else_if = { limit = { check_variable = { YAK_passion < 60 } } set_variable = { YAK_pas_phase = 3 } }
+	else_if = { limit = { check_variable = { YAK_passion < 80 } } set_variable = { YAK_pas_phase = 4 } }
+	else = { set_variable = { YAK_pas_phase = 5 } }
+
+	# drive: 0 at 30 Passionarity, 1 at 80, 1.4 at 100, -0.6 at 0
+	set_temp_variable = { drive = YAK_passion }
+	subtract_from_temp_variable = { drive = 30 }
+	divide_temp_variable = { drive = 50 }
+	set_variable = { YAK_pas_d_drive = drive }
+	multiply_variable = { YAK_pas_d_drive = 100 }
+
+	# dross share 0 to 1
+	set_temp_variable = { dshare = YAK_dross }
+	divide_temp_variable = { dshare = 100 }
+
+	# base lines, always on
+	set_variable = { YAK_pas_morale = drive }
+	multiply_variable = { YAK_pas_morale = 0.08 }
+	set_variable = { YAK_pas_ws = drive }
+	multiply_variable = { YAK_pas_ws = 0.08 }
+	set_variable = { YAK_pas_consc = drive }
+	multiply_variable = { YAK_pas_consc = 0.04 }
+	set_variable = { YAK_pas_attack = 0 }
+	set_variable = { YAK_pas_org = 0 }
+	set_variable = { YAK_pas_build = 0 }
+	set_variable = { YAK_pas_factory = 0 }
+	set_variable = { YAK_pas_pp = 0 }
+	set_variable = { YAK_pas_stab = 0 }
+
+	# the chosen Ideal
+	if = {
+		limit = { check_variable = { YAK_pas_ideal = 1 } }
+		set_variable = { YAK_pas_attack = drive }
+		multiply_variable = { YAK_pas_attack = 0.10 }
+		set_variable = { YAK_pas_org = drive }
+		multiply_variable = { YAK_pas_org = 0.06 }
+	}
+	else_if = {
+		limit = { check_variable = { YAK_pas_ideal = 2 } }
+		set_variable = { YAK_pas_build = drive }
+		multiply_variable = { YAK_pas_build = 0.12 }
+		set_variable = { YAK_pas_factory = drive }
+		multiply_variable = { YAK_pas_factory = 0.06 }
+	}
+	else = {
+		set_variable = { YAK_pas_pp = drive }
+		multiply_variable = { YAK_pas_pp = 0.15 }
+		set_variable = { YAK_pas_stab = drive }
+		multiply_variable = { YAK_pas_stab = 0.04 }
+	}
+
+	# Dross drags
+	set_temp_variable = { dline = dshare }
+	multiply_temp_variable = { dline = -0.10 }
+	add_to_variable = { YAK_pas_stab = dline }
+	set_temp_variable = { dline = dshare }
+	multiply_temp_variable = { dline = -0.08 }
+	add_to_variable = { YAK_pas_factory = dline }
+	set_variable = { YAK_pas_maxeff = dshare }
+	multiply_variable = { YAK_pas_maxeff = -0.10 }
+	set_variable = { YAK_pas_consumer = dshare }
+	multiply_variable = { YAK_pas_consumer = 0.05 }
+
+	# the fever
+	if = {
+		limit = { check_variable = { YAK_pas_phase = 5 } }
+		add_to_variable = { YAK_pas_stab = -0.05 }
+		add_to_variable = { YAK_pas_pp = -0.10 }
+		add_to_variable = { YAK_pas_attack = 0.05 }
+	}
+
+	# Readiness share for the Long Thaw (0 to 20)
+	if = { limit = { check_variable = { YAK_pas_phase = 1 } } set_variable = { YAK_passion_ready = 0 } }
+	if = { limit = { check_variable = { YAK_pas_phase = 2 } } set_variable = { YAK_passion_ready = 0 } }
+	if = { limit = { check_variable = { YAK_pas_phase = 3 } } set_variable = { YAK_passion_ready = 12 } }
+	if = { limit = { check_variable = { YAK_pas_phase = 4 } } set_variable = { YAK_passion_ready = 20 } }
+	if = { limit = { check_variable = { YAK_pas_phase = 5 } } set_variable = { YAK_passion_ready = 12 } }
+	if = {
+		limit = { has_country_flag = YAK_thaw_active }
+		YAK_thaw_update = yes
+	}
+	force_update_dynamic_modifier = yes
+}
+
+YAK_pas_announce = {
+	if = {
+		limit = {
+			NOT = { check_variable = { YAK_pas_phase = YAK_pas_announced } }
+			NOT = { has_country_flag = YAK_pas_announce_cd }
+		}
+		set_variable = { YAK_pas_announced = YAK_pas_phase }
+		set_country_flag = { flag = YAK_pas_announce_cd days = 28 value = 1 }
+		if = { limit = { check_variable = { YAK_pas_phase = 1 } } country_event = { id = yak_passion_event.1 } }
+		if = { limit = { check_variable = { YAK_pas_phase = 2 } } country_event = { id = yak_passion_event.2 } }
+		if = { limit = { check_variable = { YAK_pas_phase = 3 } } country_event = { id = yak_passion_event.3 } }
+		if = { limit = { check_variable = { YAK_pas_phase = 4 } } country_event = { id = yak_passion_event.4 } }
+		if = { limit = { check_variable = { YAK_pas_phase = 5 } } country_event = { id = yak_passion_event.5 } }
+	}
+}
+
+YAK_pas_weekly = {
+	if = {
+		limit = { has_war = yes }
+		add_to_variable = { var = YAK_passion value = 0.3 }
+	}
+	else = {
+		# peacetime fall: 0.4 a week, 0.05 less per Legend (up to 5 Legends)
+		set_temp_variable = { lgd = YAK_pas_legends }
+		clamp_temp_variable = { var = lgd min = 0 max = 5 }
+		multiply_temp_variable = { lgd = 0.05 }
+		set_temp_variable = { pfall = 0.4 }
+		subtract_from_temp_variable = { pfall = lgd }
+		subtract_from_variable = { YAK_passion = pfall }
+		add_to_variable = { var = YAK_dross value = 0.5 }
+	}
+	# a richer economy breeds idlers: 0.1 Dross a week per Long Thaw Economy level
+	set_temp_variable = { edross = YAK_eco_level }
+	multiply_temp_variable = { edross = 0.1 }
+	add_to_variable = { YAK_dross = edross }
+	if = {
+		limit = { check_variable = { YAK_pas_phase = 1 } }
+		add_to_variable = { var = YAK_dross value = 0.3 }
+	}
+	if = {
+		limit = { check_variable = { YAK_dross > 50 } }
+		subtract_from_variable = { var = YAK_passion value = 0.2 }
+	}
+	if = {
+		limit = { check_variable = { YAK_pas_ideal = 3 } }
+		subtract_from_variable = { var = YAK_dross value = 0.3 }
+	}
+	clamp_variable = { var = YAK_passion min = 0 max = 100 }
+	clamp_variable = { var = YAK_dross min = 0 max = 100 }
+
+	# the fever clock
+	if = {
+		limit = { NOT = { check_variable = { YAK_passion < 80 } } }
+		add_to_variable = { var = YAK_pas_overheat value = 1 }
+	}
+	else = {
+		set_variable = { YAK_pas_overheat = 0 }
+	}
+	if = {
+		limit = { check_variable = { YAK_pas_overheat = 6 } }
+		country_event = { id = yak_passion_event.6 }
+	}
+	if = {
+		limit = { check_variable = { YAK_pas_overheat > 7 } }
+		YAK_pas_breakdown = yes
+	}
+	YAK_pas_update = yes
+	YAK_pas_announce = yes
+}
+
+YAK_pas_monthly = {
+	set_temp_variable = { sdiff = num_controlled_states }
+	subtract_from_temp_variable = { sdiff = YAK_pas_states_snap }
+	if = {
+		limit = { check_variable = { sdiff > 0 } }
+		multiply_temp_variable = { sdiff = 3 }
+		clamp_temp_variable = { var = sdiff min = 0 max = 9 }
+		add_to_variable = { YAK_passion = sdiff }
+	}
+	else_if = {
+		limit = { check_variable = { sdiff < 0 } }
+		multiply_temp_variable = { sdiff = 2 }
+		clamp_temp_variable = { var = sdiff min = -6 max = 0 }
+		add_to_variable = { YAK_passion = sdiff }
+	}
+	set_variable = { YAK_pas_states_snap = num_controlled_states }
+	YAK_pas_settle = yes
+}
+
+YAK_pas_breakdown = {
+	subtract_from_variable = { var = YAK_passion value = 30 }
+	add_to_variable = { var = YAK_dross value = 15 }
+	add_stability = -0.08
+	set_variable = { YAK_pas_overheat = 0 }
+	set_country_flag = { flag = YAK_pas_broken days = 180 value = 1 }
+	clamp_variable = { var = YAK_passion min = 0 max = 100 }
+	clamp_variable = { var = YAK_dross min = 0 max = 100 }
+	country_event = { id = yak_passion_event.7 }
+}

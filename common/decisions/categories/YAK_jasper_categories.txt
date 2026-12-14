@@ -1,0 +1,53 @@
+# common/decisions/categories/
+# Every Jasper decision category definition, grouped by system.
+
+#################################################################
+#  JASPER: BALANCE OF POWER
+#################################################################
+
+YAK_balance_of_power_category = {
+	icon = GFX_decision_category_power_struggle
+	
+	allowed = {
+		original_tag = YAK
+		has_completed_focus = YAK_balance
+	}
+
+	available = {
+		has_completed_focus = YAK_balance
+	}
+	
+	priority = 100
+	
+	visible = {
+		has_completed_focus = YAK_left YAK_right
+	}
+}
+
+
+#################################################################
+#  JASPER: THE LONG THAW
+#################################################################
+
+YAK_thaw_category = {
+	icon = generic_industry       
+	priority = 82
+	visible_when_empty = yes
+	visible = {
+		has_country_flag = YAK_thaw_active
+	}
+}
+
+
+#################################################################
+#  EURASIANIST JASPER: PASSIONARITY
+#################################################################
+
+YAK_passionarity_category = {
+	icon = generic_political_actions   
+	priority = 83
+	visible_when_empty = yes
+	visible = {
+		has_country_flag = YAK_passion_active
+	}
+}

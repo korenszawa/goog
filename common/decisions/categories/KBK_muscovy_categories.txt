@@ -1,0 +1,13 @@
+# common/decisions/categories/
+
+KBK_quelling_resistance = {
+	picture = GFX_decision_cat_picture_SWI_federal_council
+	
+	allowed = {
+		original_tag = KBK
+	}
+
+	visible = {
+		has_completed_focus = KBK_put_down_resistance
+	}
+}

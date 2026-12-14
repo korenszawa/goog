@@ -1,0 +1,1820 @@
+# common/decisions/
+
+KUB_political_sphere = {
+    KUB_view_toggle_sr = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 0
+        complete_effect = {
+            set_country_flag = KUB_view_sr
+            clr_country_flag = KUB_view_udp
+            clr_country_flag = KUB_view_pfp
+            clr_country_flag = KUB_view_prp
+            clr_country_flag = KUB_view_oh
+        }
+        ai_will_do = { factor = 4 }
+    }
+    KUB_view_toggle_udp = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 0
+        complete_effect = {
+            set_country_flag = KUB_view_udp
+            clr_country_flag = KUB_view_sr
+            clr_country_flag = KUB_view_pfp
+            clr_country_flag = KUB_view_prp
+            clr_country_flag = KUB_view_oh
+        }
+        ai_will_do = { factor = 4 }
+    }
+    KUB_view_toggle_pfp = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 0
+        complete_effect = {
+            set_country_flag = KUB_view_pfp
+            clr_country_flag = KUB_view_sr
+            clr_country_flag = KUB_view_udp
+            clr_country_flag = KUB_view_prp
+            clr_country_flag = KUB_view_oh
+        }
+        ai_will_do = { factor = 4 }
+    }
+    KUB_view_toggle_prp = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 0
+        complete_effect = {
+            set_country_flag = KUB_view_prp
+            clr_country_flag = KUB_view_sr
+            clr_country_flag = KUB_view_udp
+            clr_country_flag = KUB_view_pfp
+            clr_country_flag = KUB_view_oh
+        }
+        ai_will_do = { factor = 4 }
+    }
+    KUB_view_toggle_oh = {
+        icon = decision_generic_political_discourse
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 0
+        complete_effect = {
+            set_country_flag = KUB_view_oh
+            clr_country_flag = KUB_view_sr
+            clr_country_flag = KUB_view_udp
+            clr_country_flag = KUB_view_pfp
+            clr_country_flag = KUB_view_prp
+        }
+        ai_will_do = { factor = 4 }
+    }
+    KUB_sr_land_redistribution = {
+        icon = decision_generic_political_discourse
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+		visible = { has_country_flag = KUB_view_sr }
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_socialist value = 4 tooltip = KUB_pop_sr_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_sr_court_soviet_sympathizers = {
+        icon = decision_generic_political_discourse
+        cost = 35
+        fire_only_once = no
+        days_remove = 30
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_sr }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_sup_socialist value = 5 tooltip = KUB_sup_sr_up_tt }
+            clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_sr_subsidize_communes = {
+        icon = decision_generic_form_nation
+        cost = 45
+        fire_only_once = no
+        days_remove = 40
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_sr }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_socialist value = 2 tooltip = KUB_pop_sr_up_tt }
+            add_to_variable = { var = KUB_sup_socialist value = 3 tooltip = KUB_sup_sr_up_tt }
+            clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_sr_rehabilitate_revolutionaries = {
+        icon = decision_generic_political_discourse
+        cost = 30
+        fire_only_once = no
+        days_remove = 28
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_sr }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_sup_socialist value = 6 tooltip = KUB_sup_sr_up_tt }
+            clamp_variable = { var = KUB_sup_socialist min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 5 }
+    }
+
+    KUB_udp_free_trade_networks = {
+        icon = decision_generic_form_nation
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_udp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_united_dem value = 4 tooltip = KUB_pop_udp_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_udp_reassure_middle_class = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        fire_only_once = no
+        days_remove = 42
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_udp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_united_dem value = 2 tooltip = KUB_pop_udp_up_tt }
+            add_to_variable = { var = KUB_sup_united_dem value = 3 tooltip = KUB_sup_udp_up_tt }
+            clamp_variable = { var = KUB_sup_united_dem min = 0 max = 100 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_udp_liberal_congress = {
+        icon = decision_generic_political_discourse
+        cost = 30
+        fire_only_once = no
+        days_remove = 30
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_udp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_sup_united_dem value = 6 tooltip = KUB_sup_udp_up_tt }
+            clamp_variable = { var = KUB_sup_united_dem min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_udp_expand_civil_liberties = {
+        icon = decision_generic_political_discourse
+        cost = 40
+        fire_only_once = no
+        days_remove = 36
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_udp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_united_dem value = 4 tooltip = KUB_pop_udp_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+
+    KUB_pfp_slash_bureaucracy = {
+        icon = decision_generic_operation
+        cost = 40
+        fire_only_once = no
+        days_remove = 33
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_pfp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_peoples_freedom value = 4 tooltip = KUB_pop_pfp_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_pfp_champion_free_speech = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        fire_only_once = no
+        days_remove = 44
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_pfp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_peoples_freedom value = 2 tooltip = KUB_pop_pfp_up_tt }
+            add_to_variable = { var = KUB_sup_peoples_freedom value = 3 tooltip = KUB_sup_pfp_up_tt }
+            clamp_variable = { var = KUB_sup_peoples_freedom min = 0 max = 100 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_pfp_deregulate_markets = {
+        icon = decision_generic_form_nation
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_pfp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_peoples_freedom value = 4 tooltip = KUB_pop_pfp_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_pfp_court_minarchists = {
+        icon = decision_generic_political_discourse
+        cost = 30
+        fire_only_once = no
+        days_remove = 28
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_pfp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_sup_peoples_freedom value = 6 tooltip = KUB_sup_pfp_up_tt }
+            clamp_variable = { var = KUB_sup_peoples_freedom min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 5 }
+    }
+
+    KUB_prp_spread_populism = {
+        icon = decision_generic_political_discourse
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_prp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_lineitsy value = 4 tooltip = KUB_pop_prp_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_prp_celebrate_toppling_goliaths = {
+        icon = decision_generic_form_nation
+        cost = 35
+        fire_only_once = no
+        days_remove = 32
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_prp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_lineitsy value = 5 tooltip = KUB_pop_prp_up_tt }
+            KUB_normalize_popularities = yes
+			add_war_support = 0.02
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_prp_mobilize_movement = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        fire_only_once = no
+        days_remove = 38
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_prp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_lineitsy value = 3 tooltip = KUB_pop_prp_up_tt }
+            add_political_power = 25
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_prp_enshrine_russian_values = {
+        icon = decision_generic_form_nation
+        cost = 50
+        fire_only_once = no
+        days_remove = 50
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_prp }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_lineitsy value = 4 tooltip = KUB_pop_prp_up_tt }
+            add_stability = 0.02
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+
+    KUB_oh_rally_under_tricolor = {
+        icon = decision_generic_operation
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_oh }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_our_homeland value = 4 tooltip = KUB_pop_oh_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_oh_appeal_to_nationalists = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        fire_only_once = no
+        days_remove = 40
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_oh }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_our_homeland value = 2 tooltip = KUB_pop_oh_up_tt }
+            add_to_variable = { var = KUB_sup_our_homeland value = 3 tooltip = KUB_sup_oh_up_tt }
+            clamp_variable = { var = KUB_sup_our_homeland min = 0 max = 100 }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_oh_fund_patriotic_press = {
+        icon = decision_generic_political_discourse
+        cost = 30
+        fire_only_once = no
+        days_remove = 28
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_oh }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_sup_our_homeland value = 6 tooltip = KUB_sup_oh_up_tt }
+            clamp_variable = { var = KUB_sup_our_homeland min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 5 }
+    }
+    KUB_oh_promise_superpower_status = {
+        icon = decision_generic_form_nation
+        cost = 40
+        fire_only_once = no
+        days_remove = 35
+        available = { NOT = { has_country_flag = KUB_party_action_active } }
+		visible = { has_country_flag = KUB_view_oh }
+        complete_effect = { set_country_flag = KUB_party_action_active }
+        remove_effect = {
+            clr_country_flag = KUB_party_action_active
+            add_to_variable = { var = KUB_pop_our_homeland value = 4 tooltip = KUB_pop_oh_up_tt }
+            KUB_normalize_popularities = yes
+        }
+        ai_will_do = { factor = 5 }
+    }
+}
+
+KUB_constructing_russia = {
+
+	KUB_rally_the_men = {
+		icon = GFX_decision_SOV_exiles_state
+
+		allowed = {
+			original_tag = KUB
+		}
+
+		available = {
+			has_political_power > 75
+		}
+
+		visible = {
+			original_tag = KUB
+			has_completed_focus = KUB_building_russia
+		}
+		fire_only_once = yes
+		days_remove = 40
+
+		cost = 50
+		complete_effect = {
+			add_to_variable = {
+				var = KUB_russian_zeal_weekly 
+				value = 0.1
+				tooltip = KUB_add_01_zealweekly_tt
+				}	
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = KUB_russian_zeal 
+				value = 5
+				tooltip = KUB_add_5_zeal_tt
+				}
+			add_to_variable = {
+				var = KUB_russian_zeal_weekly 
+				value = -0.1
+				tooltip = KUB_less_01_zealweekly_tt
+				}					
+		}
+	}
+}
+
+KUB_econ_category  = {
+
+    KUB_voronezh_revitalization = {
+        icon = decision_generic_industry
+        cost = 30
+		fire_only_once = yes
+        days_remove = 50
+        available = { 
+			has_completed_focus = KUB_shock_therapy_economy
+			}
+        remove_effect = {
+			260 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+			}
+			265 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+			}
+        }
+        ai_will_do = { factor = 0 }
+    }
+	
+    KUB_bryansk_infrastructure = {
+        icon = decision_generic_industry
+        cost = 30
+		fire_only_once = yes
+        days_remove = 50
+        available = { 
+			has_completed_focus = KUB_shock_therapy_economy
+			}
+        remove_effect = {
+			224 = {
+					increase_state_category = yes
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+			}
+			1025 = {
+					increase_state_category = yes
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+			}
+			241 = {
+					increase_state_category = yes
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+			}
+        }
+        ai_will_do = { factor = 0 }
+    }
+    KUB_push_industry = {
+        icon = decision_generic_industry
+        cost = 40
+        days_re_enable = 30
+        available = { check_variable = { KUB_econ_axis < 100 } }
+        complete_effect = {
+            add_to_variable = { KUB_econ_axis = 10 }
+            clamp_variable = { var = KUB_econ_axis min = 0 max = 100 }
+            add_to_variable = { KUB_dissatisfaction = 3 }   # upheaval of industrialization
+            clamp_variable = { var = KUB_dissatisfaction min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Push agrarianism
+    KUB_support_agriculture = {
+        icon = decision_generic_form_nation
+        cost = 40
+        days_re_enable = 30
+        available = { check_variable = { KUB_econ_axis > 0 } }
+        complete_effect = {
+            subtract_from_variable = { KUB_econ_axis = 10 }
+            clamp_variable = { var = KUB_econ_axis min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Invest in welfare
+    KUB_expand_welfare = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        days_re_enable = 35
+        complete_effect = {
+            add_to_variable = { KUB_welfare = 12 }
+            clamp_variable = { var = KUB_welfare min = 0 max = 100 }
+            subtract_from_variable = { KUB_dissatisfaction = 5 }
+            clamp_variable = { var = KUB_dissatisfaction min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Invest in education / energy / resources — same pattern
+    KUB_fund_education = {
+        icon = decision_generic_political_discourse
+        cost = 45
+        days_re_enable = 35
+        complete_effect = {
+            add_to_variable = { KUB_education = 12 }
+            clamp_variable = { var = KUB_education min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
+
+KUB_second_rada = {
+
+KUB_the_corruption_rises = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+          always = no
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+	fire_only_once = no
+	days_mission_timeout = 21
+    days_re_enable = 3
+	priority = 20
+    
+    timeout_effect = {
+        random_list = {
+            30 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 2
+					tooltip = KUB_add_2_from_corruption_tt
+				}
+			}
+            25 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 3
+					tooltip = KUB_add_3_from_corruption_tt
+				}
+			}
+            25 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 4
+					tooltip = KUB_add_4_from_corruption_tt
+				}
+			}
+            20 = { 
+				add_to_variable = {
+					var = KUB_corruption
+					value = 5
+					tooltip = KUB_add_5_from_corruption_tt
+				}
+			}
+        }
+    }
+}
+	KUB_debate_land_redistribution_bill = {
+		icon = generic_political
+
+		allowed = {
+			original_tag = KUB
+		}
+
+		available = {
+			has_political_power > 75
+		}
+
+		visible = {
+			original_tag = KUB
+		}
+		fire_only_once = yes
+		days_remove = 40
+
+		cost = 50
+
+		remove_effect = {
+			add_stability = 0.03
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = KUB_the_second_republic
+					add_idea = KUB_the_second_republic_fake1
+				}
+			}
+			add_to_variable = { KUB_pp_cost = -0.005  }
+			add_to_variable = { KUB_driftdef = 0.02  }
+		}
+	}
+	KUB_investigate_bribery = {
+		icon = GFX_decisions_generic_counter_infiltration
+
+		allowed = {
+			original_tag = KUB
+		}
+
+		available = {
+		}
+
+		visible = {
+			original_tag = KUB
+		}
+
+		days_remove = 30
+		fire_only_once = no
+		days_re_enable = 90
+		cost = 30
+		modifier = {
+			consumer_goods_factor = 0.05
+			political_power_factor = -0.05
+		}
+		remove_effect = {
+			add_stability = 0.01
+			random_list = {
+				30 = {
+					add_to_variable = {
+						var = KUB_corruption
+						value = -4
+						tooltip = KUB_subtract_4_from_corruption_tt
+					}
+				}
+				50 = {
+					add_to_variable = {
+						var = KUB_corruption
+						value = -3
+						tooltip = KUB_subtract_3_from_corruption_tt
+					}
+				}		
+				20 = {
+					add_to_variable = {
+						var = KUB_corruption
+						value = -5
+						tooltip = KUB_subtract_5_from_corruption_tt
+					}
+				}				
+			}
+		}
+	}
+    KUB_anticorruption_tribunal = {
+        icon = GFX_decision_generic_assassination
+        fire_only_once = yes
+        cost = 60
+        available = { 
+			check_variable = { KUB_corruption > 30 } 
+			}
+        complete_effect = {
+			custom_effect_tooltip = KUB_needmorecorrupt_tt
+					add_to_variable = {
+						var = KUB_corruption
+						value = -15
+						tooltip = KUB_subtract_15_from_corruption_tt
+					}
+            clamp_variable = { var = KUB_corruption min = 0 max = 100 }
+            add_stability = -0.04
+        }
+        ai_will_do = { factor = 1 }
+    }
+    KUB_krasnodar_railway = {
+        icon = GFX_decision_generic_motorized
+        fire_only_once = yes
+        cost = 40
+		days_remove = 30
+		fire_only_once = yes
+        available = { 
+			}
+		complete_effect = {
+			add_to_variable = {
+				var = KUB_economy_monthly_growth
+				value = 1
+				tooltip = KUB_add_1_econgrowth_tt
+				}
+		}
+        remove_effect = {
+			add_to_variable = {
+				var = KUB_economy_monthly_growth
+				value = -1
+				tooltip = KUB_less_1_econgrowth_tt
+				}
+			build_railway = {
+				level = 2
+				fallback = no
+				path = { 3734 11729 6741 }
+				start_province = 3734
+				target_province = 6741
+			}
+			build_railway = {
+				level = 2
+				fallback = no
+				path = { 3734 3752 765 6783 }
+				start_province = 3734
+				target_province = 6783
+			}
+        }
+        ai_will_do = { factor = 1 }
+    }
+    KUB_audit_the_treasuries = {
+        icon = GFX_decision_hol_attract_foreign_investors
+        cost = 35
+        days_re_enable = 140
+        available = { check_variable = { KUB_corruption > 25 } }
+		days_remove = 70
+        remove_effect = {
+					add_to_variable = {
+						var = KUB_corruption
+						value = -8
+						tooltip = KUB_subtract_8_from_corruption_tt
+					}
+            clamp_variable = { var = KUB_corruption min = 0 max = 100 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+    KUB_crackdown_communist_cells = {
+        icon = GFX_decision_USSR_claim_state_1
+        cost = 30
+        days_re_enable = 70
+        available = {  }
+		days_remove = 40
+        remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = -0.02
+			}
+        }
+        ai_will_do = { factor = 1 }
+    }
+    KUB_counter_propaganda = {
+        icon = GFX_decision_category_eng_move_to_secure_the_dominions
+        cost = 35
+        days_re_enable = 75
+        available = { 
+			has_completed_focus = KUB_communism_emerges
+		}
+		days_remove = 45
+        remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = -0.04
+			}
+        }
+        ai_will_do = { factor = 1 }
+    }
+    KUB_anti_extremism_decree = {
+        icon = GFX_decision_SOV_the_military_conspiracy
+        cost = 50
+        available = { 
+			has_completed_focus = KUB_state_security
+		}
+		days_remove = 30
+		fire_only_once = yes
+        remove_effect = {
+			add_popularity = {
+				ideology = communism
+				popularity = 0.035
+			}
+			swap_ideas = {
+				remove_idea = KUB_communists1
+				add_idea = KUB_communists2
+			}
+        }
+        ai_will_do = { factor = 1 }
+    }
+    KUB_fund_stanitsa_schools = {
+        icon = GFX_decision_generic_consumer_goods
+        cost = 40
+        available = { 
+			has_completed_focus = KUB_continue_literacy
+		}
+		days_remove = 50
+		days_re_enable = 60
+		fire_only_once = no
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+        remove_effect = {
+			random_list = {
+				50 = {
+					add_to_variable = {
+						var = DON_stavropol_literacy 
+						value = 1.5
+						tooltip = KUB_add_105_stav_lit_tt
+					}	
+				}
+				25 = {
+					add_to_variable = {
+						var = DON_krasnodar_literacy 
+						value = 1.5
+						tooltip = KUB_add_105_kras_lit_tt
+					}	
+				}
+				25 = {
+					add_to_variable = {
+						var = DON_novorossiysk_literacy 
+						value = 1.5
+						tooltip = KUB_add_105_novo_lit_tt
+					}	
+				}
+			}
+        }
+        ai_will_do = { factor = 1 }
+	}
+    KUB_krasnodar_science_institute = {
+        icon = GFX_decision_generic_research
+        cost = 75
+        available = { 
+			has_completed_focus = KUB_continue_literacy
+		}
+		days_remove = 50
+		fire_only_once = yes
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+        remove_effect = {
+				add_to_variable = {
+					var = DON_krasnodar_literacy 
+					value = 4
+					tooltip = KUB_add_4_kras_lit_tt
+				}	
+        }
+        ai_will_do = { factor = 1 }
+	}
+    KUB_establish_novorossiysk_school = {
+        icon = GFX_decision_generic_research
+        cost = 75
+        available = { 
+			has_completed_focus = KUB_novorossiysk_electronics
+		}
+		days_remove = 50
+		days_re_enable = 60
+		fire_only_once = yes
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+        remove_effect = {
+				add_to_variable = {
+					var = DON_novorossiysk_literacy 
+					value = 4
+					tooltip = KUB_add_4_novo_lit_tt
+				}	
+        }
+        ai_will_do = { factor = 1 }
+	}
+KUB_educationmaxxing = {
+        icon = GFX_decision_generic_research
+        cost = 75
+        available = {
+            has_completed_focus = KUB_educationslop
+            check_variable = { KUB_educationmaxxing_count < 3 }
+        }
+        days_remove = 50
+        days_re_enable = 60
+        modifier = {
+            consumer_goods_factor = 0.15
+            production_factory_start_efficiency_factor = -0.05
+        }
+        remove_effect = {
+            add_to_variable = { KUB_educationmaxxing_count = 1 }
+            add_to_variable = {
+                var = DON_krasnodar_literacy
+                value = 1
+                tooltip = KUB_add_1_kras_lit_tt
+            }
+            add_to_variable = {
+                var = DON_stavropol_literacy
+                value = 1
+                tooltip = KUB_add_1_stav_lit_tt
+            }
+            add_to_variable = {
+                var = DON_novorossiysk_literacy
+                value = 1
+                tooltip = KUB_add_1_novo_lit_tt
+            }
+            custom_effect_tooltip = "This decision can only be taken three times!"
+        }
+        ai_will_do = { factor = 1 }
+    }
+    KUB_literate_workforce = {
+        icon = GFX_decision_SOV_place_hq
+        cost = 100
+        available = {
+            check_variable = { KUB_total_literacy > 170 }
+        }
+        fire_only_once = yes
+        complete_effect = {
+            add_research_slot = 1
+			add_to_variable = {
+				var = KUB_literacy_consumergoods 
+				value = 0.05
+				tooltip = "Adds +5% to Expected Consumer Goods"
+			}	
+        }
+        ai_will_do = { factor = 5 }
+    }
+
+    KUB_scholarly_republic = {
+        icon = GFX_decision_SOV_academy_of_sciences
+        cost = 100
+        available = {
+            check_variable = { KUB_total_literacy > 240 }
+        }
+        fire_only_once = yes
+        complete_effect = {
+            add_research_slot = 1
+			add_to_variable = {
+				var = KUB_literacy_consumergoods 
+				value = 0.05
+				tooltip = "Adds +5% to Expected Consumer Goods"
+			}	
+        }
+        ai_will_do = { factor = 5 }
+    }
+}
+
+KUB_walking_the_tightrope = {
+
+KUB_visit_kyiv = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 35
+		fire_only_once = no
+		days_re_enable = 45
+		cost = 25
+		modifier = {
+			political_power_factor = -0.1
+		}
+	priority = 20
+    
+    remove_effect = {
+		custom_effect_tooltip = "This decision's effectiveness decreases the more it's taken!"
+        if = {
+            limit = { check_variable = { KUB_kyiv_visits < 2 } }
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = 4
+				tooltip = KUB_add_4_from_zazuhappy_tt
+			}	
+        }
+        else_if = {
+            limit = { check_variable = { KUB_kyiv_visits = 2 } }
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = 3
+				tooltip = KUB_add_3_from_zazuhappy_tt
+			}	
+        }
+        else = {
+			add_to_variable = {
+				var = KUB_zaz_patience 
+				value = 2
+				tooltip = KUB_add_2_from_zazuhappy_tt
+			}	
+        }
+        clamp_variable = { var = KUB_zaz_patience min = 0 max = 40 }
+        add_to_variable = { KUB_kyiv_visits = 1 }
+		}
+	}
+}
+
+KUB_black_earth_country = {
+KUB_export_viticulture = {
+    icon = GFX_decision_generic_welfare
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 50
+		fire_only_once = no
+		days_re_enable = 55
+		cost = 40
+		modifier = {
+			consumer_goods_factor = -0.1
+			trade_opinion_factor = 0.15
+			local_resources_factor = -0.05
+		}
+	priority = 20
+    complete_effect = {
+			add_to_variable = {
+				var = KUB_economy_monthly_growth
+				value = 1
+				tooltip = KUB_add_1_econgrowth_tt
+				}
+			}
+    remove_effect = {
+			add_timed_idea = {
+				idea = KUB_viticulture_profits
+				days = 55
+			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+			}
+			add_to_variable = {
+				var = KUB_economy_monthly_growth
+				value = -1
+				tooltip = KUB_less_1_econgrowth_tt
+				}
+		}
+	}
+KUB_krasnodar_mining = {
+    icon = GFX_decision_tungsten
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_mining
+		NOT = {
+			has_country_flag = KUB_mining_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.125
+			production_speed_buildings_factor = -0.15
+			industrial_capacity_factory = -0.1
+			cic_construction_boost_factor = -0.05
+		}
+	priority = 19
+    complete_effect = {
+		set_country_flag = KUB_mining_check
+	}
+    remove_effect = {
+			add_resource = {
+				type = steel
+				amount = 4
+				state = 234
+			}
+			add_resource = {
+				type = tungsten
+				amount = 3
+				state = 234
+			}
+			clr_country_flag = KUB_mining_check
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
+		}
+	}
+KUB_novorossiysk_mining = {
+    icon = GFX_decision_steel
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_mining
+		NOT = {
+			has_country_flag = KUB_mining_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.125
+			production_speed_buildings_factor = -0.15
+			industrial_capacity_factory = -0.1
+			cic_construction_boost_factor = -0.05
+		}
+	priority = 18
+    complete_effect = {
+		set_country_flag = KUB_mining_check
+	}
+    remove_effect = {
+			add_resource = {
+				type = steel
+				amount = 3
+				state = 1067
+			}
+			add_resource = {
+				type = aluminium
+				amount = 4
+				state = 1067
+			}
+			clr_country_flag = KUB_mining_check
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
+		}
+	}
+KUB_stavropol_mining = {
+    icon = GFX_decision_chromium
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_mining
+		NOT = {
+			has_country_flag = KUB_mining_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.125
+			production_speed_buildings_factor = -0.15
+			industrial_capacity_factory = -0.1
+			cic_construction_boost_factor = -0.05
+		}
+    complete_effect = {
+		set_country_flag = KUB_mining_check
+	}
+    remove_effect = {
+			add_resource = {
+				type = steel
+				amount = 3
+				state = 235
+			}
+			add_resource = {
+				type = chromium
+				amount = 3
+				state = 235
+			}
+			clr_country_flag = KUB_mining_check
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
+		}
+	}
+KUB_expand_oil_drilling = {
+    icon = GFX_decision_oil
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_oil_drilling
+		NOT = {
+			has_country_flag = KUB_oils_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.15
+			production_speed_buildings_factor = -0.1
+			cic_construction_boost_factor = -0.1
+		}
+    complete_effect = {
+		set_country_flag = KUB_oils_check
+	}
+    remove_effect = {
+		random_list = {
+			40 = {
+				add_resource = {
+					type = oil
+					amount = 5
+					state = 234
+				}
+			}
+			30 = {
+				add_resource = {
+					type = oil
+					amount = 5
+					state = 1067
+				}
+			}
+			30 = {
+				add_resource = {
+					type = oil
+					amount = 5
+					state = 235
+				}
+			}
+		}
+			clr_country_flag = KUB_oils_check
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
+		}
+	}
+KUB_chemical_industry = {
+    icon = GFX_decision_generic_factory
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_oil_drilling
+		NOT = {
+			has_country_flag = KUB_oils_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.15
+			research_speed_factor = -0.1
+		}
+    complete_effect = {
+		set_country_flag = KUB_oils_check
+	}
+    remove_effect = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = synth_resources
+			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_add_3_econ_tt
+				}
+		}
+	}
+KUB_modernize_refineries = {
+    icon = GFX_decision_category_generic_prospect_for_resources
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_oil_drilling
+		NOT = {
+			has_country_flag = KUB_oils_check
+		}
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 65
+		cost = 45
+		modifier = {
+			consumer_goods_factor = 0.15
+			production_speed_fuel_silo_factor = 0.15
+			production_speed_synthetic_refinery_factor = 0.15
+		}
+    complete_effect = {
+		set_country_flag = KUB_oils_check
+	}
+    remove_effect = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = cat_synth_rubber
+			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 5
+				tooltip = KUB_add_5_econ_tt
+				}
+		}
+	}
+KUB_invest_businesses = {
+    icon = GFX_decision_generic_consumer_goods
+    
+    visible = {
+        original_tag = KUB
+		has_completed_focus = KUB_investments
+    }
+		state_target = yes
+		targets = {
+			state = 234
+			state = 1067
+			state = 235
+		}		    
+		
+    available = {
+		has_completed_focus = KUB_investments
+		num_of_civilian_factories_available_for_projects > 2
+    }
+    
+    
+		days_remove = 60
+		fire_only_once = yes
+		cost = 35
+		modifier = {
+			consumer_goods_factor = 0.2
+			civilian_factory_use = 2
+		}
+    remove_effect = {
+			FROM = {
+				increase_state_category = yes
+			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 5
+				tooltip = KUB_add_5_econ_tt
+				}
+		}
+	}
+KUB_heavy_industry = {
+    icon = GFX_decision_generic_construction
+    
+    visible = {
+        original_tag = KUB
+		has_completed_focus = KUB_accelerate_industrialization
+    }
+		state_target = yes
+		targets = {
+			state = 234
+			state = 1067
+			state = 235
+		}		    
+    available = {
+		has_completed_focus = KUB_accelerate_industrialization
+		num_of_civilian_factories_available_for_projects > 2
+    }
+    
+    
+		days_remove = 60
+		fire_only_once = yes
+		cost = 35
+		modifier = {
+			consumer_goods_factor = 0.2
+			civilian_factory_use = 2
+		}
+    remove_effect = {
+			FROM = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+				}
+			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 5
+				tooltip = KUB_add_5_econ_tt
+				}
+		}
+	}
+}
+
+KUB_army = {
+KUB_search_for_manpower = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+        command_power > 15
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+	complete_effect = {
+		add_to_variable = {
+		var = KUB_economy_monthly_growth
+		value = -2
+		tooltip = KUB_remove_2_econgrowth_tt
+		}
+	}
+    modifier = {
+		weekly_manpower = 100
+		conscription_factor = 0.1
+		}
+	fire_only_once = no
+	days_remove = 60
+	 days_re_enable = 90
+	cost = 25
+    
+    remove_effect = {
+			add_command_power = -15
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 3
+				tooltip = KUB_less_3_econ_tt
+				}
+		add_to_variable = {
+		var = KUB_economy_monthly_growth
+		value = 2
+		tooltip = KUB_add_2_econgrowth_tt
+		}
+		}
+	}
+KUB_deploy_recruits = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+        command_power > 15
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    modifier = {
+		training_time_factor = -0.35
+		experience_gain_army_factor = -0.1
+		}
+	fire_only_once = no
+	days_remove = 60
+	 days_re_enable = 90
+	cost = 25
+    
+    remove_effect = {
+			add_command_power = -15
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 2
+				tooltip = KUB_less_2_econ_tt
+				}
+		}
+	}
+KUB_war_games = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+        command_power > 15
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    modifier = {
+		training_time_factor = 0.4
+		experience_gain_army_factor = 0.2
+		experience_gain_army = 0.05
+		}
+	fire_only_once = no
+	days_remove = 60
+	 days_re_enable = 90
+	cost = 25
+    
+    remove_effect = {
+			add_command_power = -15
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 2
+				tooltip = KUB_less_2_econ_tt
+				}
+		}
+	}
+KUB_new_guns = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+         
+		has_completed_focus = KUB_new_ways_war
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    modifier = {
+		research_speed_factor = -0.08
+		}
+	fire_only_once = no
+	days_remove = 50
+	    days_re_enable = 90
+	cost = 30
+    
+    remove_effect = {
+			add_timed_idea = {
+				idea = KUB_new_guns
+				days = 60
+			}
+		}
+	}
+KUB_the_partisans = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+		has_completed_focus = KUB_partisans
+    }
+		state_target = yes
+		targets = {
+			state = 234
+			state = 1067
+			state = 235
+		}		    
+		on_map_mode = map_only
+    available = {
+		has_completed_focus = KUB_partisans
+    }
+    
+    
+		days_remove = 60
+		fire_only_once = yes
+		cost = 35
+		modifier = {
+			training_time_factor  = 0.25
+			max_command_power_mult = -0.2
+		}
+    remove_effect = {
+			FROM = {
+					add_dynamic_modifier  = { modifier = KUB_partisans_modifier }
+			}
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = 2
+				tooltip = KUB_less_2_econ_tt
+				}
+		}
+	}
+KUB_importing_weapons = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+        command_power > 15
+		has_completed_focus = KUB_import_foreign_equipment
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    modifier = {
+		consumer_goods_factor = 0.1
+		}
+	fire_only_once = no
+	days_remove = 50
+	 days_re_enable = 90
+	cost = 20
+    
+    remove_effect = {
+        random_list = {
+            34 = { 
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 800
+					producer = ROM
+					}
+				}
+            33 = { 
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 150
+					producer = BUL
+					}
+				}
+            33 = { 
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 300
+					producer = TUR
+					}
+				}
+			}
+		}
+	}
+KUB_paint_the_town_red = {
+    icon = decision_generic_operation
+    allowed = { original_tag = KUB }
+    fire_only_once = yes
+
+    visible = { 
+		has_completed_focus = KUB_scorched_earth
+		}
+
+    available = {
+        surrender_progress > 0.5
+		has_war = yes
+        any_owned_state = { NOT = { is_controlled_by = ROOT } }
+    }
+
+    cost = 10
+    complete_effect = {
+        every_owned_state = {
+            limit = { NOT = { is_controlled_by = ROOT } }
+            add_dynamic_modifier = { modifier = KUB_scorched_earth days = 40 }
+        }
+			add_to_variable = {
+				var = KUB_economy_progress
+				value = -30
+				tooltip = KUB_less_30_econ_tt
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
+
+KUB_kuban_election = {
+KUB_electionover = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+          always = no
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+	fire_only_once = yes
+	days_mission_timeout = 160
+	priority = 33
+    
+    timeout_effect = {
+       add_political_power = 25
+    }
+}
+KUB_opposition_makes_moves = {
+    icon = generic_prepare_civil_war
+    
+    visible = {
+        original_tag = KUB
+    }
+    
+    available = {
+          always = no
+    }
+    
+    activation = {
+        original_tag = KUB
+    }
+    
+	fire_only_once = no
+	days_mission_timeout = 30
+    days_re_enable = 3
+	priority = 20
+    
+    timeout_effect = {
+        random_list = {
+            30 = { 
+        add_power_balance_value = {
+			id = KUB_elections_balance
+			value = -0.03
+				}
+			}
+            25 = { 
+        add_power_balance_value = {
+			id = KUB_elections_balance
+			value = -0.04
+				}
+			}
+            25 = { 
+        add_power_balance_value = {
+			id = KUB_elections_balance
+			value = -0.05
+				}
+			}
+            20 = { 
+        add_power_balance_value = {
+			id = KUB_elections_balance
+			value = -0.06
+				}
+				add_stability = -0.03
+			}
+        }
+    }
+}
+KUB_lineitsy_campaigns = {
+    icon = generic_political_rally
+    
+    visible = {
+        original_tag = KUB
+        has_country_flag = KUB_lineitsysweep
+    }
+    available = {
+    }
+    
+    cost = 20
+    days_re_enable = 25
+	fire_only_once = no
+    
+    complete_effect = {
+        add_power_balance_value = {
+			id = KUB_elections_balance
+			value = 0.07
+			}
+		}
+	}
+}

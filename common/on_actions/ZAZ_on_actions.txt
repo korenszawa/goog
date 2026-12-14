@@ -1,0 +1,268 @@
+# common/on_actions/
+# Zazu / Zazukraine (also holds the Hollow roll and the Long Front capture hook). One block per hook; every system's per-tick logic for this country lives here.
+# Global hooks (on_daily/on_weekly/on_monthly) fire for every country, so their contents are guarded to this country.
+on_actions = {
+	on_startup = {
+		effect = {
+			# the Hollow roll
+			if = {
+				limit = { NOT = { has_global_flag = ZAZ_hollow_rolled } }
+				random_country = {
+					limit = { is_ai = no }
+					ZAZ_hollow_game_start = yes
+				}
+			}
+
+		}
+	}
+
+	on_daily_ZAZ = {
+		effect = {
+			set_variable          = { ZAZ_military_mod = ZAZ_military_support }
+			subtract_from_variable = { ZAZ_military_mod = 50 }
+			divide_variable       = { ZAZ_military_mod = 250 }
+			clamp_variable = { var = ZAZ_military_support min = 0 max = 100 }
+			set_variable          = { ZAZ_technocrat_mod = ZAZ_technocrat_support }
+
+			subtract_from_variable = { ZAZ_technocrat_mod = 50 }
+			divide_variable       = { ZAZ_technocrat_mod = 250 }
+			clamp_variable = { var = ZAZ_technocrat_support min = 0 max = 100 }
+
+			set_variable          = { ZAZ_fundamentalist_mod = ZAZ_fundamentalist_support }
+			subtract_from_variable = { ZAZ_fundamentalist_mod = 50 }
+			divide_variable       = { ZAZ_fundamentalist_mod = 250 }
+			clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
+
+			set_variable          = { ZAZ_futurist_mod = ZAZ_futurist_support }
+			subtract_from_variable = { ZAZ_futurist_mod = 50 }
+			divide_variable       = { ZAZ_futurist_mod = 250 }
+			clamp_variable = { var = ZAZ_futurist_support min = 0 max = 100 }
+				if = {
+					limit = { has_idea = ZAZ_kaleidoscope }
+					add_to_variable = { ZAZ_kaleidoscope_index = 1 }
+					modulo_variable = { var = ZAZ_kaleidoscope_index value = 100 }
+				}
+				else_if = {
+					limit = { has_country_flag = ZAZ_kaleidoscope_dc_active }
+					add_to_variable = { ZAZ_kaleidoscope_index = 1 }
+					modulo_variable = { var = ZAZ_kaleidoscope_index value = 100 }
+				}
+
+
+			if = {
+				limit = { check_variable = { ZAZ_maelstrom_potency < 0 } }
+				set_variable = { ZAZ_maelstrom_potency = 0 }
+			}
+			if = {
+				limit = { has_dynamic_modifier = { modifier = ZAZ_maelstroms_maestro } }
+				ZAZ_maestro_recompute = yes
+			}
+
+
+			# potency can never fall below 0
+			if = {
+				limit = { check_variable = { ZAZ_maelstrom_potency < 0 } }
+				set_variable = { ZAZ_maelstrom_potency = 0 }
+			}
+
+			if = {
+				limit = { has_dynamic_modifier = { modifier = ZAZ_maelstroms_maestro } }
+
+				# 5% per point of potency: 3 potency = 15%, 10 potency = 50%
+				# lower-is-worse modifiers (negative)
+				set_variable = { ZAZ_mael_stability_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_stability_factor = -0.05 }
+				set_variable = { ZAZ_mael_war_support_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_war_support_factor = -0.05 }
+				set_variable = { ZAZ_mael_political_power_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_political_power_factor = -0.05 }
+				set_variable = { ZAZ_mael_party_popularity_stability_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_party_popularity_stability_factor = -0.05 }
+				set_variable = { ZAZ_mael_drift_defence_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_drift_defence_factor = -0.05 }
+				set_variable = { ZAZ_mael_stability_weekly_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_stability_weekly_factor = -0.05 }
+				set_variable = { ZAZ_mael_war_support_weekly_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_war_support_weekly_factor = -0.05 }
+				set_variable = { ZAZ_mael_opinion_gain_monthly_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_opinion_gain_monthly_factor = -0.05 }
+				set_variable = { ZAZ_mael_trade_opinion_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_trade_opinion_factor = -0.05 }
+				set_variable = { ZAZ_mael_enemy_justify_war_goal_time = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_enemy_justify_war_goal_time = -0.05 }
+				set_variable = { ZAZ_mael_faction_trade_opinion_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_faction_trade_opinion_factor = -0.05 }
+				set_variable = { ZAZ_mael_send_volunteer_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_send_volunteer_factor = -0.05 }
+				set_variable = { ZAZ_mael_industrial_capacity_factory = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_industrial_capacity_factory = -0.05 }
+				set_variable = { ZAZ_mael_industrial_capacity_dockyard = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_industrial_capacity_dockyard = -0.05 }
+				set_variable = { ZAZ_mael_production_speed_buildings_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_production_speed_buildings_factor = -0.05 }
+				set_variable = { ZAZ_mael_production_factory_efficiency_gain_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_production_factory_efficiency_gain_factor = -0.05 }
+				set_variable = { ZAZ_mael_production_factory_max_efficiency_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_production_factory_max_efficiency_factor = -0.05 }
+				set_variable = { ZAZ_mael_production_factory_start_efficiency_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_production_factory_start_efficiency_factor = -0.05 }
+				set_variable = { ZAZ_mael_line_change_production_efficiency_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_line_change_production_efficiency_factor = -0.05 }
+				set_variable = { ZAZ_mael_local_resources_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_local_resources_factor = -0.05 }
+				set_variable = { ZAZ_mael_research_speed_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_research_speed_factor = -0.05 }
+				set_variable = { ZAZ_mael_monthly_population = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_monthly_population = -0.05 }
+				set_variable = { ZAZ_mael_industry_repair_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_industry_repair_factor = -0.05 }
+				set_variable = { ZAZ_mael_industry_free_repair_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_industry_free_repair_factor = -0.05 }
+				set_variable = { ZAZ_mael_production_oil_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_production_oil_factor = -0.05 }
+				set_variable = { ZAZ_mael_license_production_speed = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_license_production_speed = -0.05 }
+				set_variable = { ZAZ_mael_equipment_conversion_speed = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_equipment_conversion_speed = -0.05 }
+				set_variable = { ZAZ_mael_equipment_capture_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_equipment_capture_factor = -0.05 }
+				set_variable = { ZAZ_mael_nuclear_production_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_nuclear_production_factor = -0.05 }
+				set_variable = { ZAZ_mael_special_project_speed_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_special_project_speed_factor = -0.05 }
+				set_variable = { ZAZ_mael_research_sharing_per_country_bonus_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_research_sharing_per_country_bonus_factor = -0.05 }
+				set_variable = { ZAZ_mael_base_fuel_gain_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_base_fuel_gain_factor = -0.05 }
+				set_variable = { ZAZ_mael_fuel_gain_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_fuel_gain_factor = -0.05 }
+				set_variable = { ZAZ_mael_fuel_gain_factor_from_states = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_fuel_gain_factor_from_states = -0.05 }
+				set_variable = { ZAZ_mael_max_fuel_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_max_fuel_factor = -0.05 }
+				set_variable = { ZAZ_mael_army_fuel_capacity_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_army_fuel_capacity_factor = -0.05 }
+				set_variable = { ZAZ_mael_supply_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_supply_factor = -0.05 }
+				set_variable = { ZAZ_mael_out_of_supply_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_out_of_supply_factor = -0.05 }
+				set_variable = { ZAZ_mael_static_anti_air_damage_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_static_anti_air_damage_factor = -0.05 }
+				set_variable = { ZAZ_mael_army_org_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_army_org_factor = -0.05 }
+				set_variable = { ZAZ_mael_army_morale_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_army_morale_factor = -0.05 }
+				set_variable = { ZAZ_mael_army_attack_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_army_attack_factor = -0.05 }
+				set_variable = { ZAZ_mael_army_defence_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_army_defence_factor = -0.05 }
+				set_variable = { ZAZ_mael_army_speed_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_army_speed_factor = -0.05 }
+				# higher-is-worse modifiers (positive)
+				set_variable = { ZAZ_mael_consumer_goods_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_consumer_goods_factor = 0.05 }
+				set_variable = { ZAZ_mael_production_lack_of_resource_penalty_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_production_lack_of_resource_penalty_factor = 0.05 }
+				set_variable = { ZAZ_mael_conversion_cost_civ_to_mil_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_conversion_cost_civ_to_mil_factor = 0.05 }
+				set_variable = { ZAZ_mael_factory_energy_consumption = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_factory_energy_consumption = 0.05 }
+				set_variable = { ZAZ_mael_supply_consumption_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_supply_consumption_factor = 0.05 }
+				set_variable = { ZAZ_mael_attrition = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_attrition = 0.05 }
+				set_variable = { ZAZ_mael_winter_attrition_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_winter_attrition_factor = 0.05 }
+				set_variable = { ZAZ_mael_heat_attrition_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_heat_attrition_factor = 0.05 }
+				set_variable = { ZAZ_mael_truck_attrition_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_truck_attrition_factor = 0.05 }
+				set_variable = { ZAZ_mael_naval_attrition = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_naval_attrition = 0.05 }
+				set_variable = { ZAZ_mael_army_fuel_consumption_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_army_fuel_consumption_factor = 0.05 }
+				set_variable = { ZAZ_mael_air_fuel_consumption_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_air_fuel_consumption_factor = 0.05 }
+				set_variable = { ZAZ_mael_navy_fuel_consumption_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_navy_fuel_consumption_factor = 0.05 }
+				set_variable = { ZAZ_mael_justify_war_goal_time = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_justify_war_goal_time = 0.05 }
+				set_variable = { ZAZ_mael_justify_war_goal_when_in_major_war_time = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_justify_war_goal_when_in_major_war_time = 0.05 }
+				set_variable = { ZAZ_mael_guarantee_cost = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_guarantee_cost = 0.05 }
+				set_variable = { ZAZ_mael_embargo_cost_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_embargo_cost_factor = 0.05 }
+				set_variable = { ZAZ_mael_improve_relations_maintain_cost_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_improve_relations_maintain_cost_factor = 0.05 }
+				set_variable = { ZAZ_mael_political_advisor_cost_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_political_advisor_cost_factor = 0.05 }
+				set_variable = { ZAZ_mael_unit_leader_as_advisor_cp_cost_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_unit_leader_as_advisor_cp_cost_factor = 0.05 }
+				set_variable = { ZAZ_mael_equipment_upgrade_xp_cost = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_equipment_upgrade_xp_cost = 0.05 }
+				set_variable = { ZAZ_mael_license_purchase_cost = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_license_purchase_cost = 0.05 }
+				set_variable = { ZAZ_mael_industry_air_damage_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_industry_air_damage_factor = 0.05 }
+				set_variable = { ZAZ_mael_war_stability_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_war_stability_factor = 0.05 }
+				set_variable = { ZAZ_mael_offensive_war_stability_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_offensive_war_stability_factor = 0.05 }
+				set_variable = { ZAZ_mael_defensive_war_stability_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_defensive_war_stability_factor = 0.05 }
+				set_variable = { ZAZ_mael_generate_wargoal_tension = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_generate_wargoal_tension = 0.05 }
+				set_variable = { ZAZ_mael_join_faction_tension = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_join_faction_tension = 0.05 }
+				set_variable = { ZAZ_mael_guarantee_tension = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_guarantee_tension = 0.05 }
+				set_variable = { ZAZ_mael_lend_lease_tension = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_lend_lease_tension = 0.05 }
+				set_variable = { ZAZ_mael_civil_war_involvement_tension = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_civil_war_involvement_tension = 0.05 }
+				set_variable = { ZAZ_mael_send_volunteers_tension = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_send_volunteers_tension = 0.05 }
+				set_variable = { ZAZ_mael_embargo_threshold_factor = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_mael_embargo_threshold_factor = 0.05 }
+
+				set_variable = { ZAZ_maelstrom_pct = ZAZ_maelstrom_potency }	multiply_variable = { ZAZ_maelstrom_pct = 5 }
+			}
+
+
+			# opposition dissent (moved from on_actions_Egypt.txt)
+			if = {
+			    limit = {
+			        tag = ZAZ
+			        has_country_flag = ZAZ_dissent_active
+			    }
+			    # Calculate combined opposition support
+			    set_variable = { ZAZ_dissent_value = party_popularity@communism }
+			    add_to_variable = { ZAZ_dissent_value = party_popularity@democratic }
+
+			    # Multiply by -0.5 to get the stability penalty (negative number)
+			    set_variable = { ZAZ_dissent_penalty = ZAZ_dissent_value }
+			    multiply_variable = { ZAZ_dissent_penalty = -0.5 }
+			}
+
+		}
+	}
+
+	on_weekly_ZAZ = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = ZAZ_sobornist_active
+					NOT = { has_country_flag = ZAZ_sobornist_ended }
+				}
+				ZAZ_sob_trend_tick_weekly = yes
+				ZAZ_sob_update = yes
+			}
+			if = {
+				limit = {
+					has_country_flag = ZAZ_enkephalin_active
+					NOT = { has_country_flag = ZAZ_enkephalin_ended }
+				}
+				ZAZ_lob_weekly = yes
+			}
+			if = {
+				limit = { has_country_flag = ZAZ_institutions_active }
+				ZAZ_inst_weekly = yes
+			}
+
+
+			if = {
+				limit = { has_country_flag = ZAZ_portalna_active }
+				add_to_variable = {
+					var = ZAZ_procuration
+					value = ZAZ_procuration_weekly
+					tooltip = ZAZ_procuration_weekly_gain_tt
+				}
+				add_to_variable = {
+					var = ZAZ_procuration_weekly
+					value = 0.05
+					tooltip = ZAZ_procuration_growth_tt
+				}
+				ZAZ_proc_update_chances = yes
+				ZAZ_epac_init = yes
+			}
+
+
+			# start the Long Front as soon as Zazukraine and Jasper are at war, whoever declared
+			if = {
+				limit = {
+					NOT = { has_global_flag = ZAZ_long_front_active }
+					ZAZ_front_war_ongoing = yes
+				}
+				ZAZ_long_front_start = yes
+			}
+			if = {
+				limit = {
+					has_global_flag = ZAZ_long_front_active
+					NOT = { ZAZ_front_war_ongoing = yes }
+				}
+				ZAZ_long_front_end = yes
+			}
+
+		}
+	}
+
+	on_monthly_ZAZ = {
+		effect = {
+			# --- Sobornist Revolution: monthly trend, Lunacy Potency, Virulence drift ---
+			if = {
+				limit = {
+					has_country_flag = ZAZ_sobornist_active
+					NOT = { has_country_flag = ZAZ_sobornist_ended }
+				}
+				ZAZ_sob_trend_tick_monthly = yes
+				ZAZ_sob_update = yes
+				ZAZ_sob_monthly_potency = yes
+				ZAZ_sob_monthly_drift = yes
+				ZAZ_sob_update = yes
+			}
+			# --- Enkephalin facility: monthly quota ---
+			if = {
+				limit = {
+					has_country_flag = ZAZ_enkephalin_active
+					NOT = { has_country_flag = ZAZ_enkephalin_ended }
+				}
+				ZAZ_lob_monthly_quota = yes
+			}
+
+		}
+	}
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = { has_global_flag = ZAZ_long_front_active }
+				FROM.FROM = { ZAZ_front_state_changed = yes }
+			}
+
+		}
+	}
+}

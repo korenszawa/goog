@@ -1,0 +1,6079 @@
+# common/decisions/
+
+ZAZ_threeyearplan_category = {
+
+ZAZ_threeyearplan_countdown = {
+    icon = gre_paying_ifc_debt
+    
+    visible = {
+        has_country_flag = ZAZ_threeyearplan_active
+		original_tag = ZAZ
+    }
+ 		activation = {
+			original_tag = ZAZ	
+			has_country_flag = ZAZ_threeyearplan_active
+			NOT = {
+				has_country_flag = ZAZ_landreformdone
+			}
+			NOT = {
+				has_country_flag = ZAZ_industrialdone
+			}
+			NOT = {
+				has_country_flag = ZAZ_factoriesdone
+			}
+		}
+    available = {
+          has_country_flag = ZAZ_threeyearplan_active
+			has_country_flag = ZAZ_landreformdone
+			has_country_flag = ZAZ_industrialdone
+			has_country_flag = ZAZ_factoriesdone			
+    }
+    
+    
+	fire_only_once = yes
+	days_mission_timeout = 1095
+	priority = 20
+    
+    timeout_effect = {
+    }
+}
+ZAZ_industrial_done = {
+	icon = ger_mefo_bills
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+		check_variable = { ZAZ_industrial_score > 90 }
+	}
+	cost = 0
+	fire_only_once = yes
+	complete_effect = {
+		}
+	}
+ZAZ_landreform_done = {
+	icon = ger_mefo_bills
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+		check_variable = { ZAZ_landreform_score > 90 }
+	}
+	cost = 0
+	fire_only_once = yes
+	complete_effect = {
+		}
+	}
+ZAZ_industry_subsidies = {
+	icon = generic_electricity
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 40
+	days_remove = 50
+	fire_only_once = no
+	days_re_enable = 70
+	modifier = {
+		political_power_gain = -0.1
+		production_speed_buildings_factor = 0.075
+	}
+	remove_effect = {
+			add_to_variable = {
+				var = ZAZ_industrial_score
+				value = 3
+				tooltip = ZAZ_industrialscore_more3
+			} 
+		}
+	}
+ZAZ_agricultural_mechanization = {
+	icon = generic_motorized
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 40
+	days_remove = 90
+	fire_only_once = no
+	days_re_enable = 100
+	modifier = {
+		consumer_goods_factor = 0.1
+	}
+	remove_effect = {
+			add_to_variable = {
+				var = ZAZ_landreform_score
+				value = 8
+				tooltip = ZAZ_landreformscore_more8
+			} 
+		}
+	}
+ZAZ_slash_regulations = {
+	icon = generic_fundraising
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 50
+	days_remove = 60
+	fire_only_once = no
+	days_re_enable = 50
+	modifier = {
+		drift_defence_factor = -0.1
+		stability_factor = -0.05
+	}
+	remove_effect = {
+			add_stability = -0.025
+			add_to_variable = {
+				var = ZAZ_industrial_score
+				value = 5
+				tooltip = ZAZ_industrialscore_more5
+			} 
+		}
+	}
+ZAZ_split_large_estates = {
+	icon = generic_wreckers
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 50
+	days_remove = 60
+	fire_only_once = no
+	days_re_enable = 120
+	modifier = {
+		political_power_gain = -0.1
+		stability_factor = -0.05
+	}
+	remove_effect = {
+			add_political_power = -15
+			add_stability = 0.02
+			add_to_variable = {
+				var = ZAZ_landreform_score
+				value = 7
+				tooltip = ZAZ_landreformscore_more7
+			} 
+		}
+	}
+ZAZ_industrial_heartland_project = {
+	icon = generic_construction
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 75
+	days_remove = 60
+	fire_only_once = yes
+	modifier = {
+		civilian_factory_use = 3
+	}
+	remove_effect = {
+			1070 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			1021 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			202 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+ZAZ_rural_credit_banks = {
+	icon = generic_consumer_goods
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 60
+	days_remove = 90
+	fire_only_once = yes
+	modifier = {
+		political_power_gain = -0.1
+		consumer_goods_factor = 0.1
+	}
+	remove_effect = {
+			add_to_variable = {
+				var = ZAZ_landreform_score
+				value = 9
+				tooltip = ZAZ_landreformscore_more9
+			} 
+		}
+	}
+ZAZ_revive_dniprohes_dam = {
+	icon = generic_industry
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 50
+	days_remove = 180
+	fire_only_once = yes
+	days_re_enable = 50
+	modifier = {
+		consumer_goods_expected_value = 0.15
+	}
+	remove_effect = {
+			add_stability = -0.025
+			200 = {
+			add_building_construction = {
+				type = dam
+				level = 1
+				instant_build = yes
+				province = 11405
+				}
+			}
+			add_to_variable = {
+				var = ZAZ_industrial_score
+				value = 7
+				tooltip = ZAZ_industrialscore_more7
+			} 
+		}
+	}
+ZAZ_expand_healthcare = {
+	icon = generic_welfare
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 40
+	days_remove = 70
+	fire_only_once = no
+	days_re_enable = 110
+	modifier = {
+		consumer_goods_factor = 0.15
+	}
+	remove_effect = {
+			add_to_variable = {
+				var = ZAZ_landreform_score
+				value = 6
+				tooltip = ZAZ_landreformscore_more6
+			} 
+		}
+	}
+ZAZ_kharkiv_steelworks = {
+    icon = steel
+    
+	visible = { 
+		has_country_flag = ZAZ_threeyearplan_active 
+		original_tag = ZAZ
+		}
+	available = {
+	}
+		state_target = yes
+		targets = {
+			state = 221
+		}		    
+		on_map_mode = map_only
+    available = {
+		has_completed_focus = KUB_partisans
+    }
+    
+    
+		days_remove = 60
+		fire_only_once = yes
+		cost = 40
+		modifier = {
+			training_time_factor  = 0.25
+			max_command_power_mult = -0.2
+		}
+    remove_effect = {
+		add_resource = {
+			type = steel
+			amount = 9
+			state = 221
+			}
+			add_to_variable = {
+				var = ZAZ_industrial_score
+				value = 3
+				tooltip = ZAZ_industrialscore_more3
+			} 
+		}
+	}
+ZAZ_great_western_railways = {
+	icon = generic_construction
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_threeyearplan_active }
+	available = {
+	}
+	cost = 55
+	days_remove = 60
+	fire_only_once = yes
+	modifier = {
+		civilian_factory_use = 2
+	}
+	remove_effect = {
+			1070 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			1021 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			202 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+ZAZ_diplomacy_category = {
+
+
+    ZAZ_establish_ties_POL = {
+        icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            POL = { exists = yes }
+        }
+
+        available = {
+            POL = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                40 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        POL = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        POL = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        POL = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        POL = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        POL = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        POL = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        POL = { has_government = fascism }
+                    }
+                    POL = {
+						add_opinion_modifier = { 
+							target = ZAZ
+							modifier = pact_of_steel_opinion 
+							}
+						set_country_flag = POL_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = POL 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                60 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_ROM = {
+        icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            ROM = { exists = yes }
+        }
+
+        available = {
+            ROM = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                40 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        ROM = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        ROM = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        ROM = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        ROM = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        ROM = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        ROM = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        ROM = { has_government = fascism }
+                    }
+                    ROM = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+						set_country_flag = ROM_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = ROM 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                60 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+    
+
+
+    ZAZ_establish_ties_HUN = {
+        icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            HUN = { exists = yes }
+        }
+
+        available = {
+            HUN = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                40 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        HUN = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        HUN = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        HUN = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        HUN = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        HUN = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        HUN = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        HUN = { has_government = fascism }
+                    }
+                    HUN = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+						set_country_flag = HUN_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = HUN 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+					
+                }
+                60 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_YUG = {
+        icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            YUG = { exists = yes }
+        }
+
+        available = {
+            YUG = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                60 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        YUG = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        YUG = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        YUG = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        YUG = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        YUG = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        YUG = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        YUG = { has_government = fascism }
+                    }
+                    YUG = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+						set_country_flag = YUG_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = YUG 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                40 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_GER = {
+         icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            GER = { exists = yes }
+        }
+
+        available = {
+            GER = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                40 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        GER = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        GER = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        GER = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        GER = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        GER = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        GER = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        GER = { has_government = fascism }
+                    }
+                    GER = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+						set_country_flag = GER_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = GER 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                60 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_BUL = {
+         icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            BUL = { exists = yes }
+        }
+
+        available = {
+            BUL = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                40 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        BUL = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        BUL = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        BUL = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        BUL = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        BUL = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        BUL = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        BUL = { has_government = fascism }
+                    }
+                    BUL = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+						set_country_flag = BUL_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = BUL 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                60 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_GRE = {
+          icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            GRE = { exists = yes }
+        }
+
+        available = {
+            GRE = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                40 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        GRE = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        GRE = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        GRE = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        GRE = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        GRE = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        GRE = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        GRE = { has_government = fascism }
+                    }
+                    BUL = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+						set_country_flag = BUL_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = GRE 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                60 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_TUR = {
+           icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            TUR = { exists = yes }
+        }
+
+        available = {
+            TUR = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                40 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        TUR = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        TUR = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        TUR = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        TUR = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        TUR = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        TUR = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        TUR = { has_government = fascism }
+                    }
+                     TUR = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+						set_country_flag = TUR_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = TUR 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                60 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+    ZAZ_establish_ties_AUS = {
+           icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            AUS = { exists = yes }
+        }
+
+        available = {
+            AUS = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                40 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        AUS = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        AUS = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        AUS = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        AUS = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        AUS = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        AUS = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        AUS = { has_government = fascism }
+                    }
+                    AUS = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+						set_country_flag = AUS_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = AUS 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                60 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_establish_ties_EGY = {
+          icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            EGY = { exists = yes }
+        }
+
+        available = {
+            EGY = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                40 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        EGY = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        EGY = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        EGY = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        EGY = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        EGY = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        EGY = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        EGY = { has_government = fascism }
+                    }
+                    EGY = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+						set_country_flag = EGY_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = EGY 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                60 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_establish_ties_POR = {
+          icon = GFX_decision_generic_diplomacy
+
+        visible = {
+            POR = { exists = yes }
+        }
+
+        available = {
+            POR = {
+                NOT = { has_war_with = ZAZ }
+            }
+        }
+
+        cost = 75
+        fire_only_once = yes
+
+        complete_effect = {
+            random_list = {
+                40 = {  # SUCCESS
+                    modifier = {
+                        factor = 1.6
+                        POR = { has_opinion = { target = ZAZ value > 25 } }
+                    }
+                    modifier = {
+                        factor = 1.6
+                        POR = { has_opinion = { target = ZAZ value > 50 } }
+                    }
+                    modifier = {
+                        factor = 1.5
+                        POR = { has_opinion = { target = ZAZ value > 75 } }
+                    }						
+                    modifier = {
+                        factor = 1.5
+                        POR = { has_opinion = { target = ZAZ value > 100 } }
+                    }	
+                    modifier = {
+                        factor = 1.4
+                        POR = { has_opinion = { target = ZAZ value > 125 } }
+                    }
+                    modifier = {
+                        factor = 1.4
+                        POR = { has_government = neutrality }
+                    }
+                    modifier = {
+                        factor = 2.5
+                        POR = { has_government = fascism }
+                    }
+                    POR = {
+                    add_opinion_modifier = { 
+						target = ZAZ
+						modifier = pact_of_steel_opinion 
+						}
+						set_country_flag = POR_zazu_cooperation
+                    }
+                    add_opinion_modifier = { 
+						target = POR 
+						modifier = pact_of_steel_opinion 
+					}
+                    add_political_power = 25
+                    custom_effect_tooltip = ZAZ_diplomacy_success_tooltip
+                }
+                60 = {  # FAILURE
+                    add_political_power = -15
+                    custom_effect_tooltip = ZAZ_diplomacy_failure_tooltip
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+
+
+# ═════════════════════════════════════════════════════════════════════
+    # POLAND
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_POL = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            POL = {
+                exists = yes
+                has_country_flag = POL_zazu_cooperation
+            }
+        }
+
+        available = {
+            POL = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = POL_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Polish cavalry tradition + steel industry
+            add_tech_bonus = {
+                name = ZAZ_production_license_bonus
+                bonus = 0.25
+                uses = 1
+                category = cat_light_armor
+            }
+            add_equipment_to_stockpile = {
+                type = infantry_equipment_1
+                amount = 250
+                producer = POL
+            }
+            POL = {
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_POL = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            POL = {
+                exists = yes
+                has_country_flag = POL_zazu_cooperation
+            }
+        }
+
+        available = {
+            POL = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = POL_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Polish cavalry doctrine
+            army_experience = 15
+            add_doctrine_cost_reduction = {
+                name = ZAZ_polish_cavalry_doctrine
+                cost_reduction = 0.2
+                uses = 1
+                category = cat_mobile_warfare
+            }
+            POL = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = POL modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_POL = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            POL = {
+                exists = yes
+                has_country_flag = POL_zazu_cooperation
+            }
+        }
+
+        available = {
+            POL = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = POL_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.2
+                uses = 1
+                category = electronics
+            }
+            POL = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = POL modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ═════════════════════════════════════════════════════════════════════
+    # ROMANIA
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_ROM = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            ROM = {
+                exists = yes
+                has_country_flag = ROM_zazu_cooperation
+            }
+        }
+
+        available = {
+            ROM = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = ROM_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Romanian Ploiești oil fields
+            add_equipment_to_stockpile = {
+                type = artillery_equipment_1
+                amount = 100
+                producer = ROM
+            }
+            ROM = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = ROM modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_ROM = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            ROM = {
+                exists = yes
+                has_country_flag = ROM_zazu_cooperation
+            }
+        }
+
+        available = {
+            ROM = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = ROM_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Romanian mountain warfare experience
+            army_experience = 15
+            add_tech_bonus = {
+                name = ZAZ_romanian_mountaineers
+                bonus = 0.2
+                uses = 1
+                category = mountaineers_tech
+            }
+            ROM = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = ROM modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_ROM = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            ROM = {
+                exists = yes
+                has_country_flag = ROM_zazu_cooperation
+            }
+        }
+
+        available = {
+            ROM = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = ROM_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Petroleum refining research
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.2
+                uses = 1
+                category = synth_resources
+            }
+            ROM = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = ROM modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ═════════════════════════════════════════════════════════════════════
+    # HUNGARY
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_HUN = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            HUN = {
+                exists = yes
+                has_country_flag = HUN_zazu_cooperation
+            }
+        }
+
+        available = {
+            HUN = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = HUN_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_tech_bonus = {
+                name = ZAZ_production_license_bonus
+                bonus = 0.2
+                uses = 1
+                category = artillery
+            }
+            add_equipment_to_stockpile = {
+                type = artillery_equipment_1
+                amount = 100
+                producer = HUN
+            }
+            HUN = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = HUN modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_HUN = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            HUN = {
+                exists = yes
+                has_country_flag = HUN_zazu_cooperation
+            }
+        }
+
+        available = {
+            HUN = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = HUN_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Honvéd hussar legacy
+            army_experience = 15
+            add_manpower = 600
+            HUN = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = HUN modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_HUN = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            HUN = {
+                exists = yes
+                has_country_flag = HUN_zazu_cooperation
+            }
+        }
+
+        available = {
+            HUN = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = HUN_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Hungarian artillery innovation
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.15
+                uses = 2
+                category = artillery
+            }
+            HUN = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = HUN modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ═════════════════════════════════════════════════════════════════════
+    # YUGOSLAVIA
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_YUG = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            YUG = {
+                exists = yes
+                has_country_flag = YUG_zazu_cooperation
+            }
+        }
+
+        available = {
+            YUG = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = YUG_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Yugoslavian raw materials (Bor copper, Trepča lead/zinc)
+            add_resource = {
+                type = steel
+                amount = 1
+                state = 105
+            }
+            add_resource = {
+                type = aluminium
+                amount = 1
+                state = 105
+            }
+            add_resource = {
+                type = steel
+                amount = 1
+                state = 808
+            }
+            add_resource = {
+                type = aluminium
+                amount = 1
+                state = 808
+            }
+            YUG = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = YUG modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_YUG = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            YUG = {
+                exists = yes
+                has_country_flag = YUG_zazu_cooperation
+            }
+        }
+
+        available = {
+            YUG = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = YUG_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            army_experience = 15
+            add_tech_bonus = {
+                name = ZAZ_yugoslav_partisans
+                bonus = 0.125
+                uses = 2
+                category = mountaineers_tech
+            }
+            YUG = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = YUG modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_YUG = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            YUG = {
+                exists = yes
+                has_country_flag = YUG_zazu_cooperation
+            }
+        }
+
+        available = {
+            YUG = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = YUG_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Land doctrine sharing
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.1
+                uses = 2
+                category = land_doctrine
+            }
+            YUG = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = YUG modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ═════════════════════════════════════════════════════════════════════
+    # GERMANY
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_GER = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            GER = {
+                exists = yes
+                has_country_flag = GER_zazu_cooperation
+            }
+        }
+
+        available = {
+            GER = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = GER_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_tech_bonus = {
+                name = ZAZ_german_panzer_license
+                bonus = 0.15
+                uses = 2
+                category = armor
+            }
+            add_equipment_to_stockpile = {
+                type = medium_tank_chassis
+                amount = 30
+                producer = GER
+            }
+            GER = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = GER modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_GER = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            GER = {
+                exists = yes
+                has_country_flag = GER_zazu_cooperation
+            }
+        }
+
+        available = {
+            GER = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = GER_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Wehrmacht maneuver warfare doctrine
+            army_experience = 20
+            add_doctrine_cost_reduction = {
+                name = ZAZ_german_blitz_doctrine
+                cost_reduction = 0.2
+                uses = 1
+                category = cat_mobile_warfare
+            }
+            GER = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = GER modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_GER = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            GER = {
+                exists = yes
+                has_country_flag = GER_zazu_cooperation
+            }
+        }
+
+        available = {
+            GER = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = GER_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.2
+                uses = 1
+                category = rocketry
+            }
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.2
+                uses = 1
+                category = industry
+            }
+            GER = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = GER modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ═════════════════════════════════════════════════════════════════════
+    # BULGARIA
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_BUL = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            BUL = {
+                exists = yes
+                has_country_flag = BUL_zazu_cooperation
+            }
+        }
+
+        available = {
+            BUL = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = BUL_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_equipment_to_stockpile = {
+                type = motorized_equipment_1
+                amount = 60
+                producer = BUL
+            }
+            BUL = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = BUL modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_BUL = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            BUL = {
+                exists = yes
+                has_country_flag = BUL_zazu_cooperation
+            }
+        }
+
+        available = {
+            BUL = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = BUL_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Bulgarian infantry traditions
+            army_experience = 15
+            add_tech_bonus = {
+                name = ZAZ_bulgarian_infantry_drill
+                bonus = 0.25
+                uses = 1
+                category = infantry_weapons
+            }
+            BUL = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = BUL modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_BUL = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            BUL = {
+                exists = yes
+                has_country_flag = BUL_zazu_cooperation
+            }
+        }
+
+        available = {
+            BUL = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = BUL_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Engineering / construction methods
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.2
+                uses = 1
+                category = construction_tech
+            }
+            BUL = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = BUL modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ═════════════════════════════════════════════════════════════════════
+    # GREECE
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_GRE = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            GRE = {
+                exists = yes
+                has_country_flag = GRE_zazu_cooperation
+            }
+        }
+
+        available = {
+            GRE = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = GRE_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Greek shipbuilding & merchant marine
+            add_tech_bonus = {
+                name = ZAZ_greek_naval_industry
+                bonus = 0.2
+                uses = 1
+                category = naval_equipment
+            }
+            add_equipment_to_stockpile = {
+                type = convoy_1
+                amount = 20
+                producer = GRE
+            }
+            GRE = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = GRE modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_GRE = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            GRE = {
+                exists = yes
+                has_country_flag = GRE_zazu_cooperation
+            }
+        }
+
+        available = {
+            GRE = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = GRE_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Greek mountain warfare (Pindus)
+            army_experience = 15
+            add_tech_bonus = {
+                name = ZAZ_greek_mountain_warfare
+                bonus = 0.15
+                uses = 2
+                category = cat_special_forces_generic
+            }
+            GRE = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = GRE modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_GRE = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            GRE = {
+                exists = yes
+                has_country_flag = GRE_zazu_cooperation
+            }
+        }
+
+        available = {
+            GRE = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = GRE_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Naval doctrine cooperation
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.2
+                uses = 1
+                category = naval_doctrine
+            }
+            GRE = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = GRE modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ═════════════════════════════════════════════════════════════════════
+    # TURKEY
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_TUR = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            TUR = {
+                exists = yes
+                has_country_flag = TUR_zazu_cooperation
+            }
+        }
+
+        available = {
+            TUR = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = TUR_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Turkish chromium reserves (critical for steel alloys)
+            add_resource = {
+                type = chromium
+                amount = 1
+                state = 808
+            }
+            add_resource = {
+                type = steel
+                amount = 1
+                state = 49
+            }
+            TUR = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = TUR modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_TUR = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            TUR = {
+                exists = yes
+                has_country_flag = TUR_zazu_cooperation
+            }
+        }
+
+        available = {
+            TUR = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = TUR_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            army_experience = 15
+            add_doctrine_cost_reduction = {
+                name = ZAZ_turkish_defense_doctrine
+                cost_reduction = 0.2
+                uses = 1
+                category = cat_grand_battle_plan
+            }
+            TUR = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = TUR modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_TUR = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            TUR = {
+                exists = yes
+                has_country_flag = TUR_zazu_cooperation
+            }
+        }
+
+        available = {
+            TUR = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = TUR_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.2
+                uses = 1
+                category = support_tech
+            }
+            TUR = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = TUR modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ═════════════════════════════════════════════════════════════════════
+    # AUSTRIA
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_AUS = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            AUS = {
+                exists = yes
+                has_country_flag = AUS_zazu_cooperation
+            }
+        }
+
+        available = {
+            AUS = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = AUS_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_tech_bonus = {
+                name = ZAZ_austrian_steyr_license
+                bonus = 0.1
+                uses = 3
+                category = infantry_weapons
+            }
+            add_equipment_to_stockpile = {
+                type = infantry_equipment_1
+                amount = 400
+                producer = AUS
+            }
+            AUS = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = AUS modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_AUS = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            AUS = {
+                exists = yes
+                has_country_flag = AUS_zazu_cooperation
+            }
+        }
+
+        available = {
+            AUS = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = AUS_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Austrian alpine troops (Gebirgsjäger heritage)
+            army_experience = 20
+            add_tech_bonus = {
+                name = ZAZ_austrian_alpine_doctrine
+                bonus = 0.1
+                uses = 3
+                category = mountaineers_tech
+            }
+            AUS = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = AUS modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_AUS = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            AUS = {
+                exists = yes
+                has_country_flag = AUS_zazu_cooperation
+            }
+        }
+
+        available = {
+            AUS = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = AUS_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_timed_idea = {
+				idea = ZAZ_austrian_research
+				days = 30
+			}
+            AUS = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = AUS modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ═════════════════════════════════════════════════════════════════════
+    # EGYPT
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_EGY = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            EGY = {
+                exists = yes
+                has_country_flag = EGY_zazu_cooperation
+            }
+        }
+
+        available = {
+            EGY = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = EGY_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_equipment_to_stockpile = {
+                type = support_equipment_1
+                amount = 120
+                producer = EGY
+            }
+            EGY = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = EGY modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_EGY = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            EGY = {
+                exists = yes
+                has_country_flag = EGY_zazu_cooperation
+            }
+        }
+
+        available = {
+            EGY = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = EGY_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            army_experience = 15
+            add_tech_bonus = {
+                name = ZAZ_egyptian_desert_warfare
+                bonus = 0.2
+                uses = 1
+                category = motorized_equipment
+            }
+            EGY = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = EGY modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_EGY = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            EGY = {
+                exists = yes
+                has_country_flag = EGY_zazu_cooperation
+            }
+        }
+
+        available = {
+            EGY = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = EGY_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            # Engineer / motorized doctrine cooperation
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.4
+                uses = 1
+                category = cat_armored_cars
+            }
+            EGY = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = EGY modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ═════════════════════════════════════════════════════════════════════
+    # PORTUGAL
+    # ═════════════════════════════════════════════════════════════════════
+
+    ZAZ_production_license_POR = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            POR = {
+                exists = yes
+                has_country_flag = POR_zazu_cooperation
+            }
+        }
+
+        available = {
+            POR = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = POR_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            production_factory_efficiency_gain_factor = 0.03
+            production_speed_industrial_complex_factor = 0.03
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_resource = {
+                type = tungsten
+                amount = 1
+                state = 1018
+            }
+			add_political_power = 15
+            POR = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = POR modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_mutual_army_exercises_POR = {
+        icon = GFX_decision_generic_army
+
+        visible = {
+            POR = {
+                exists = yes
+                has_country_flag = POR_zazu_cooperation
+            }
+        }
+
+        available = {
+            POR = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = POR_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            training_time_factor = -0.04
+            experience_gain_army = 0.04
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            army_experience = 15
+            add_tech_bonus = {
+                name = ZAZ_portuguese_colonial_doctrine
+                bonus = 0.2
+                uses = 1
+                category = air_equipment
+            }
+            POR = {
+                army_experience = 10
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = POR modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_research_cooperation_POR = {
+        icon = GFX_decision_generic_research
+
+        visible = {
+            POR = {
+                exists = yes
+                has_country_flag = POR_zazu_cooperation
+            }
+        }
+
+        available = {
+            POR = {
+                NOT = { has_war_with = ZAZ }
+                has_country_flag = POR_zazu_cooperation
+            }
+            NOT = { has_country_flag = ZAZ_cooperation_active }
+        }
+
+        cost = 50
+        days_remove = 30
+        days_re_enable = 60
+        fire_only_once = no
+
+        modifier = {
+            political_power_gain = -0.25
+            research_speed_factor = 0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_cooperation_active
+        }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_cooperation_active
+            add_tech_bonus = {
+                name = ZAZ_research_cooperation_bonus
+                bonus = 0.2
+                uses = 1
+                category = naval_equipment
+            }
+            POR = {
+                add_opinion_modifier = { target = ZAZ modifier = took_stand_for_us }
+            }
+            add_opinion_modifier = { target = POR modifier = took_stand_for_us }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+}
+
+ZAZ_propaganda_posters_category = {
+
+
+    ZAZ_poster_god_fatherland = {
+        icon = GFX_decision_generic_fascism_icon
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+        modifier = {
+            political_power_gain = -0.1
+            war_support_weekly = 0.002
+            stability_factor = 0.05
+            fascism_drift = 0.015
+            drift_defence_factor = 0.15
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+        
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── POSTER 2: THE BOLSHEVIST MENACE ───────────────────────────────────
+
+    ZAZ_poster_bolshevist_menace = {
+        icon = GFX_decision_generic_communism_icon
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+        modifier = {
+            political_power_gain = -0.1
+            communism_drift = -0.02
+            war_support_factor = 0.05
+            justify_war_goal_time = -0.10
+            resistance_target = -0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── POSTER 3: WORKERS OF ZAZOONIA ─────────────────────────────────────
+
+    ZAZ_poster_workers_zazoonia = {
+        icon = GFX_decision_generic_industry
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+        modifier = {
+            political_power_gain = -0.1
+            production_factory_efficiency_gain_factor = 0.08
+            consumer_goods_factor = -0.03
+            stability_weekly = 0.001
+            industrial_capacity_factory = 0.04
+        }
+
+         complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── POSTER 4: ZAZOONIA AWAKENS ────────────────────────────────────────
+
+    ZAZ_poster_zazoonia_awakens = {
+        icon = GFX_decision_generic_fascism_icon
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+
+        modifier = {
+            political_power_gain = -0.1
+            fascism_drift = 0.02
+            resistance_target = -0.08
+            compliance_gain = 0.08
+            drift_defence_factor = 0.20
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── POSTER 5: THE IRON VANGUARD ───────────────────────────────────────
+
+    ZAZ_poster_iron_vanguard = {
+        icon = GFX_decision_generic_army
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+
+        modifier = {
+            political_power_gain = -0.1
+            weekly_manpower = 200
+            conscription_factor = 0.05
+            army_org_factor = 0.04
+            training_time_factor = -0.05
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── POSTER 6: ENEMIES WITHIN ──────────────────────────────────────────
+
+    ZAZ_poster_enemies_within = {
+        icon = GFX_decision_generic_spy_intel
+
+        days_remove = 90
+        cost = 50
+        fire_only_once = no
+
+        visible = {
+            has_completed_focus = ZAZ_new_ministry_of_culture
+        }
+
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_any_poster_active
+			}
+		}
+        modifier = {
+            political_power_gain = -0.1
+            resistance_target = -0.10
+            stability_factor = 0.04
+            counter_intelligence_network_strength = 0.20
+            enemy_operative_detection_chance_factor = 0.15
+        }
+
+        complete_effect = {
+            set_country_flag = ZAZ_any_poster_active
+            }
+
+        remove_effect = {
+            clr_country_flag = ZAZ_any_poster_active
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+}
+
+ZAZ_counter_communist_category = {
+
+    # ── 1. INFILTRATE THE COMMUNIST PARTY OF ZAZOONIA ──────────────────────
+
+    ZAZ_infiltrate_communist_party = {
+        icon = GFX_decision_generic_secret_police
+		
+		days_remove = 80
+        days_re_enable = 80
+        cost = 60
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing			
+				}
+        }
+
+        complete_effect = {
+            add_ideas = ZAZ_cpz_informant_network
+            set_country_flag = ZAZ_investigation_ongoing
+		}
+		remove_effect = {
+            random_list = {
+                58 = {
+                    # Operative successfully embedded
+                    custom_effect_tooltip = ZAZ_infiltration_success_tooltip
+					clr_country_flag = ZAZ_investigation_ongoing
+					add_popularity = {
+                        ideology = communism
+                        popularity = -0.01
+                    }
+					add_stability = 0.01
+					custom_effect_tooltip = ZAZ_raidchanceplus_tooltip
+					set_country_flag = ZAZ_raidchanceplus
+                }
+				
+                20 = {
+                    # Embedded informant rises in party ranks
+                    custom_effect_tooltip = ZAZ_infiltration_promoted_tooltip
+                    add_political_power = 25
+                    swap_ideas = {
+						remove_idea = ZAZ_cpz_informant_network
+						add_idea = ZAZ_cpz_information
+					}
+					custom_effect_tooltip = ZAZ_raidchanceplusplus_tooltip
+					set_country_flag = ZAZ_raidchanceplusplus
+					clr_country_flag = ZAZ_investigation_ongoing
+                }
+				
+                22 = {
+                    # operative compromised
+                    custom_effect_tooltip = ZAZ_infiltration_blown_tooltip
+                    add_political_power = -30
+                    add_popularity = {
+                        ideology = fascism
+                        popularity = -0.02
+                    }
+					add_stability = -0.02
+					clr_country_flag = ZAZ_investigation_ongoing
+					remove_ideas = ZAZ_cpz_informant_network
+					clr_country_flag = ZAZ_raidchanceplus
+					clr_country_flag = ZAZ_raidchanceplusplus
+                }
+            }
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 2. SURVEILLANCE OF THE LABOR FEDERATION ──────────────────────────
+
+    ZAZ_surveillance_labor_federation = {
+        icon = GFX_decision_generic_political_discourse
+		days_remove= 90
+        days_re_enable = 90
+        cost = 40
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+            NOT = { 
+				has_country_flag = ZAZ_foreign_contact_discovered		
+				}
+        }
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing			
+				}
+        }
+
+        complete_effect = {
+            add_ideas = ZAZ_labor_wiretap_program
+            set_country_flag = ZAZ_investigation_ongoing
+			}
+		remove_effect ={
+            random_list = {
+                56 = {
+                    custom_effect_tooltip = ZAZ_surveillance_strike_preempted_tooltip
+                    add_stability = 0.02
+					remove_ideas = ZAZ_labor_wiretap_program
+				add_popularity = {
+					ideology = communism
+					popularity = -0.01
+				}
+					clr_country_flag = ZAZ_investigation_ongoing
+                }
+                21 = {
+                    custom_effect_tooltip = ZAZ_surveillance_foreign_link_tooltip
+                    add_political_power = 25
+					set_country_flag = ZAZ_foreign_contact_discovered
+					clr_country_flag = ZAZ_investigation_ongoing
+                }
+                23 = {
+                    custom_effect_tooltip = ZAZ_surveillance_exposed_tooltip
+                    add_stability = -0.02
+                    add_political_power = -15
+				add_popularity = {
+					ideology = communism
+					popularity = 0.01
+				}
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.01
+				}
+				clr_country_flag = ZAZ_investigation_ongoing
+                }
+            }
+		}
+        
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 3. NIGHT RAID ON THE PRINTING HOUSE ──────────────────────────────
+
+    ZAZ_raid_printing_house = {
+        icon = GFX_decision_generic_spy_intel
+		
+		days_remove = 50
+        days_re_enable = 80
+        cost = 35
+        fire_only_once = no
+
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing			
+				}
+            has_political_power > 35
+        }
+
+        complete_effect = {
+            add_stability = 0.01
+            set_country_flag = ZAZ_investigation_ongoing
+			add_ideas = ZAZ_prepareforraid
+		}
+			remove_effect = {
+				remove_ideas = ZAZ_prepareforraid
+            random_list = {
+                57 = {
+                    modifier = {
+                        factor = 1.25
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplus
+						}
+                    }
+                    modifier = {
+                        factor = 1.2
+                        ZAZ = {
+							has_country_flag = ZAZ_foreign_contact_discovered
+						}
+                    }
+                    modifier = {
+                        factor = 1.4
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplusplus
+						}
+                    }
+                    add_popularity = {
+                        ideology = democratic
+                        popularity = -0.01
+                    }
+					add_stability= 0.01
+					ZAZ = {
+                    random_owned_state = {
+                        add_manpower = -12
+						}
+					}
+                    custom_effect_tooltip = ZAZ_printing_raid_success_tooltip
+					set_country_flag = ZAZ_ladiesandgentlemenwegothim
+					clr_country_flag = ZAZ_investigation_ongoing
+                }
+                26 = {
+                    # Membership rolls and contact lists found
+                    custom_effect_tooltip = ZAZ_printing_membership_seized_tooltip
+					ZAZ = {
+                    random_owned_state = {
+                        add_manpower = -50
+						}
+					}
+                    add_popularity = {
+                        ideology = communism
+                        popularity = -0.01
+                    }
+                    add_popularity = {
+                        ideology = democratic
+                        popularity = -0.01
+                    }
+					add_stability= 0.02
+                    modifier = {
+                        factor = 1.25
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplus
+						}
+                    }
+                    modifier = {
+                        factor = 1.4
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplusplus
+						}
+                    }
+					set_country_flag = ZAZ_ladiesandgentlemenwegothim
+					clr_country_flag = ZAZ_investigation_ongoing
+                }
+                17 = {
+                    # Workers nearby riot, brief street violence
+                    custom_effect_tooltip = ZAZ_printing_riot_tooltip
+                    add_stability = -0.02
+                    add_war_support = -0.02
+                    add_popularity = {
+                        ideology = communism
+                        popularity = 0.02
+                    }
+                   add_popularity = {
+                        ideology = democratic
+                        popularity = 0.01
+						}	
+						clr_country_flag = ZAZ_investigation_ongoing
+					}
+				}
+			}
+        
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 4. INTERROGATE A SUSPECTED CELL LEADER ───────────────────────────
+
+    ZAZ_interrogate_cell_leader = {
+        icon = GFX_decision_generic_political_pressure
+
+		days_remove = 30
+        days_re_enable = 70
+        cost = 30
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing			
+				}
+			has_country_flag = ZAZ_ladiesandgentlemenwegothim
+        }
+
+
+        complete_effect = {
+            add_political_power = 25
+			set_country_flag = ZAZ_investigation_ongoing
+		}
+		remove_effect = {
+            random_list = {
+                30 = {
+                    custom_effect_tooltip = ZAZ_interrogation_names_tooltip
+					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+					clr_country_flag = ZAZ_investigation_ongoing
+					add_ideas = ZAZ_commieintel
+                }
+                25 = {
+                    custom_effect_tooltip = ZAZ_interrogation_full_break_tooltip
+					custom_effect_tooltip = ZAZ_raidchanceplusplusplus_tooltip
+                    add_political_power = 25
+                    add_popularity = {
+                        ideology = communism
+                        popularity = -0.02
+                    }
+					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+					add_ideas = ZAZ_morecommieintel
+					clr_country_flag = ZAZ_investigation_ongoing
+                }
+                25 = {
+                    custom_effect_tooltip = ZAZ_interrogation_silence_tooltip
+                    add_political_power = -10
+					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+					clr_country_flag = ZAZ_investigation_ongoing
+                }
+                20 = {
+                    custom_effect_tooltip = ZAZ_interrogation_died_tooltip
+                    add_stability = -0.02
+                    add_named_threat = {
+                        threat = 0.5
+                        name = ZAZ_political_prisoner_threat
+                    }
+					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+					clr_country_flag = ZAZ_investigation_ongoing
+					}
+				}
+			}
+        
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 5. CRACK DOWN ON THE COMMUNIST YOUTH LEAGUE ──────────────────────
+
+    ZAZ_crackdown_youth_league = {
+        icon = GFX_decision_generic_political_discourse
+		days_remove = 90
+        days_re_enable = 90
+        cost = 45
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing	
+				has_country_flag = ZAZ_llkjs1
+				}
+        }
+        complete_effect = {
+            add_popularity = {
+                ideology = communism
+                popularity = -0.03
+            }
+            set_country_flag = ZAZ_investigation_ongoing
+		}
+
+			remove_effect = {
+            random_list = {
+                40 = {
+                    modifier = {
+                        factor = 1.3
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplusplus
+						}
+                    }
+                   modifier = {
+                        factor = 1.3
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplusplusplus
+						}
+                    }
+                    modifier = {
+                        factor = 1.2
+                        ZAZ = {
+							has_country_flag = ZAZ_foreign_contact_discovered
+						}
+                    }
+                    custom_effect_tooltip = ZAZ_youth_dissolved_tooltip
+                    add_political_power = 20
+                    add_popularity = {
+                        ideology = communism
+                        popularity = -0.02
+                    }
+                   add_popularity = {
+                        ideology = democratic
+                        popularity = -0.02
+                    }
+					clr_country_flag = ZAZ_investigation_ongoing
+					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+					set_country_flag = ZAZ_llkjs1
+                }
+                30 = {
+                    custom_effect_tooltip = ZAZ_youth_redirected_tooltip
+                    if = {
+                        limit = { has_idea = ZAZ_thunder_youth }
+                        add_war_support = 0.02
+                    }
+                    add_political_power = 30
+
+                    modifier = {
+                        factor = 1.25
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplus
+						}
+                    }
+					add_stability = 0.015
+					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+					clr_country_flag = ZAZ_investigation_ongoing
+                }
+                30 = {
+                    custom_effect_tooltip = ZAZ_youth_protests_tooltip
+                    add_stability = -0.04
+					add_timed_idea = {
+						idea = ZAZ_research_slowed
+						days = 40
+						}
+						clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+						clr_country_flag = ZAZ_investigation_ongoing
+					}
+				}
+			}
+        
+
+        ai_will_do = { factor = 1 }
+    }
+
+    ZAZ_investigate_foreign_funding = {
+        icon = GFX_decision_generic_diplomacy
+		days_remove = 90
+        days_re_enable = 90
+        cost = 55
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing			
+				}
+			
+        }
+
+        complete_effect = {
+            # Bank records, cable intercepts, customs reports
+            add_popularity = {
+                ideology = communism
+                popularity = -0.01
+            }
+			set_country_flag = ZAZ_investigation_ongoing
+		}
+
+            add_stability = 0.01
+
+			remove_effect ={
+            random_list = {
+                32 = {
+                   modifier = {
+                        factor = 1.3
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplusplusplus
+						}
+                    }
+                  modifier = {
+                        factor = 1.2
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplusplus
+						}
+                    }
+                    custom_effect_tooltip = ZAZ_funding_comintern_tooltip
+            
+                SOV = {
+                    add_opinion_modifier = {
+                        target = ZAZ
+                        modifier = ZAZ_comintern_funding_exposed
+                    }
+                }
+                ZAZ = {
+                    add_opinion_modifier = {
+                        target = SOV
+                        modifier = ZAZ_comintern_funding_exposed
+                    }
+                }
+            
+				add_ideas = ZAZ_sovietpapertrail
+				clr_country_flag = ZAZ_investigation_ongoing
+                }
+                26 = {
+                    custom_effect_tooltip = ZAZ_funding_documented_tooltip
+                    add_war_support = 0.02
+                    add_popularity = {
+                        ideology = fascism
+                        popularity = 0.01
+                    }
+					add_ideas = ZAZ_sovietpapertrail
+					clr_country_flag = ZAZ_investigation_ongoing
+                }
+                42 = {
+                    custom_effect_tooltip = ZAZ_funding_dead_end_tooltip
+                    add_political_power = -20
+					clr_country_flag = ZAZ_investigation_ongoing
+					}
+				}
+			}
+        
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ── 7. STAGE A SHOW TRIAL ─────────────────────────────────────────────
+
+    ZAZ_stage_show_trial = {
+        icon = GFX_decision_generic_political_discourse
+		days_remove = 90
+        days_re_enable = 90
+        cost = 65
+        fire_only_once = no
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing			
+				}
+			has_country_flag = ZAZ_ladiesandgentlemenwegothim
+            has_political_power > 80
+        }
+
+        complete_effect = {
+            add_popularity = {
+                ideology = communism
+                popularity = -0.01
+            }
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.01
+            }
+			set_country_flag = ZAZ_investigation_ongoing
+		}
+
+            # Mass deterrent effect
+            add_stability = 0.02
+            add_war_support = 0.01
+			remove_effect= {
+            random_list = {
+                50 = {
+                    clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+					clr_country_flag = ZAZ_investigation_ongoing
+                    custom_effect_tooltip = ZAZ_show_trial_success_tooltip
+					set_country_flag = ZAZ_successful_trial
+                }
+                25 = {
+                    custom_effect_tooltip = ZAZ_show_trial_retraction_tooltip
+                    add_stability = -0.02
+                    add_political_power = -25
+					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+					clr_country_flag = ZAZ_investigation_ongoing
+                }
+                25 = {
+                    custom_effect_tooltip = ZAZ_show_trial_outcry_tooltip
+                    add_named_threat = {
+                        threat = 1
+                        name = ZAZ_show_trial_threat
+                    }
+                    if = {
+                        limit = { ENG = { exists = yes } }
+                        ENG = {
+                            add_opinion_modifier = {
+                                target = ZAZ
+                                modifier = ZAZ_show_trial_condemnation
+                            }
+                        }
+                    }
+                    if = {
+                        limit = { FRA = { exists = yes } }
+                        FRA = {
+                            add_opinion_modifier = {
+                                target = ZAZ
+                                modifier = ZAZ_show_trial_condemnation
+                            }
+                        }
+                    }
+					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
+					clr_country_flag = ZAZ_investigation_ongoing
+					}
+				}
+			}
+			 ai_will_do = { factor = 1 }
+        }
+    
+    ZAZ_find_their_leaders1 = {
+        icon = GFX_decision_generic_spy_intel
+		
+		days_remove = 10
+        cost = 25
+        fire_only_once = yes
+
+
+        visible = {
+            has_government = fascism
+        }
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing			
+				}
+			OR = {
+				has_country_flag = ZAZ_successful_trial
+				has_idea = ZAZ_cpz_information
+				}
+			OR = {
+				has_idea = ZAZ_labortap 
+				has_idea = ZAZ_sovietpapertrail
+				has_country_flag = ZAZ_intelfromdockworkers
+			}
+			OR = {
+				has_idea = ZAZ_commieintel 
+				has_idea = ZAZ_morecommieintel
+				has_country_flag = ZAZ_intelfromyouthleague
+			}
+        }
+
+			remove_effect = {
+				country_event = zazu_event.222
+				custom_effect_tooltip = new_decisions1_tooltip
+				set_country_flag = ZAZ_commie_manhunt
+			}
+			ai_will_do = { factor = 1 }
+	}
+
+}
+
+ZAZ_communist_manhunt_category = {
+	ZAZ_sweeps_in_limbazi = {
+        icon = GFX_decision_generic_spy_intel
+		
+		days_remove = 14
+        cost = 50
+        fire_only_once = yes
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing1	
+				}
+            has_political_power > 50
+        }
+        visible = {
+            has_government = fascism
+			has_country_flag = ZAZ_commie_manhunt
+        }
+			complete_effect = {
+				add_stability = 0.01
+				set_country_flag = ZAZ_investigation_ongoing1
+			}
+			remove_effect = {
+                   custom_effect_tooltip = ZAZ_limbazisweep_tooltip
+					1018 = {
+						add_manpower = -11
+					}
+					add_popularity = {
+                        ideology = democratic
+                        popularity = -0.01
+						}
+					clr_country_flag = ZAZ_investigation_ongoing1
+					set_country_flag = ZAZ_limbazisweepsuccess
+			}
+			ai_will_do = { factor = 1 }
+	}
+	ZAZ_sweeps_in_lielvarde = {
+        icon = GFX_decision_generic_spy_intel
+		
+		days_remove = 30
+		days_re_enable = 30
+        cost = 50
+        fire_only_once = no
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing1	
+				}
+            has_political_power > 50
+        }
+        visible = {
+            has_government = fascism
+			has_country_flag = ZAZ_commie_manhunt
+        }
+			complete_effect = {
+				add_stability = 0.01
+				set_country_flag = ZAZ_investigation_ongoing1
+			}
+			remove_effect = {
+            random_list = {
+                60 = {
+                    # Clean arrest at safehouse
+                    custom_effect_tooltip = ZAZ_lielvardesweep_tooltip
+                  modifier = {
+                        factor = 1.2
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplusplus
+						}
+                    }
+                  modifier = {
+                        factor = 1.2
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplusplusplus
+						}
+                    }
+					1018 = {
+						add_manpower = -11
+					}
+					add_popularity = {
+                        ideology = democratic
+                        popularity = -0.01
+						}
+					clr_country_flag = ZAZ_investigation_ongoing1
+					set_country_flag = ZAZ_limbazisweepsuccess
+					}
+                
+                40 = {
+                    # Captured with full archive of CPZ documents
+                    custom_effect_tooltip = ZAZ_lielvardesweepfail_tooltip
+                    add_political_power = -10
+                    add_stability = -0.03
+					clr_country_flag = ZAZ_investigation_ongoing1
+					}
+				}
+			}
+			ai_will_do = { factor = 1 }
+	}
+	ZAZ_extensive_questioning = {
+        icon = GFX_decision_generic_spy_intel
+		
+		days_remove = 20
+		days_re_enable = 20
+        cost = 50
+        fire_only_once = no
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing1	
+				}
+			has_country_flag = ZAZ_limbazisweepsuccess
+            has_political_power > 50
+        }
+        visible = {
+            has_government = fascism
+			has_country_flag = ZAZ_commie_manhunt
+        }
+			complete_effect = {
+				add_stability = 0.01
+				set_country_flag = ZAZ_investigation_ongoing1
+			}
+			remove_effect = {
+            random_list = {
+                55 = {
+                    custom_effect_tooltip = ZAZ_firstleaderinfo_tooltip
+                  modifier = {
+                        factor = 1.2
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplusplus
+						}
+                    }
+                  modifier = {
+                        factor = 1.2
+                        ZAZ = {
+							has_country_flag = ZAZ_raidchanceplusplusplus
+						}
+                    }
+					add_political_power = 30
+					clr_country_flag = ZAZ_investigation_ongoing1
+					add_ideas = ZAZ_ecstatic_inner_circle
+					}
+                
+                45 = {
+                    custom_effect_tooltip = ZAZ_firstleaderinfofail_tooltip
+                    add_stability = -0.01
+					clr_country_flag = ZAZ_investigation_ongoing1
+					}
+				}
+			}
+			ai_will_do = { factor = 1 }
+	}
+	ZAZ_adazi_warehouse_raid = {
+        icon = GFX_decision_generic_spy_intel
+		
+		days_remove = 10
+        cost = 50
+        fire_only_once = yes
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing1	
+				}
+			has_country_flag = ZAZ_firstleaderinfo_success
+            has_political_power > 50
+        }
+        visible = {
+            has_government = fascism
+			has_country_flag = ZAZ_commie_manhunt
+        }
+			complete_effect = {
+				add_stability = 0.01
+				set_country_flag = ZAZ_investigation_ongoing1
+			}
+			remove_effect = {
+				custom_effect_tooltip = ZAZ_revelations_tooltip
+				country_event = zazu_event.223
+			}
+			ai_will_do = { factor = 1 }
+	}
+	ZAZ_sweeps_in_keipene = {
+        icon = GFX_decision_generic_spy_intel
+		
+		days_remove = 30
+        cost = 50
+        fire_only_once = yes
+
+        available = {
+            NOT = { 
+				has_country_flag = ZAZ_investigation_ongoing1	
+				}
+            has_political_power > 80
+        }
+        visible = {
+            has_government = fascism
+			has_country_flag = ZAZ_commie_manhunt
+        }
+			complete_effect = {
+				add_stability = 0.01
+				set_country_flag = ZAZ_investigation_ongoing1
+			}
+
+			remove_effect = {
+				
+			}
+			ai_will_do = { factor = 1 }
+	}
+
+}
+
+ZAZ_zazu_economics = {
+
+	ZAZ_the_malaise_worsens = {
+	
+
+		icon = GFX_decision_category_infiltration
+		
+		fire_only_once = no
+		days_mission_timeout = 30
+		available = {
+			has_country_flag = ZAZ_econ_stabilize
+		}
+		activation = {
+			NOT = {
+				has_country_flag = ZAZ_econ_stabilize
+			}
+		}
+		visible = {
+			NOT = {
+				has_country_flag = ZAZ_econ_stabilize
+			}
+		}
+		days_re_enable = 1
+		priority = 10
+		cancel_trigger = {
+		}
+		timeout_effect = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake1
+				}
+			}
+			add_to_variable = {ZAZ_mal_facout = -0.02}
+			add_to_variable = {ZAZ_mal_maxeff = -0.02}
+			add_to_variable = {ZAZ_mal_line_effchange = -0.02}
+			add_to_variable = {ZAZ_mal_starteff = -0.02}
+		}
+	}
+	ZAZ_mil_construct_focus = {
+	
+
+		icon = GFX_RAJ_decision_investment_mils_icon
+		
+		cost = 25
+		fire_only_once = no
+		days_remove = 60
+		days_re_enable = 30
+		available = {
+			NOT = {
+				has_decision = ZAZ_civ_construct_focus
+			}
+		}
+		visible = {
+		}
+		modifier = {
+			consumer_goods_factor = 0.05
+			production_speed_arms_factory_factor = 0.3
+			production_speed_industrial_complex_factor = -0.3
+		}	
+	}
+	ZAZ_civ_construct_focus = {
+	
+
+		icon = GFX_RAJ_decision_investment_civs_icon
+		
+		cost = 25
+		fire_only_once = no
+		days_remove = 60
+		days_re_enable = 30
+		
+		available = {
+			NOT = {
+				has_decision = ZAZ_mil_construct_focus
+			}
+		}
+		visible = {
+		}
+		modifier = {
+			consumer_goods_factor = 0.05
+			production_speed_industrial_complex_factor = 0.3
+			production_speed_arms_factory_factor = -0.3
+		}	
+	}
+	ZAZ_new_heavy_industry = {		
+
+		icon = GFX_decision_category_infiltration
+		
+		on_map_mode = map_only
+		
+		cost = 25
+		fire_only_once = yes
+		days_remove = 100
+		state_target = yes
+		available = {
+			NOT = {
+				has_country_flag = ZAZ_heavy_industry_check
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_heavy_indus
+		}
+		target_array = ROOT.owned_states
+		modifier = {
+			consumer_goods_factor = 0.1
+			production_speed_buildings_factor = -0.1
+		}	
+		complete_effect = {
+			set_country_flag = ZAZ_heavy_industry_check
+		}
+		remove_effect = {
+		FROM = {
+			add_extra_state_shared_building_slots  = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			clr_country_flag = ZAZ_heavy_industry_check
+		}
+	}
+	ZAZ_riga_steel_mining_1 = {
+	
+
+		icon = GFX_decision_steel
+		
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		available = {
+			 
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_resourceexcav
+		}
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			add_resource = {
+				type = steel
+				amount = 9
+				state = 808
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+
+
+	ZAZ_riga_oil_drilling_1 = {
+	
+		icon = GFX_decision_oil
+		
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		available = {
+			 
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_resourceexcav
+		}
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			add_resource = {
+				type = oil
+				amount = 5
+				state = 808
+			}
+			add_resource = {
+				type = oil
+				amount = 3
+				state = 1019
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+	ZAZ_riga_rubber_extracting_1 = {
+	
+		icon = GFX_decision_rubber
+		
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		available = {
+			 
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_resourceexcav
+		}
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			add_resource = {
+				type = rubber
+				amount = 6
+				state = 808
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+
+	ZAZ_riga_tungsten_mining_1 = {
+	
+		icon = GFX_decision_tungsten
+		
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		available = {
+			 
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_resourceexcav
+		}
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			add_resource = {
+				type = tungsten
+				amount = 10
+				state = 808
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+
+	ZAZ_riga_aluminum_mining_1 = {
+	
+		icon = GFX_decision_aluminium
+		
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		available = {
+			 
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_resourceexcav
+		}
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			add_resource = {
+				type = aluminium
+				amount = 4
+				state = 1018
+			}
+			add_resource = {
+				type = aluminium
+				amount = 4
+				state = 1017
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+
+	ZAZ_riga_chromium_mining_1 = {
+	
+		icon = GFX_decision_chromium
+		
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		available = {
+			 
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_resourceexcav
+		}
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			add_resource = {
+				type = chromium
+				amount = 7
+				state = 808
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+
+
+	ZAZ_riga_limbazi_railway = {
+	
+		icon = GFX_decision_generic_train
+		
+		cost = 100
+		fire_only_once = yes
+		days_remove = 30
+		available = {
+			has_completed_focus = ZAZ_frontier_projects
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_ROADS_ROADS_ROADS
+		}
+		
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			build_railway = {
+				level = 2
+				build_only_on_allied = no
+				controller_priority = {
+					base = 1
+					modifier = {
+						tag = ZAZ
+						add = 2
+					}
+				}
+				fallback = yes
+				path = { 9340 13378 9240 13382 }
+				start_province = 9340
+				end_province = 13382
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+	ZAZ_riga_aizkraukle_railway = {
+	
+		icon = GFX_decision_generic_train
+		
+		cost = 100
+		fire_only_once = yes
+		days_remove = 30
+		available = {
+			has_completed_focus = ZAZ_frontier_projects
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_ROADS_ROADS_ROADS
+		}
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			build_railway = {
+				level = 2
+				build_only_on_allied = no
+				controller_priority = {
+					base = 1
+					modifier = {
+						tag = ZAZ
+						add = 2
+					}
+				}
+				fallback = yes
+				path = { 9340 13378 13380 13384 13381 }
+				start_province = 9340
+				end_province = 13381
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+	ZAZ_adazi_development = {
+	
+		icon = GFX_RAJ_decision_investment_infra_icon
+		
+		cost = 150
+		fire_only_once = yes
+		days_remove = 50
+		available = {
+			has_completed_focus = ZAZ_frontier_projects
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_dev_projects
+		}
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			1018 = {
+				increase_state_category = yes
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+	ZAZ_ogre_development = {
+	
+		icon = GFX_RAJ_decision_investment_infra_icon
+		
+		cost = 150
+		fire_only_once = yes
+		days_remove = 50
+		available = {
+			has_completed_focus = ZAZ_frontier_projects
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_dev_projects
+		}
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			1017 = {
+				increase_state_category = yes
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+	ZAZ_salisplis_refinery = {
+	
+		icon = GFX_decision_category_generic_prospect_for_resources
+		
+		cost = 100
+		fire_only_once = yes
+		days_remove = 50
+		available = {
+			has_completed_focus = ZAZ_frontier_projects
+			NOT = {
+				has_idea = ZAZ_ongoing_project
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_dev_projects
+		}
+		complete_effect = {
+			add_ideas = ZAZ_ongoing_project
+		}
+		remove_effect = {
+			2019 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+			remove_ideas = ZAZ_ongoing_project
+		}	
+	}
+}
+
+ZAZ_zazu_defense_force = {
+
+	ZAZ_issue_draft = {
+	
+
+		icon = GFX_decision_category_military_operation
+		
+		fire_only_once = no
+		days_remove = 30
+		available = {
+		}
+		custom_cost_trigger = {
+			command_power > 5
+		}
+		custom_cost_text = decision_cost_CP_5
+		visible = {
+		}
+		days_re_enable = 75
+		priority = 10
+		complete_effect = {
+			add_command_power = -5
+		}
+		remove_effect = {
+			add_manpower = 2000
+			add_war_support = -0.02
+			add_stability = -0.02
+		}
+	}
+	ZAZ_overclock_production = {
+	
+
+		icon = GFX_decision_category_NOR_fascist_deploy_prep
+		
+		fire_only_once = no
+		days_remove = 30
+		available = {
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+		}
+		days_re_enable = 75
+		priority = 10
+		complete_effect = {
+			add_command_power = -5
+		}
+		modifier = {
+			consumer_goods_factor = 0.30
+			military_factory_donations = 2
+			production_factory_max_efficiency_factor = 0.15
+		}	
+	}
+	ZAZ_gooberreform_1 = {
+	
+
+		icon = GFX_decision_eng_support_imperialist_coup
+		
+		fire_only_once = yes
+		days_remove = 25
+		available = {
+			has_completed_focus = ZAZ_begin_the_reforms
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+			has_country_flag = ZAZ_goober_plan
+		}
+		complete_effect = {
+			add_command_power = -10
+		}
+		remove_effect = {
+			add_ideas = goober_reform_plan
+			swap_ideas = {
+				remove_idea = zero_army2
+				add_idea = zero_army3
+				}
+			add_doctrine_cost_reduction = {
+	               cost_reduction = 0.25
+	               uses = 2
+	               category = cat_superior_firepower
+                }
+		}
+	}
+	ZAZ_gooberreform_2 = {
+	
+
+		icon = GFX_decision_eng_support_imperialist_coup
+		
+		fire_only_once = yes
+		days_remove = 25
+		available = {
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+			has_country_flag = ZAZ_goober_plan
+			has_idea = goober_reform_plan
+		}
+		complete_effect = {
+			add_command_power = -10
+		}
+		remove_effect = {
+			swap_ideas = {
+				remove_idea = goober_reform_plan
+				add_idea = goober_reform_plan2
+				}
+			swap_ideas = {
+				remove_idea = zero_army3
+				add_idea = zero_army4
+				}
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 2
+				category = artillery
+			}
+		}
+	}
+	ZAZ_gooberreform_3 = {
+	
+
+		icon = GFX_decision_eng_support_imperialist_coup
+		
+		fire_only_once = yes
+		days_remove = 25
+		available = {
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+			has_country_flag = ZAZ_goober_plan
+			has_idea = goober_reform_plan2
+		}
+		complete_effect = {
+			add_command_power = -10
+		}
+		remove_effect = {
+			swap_ideas = {
+				remove_idea = goober_reform_plan2
+				add_idea = goober_reform_plan3
+				}
+			swap_ideas = {
+				remove_idea = zero_army4
+				add_idea = zero_army5
+				}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = infantry_weapons
+			}
+			custom_effect_tooltip = armyunlock_focus_tooltip
+		}
+	}
+	ZAZ_jasperreform_1 = {
+	
+
+		icon = GFX_decision_eng_support_imperialist_coup
+		
+		fire_only_once = yes
+		days_remove = 25
+		available = {
+			has_completed_focus = ZAZ_begin_the_reforms
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+			has_country_flag = ZAZ_jasper_plan
+		}
+		complete_effect = {
+			add_command_power = -10
+		}
+		remove_effect = {
+			add_ideas = brucer_reform_plan
+			swap_ideas = {
+				remove_idea = zero_army2
+				add_idea = zero_army3
+				}
+			add_doctrine_cost_reduction = {
+	               cost_reduction = 0.25
+	               uses = 2
+	               category = cat_mass_assault
+                }
+		}
+	}
+	ZAZ_jasperreform_2 = {
+	
+
+		icon = GFX_decision_category_infiltration
+		
+		fire_only_once = yes
+		days_remove = 25
+		available = {
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+			has_country_flag = ZAZ_jasper_plan
+			has_idea = brucer_reform_plan
+		}
+		complete_effect = {
+			add_command_power = -10
+		}
+		remove_effect = {
+			swap_ideas = {
+				remove_idea = brucer_reform_plan
+				add_idea = brucer_reform_plan2
+				}
+			swap_ideas = {
+				remove_idea = zero_army3
+				add_idea = zero_army4
+				}
+		}
+	}
+	ZAZ_jasperreform_3 = {
+	
+
+		icon = GFX_decision_category_infiltration
+		
+		fire_only_once = yes
+		days_remove = 25
+		available = {
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+			has_country_flag = ZAZ_jasper_plan
+			has_idea = brucer_reform_plan2
+		}
+		complete_effect = {
+			add_command_power = -10
+		}
+		remove_effect = {
+			swap_ideas = {
+				remove_idea = brucer_reform_plan2
+				add_idea = brucer_reform_plan3
+				}
+			swap_ideas = {
+				remove_idea = zero_army4
+				add_idea = zero_army5
+				}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+	}
+	ZAZ_georgereform_1 = {
+	
+
+		icon = GFX_decision_category_infiltration
+		
+		fire_only_once = yes
+		days_remove = 25
+		available = {
+			has_completed_focus = ZAZ_begin_the_reforms
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+			has_country_flag = ZAZ_george_plan
+		}
+		complete_effect = {
+			add_command_power = -10
+		}
+		remove_effect = {
+			add_ideas = george_reform_plan
+			swap_ideas = {
+				remove_idea = zero_army2
+				add_idea = zero_army3
+				}
+			add_doctrine_cost_reduction = {
+	               cost_reduction = 0.25
+	               uses = 2
+	               category = cat_mobile_warfare
+                }
+		}
+	}
+	ZAZ_georgereform_2 = {
+	
+
+		icon = GFX_decision_category_infiltration
+		
+		fire_only_once = yes
+		days_remove = 25
+		available = {
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+			has_country_flag = ZAZ_george_plan
+			has_idea = george_reform_plan
+		}
+		complete_effect = {
+			add_command_power = -10
+		}
+		remove_effect = {
+			swap_ideas = {
+				remove_idea = george_reform_plan
+				add_idea = george_reform_plan2
+				}
+			swap_ideas = {
+				remove_idea = zero_army3
+				add_idea = zero_army4
+				}
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	ZAZ_georgereform_3 = {
+	
+
+		icon = GFX_decision_category_infiltration
+		
+		fire_only_once = yes
+		days_remove = 25
+		available = {
+		}
+		custom_cost_trigger = {
+			command_power > 10
+		}
+		custom_cost_text = decision_cost_CP_10
+		visible = {
+			has_country_flag = ZAZ_george_plan
+			has_idea = george_reform_plan2
+		}
+		complete_effect = {
+			add_command_power = -10
+		}
+		remove_effect = {
+			set_technology = {
+				basic_light_tank = 1
+			}
+division_template = {
+    name = "Zazoonian Armored Corps"
+    is_locked = no
+    division_names_group = LAT_ARM_01
+    priority = 0
+    template_counter = 0
+    regiments = {
+        light_armor = { x = 0 y = 0 }
+        light_armor = { x = 0 y = 1 }
+        light_armor = { x = 1 y = 0 }
+        light_armor = { x = 1 y = 1 }
+    }
+    support = {
+        engineering_company = { x = 0 y = 0 }
+    }
+}
+808 = {
+	create_unit = {
+		division = "name = \"Artie\" division_template = \"Zazoonian Armored Corps\" start_manpower_factor = 1"
+		owner = ZAZ
+		count = 1
+		id = 555
+	}
+}
+			swap_ideas = {
+				remove_idea = george_reform_plan2
+				add_idea = george_reform_plan3
+				}
+			swap_ideas = {
+				remove_idea = zero_army4
+				add_idea = zero_army5
+				}
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = motorized_equipment
+			}
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = cat_mechanized_equipment
+			}
+		}
+	}
+}
+
+ZAZ_pacify_frontier = {
+
+	ZAZ_operations_in_adazi = {
+	
+		icon = GFX_decision_category_infiltration
+		
+		cost = 25
+		fire_only_once = no
+		days_remove = 30
+		available = {
+			divisions_in_state = {
+				size > 2
+				state = 1018
+			}
+		}
+		visible = {
+		}
+		remove_effect = {
+			if = {
+				limit = {
+					1018 = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance5_state_modifier }
+					}
+				}
+				1018 = {
+						remove_dynamic_modifier = { modifier = ZAZ_eastern_resistance5_state_modifier }
+						add_dynamic_modifier = { modifier = ZAZ_eastern_resistance4_state_modifier }
+					}
+			}
+			else_if = {
+				limit = {
+					1018 = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance4_state_modifier }
+					}
+				}
+				1018 = {
+						remove_dynamic_modifier = { modifier = ZAZ_eastern_resistance4_state_modifier }
+						add_dynamic_modifier = { modifier = ZAZ_eastern_resistance3_state_modifier }
+					}
+			}
+			else_if = {
+				limit = {
+					1018 = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance3_state_modifier }
+					}
+				}
+				1018 = {
+						remove_dynamic_modifier = { modifier = ZAZ_eastern_resistance3_state_modifier }
+						add_dynamic_modifier = { modifier = ZAZ_eastern_resistance2_state_modifier }
+					}
+			}
+			else_if = {
+				limit = {
+					1018 = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance2_state_modifier }
+					}
+				}
+				1018 = {
+						remove_dynamic_modifier = { modifier = ZAZ_eastern_resistance2_state_modifier }
+						add_dynamic_modifier = { modifier = ZAZ_eastern_resistance1_state_modifier }
+					}
+			}
+			else_if = {
+				limit = {
+					1018 = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance1_state_modifier }
+					}
+				}
+				1018 = {
+						remove_dynamic_modifier = { modifier = ZAZ_eastern_resistance1_state_modifier }
+					}
+			}
+		}	
+	}
+	ZAZ_operations_in_ogre = {
+	
+		icon = GFX_decision_category_infiltration
+		
+		cost = 25
+		fire_only_once = no
+		days_remove = 30
+		available = {
+		divisions_in_state = {
+				size > 2
+				state = 1017
+			}
+		}
+		visible = {
+		}
+		remove_effect = {
+			if = {
+				limit = {
+					1017 = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance5_state_modifier }
+					}
+				}
+				1017 = {
+						remove_dynamic_modifier = { modifier = ZAZ_eastern_resistance5_state_modifier }
+						add_dynamic_modifier = { modifier = ZAZ_eastern_resistance4_state_modifier }
+					}
+			}
+			else_if = {
+				limit = {
+					1017 = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance4_state_modifier }
+					}
+				}
+				1017 = {
+						remove_dynamic_modifier = { modifier = ZAZ_eastern_resistance4_state_modifier }
+						add_dynamic_modifier = { modifier = ZAZ_eastern_resistance3_state_modifier }
+					}
+			}
+			else_if = {
+				limit = {
+					1017 = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance3_state_modifier }
+					}
+				}
+				1017 = {
+						remove_dynamic_modifier = { modifier = ZAZ_eastern_resistance3_state_modifier }
+						add_dynamic_modifier = { modifier = ZAZ_eastern_resistance2_state_modifier }
+					}
+			}
+			else_if = {
+				limit = {
+					1017 = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance2_state_modifier }
+					}
+				}
+				1017 = {
+						remove_dynamic_modifier = { modifier = ZAZ_eastern_resistance2_state_modifier }
+						add_dynamic_modifier = { modifier = ZAZ_eastern_resistance1_state_modifier }
+					}
+			}
+			else_if = {
+				limit = {
+					1017 = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance1_state_modifier }
+					}
+				}
+				1017 = {
+						remove_dynamic_modifier = { modifier = ZAZ_eastern_resistance1_state_modifier }
+					}
+			}
+		}	
+	}
+	ZAZ_secure_the_frontier = {
+	
+		icon = GFX_decision_category_infiltration
+		
+		cost = 25
+		fire_only_once = no
+		days_remove = 7
+		available = {
+			hidden_trigger = {
+				1018 = {
+					NOT = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance5_state_modifier }
+					}
+					NOT = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance4_state_modifier }
+					}
+					NOT = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance3_state_modifier }
+					}
+					NOT = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance2_state_modifier }
+					}
+					NOT = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance1_state_modifier }
+					}
+				}
+				1017 = {
+					NOT = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance5_state_modifier }
+					}
+					NOT = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance4_state_modifier }
+					}
+					NOT = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance3_state_modifier }
+					}
+					NOT = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance2_state_modifier }
+					}
+					NOT = {
+						has_dynamic_modifier = { modifier = ZAZ_eastern_resistance1_state_modifier }
+					}
+				}
+			}
+		}
+		visible = {
+		}
+		remove_effect = {
+			remove_ideas = eastern_troubles
+		}	
+	}
+}
+
+ZAZ_kleptocracy = {
+
+	ZAZ_bribe_fascists = {
+	
+		icon = GFX_decision_category_infiltration
+		
+		cost = 20
+		fire_only_once = yes
+		days_remove = 10
+		available = {
+			has_completed_focus = ZAZ_subvert_opposition
+		}
+		visible = {
+			has_completed_focus = ZAZ_subvert_opposition
+		}
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = ZAZ_kleptocracy_fake
+				add_idea = ZAZ_kleptocracy_fake_F
+				}
+			hidden_effect = {
+				remove_ideas = ZAZ_kleptocracy_fake_F
+				add_to_variable = {ZAZ_klept_Fdrift = -0.01}
+				add_to_variable = {ZAZ_klept_stability = 0.01}
+			}
+		}	
+	}
+	ZAZ_bribe_communists = {
+	
+		icon = GFX_decision_category_infiltration
+		
+		cost = 20
+		fire_only_once = yes
+		days_remove = 10
+		available = {
+			has_completed_focus = ZAZ_subvert_opposition
+		}
+		visible = {
+			has_completed_focus = ZAZ_subvert_opposition
+		}
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = ZAZ_kleptocracy_fake
+				add_idea = ZAZ_kleptocracy_fake_C
+				}
+			hidden_effect = {
+				remove_ideas = ZAZ_kleptocracy_fake_C
+				add_to_variable = {ZAZ_klept_Cdrift = -0.01}
+				add_to_variable = {ZAZ_klept_stability = 0.01}
+			}
+		}
+	}
+	ZAZ_bribe_democrats = {
+	
+		icon = GFX_decision_category_infiltration
+		
+		cost = 20
+		fire_only_once = yes
+		days_remove = 10
+		available = {
+			has_completed_focus = ZAZ_subvert_opposition
+		}
+		visible = {
+			has_completed_focus = ZAZ_subvert_opposition
+		}
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = ZAZ_kleptocracy_fake
+				add_idea = ZAZ_kleptocracy_fake_D
+				}
+			hidden_effect = {
+				remove_ideas = ZAZ_kleptocracy_fake_D
+				add_to_variable = {ZAZ_klept_Ddrift = -0.01}
+				add_to_variable = {ZAZ_klept_stability = 0.01}
+			}
+		}
+	}
+	ZAZ_favor_from_oligarch = {
+		icon = GFX_decision_category_eng_concessions_to_the_trade_unions
+		cost = 25
+		fire_only_once = yes
+		days_remove = 80
+		available = {
+			has_completed_focus = ZAZ_favor_oligarchs
+		}
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = ZAZ_kleptocracy_fake
+				add_idea = ZAZ_kleptocracy_favor
+			}
+			hidden_effect = {
+				remove_ideas = ZAZ_kleptocracy_favor
+				add_to_variable = {ZAZ_klept_CIVdonation = 1}
+				add_to_variable = {ZAZ_klept_MILdonation = 1}
+				add_to_variable = {ZAZ_klept_buildspeed = 0.1}
+				add_to_variable = {ZAZ_klept_consumergoods = 0.05}
+			}
+		}
+		remove_effect = {
+			swap_ideas = {
+				remove_idea = ZAZ_kleptocracy_favor
+				add_idea = ZAZ_kleptocracy_fake1
+			}
+			hidden_effect = {
+				remove_ideas = ZAZ_kleptocracy_fake1
+				add_to_variable = {ZAZ_klept_CIVdonation = -1}
+				add_to_variable = {ZAZ_klept_MILdonation = -1}
+				add_to_variable = {ZAZ_klept_buildspeed = -0.1}
+				add_to_variable = {ZAZ_klept_consumergoods = -0.04}
+			}
+		}
+	}
+	ZAZ_mexican_riches = {
+		icon = GFX_decision_oil
+		cost = 25
+		days_remove = 80
+		fire_only_once = yes
+		available = {
+			has_completed_focus = ZAZ_reach_out
+		}
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = ZAZ_kleptocracy_fake
+				add_idea = ZAZ_kleptocracy_fake2
+			}
+			hidden_effect = {
+				remove_ideas = ZAZ_kleptocracy_fake2
+				add_to_variable = {ZAZ_klept_oil = 0.075}
+				add_to_variable = {ZAZ_klept_consumergoods = 0.025}
+			}
+		}
+	}
+	ZAZ_chilean_steel = {
+		icon = GFX_decision_steel
+		cost = 25
+		days_remove = 80
+		fire_only_once = yes
+		available = {
+			has_completed_focus = ZAZ_reach_out
+		}
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = ZAZ_kleptocracy_fake
+				add_idea = ZAZ_kleptocracy_fake3
+			}
+			hidden_effect = {
+				remove_ideas = ZAZ_kleptocracy_fake3
+				add_to_variable = {ZAZ_klept_steel = 3}
+				add_to_variable = {ZAZ_klept_tungsten = 3}
+				add_to_variable = {ZAZ_klept_consumergoods = 0.03}
+			}
+		}
+	}
+	ZAZ_malay_exploit = {
+		icon = GFX_decision_category_SOV_merge_designers
+		cost = 25
+		days_remove = 80
+		fire_only_once = yes
+		available = {
+			has_completed_focus = ZAZ_reach_out
+		}
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = ZAZ_kleptocracy_fake
+				add_idea = ZAZ_kleptocracy_fake4
+			}
+			hidden_effect = {
+				remove_ideas = ZAZ_kleptocracy_fake4
+				add_to_variable = {ZAZ_klept_rubber = 4}
+				add_to_variable = {ZAZ_klept_aluminum = 2}
+				add_to_variable = {ZAZ_klept_consumergoods = 0.03}
+			}
+		}
+	}
+	ZAZ_acquire = {
+		icon = GFX_decision_generic_confiscation
+		cost = 25
+		days_remove = 80
+		fire_only_once = yes
+		available = {
+			has_completed_focus = ZAZ_monopoly
+		}
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = ZAZ_kleptocracy_fake
+				add_idea = ZAZ_kleptocracy_fake5
+			}
+			hidden_effect = {
+				remove_ideas = ZAZ_kleptocracy_fake5
+				add_to_variable = {ZAZ_klept_consumergoods = 0.03}
+			}
+		}
+	}
+	ZAZ_monopoly = {
+		icon = GFX_decision_category_power_struggle
+		cost = 25
+		days_remove = 80
+		fire_only_once = yes
+		available = {
+			has_selected = ZAZ_acquire
+		}
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = ZAZ_kleptocracy_fake
+				add_idea = ZAZ_kleptocracy_fake6
+			}
+			hidden_effect = {
+				remove_ideas = ZAZ_kleptocracy_fake6
+				add_to_variable = {ZAZ_klept_tungsten = 2}
+				add_to_variable = {ZAZ_klept_aluminum = 1}
+				add_to_variable = {ZAZ_klept_steel = 1}
+				add_to_variable = {ZAZ_klept_stability = 0.025}
+				add_to_variable = {ZAZ_klept_consumergoods = 0.03}
+			}
+		}
+	}
+}
+
+ZAZ_industrialization_program = {	
+	rejuvenating_cities = {		
+
+		icon = GFX_decision_category_generic_industry	
+		
+		cost = 35
+		days_remove = 100
+		state_target = yes
+		targets = {
+			state = 12
+			state = 810
+			state = 191
+			state = 13
+			state = 811
+			state = 812
+			state = 813
+			state = 809
+			state = 190
+			state = 189
+			state = 814
+			state = 11
+			state = 815
+		}
+		
+		available = {	
+			num_of_civilian_factories_available_for_projects > 2
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			has_completed_focus = ZAZ_baltic_industrialization_program
+			}
+				
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+		remove_effect = {	
+			FROM = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+}
+
+ZAZ_supernova = {
+	fortify_warsaw = {
+		icon = GFX_decision_category_generic_mountain_fortification
+		cost = 20
+		days_remove = 30
+		state_target = yes
+		targets = {
+			state = 10
+		}
+		
+		available = {	
+			num_of_civilian_factories_available_for_projects > 3
+		}
+		
+		fire_only_once = yes
+
+		available = {	
+			has_completed_focus = ZAZ_fortress_warsaw
+			}
+				
+		modifier = {
+			civilian_factory_use = 3
+		}
+		remove_effect = {	
+			10 = { 
+				add_building_construction = {
+					type = bunker
+					level = 4
+					instant_build = yes
+					province = 3544
+					}		
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = 11492
+					}		
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = 9400
+					}		
+				add_building_construction = {
+					type = bunker
+					level = 2
+					province = 467
+					instant_build = yes
+					}
+				}
+			87 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = 9508
+					}		
+				}
+			}
+		}
+	mass_anti_air = {		
+
+		icon = GFX_decision_category_SWI_military_readiness_decisions
+		
+		cost = 25
+		days_remove = 25
+		state_target = yes
+		targets = {
+			state = 90
+			state = 86
+			state = 87
+			state = 98
+			state = 88
+			state = 97
+		}
+		
+		available = {	
+			num_of_civilian_factories_available_for_projects > 1
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			has_completed_focus = ZAZ_preparing_storm
+			}
+				
+		modifier = {
+			civilian_factory_use = 1
+		}
+
+		remove_effect = {	
+			FROM = {
+					add_building_construction = {
+						type = anti_air_building
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+		tunnel_building = {		
+
+		icon = GFX_decision_category_infiltration
+		
+		on_map_mode = map_only
+		
+		cost = 30
+		days_remove = 10
+		state_target = yes
+
+		target_array = ROOT.owned_states
+		
+		available = {	
+			has_completed_focus = ZAZ_no_blitzkrieg
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			has_completed_focus = ZAZ_no_blitzkrieg
+			}
+				
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		cancel_effect = {
+			clr_country_flag = ZAZ_tunnel_flag
+		}
+
+		complete_effect = {
+			set_country_flag = ZAZ_tunnel_flag
+		}
+
+		remove_effect = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = AUS_garrisoned_state_modifier
+				}
+			}
+		}
+			clr_country_flag = ZAZ_tunnel_flag
+		}
+		
+		attack_memel = {		
+
+		icon = GFX_decision_category_ger_military_buildup
+		
+	
+		
+		cost = 10
+		days_remove = 20
+				
+		fire_only_once = yes
+
+		available = {	
+				has_completed_focus = ZAZ_trolling_in_ostpreusen
+			}
+				
+		modifier = {
+			civilian_factory_use = 1
+		}
+
+		remove_effect = { 
+
+		}
+	}
+		attack_konigsberg = {		
+
+		icon = GFX_decision_category_ger_military_buildup
+		
+	
+		
+		cost = 10
+		days_remove = 20
+		
+		fire_only_once = yes
+
+		available = {	
+				has_completed_focus = ZAZ_trolling_in_ostpreusen
+				OR = {
+				controls_state = 188
+				controls_state = 5
+			}
+		}
+				
+		modifier = {
+			civilian_factory_use = 1
+		}
+
+		remove_effect = { 
+
+		}
+	}
+		attack_ermland_masuren = {		
+
+		icon = GFX_decision_category_ger_military_buildup
+		
+	
+		
+		cost = 10
+		days_remove = 20
+		
+		available = {	
+		}
+		
+		fire_only_once = yes
+
+		available = {	
+				has_completed_focus = ZAZ_trolling_in_ostpreusen
+			}
+				
+		modifier = {
+			civilian_factory_use = 1
+		}
+
+		remove_effect = { 
+
+		}
+	}
+
+		greatgermanwar = {		
+
+		icon = GFX_decision_category_hol_war_on_pacifism
+		
+	
+		
+		cost = 0
+		days_remove = 7
+		war_with_on_remove = GER
+		
+		available = {	
+		}
+		
+		fire_only_once = yes
+
+		available = {	
+				has_completed_focus = ZAZ_SUPERNOVA
+				has_decision = fortify_warsaw
+			}
+				
+		modifier = {
+			civilian_factory_use = 1
+		}
+
+		remove_effect = { 
+			declare_war_on = { target = GER 
+			casus_belli = war_goal 
+				}
+			}
+		}
+}
+
+ZAZ_ukraine_rising = {
+
+	ZAZ_infiltrate_soviet_command = {
+	
+	icon = GFX_decision_category_infiltration
+		
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 30
+		days_remove = 20
+		available = {
+		}
+		visible = {
+			NOT = {
+				has_not_completed_focus = ZAZ_new_order
+			}
+		}
+		remove_effect = {
+			SOV = {
+				army_experience = -20
+				navy_experience = -20
+				air_experience = -20
+			}
+			army_experience = 20
+			navy_experience = 20
+			air_experience = 20
+		}	
+	}
+	ZAZ_redirect_grain = {
+	
+	icon = GFX_decision_generic_construction
+		
+		cost = 20
+		fire_only_once = no
+		days_re_enable = 100
+		days_remove = 30
+		available = {
+		}
+		visible = {
+			NOT = {
+				has_not_completed_focus = ZAZ_new_order
+			}
+		}
+		remove_effect = {
+			SOV = {
+				add_timed_idea = {
+					idea = SOV_missing_food
+					days = 100
+				}
+			}
+			add_timed_idea = {
+				idea = ZAZ_extra_food
+				days = 100
+			}
+		}
+	}
+	ZAZ_expand_UIA_activity = {		
+
+		icon = GFX_decision_category_SOV_propaganda
+		
+		cost = 20
+		days_remove = 25
+		state_target = yes
+		on_map_mode = map_only
+		targets = {
+			state = 1022
+			state = 198
+			state = 199
+			state = 201
+			state = 203
+			state = 196
+			state = 193
+			state = 259
+			state = 225
+			state = 226	
+			state = 200
+			state = 221
+			state = 137
+			state = 228
+			state = 227
+			state = 1041
+			state = 1020
+			state = 1021
+		}
+		
+		available = {	
+			has_completed_focus = ZAZ_fund_UIA
+			num_of_civilian_factories_available_for_projects > 3
+			NOT = {
+				has_completed_focus = ZAZ_ukrainian_winter_war
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			NOT = {
+				has_not_completed_focus = ZAZ_ukrainian_winter_war
+			}
+		}
+		cancel_trigger = {
+			has_completed_focus = ZAZ_ukrainian_winter_war
+			}
+			
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		remove_effect = {	
+				FROM = {
+					remove_core_of = SOV
+					start_resistance = yes
+					add_resistance = 30
+					add_resistance_target = 50
+					set_demilitarized_zone = yes
+				}
+			}
+		}
+	ZAZ_expand_belarus_resistance = {		
+
+		icon = GFX_decision_category_SWI_military_readiness_decisions
+		
+		cost = 20
+		days_remove = 20
+		state_target = yes
+		on_map_mode = map_only
+		targets = {
+			state = 194	
+			state = 241
+			state = 204
+			state = 207
+			state = 1024
+			state = 1042
+		}
+		
+		available = {	
+			has_completed_focus = ZAZ_cooperate_belarus
+			num_of_civilian_factories_available_for_projects > 3
+			NOT = {
+				has_not_completed_focus = ZAZ_ukrainian_winter_war
+			}
+		}
+		cancel_trigger = {
+			has_completed_focus = ZAZ_ukrainian_winter_war
+			}
+		
+		fire_only_once = yes
+
+		visible = {	
+			NOT = {
+				has_not_completed_focus = ZAZ_ukrainian_winter_war
+			}
+		}
+				
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		remove_effect = {	
+				FROM = {
+					remove_core_of = SOV
+					start_resistance = yes
+					add_resistance = 30
+					add_resistance_target = 50
+					set_demilitarized_zone = yes
+				}
+			}
+		}
+	ZAZ_arm_UIA = {
+	
+	icon = GFX_decision_category_NOR_fascist_deploy_prep
+		
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 100
+		days_remove = 30
+		available = {
+			has_completed_focus = ZAZ_fund_UIA
+		}
+		visible = {
+		}
+		remove_effect = {
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 500
+				target = UKR
+			}
+			send_equipment = {
+				equipment = artillery_equipment
+				amount = 100
+				target = UKR
+			}
+			send_equipment = {
+				equipment = support_equipment
+				amount = 150
+				target = UKR
+			}
+		}
+	}
+	ZAZ_train_UIA = {
+	
+	icon = GFX_decision_category_military_operation
+		
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 30
+		days_remove = 15
+		available = {
+			has_completed_focus = ZAZ_fund_UIA
+			NOT = {
+				has_completed_focus = ZAZ_new_order
+			}
+		}
+		visible = {
+			NOT = {
+				has_completed_focus = ZAZ_new_order
+			}
+		}
+		remove_effect = {
+			ZAZ_strength_of_UIA	 = yes
+		}
+	}
+	ZAZ_break_ice = {
+		icon = GFX_decision_CHL_carabineros
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 10000
+		}
+		activation  = {
+			has_completed_focus = ZAZ_melting_ice
+		}
+		available = {
+			195 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			208 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			209 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			210 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			263 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			244 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+		}
+		cancel_trigger = {
+			has_war = no
+		}
+		icon = mission_icon	 # For GFX_decision_mission_icon
+		is_good = no
+		days_mission_timeout = 60
+		selectable_mission = no
+		complete_effect  = {
+			swap_ideas = {
+				remove_idea = ZAZ_our_greatest_hour3
+				add_idea = ZAZ_our_greatest_hour4
+				}
+			custom_effect_tooltip = ZAZ_operation_over_tt
+			add_war_support = 0.1
+			remove_ideas = ZAZ_operation_ongoing
+			hidden_effect = {
+			209 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			210 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			208 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			263 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			195 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			244 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			246 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			247 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			264 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			}
+		}
+		timeout_effect = {
+			add_war_support = -0.15
+			add_stability = -0.1
+			remove_ideas = ZAZ_operation_ongoing
+			custom_effect_tooltip = ZAZ_operation_over_tt
+			hidden_effect = {
+			209 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			210 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			208 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			263 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			195 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			244 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			246 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			247 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			264 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			}
+		}
+	}
+	ZAZ_take_black_sea = {
+		icon = GFX_decision_CHL_carabineros
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 10000
+		}
+		activation  = {
+			has_completed_focus = ZAZ_control_black_sea
+		}
+		available = {
+			231 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			826 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			233 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			218 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			137 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			227 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			200 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			196 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			238 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			245 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			197 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			192 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+		}
+		cancel_trigger = {
+			has_war = no
+		}
+		icon = mission_icon	 # For GFX_decision_mission_icon
+		is_good = no
+		days_mission_timeout = 75
+		selectable_mission = no
+		complete_effect  = {
+			swap_ideas = {
+				remove_idea = ZAZ_in_this_together2
+				add_idea = ZAZ_in_this_together3
+				}
+			custom_effect_tooltip = ZAZ_operation_over_tt
+			add_war_support = 0.1
+			remove_ideas = ZAZ_operation_ongoing
+			hidden_effect = {
+			231 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			826 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			233 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			234 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			218 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			137 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			227 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			200 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			196 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			238 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			245 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			197 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			192 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			}
+		}
+		timeout_effect = {
+			add_war_support = -0.15
+			add_stability = -0.1
+			remove_ideas = ZAZ_operation_ongoing
+			custom_effect_tooltip = ZAZ_operation_over_tt
+			hidden_effect = {
+			231 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			826 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			233 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			234 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			218 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			137 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			227 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			200 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			196 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			238 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			245 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			197 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			192 = {
+				remove_dynamic_modifier = { modifier = ZAZ_novgorod_offensive_state_modifier scope = ZAZ } 
+				}
+			}
+		}
+	}		
+	ZAZ_chemical_weapons = {
+	
+		icon = GFX_decision_generic_scorched_earth
+		
+		cost = 100
+		fire_only_once = yes
+		days_remove = 15
+		available = {
+			has_completed_focus = ZAZ_HYPERDEATH
+		}
+		visible = {
+			has_completed_focus = ZAZ_HYPERDEATH
+		}
+		complete_effect = {
+			add_timed_idea = {
+					idea = ZAZ_chemical_weapons_idea
+					days = 100
+				}
+		}	
+	}
+}
+
+ZAZ_economic_indicators = {
+ZAZ_view_poverty = { }
+}

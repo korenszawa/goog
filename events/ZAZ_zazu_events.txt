@@ -1,0 +1,1679 @@
+# events/
+add_namespace = zazu_event
+
+country_event = {
+	id = zazu_event.1
+	title = zazu_event.1.t
+	desc = zazu_event.1.d
+	picture = GFX_report_event_generic_sit_table_discussion
+	is_triggered_only = yes
+	fire_only_once = no
+	option = { name = zazu_event.1.a }
+}
+
+country_event = {
+	id = zazu_event.2
+	title = zazu_event.2.t
+	desc = zazu_event.2.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = no
+	
+	option = {
+		name = "I don't get paid enough for this."
+		}
+}
+
+country_event = {
+	id = zazu_event.3
+	title = zazu_event.3.t
+	desc = zazu_event.3.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = no
+	
+	option = {
+		name = "I think a Communist state, separate from Moscow, should be good."
+		add_popularity = {
+				ideology = communism
+				popularity = 0.15
+			}
+		}
+	option = {
+		name = "I am VERY committed to Social Democracy..."
+		add_popularity = {
+				ideology = democratic
+				popularity = 0.075
+			}
+		add_popularity = {
+				ideology = fascism
+				popularity = 0.01
+			}
+		}
+	option = {
+		name = "A strong nation, a strong leader, a strong people."
+		add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}
+		add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}
+		}
+}
+
+country_event = {
+	id = zazu_event.4
+	title = zazu_event.4.t
+	desc = zazu_event.4.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = no
+	
+	option = {
+		name = "They'll be swiftly and mercilessly crushed. Hail Zazu!"
+		custom_effect_tooltip = frontier_decisions_tt
+		}
+}
+
+country_event = {
+	id = zazu_event.5
+	title = zazu_event.5.t
+	desc = zazu_event.5.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = no
+	
+	option = {
+		name = "Three Year Plan!"
+		add_popularity = {
+				ideology = communism
+				popularity = 0.15
+			}
+		}
+	option = {
+		name = "Lets just go with Market Socialism."
+		add_popularity = {
+				ideology = democratic
+				popularity = 0.1
+			}
+		}
+	option = {
+		name = "We'll create a corporatist economy."
+		add_popularity = {
+				ideology = fascism
+				popularity = 0.10
+			}
+		add_popularity = {
+				ideology = neutrality
+				popularity = 0.10
+			}
+		}
+}
+
+country_event = {
+	id = zazu_event.6
+	title = zazu_event.6.t
+	desc = zazu_event.6.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = no
+
+	option = {
+		name = "George's plan. We'll make our own blitzkrieg!"
+		set_country_flag = ZAZ_george_plan
+		set_country_flag = ZAZ_very_ready
+		mark_focus_tree_layout_dirty = yes
+		}
+	option = {
+		name = "Goober's plan. An elite force will destroy the enemy!"
+		set_country_flag = ZAZ_goober_plan
+		set_country_flag = ZAZ_very_ready
+		mark_focus_tree_layout_dirty = yes
+		}
+	option = {
+		name = "Jasper's plan. Mobilize the masses!"
+		set_country_flag = ZAZ_jasper_plan
+		set_country_flag = ZAZ_very_ready
+		mark_focus_tree_layout_dirty = yes
+		}
+}
+
+country_event = {
+	id = zazu_event.8
+	title = zazu_event.8.t
+	desc = zazu_event.8.d
+	picture = GFX_report_event_election_vote
+	
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = no
+	
+	option = {
+		name = "Endorse the Communist protestors."
+			add_popularity = {
+				ideology = communism
+				popularity = 0.2
+			}	
+		}
+	option = {
+		name = "Endorse the Socialist protestors."
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.2
+			}	
+		}
+	option = {
+		name = "Maintain a heavy police presence to watch the protestors."
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.2
+			}	
+		}
+	option = {
+		name = "Crush them."
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.2
+			}
+			add_stability = -0.05
+			add_manpower = -1592
+		}
+}
+
+country_event = {
+	id = zazu_event.9
+	title = zazu_event.9.t
+	desc = zazu_event.9.d
+	picture = GFX_report_event_military_planning
+	
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = no
+	
+	option = {
+		name = "Prepare the army and mobilize the economy."
+		custom_effect_tooltip = new_focus_tooltip
+		add_ideas = war_economy
+		add_ideas = extensive_conscription
+		set_country_flag = ZAZ_latvia_warplans
+		}
+}
+
+country_event = {
+	id = zazu_event.15
+	title = zazu_event.15.t
+	desc = zazu_event.15.d
+	picture = GFX_report_event_gre_allied_diplomacy
+	
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Yuo vvill jqin Zazu"
+		ZAZ = {
+			country_event = { id = zazu_event.16 }
+			}
+		}
+}
+
+country_event = {
+	id = zazu_event.16
+	title = zazu_event.16.t
+	desc = zazu_event.16.d
+	picture = GFX_report_event_gre_allied_diplomacy
+	
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Yuo vvill jqin Zazu"
+		ZAZ = {
+			annex_country = {
+				target = LIT
+				transfer_troops = yes
+			}
+		}
+	}
+}
+
+country_event = {
+    id = zazu_event.20
+    title = zazu_event.20.t
+    desc = zazu_event.20.d
+    picture = GFX_report_event_finnish_soldiers_snow
+    
+    is_triggered_only = yes
+    
+    mean_time_to_happen = {
+        days = 0
+    }
+    
+    fire_only_once = yes
+    
+    option = {
+        name = zazu_event.20.a
+        
+        ZAZ = {
+            declare_war_on = { 
+                target = SOV 
+                type = annex_everything 
+            }
+            division_template = {
+                name = "Zazuan Infantry Corps"
+                division_names_group = LAT_INF_01
+                force_allow_recruiting = yes
+                regiments = {
+                    infantry = { x = 0 y = 0 }
+                    infantry = { x = 0 y = 1 }
+                    infantry = { x = 0 y = 2 }
+                    infantry = { x = 1 y = 0 }
+                    infantry = { x = 1 y = 1 }
+                    infantry = { x = 1 y = 2 }
+                    infantry = { x = 2 y = 0 }
+                    artillery = { x = 2 y = 1 }
+                }
+                support = {
+                    artillery = { x = 0 y = 0 }
+                }
+            }
+        }
+        
+        complete_national_focus = ZAZ_our_time
+        
+        hidden_effect = {
+            SOV = {
+                add_timed_idea = {
+                    idea = SOV_the_rapture
+                    days = 100
+                }
+                add_ideas = UKR_to_the_last
+            }
+            
+            ZAZ = {
+                set_state_controller = 784
+                set_state_owner = 784
+            }
+            
+            784 = {
+                add_core_of = ZAZ
+            }
+            
+            UKR = {
+                set_state_owner = 192
+                set_state_controller = 192
+                set_state_owner = 197
+                set_state_controller = 197
+                add_ideas = UKR_to_the_last
+                declare_war_on = { 
+                    target = SOV 
+                    type = annex_everything 
+                }
+                division_template = {
+                    name = "Insurgent Army"
+                    division_names_group = UKR_INF_01
+                    force_allow_recruiting = yes
+                    regiments = {
+                        infantry = { x = 0 y = 0 }
+                        infantry = { x = 0 y = 1 }
+                        infantry = { x = 0 y = 2 }
+                        infantry = { x = 1 y = 0 }
+                        infantry = { x = 1 y = 1 }
+                        infantry = { x = 1 y = 2 }
+                        infantry = { x = 2 y = 0 }
+                        artillery = { x = 2 y = 1 }
+                    }
+                    support = {
+                        artillery = { x = 0 y = 0 }
+                    }
+                }
+            }
+            
+            192 = {
+                create_unit = {
+                    division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                    owner = UKR
+                    count = 7
+                }
+            }
+            
+            197 = {
+                create_unit = {
+                    division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                    owner = UKR
+                    count = 7
+                }
+            }
+            
+            BLR = {
+                division_template = {
+                    name = "Liberation Army"
+                    division_names_group = BLR_INF_01
+                    force_allow_recruiting = yes
+                    regiments = {
+                        infantry = { x = 0 y = 0 }
+                        infantry = { x = 0 y = 1 }
+                        infantry = { x = 0 y = 2 }
+                        infantry = { x = 1 y = 0 }
+                        infantry = { x = 1 y = 1 }
+                        infantry = { x = 1 y = 2 }
+                        infantry = { x = 2 y = 1 }
+                        artillery = { x = 2 y = 2 }
+                    }
+                    support = {
+                        artillery = { x = 0 y = 0 }
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    834 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 834
+                    set_state_controller = 834
+                }
+                834 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    196 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 196
+                    set_state_controller = 196
+                }
+                196 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    226 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 226
+                    set_state_controller = 226
+                }
+                226 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    203 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 203
+                    set_state_controller = 203
+                }
+                203 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    198 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 198
+                    set_state_controller = 198
+                }
+                198 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    199 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 199
+                    set_state_controller = 199
+                }
+                199 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    201 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 201
+                    set_state_controller = 201
+                }
+                201 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    93 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 93
+                    set_state_controller = 93
+                }
+                93 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    91 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 91
+                    set_state_controller = 91
+                }
+                91 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    89 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 89
+                    set_state_controller = 89
+                }
+                89 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    200 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 200
+                    set_state_controller = 200
+                }
+                200 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    137 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 137
+                    set_state_controller = 137
+                }
+                137 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    227 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 227
+                    set_state_controller = 227
+                }
+                227 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    228 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 228
+                    set_state_controller = 228
+                }
+                228 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    221 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 221
+                    set_state_controller = 221
+                }
+                221 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    259 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 259
+                    set_state_controller = 259
+                }
+                259 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    202 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 202
+                    set_state_controller = 202
+                }
+                202 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    193 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 193
+                    set_state_controller = 193
+                }
+                193 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    225 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                UKR = {
+                    set_state_owner = 225
+                    set_state_controller = 225
+                }
+                225 = {
+                    create_unit = {
+                        division = "division_template = \"Insurgent Army\" start_experience_factor = 0.75 start_equipment_factor = 0.9"
+                        owner = UKR
+                        count = 4
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    206 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 206
+                    set_state_controller = 206
+                }
+                206 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    207 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 207
+                    set_state_controller = 207
+                }
+                207 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    204 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 204
+                    set_state_controller = 204
+                }
+                204 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    241 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 241
+                    set_state_controller = 241
+                }
+                241 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    194 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 194
+                    set_state_controller = 194
+                }
+                194 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    94 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 94
+                    set_state_controller = 94
+                }
+                94 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    95 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 95
+                    set_state_controller = 95
+                }
+                95 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            if = {
+                limit = {
+                    96 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 96
+                    set_state_controller = 96
+                }
+                96 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    97 = {
+                        is_owned_by = SOV
+                        NOT = { is_core_of = SOV }
+                    }
+                }
+                BLR = {
+                    set_state_owner = 97
+                    set_state_controller = 97
+                }
+                97 = {
+                    create_unit = {
+                        division = "name = \"Infantry Division\" division_template = \"Liberation Army\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                        allow_spawning_on_enemy_provs = yes
+                        owner = BLR
+                        count = 3
+                    }
+                }
+            }
+            
+            BLR = {
+                declare_war_on = { 
+                    target = SOV 
+                    type = annex_everything 
+                }
+                add_ideas = UKR_for_freedom2
+                add_ideas = UKR_to_the_last
+            }
+            
+            ZAZ = {
+                puppet = {
+                    target = BLR
+                    end_wars = no
+                }
+            }
+            set_autonomy = {
+                target = BLR
+                autonomous_state = autonomy_dominion
+                end_wars = no
+                end_civil_wars = no
+            }
+            
+            ZAZ = {
+                puppet = {
+                    target = UKR
+                    end_wars = no
+                }
+            }
+            set_autonomy = {
+                target = UKR
+                autonomous_state = autonomy_dominion
+                end_wars = no
+                end_civil_wars = no
+            }
+            
+            delete_unit = {
+                state = 219
+                disband = no
+            }
+            
+            191 = {
+                create_unit = {
+                    division = "name = \"Infantry Division\" division_template = \"Zazuan Infantry Corps\" start_experience_factor = 0.4 start_equipment_factor = 1"
+                    allow_spawning_on_enemy_provs = yes
+                    owner = ZAZ
+                    count = 11
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+	id = zazu_event.21
+	title = zazu_event.21.t
+	desc = zazu_event.21.d
+	picture = GFX_report_event_finnish_soldiers_snow
+	
+	trigger = {
+		tag = SOV
+		surrender_progress > 0.69
+		NOT = {
+			controls_state = 195
+			controls_state = 219
+			controls_state = 217
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	fire_only_once = yes
+    
+	option = {
+        name = "She decided to cower in fear, fading away in the hurricane of ash."
+		custom_effect_tooltip = "You will continue playing as Zazu when the war ends."
+		ZAZ_zazukraine_initiate = yes
+	}
+}
+
+news_event = {
+	id = zazu_event.22
+	title = zazu_event.22.t
+	desc = zazu_event.22.d
+	picture = GFX_news_event_generic_focus_chaco_war
+	
+	major = yes
+	
+	is_triggered_only = yes
+	option = {
+		name = "The Soviet Empire further erodes."
+	}
+}
+
+country_event = {
+	id = zazu_event.23
+	title = zazu_event.23.t
+	desc = zazu_event.23.d
+	picture = GFX_report_event_finnish_soldiers_snow
+	
+	trigger = {
+		NOT = {
+			country_exists = SOV
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Out of the ashes..."
+		custom_effect_tooltip = ZAZ_end_for_now_tt
+		ZAZ = {
+			create_faction = "Zazuan Empire"
+		}
+	}
+}
+
+country_event = {
+	id = zazu_event.24
+	title = zazu_event.24.t
+	desc = zazu_event.24.d
+	picture = GFX_report_event_french_tanks
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Actually, I haven't seen Jasper today. Or yesterday."
+	}
+}
+
+country_event = {
+	id = zazu_event.25
+	title = zazu_event.25.t
+	desc = zazu_event.25.d
+	picture = GFX_report_event_ger_civil_war
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Arrest these bastards! I'll deal with them later."
+		effect_tooltip = {
+			retire_character = ZAZ_brucer
+			retire_character = ZAZ_lily
+			retire_character = ZAZ_soggy
+		}
+		add_stability = -0.2
+			hidden_effect = {
+				country_event = {
+					id = zazu_event.26
+					days = 30
+				}
+		set_nationality = {
+			target_country = YAK
+			character = ZAZ_brucer
+		}
+		set_nationality = {
+			target_country = YAK
+			character = ZAZ_lily
+		}
+		set_nationality = {
+			target_country = YAK
+			character = ZAZ_soggy
+		}
+			}
+	}
+}
+
+country_event = {
+	id = zazu_event.26
+	title = zazu_event.26.t
+	desc = zazu_event.26.d
+	picture = GFX_report_event_generic_train
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "You three will be exiled to Yakutia for the rest of your days."
+		hidden_effect = {
+			YAK = {
+				load_focus_tree = jasper_focus
+				set_politics = {
+					ruling_party = fascism
+					}
+					add_country_leader_role = {
+						character = YAK_jasper
+						promote_leader = yes
+							country_leader = {
+								expire = "1965.1.1"
+								ideology = fascism
+								traits = {
+									indomitable_perseverance
+									great_survivor
+									empire_builder
+								}
+							}
+					}
+				
+            set_party_name = { 
+                ideology = fascism
+                long_name = "Eurasian Supremacist Party"
+                name = Eurasianists
+                }
+			}
+		}
+	}
+	option = {
+		name = "You three will be exiled to Yakutia for the rest of your days. (Play as Yakutia)"
+		YAK = {
+			change_tag_from = ZAZ
+		}
+		hidden_effect = {
+			YAK = {
+				load_focus_tree = jasper_focus
+				set_politics = {
+					ruling_party = fascism
+					}
+				set_popularities = {
+					democratic = 1
+					neutrality = 2
+					fascism = 80
+					communism = 17
+				}
+				promote_character = { 
+					character = YAK_jasper
+					ideology = supremacism
+					}
+				}
+            set_party_name = { 
+                ideology = fascism
+                long_name = "Eurasian Supremacist Party"
+                name = Eurasianists
+               }
+			}
+		}
+	}
+
+country_event = {
+	id = zazu_event.27
+	title = zazu_event.27.t
+	desc = zazu_event.27.d
+	picture = GFX_report_event_french_tanks
+	
+	is_triggered_only = yes
+	
+	option = {
+		
+	}
+}
+
+country_event = {
+	id = zazu_event.32
+	title = zazu_event.32.t
+	desc = zazu_event.32.d
+	picture = GFX_report_event_french_tanks
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Everything will be fine."
+	}
+}
+
+country_event = {
+	id = zazu_event.33
+	title = zazu_event.33.t
+	desc = zazu_event.33.d
+	picture = GFX_report_event_ZAZ_new_rvzzia
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Land of traitors..."
+		ZAZ = {
+			add_ideas = ZAZ_novorossiya
+		}
+		228 = {
+			add_core_of = NOV
+			add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier  } 
+		}
+		227 = {
+			add_core_of = NOV
+			add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier  } 
+		}
+		200 = {
+			add_claim_by = NOV
+			add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier  } 
+		}
+		196 = {
+			add_claim_by = NOV
+			add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier  } 
+		}
+		custom_effect_tooltip = novorossiya_tt
+	}
+}
+
+country_event = {
+	id = zazu_event.100
+	title = zazu_event.100.t
+	desc = zazu_event.100.d
+	picture = GFX_report_event_ZAZ_new_rvzzia
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "We can't miss out on this opportunity."
+		custom_effect_tooltip = poortvormer_decisions_tt
+		hidden_effect = {
+			
+		}
+	}
+}
+
+country_event = {
+	id = zazu_event.101
+	title = zazu_event.101.t
+	desc = zazu_event.101.d
+	picture = GFX_report_event_ZAZ_new_rvzzia
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Forwards!"
+		custom_effect_tooltip = reality_decisions_tt
+		hidden_effect = {
+			
+		}
+	}
+}
+
+country_event = {
+	id = zazu_event.200
+	title = zazu_event.200.t
+	desc = zazu_event.200.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Towards an organic state!"
+		add_political_power = 50
+		add_stability = -0.2
+		1019 = {
+			add_dynamic_modifier = { modifier = ZAZ_revolutionary_riots_state_modifier }
+		}
+		add_ideas = ZAZ_revolutionary_resistance
+		add_ideas = ZAZ_organic_transformation
+		custom_effect_tooltip = revwatch_decisions_tt
+		set_country_flag = ZAZ_dissent_active
+		set_variable = { ZAZ_dissent_value = 0 }
+		set_variable = { ZAZ_dissent_penalty = 0 }
+        add_dynamic_modifier = { modifier = ZAZ_political_dissent_modifier  }
+		
+	}
+}
+
+country_event = {
+	id = zazu_event.201
+	title = zazu_event.201.t
+	desc = zazu_event.201.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Towards an organic state!"
+	}
+}
+
+country_event = {
+	id = zazu_event.202
+	title = zazu_event.202.t
+	desc = zazu_event.202.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Towards an organic state!"
+	}
+}
+
+country_event = {
+	id = zazu_event.203
+	title = zazu_event.203.t
+	desc = zazu_event.203.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Towards an organic state!"
+		add_manpower = 1000
+	}
+}
+
+country_event = {
+	id = zazu_event.204
+	title = zazu_event.204.t
+	desc = zazu_event.204.d
+	picture = report_event_nra_march
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Into the Abyss..."
+		set_cosmetic_tag = ZAZ_RIG_republic
+		add_stability = -0.2
+		add_war_support = -0.2
+		swap_ideas = {
+			remove_idea = ZAZ_revolutionary_resistance
+			add_idea = RIG_revolutionary_instability
+		}
+		add_ideas = RIG_united_front
+		add_ideas = RIG_dilapidated_institutions
+		custom_effect_tooltip = new_decisions_tooltip
+		custom_effect_tooltip = new_focus_tooltip	
+	}
+}
+
+country_event = {
+	id = zazu_event.222
+	title = zazu_event.222.t
+	desc = zazu_event.222.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "We will find them."
+	}
+}
+
+country_event = {
+	id = zazu_event.223
+	title = zazu_event.223.t
+	desc = zazu_event.223.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "They asked her questions until they arrived at Riga."
+	}
+}
+
+country_event = {
+	id = zazu_event.224
+	title = zazu_event.224.t
+	desc = zazu_event.224.d
+	picture = GFX_report_event_hol_cabinet_gerbrandy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Time to begin emptying those prisons!"
+	}
+}
+
+country_event = {
+	id = zazu_event.10000
+	title = zazu_event.10000.t
+	desc = zazu_event.10000.d
+	picture = GFX_report_event_election_vote
+	
+	is_triggered_only = yes
+		
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = no
+	
+	option = {
+		name = "And thus, Riga is reborn."
+		if = {
+			limit = {
+				ZAZ = {
+					fascism > 0.5
+				}
+			}
+				custom_effect_tooltip = ZAZ_fascist_wins_tt
+				set_politics = {
+					ruling_party = fascism
+					elections_allowed = no
+					name = NR
+					long_name = "National Rally"
+				}
+				set_party_name = {
+					ideology = communism
+					long_name = "Rigan Revolutionary Front - Radicals"
+					name = "RRF-R"
+				}
+				set_party_name = {
+					ideology = democratic
+					long_name = "Rigan Revolutionary Front - Moderates"
+					name = "RRF-M"
+				}
+				set_party_name = {
+					ideology = neutrality
+					long_name = "United Riga"
+					name = "UR"
+				}
+				complete_national_focus = ZAZ_thunder_crosses_over_riga
+				set_country_flag = ZAZ_chvddie_save_evrasia
+				mark_focus_tree_layout_dirty = yes
+			}
+			else_if = {
+			limit = {
+				ZAZ = {
+					communism > 0.5
+				}
+			}
+				custom_effect_tooltip = ZAZ_commie_wins_tt
+				set_politics = {
+					ruling_party = communism
+					elections_allowed = no
+					name = RCP
+					long_name = "Riga Communist Party"
+					}
+				set_country_flag = ZAZ_commie_rev
+				mark_focus_tree_layout_dirty = yes
+				complete_national_focus = ZAZ_the_rigan_revolution
+				set_cosmetic_tag = ZAZ_SOCIALIST
+			}
+			else_if = {
+			limit = {
+				ZAZ = {
+					democratic > 0.5
+				}
+			}
+				custom_effect_tooltip = ZAZ_demsoc_tt
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = no
+					name = PPP
+					long_name = "Party for Progress and Prosperity"
+					}
+					set_cosmetic_tag = ZAZ_REPUBLIC_democratic
+					set_country_flag = ZAZ_wholesum_democracy
+					mark_focus_tree_layout_dirty = yes
+					complete_national_focus = ZAZ_roses
+			}
+			else_if = {
+			limit = {
+				ZAZ = {
+					neutrality > 0.5
+				}
+			}
+				custom_effect_tooltip = ZAZ_auth_wins_tt
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+					name = UR
+					long_name = "United Riga"
+					}
+				set_country_flag = ZAZ_oligarchz
+				mark_focus_tree_layout_dirty = yes
+				complete_national_focus = ZAZ_the_national_revolution
+				#set_cosmetic_tag = ZAZ_POPULIST
+				}
+			else = {
+				custom_effect_tooltip = ZAZ_epic_fail_tt
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+					name = UR
+					long_name = "United Riga"
+					}
+				set_country_flag = ZAZ_oligarchz
+				mark_focus_tree_layout_dirty = yes
+				complete_national_focus = ZAZ_the_strongman					
+		add_popularity = {
+				ideology = neutrality
+				popularity = 0.15
+			}
+				}
+		}
+}
+
+country_event = {
+	id = zazu_event.511
+	title = zazu_event.511.t
+	desc = zazu_event.511.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Daugavpils time"
+		ai_chance = {
+			base = 1
+		}
+		country_event = {
+			id = zazu_event.512
+			hours = 12
+			days = 19
+		}
+add_equipment_to_stockpile = {
+    type = infantry_equipment
+    amount = 1000
+    producer = GER
+}
+	}
+}
+
+country_event = {
+	id = zazu_event.512
+	title = zazu_event.512.t
+	desc = zazu_event.512.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Daugavpils time 2"
+		news_event = news.1100
+		ai_chance = {
+			base = 1
+		}
+		add_timed_idea = {
+			idea = LAT_daugavaincursion
+			days = 70
+		}
+		ZAZ = {
+		country_event = {
+			id = zazu_event.514
+			}			
+		}	
+		start_border_war = {
+			change_state_after_war = no
+			attacker = {
+				state = 809
+				num_provinces = 1
+				on_win = news.1102
+				on_cancel = japan_border_conflict.4
+				modifier = 0.1
+				dig_in_factor = 0
+				terrain_factor = 0
+			}	
+			defender = {
+				state = 1050
+				num_provinces = 1
+				on_win = news.1101
+				on_lose = news.1102
+				on_cancel = japan_border_conflict.4
+				}
+			}		
+		ZAZ = {
+		
+		}
+	}
+}
+
+country_event = {
+	id = zazu_event.513
+	title = zazu_event.513.t
+	desc = zazu_event.513.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "Peenar"
+		LPR = {
+		declare_war_on = {
+			target = LAT
+			type = annex_everything
+			}
+		}			
+		news_event = news.1103
+	}
+}
+
+country_event = {
+	id = zazu_event.514
+	title = zazu_event.514.t
+	desc = zazu_event.514.d
+	picture = GFX_report_event_tanks_vietnam
+
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	option = {
+		name = "t"
+		custom_effect_tooltip = new_focus_tooltip			
+		set_country_flag = ZAZ_latvia_warplans
+		mark_focus_tree_layout_dirty = yes
+	}
+}

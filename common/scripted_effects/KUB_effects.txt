@@ -1,0 +1,176 @@
+# common/scripted_effects/
+
+KUB_united_opposition_decays = {
+	KUB = {
+		if = {
+			limit = { has_idea = KUB_united_opposition }
+			swap_ideas = { remove_idea = KUB_united_opposition add_idea = KUB_united_opposition1 }
+		}
+		else_if = {
+			limit = { has_idea = KUB_united_opposition1 }
+			swap_ideas = { remove_idea = KUB_united_opposition1 add_idea = KUB_united_opposition2 }
+		}
+		else_if = {
+			limit = { has_idea = KUB_united_opposition2 }
+			swap_ideas = { remove_idea = KUB_united_opposition2 add_idea = KUB_united_opposition3 }
+		}
+		else_if = {
+			limit = { has_idea = KUB_united_opposition3 }
+			swap_ideas = { remove_idea = KUB_united_opposition3 add_idea = KUB_united_opposition4 }
+		}
+		else_if = {
+			limit = { has_idea = KUB_united_opposition4 }
+			swap_ideas = { remove_idea = KUB_united_opposition4 add_idea = KUB_united_opposition5 }
+		}
+		else_if = {
+			limit = { has_idea = KUB_united_opposition5 }
+			swap_ideas = { remove_idea = KUB_united_opposition5 }
+		}
+	}
+}
+
+KUB_econrecovery = {
+if = {
+    limit = { has_idea = KUB_economic_integration }
+    swap_ideas = {
+        remove_idea = KUB_economic_integration
+        add_idea = KUB_economic_integration1
+    }
+}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration1 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration1
+			add_idea = KUB_economic_integration2
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration2 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration2
+			add_idea = KUB_economic_integration3
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration3 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration3
+			add_idea = KUB_economic_integration4
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration4 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration4
+			add_idea = KUB_economic_integration5
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration5 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration5
+			add_idea = KUB_economic_integration6
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration6 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration6
+			add_idea = KUB_economic_integration7
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration7 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration7
+			add_idea = KUB_economic_integration8
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration8 }
+		swap_ideas = {
+			remove_idea = KUB_economic_integration8
+			add_idea = KUB_economic_integration9
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_economic_integration9 }
+		remove_ideas = KUB_economic_integration9
+	}
+}
+
+KUB_politicalrecovery = {
+if = {
+    limit = { has_idea = KUB_extended_administration }
+    swap_ideas = {
+        remove_idea = KUB_extended_administration
+        add_idea = KUB_extended_administration1
+    }
+}
+	else_if = {
+		limit = { has_idea = KUB_extended_administration1 }
+		swap_ideas = {
+			remove_idea = KUB_extended_administration1
+			add_idea = KUB_extended_administration2
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_extended_administration2 }
+		swap_ideas = {
+			remove_idea = KUB_extended_administration2
+			add_idea = KUB_extended_administration3
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_extended_administration3 }
+		swap_ideas = {
+			remove_idea = KUB_extended_administration3
+			add_idea = KUB_extended_administration4
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_extended_administration4 }
+		swap_ideas = {
+			remove_idea = KUB_extended_administration4
+			add_idea = KUB_extended_administration5
+		}
+	}
+	else_if = {
+		limit = { has_idea = KUB_extended_administration5 }
+		remove_ideas = KUB_extended_administration5
+	}
+}
+
+KUB_apply_economy_stage = {
+    remove_ideas = {
+        KUB_economy_booming
+        KUB_economy_up
+        KUB_economy_well
+        KUB_economy_down
+        KUB_economy_poverty
+    }
+    if = { limit = { check_variable = { KUB_economy_stage = 5 } } add_ideas = KUB_economy_booming }
+    if = { limit = { check_variable = { KUB_economy_stage = 4 } } add_ideas = KUB_economy_up }
+    if = { limit = { check_variable = { KUB_economy_stage = 3 } } add_ideas = KUB_economy_well }
+    if = { limit = { check_variable = { KUB_economy_stage = 2 } } add_ideas = KUB_economy_down }
+    if = { limit = { check_variable = { KUB_economy_stage = 1 } } add_ideas = KUB_economy_poverty }
+}
+
+KUB_normalize_popularities = {
+    set_variable = { KUB_pop_sum = KUB_pop_socialist }
+    add_to_variable = { KUB_pop_sum = KUB_pop_united_dem }
+    add_to_variable = { KUB_pop_sum = KUB_pop_peoples_freedom }
+    add_to_variable = { KUB_pop_sum = KUB_pop_lineitsy }
+    add_to_variable = { KUB_pop_sum = KUB_pop_our_homeland }
+	
+    divide_variable = { KUB_pop_socialist = KUB_pop_sum }
+    multiply_variable = { KUB_pop_socialist = 100 }
+    divide_variable = { KUB_pop_united_dem = KUB_pop_sum }
+    multiply_variable = { KUB_pop_united_dem = 100 }
+    divide_variable = { KUB_pop_peoples_freedom = KUB_pop_sum }
+    multiply_variable = { KUB_pop_peoples_freedom = 100 }
+    divide_variable = { KUB_pop_lineitsy = KUB_pop_sum }
+    multiply_variable = { KUB_pop_lineitsy = 100 }
+    divide_variable = { KUB_pop_our_homeland = KUB_pop_sum }
+    multiply_variable = { KUB_pop_our_homeland = 100 }
+}

@@ -1,0 +1,93 @@
+# common/scripted_localisation/
+# Every Jasper scripted localisation, grouped by system.
+
+#################################################################
+#  JASPER: THE LONG THAW
+#################################################################
+
+defined_text = {
+	name = GetYakEcoName
+	text = { trigger = { check_variable = { YAK_eco_level = 0 } } localization_key = YAK_eco_name_0 }
+	text = { trigger = { check_variable = { YAK_eco_level = 1 } } localization_key = YAK_eco_name_1 }
+	text = { trigger = { check_variable = { YAK_eco_level = 2 } } localization_key = YAK_eco_name_2 }
+	text = { trigger = { check_variable = { YAK_eco_level = 3 } } localization_key = YAK_eco_name_3 }
+	text = { trigger = { check_variable = { YAK_eco_level = 4 } } localization_key = YAK_eco_name_4 }
+	text = { trigger = { check_variable = { YAK_eco_level = 5 } } localization_key = YAK_eco_name_5 }
+	text = { localization_key = YAK_eco_name_0 }
+}
+
+defined_text = {
+	name = GetYakMilName
+	text = { trigger = { check_variable = { YAK_mil_level = 0 } } localization_key = YAK_mil_name_0 }
+	text = { trigger = { check_variable = { YAK_mil_level = 1 } } localization_key = YAK_mil_name_1 }
+	text = { trigger = { check_variable = { YAK_mil_level = 2 } } localization_key = YAK_mil_name_2 }
+	text = { trigger = { check_variable = { YAK_mil_level = 3 } } localization_key = YAK_mil_name_3 }
+	text = { trigger = { check_variable = { YAK_mil_level = 4 } } localization_key = YAK_mil_name_4 }
+	text = { trigger = { check_variable = { YAK_mil_level = 5 } } localization_key = YAK_mil_name_5 }
+	text = { localization_key = YAK_mil_name_0 }
+}
+
+defined_text = {
+	name = GetYakEcoNext
+	text = { trigger = { check_variable = { YAK_eco_points < 10 } } localization_key = YAK_next_10_txt }
+	text = { trigger = { check_variable = { YAK_eco_points < 20 } } localization_key = YAK_next_20_txt }
+	text = { trigger = { check_variable = { YAK_eco_points < 30 } } localization_key = YAK_next_30_txt }
+	text = { trigger = { check_variable = { YAK_eco_points < 40 } } localization_key = YAK_next_40_txt }
+	text = { trigger = { check_variable = { YAK_eco_points < 50 } } localization_key = YAK_next_50_txt }
+	text = { localization_key = YAK_next_max_txt }
+}
+
+defined_text = {
+	name = GetYakMilNext
+	text = { trigger = { check_variable = { YAK_mil_points < 10 } } localization_key = YAK_next_10_txt }
+	text = { trigger = { check_variable = { YAK_mil_points < 20 } } localization_key = YAK_next_20_txt }
+	text = { trigger = { check_variable = { YAK_mil_points < 30 } } localization_key = YAK_next_30_txt }
+	text = { trigger = { check_variable = { YAK_mil_points < 40 } } localization_key = YAK_next_40_txt }
+	text = { trigger = { check_variable = { YAK_mil_points < 50 } } localization_key = YAK_next_50_txt }
+	text = { localization_key = YAK_next_max_txt }
+}
+
+
+#################################################################
+#  EURASIANIST JASPER: PASSIONARITY
+#################################################################
+
+defined_text = {
+	name = GetYakPasPhase
+	text = { trigger = { check_variable = { YAK_pas_phase = 1 } } localization_key = YAK_pas_phase_name_1 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 2 } } localization_key = YAK_pas_phase_name_2 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 3 } } localization_key = YAK_pas_phase_name_3 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 4 } } localization_key = YAK_pas_phase_name_4 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 5 } } localization_key = YAK_pas_phase_name_5 }
+	text = { localization_key = YAK_pas_phase_name_2 }
+}
+
+defined_text = {
+	name = GetYakPasPhaseDesc
+	text = { trigger = { check_variable = { YAK_pas_phase = 1 } } localization_key = YAK_pas_phase_desc_1 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 2 } } localization_key = YAK_pas_phase_desc_2 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 3 } } localization_key = YAK_pas_phase_desc_3 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 4 } } localization_key = YAK_pas_phase_desc_4 }
+	text = { trigger = { check_variable = { YAK_pas_phase = 5 } } localization_key = YAK_pas_phase_desc_5 }
+	text = { localization_key = YAK_pas_phase_desc_2 }
+}
+
+defined_text = {
+	name = GetYakPasIdeal
+	text = { trigger = { check_variable = { YAK_pas_ideal = 1 } } localization_key = YAK_pas_ideal_name_1 }
+	text = { trigger = { check_variable = { YAK_pas_ideal = 2 } } localization_key = YAK_pas_ideal_name_2 }
+	text = { trigger = { check_variable = { YAK_pas_ideal = 3 } } localization_key = YAK_pas_ideal_name_3 }
+	text = { localization_key = YAK_pas_ideal_name_1 }
+}
+
+defined_text = {
+	name = GetYakPasFever
+	text = { trigger = { check_variable = { YAK_pas_phase = 5 } } localization_key = YAK_pas_fever_on }
+	text = { localization_key = YAK_pas_fever_off }
+}
+
+defined_text = {
+	name = GetYakPasBroken
+	text = { trigger = { has_country_flag = YAK_pas_broken } localization_key = YAK_pas_broken_on }
+	text = { localization_key = YAK_pas_broken_off }
+}

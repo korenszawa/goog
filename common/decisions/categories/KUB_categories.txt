@@ -1,0 +1,165 @@
+# common/decisions/categories/
+
+KUB_political_sphere = {
+    icon = generic_political
+    visible_when_empty = yes
+    visible = { 
+		original_tag = KUB 
+		has_country_flag = KUB_russian_uni
+	}
+	allowed = {
+		original_tag = KUB 
+		has_country_flag = KUB_russian_uni
+	}
+    priority = 1001
+}
+
+KUB_econ_category = {
+    icon = generic_economy
+    visible_when_empty = yes
+    visible = { 
+		original_tag = KUB 
+		has_country_flag = KUB_russian_uni
+	}
+	allowed = {
+		original_tag = KUB 
+		has_country_flag = KUB_russian_uni
+	}
+    priority = 988
+}
+
+KUB_constructing_russia = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
+	}
+
+	visible = {
+		original_tag = KUB
+		has_completed_focus = KUB_building_russia
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
+	}
+
+	priority = 944
+}
+
+KUB_second_rada = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
+	}
+
+	visible = {
+		original_tag = KUB
+		has_completed_focus = KUB_the_second_kuban_rada
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
+	}
+
+	priority = 908
+}
+
+KUB_walking_the_tightrope = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+		NOT = {
+			has_country_flag = KUB_zazuwar
+		}
+	}
+
+	visible = {
+		original_tag = KUB
+		NOT = {
+			has_country_flag = KUB_zazuwar
+		}
+	}
+
+	priority = 900
+}
+
+KUB_black_earth_country = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
+	}
+
+	visible = {
+		original_tag = KUB
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
+	}
+
+	priority = 800
+}
+
+KUB_army = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
+	}
+
+	visible = {
+		original_tag = KUB
+		has_completed_focus = KUB_sword_of_republic
+		NOT = {	
+			has_country_flag = KUB_russian_uni		
+		}
+	}
+
+	priority = 750
+}
+
+KUB_war_next_door = {
+	icon = generic_political
+
+
+	allowed = {
+		original_tag = KUB
+	}
+
+	visible = {
+		original_tag = KUB
+	}
+
+	priority = 700
+}
+
+KUB_kuban_election = {
+    icon = generic_economy
+    
+    allowed = {
+        original_tag = KUB
+    }
+    
+    visible = {
+        original_tag = KUB
+        has_country_flag = KUB_elections_season
+    }
+}

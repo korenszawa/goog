@@ -1,0 +1,41 @@
+# common/on_actions/
+# Jasper. One block per hook; every system's per-tick logic for this country lives here.
+# Global hooks (on_daily/on_weekly/on_monthly) fire for every country, so their contents are guarded to this country.
+on_actions = {
+	on_weekly_YAK = {
+		effect = {
+			if = {
+				limit = { has_country_flag = YAK_passion_active }
+				YAK_pas_weekly = yes
+			}
+
+
+			# start the Long Front as soon as Zazukraine and Jasper are at war, whoever declared
+			if = {
+				limit = {
+					NOT = { has_global_flag = ZAZ_long_front_active }
+					ZAZ_front_war_ongoing = yes
+				}
+				ZAZ_long_front_start = yes
+			}
+			if = {
+				limit = {
+					has_global_flag = ZAZ_long_front_active
+					NOT = { ZAZ_front_war_ongoing = yes }
+				}
+				ZAZ_long_front_end = yes
+			}
+
+		}
+	}
+
+	on_monthly_YAK = {
+		effect = {
+			if = {
+				limit = { has_country_flag = YAK_passion_active }
+				YAK_pas_monthly = yes
+			}
+
+		}
+	}
+}

@@ -1,0 +1,133 @@
+# common/decisions/categories/
+# Every Zazukraine-phase decision category definition, grouped by path.
+
+#################################################################
+#  FASCIST ZAZUKRAINE: THE MANSION OF OLD CARDS
+#################################################################
+
+ZAZ_mansion_of_old_cards = {
+	icon = generic_political_support
+	picture = decision_cat_generic_mefo_bills
+	priority = 15
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_mansion_active }
+	visible_when_empty = yes
+}
+
+
+#################################################################
+#  ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
+#################################################################
+
+ZAZ_sobornist_category = {
+	icon = generic_political_support
+	priority = 17
+	allowed = { original_tag = ZAZ }
+	visible_when_empty = yes
+	visible = {
+		has_country_flag = ZAZ_sobornist_active
+		NOT = { has_country_flag = ZAZ_sobornist_ended }
+	}
+}
+
+
+#################################################################
+#  FUTURIST ZAZUKRAINE: THE KALEIDOSCOPE
+#################################################################
+
+ZAZ_kaleidoscope_category = {
+	icon = generic_political_support
+	priority = 16
+	allowed = { original_tag = ZAZ }
+	visible = { has_country_flag = ZAZ_kaleidoscope_dc_active }
+	visible_when_empty = yes
+}
+
+
+#################################################################
+#  TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
+#################################################################
+
+ZAZ_enkephalin_category = {
+	icon = generic_research     
+	priority = 20
+	visible_when_empty = yes
+	visible = {
+		has_country_flag = ZAZ_enkephalin_active
+		NOT = { has_country_flag = ZAZ_enkephalin_ended }
+	}
+}
+
+
+#################################################################
+#  TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
+#################################################################
+
+ZAZ_institutions_category = {
+	icon = generic_research       
+	priority = 21
+	visible_when_empty = yes
+	visible = {
+		has_country_flag = ZAZ_institutions_active
+	}
+}
+
+
+#################################################################
+#  TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
+#################################################################
+
+ZAZ_portalna_category = {
+	icon = generic_research      
+	priority = 18
+	visible_when_empty = yes
+	visible = { has_country_flag = ZAZ_portalna_active }
+}
+
+
+#################################################################
+#  TECHNOCRAT ZAZUKRAINE: TRINITY, AND THE FATES
+#################################################################
+
+ZAZ_trinity_category = {
+	icon = generic_research      
+	priority = 85
+	visible_when_empty = yes
+	allowed = { original_tag = ZAZ }
+	visible = {
+		has_power_balance = { id = ZAZ_trinity_bop }
+		has_completed_focus = ZAZ_ascension_beyond
+	}
+}
+
+
+#################################################################
+#  ZAZUKRAINE VS JASPER: THE LONG FRONT (shown to both countries)
+#################################################################
+
+ZAZ_long_front_category = {
+	icon = generic_industry     
+	visible_when_empty = yes
+	allowed = {
+		OR = {
+			original_tag = ZAZ
+			original_tag = YAK
+		}
+	}
+	visible = {
+		has_global_flag = ZAZ_long_front_active
+	}
+}
+
+
+#################################################################
+#  THE HOLLOW (easter egg from the LobCorp Hallowed Man, any country)
+#################################################################
+
+ZAZ_hollow_category = {
+	priority = 99
+	visible_when_empty = yes
+	visible = {
+		has_global_flag = ZAZ_hollow_active
+	}
+}

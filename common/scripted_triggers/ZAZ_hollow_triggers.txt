@@ -1,0 +1,33 @@
+# common/scripted_triggers/
+
+# true in THIS save once The Hallowed Man has been worked with. Any tag, any scope.
+ZAZ_has_hollowed = {
+	has_global_flag = ZAZ_ach_hollowed
+}
+
+# true only for the country that did it in this save
+ZAZ_did_hollowed = {
+	has_country_flag = ZAZ_hallowed_worked
+}
+
+# true if the player has EVER earned Hollowed, including in earlier campaigns with this modset.
+# "mod" must match the unique_id in common/achievements/ZAZ_achievements.txt.
+ZAZ_earned_hollowed_ever = {
+	has_completed_custom_achievement = {
+		mod = hearts_of_zazu_achievements
+		achievement = ZAZ_hollowed
+	}
+}
+
+# true if the player has EVER earned Le Trou
+ZAZ_earned_le_trou_ever = {
+	has_completed_custom_achievement = {
+		mod = hearts_of_zazu_achievements
+		achievement = ZAZ_le_trou
+	}
+}
+
+# true for the whole run once the Hollow category is active
+ZAZ_hollow_is_active = {
+	has_global_flag = ZAZ_hollow_active
+}
