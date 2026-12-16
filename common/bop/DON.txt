@@ -15,9 +15,9 @@ range = {
     max = 0
     modifier = {
         stability_factor = 0.02
+        power_balance_daily = 0.01
     }
     on_activate = {
-       power_balance_daily = 0.01
     }
     on_deactivate = {
     }
@@ -28,9 +28,9 @@ range = {
 			max = -0.25
 			modifier = {
 				stability_factor = 0.04
+				power_balance_weekly = -0.004
 			}
 			on_activate = {
-				power_balance_weekly = -0.004
 			}
 			on_deactivate = {
 			
@@ -43,9 +43,9 @@ range = {
 			max = -0.5
 			modifier = {
 				stability_factor = 0.06
+				power_balance_weekly = -0.008
 			}
 			on_activate = {
-				power_balance_weekly = -0.008
 			}
 			on_deactivate = {
 			
@@ -58,9 +58,9 @@ range = {
 			max = -0.85
 			modifier = {
 				stability_factor = 0.08
+				power_balance_weekly = -0.01
 			}
 			on_activate = {
-				power_balance_weekly = -0.01
 			}
 			on_deactivate = {
 			
@@ -80,9 +80,9 @@ range = {
 			max = 0.25
 			modifier = {
 				stability_factor = -0.02
+				power_balance_weekly = -0.002
 				}
 			on_activate = {
-				power_balance_weekly = -0.002
 			}
 			on_deactivate = {
 			
@@ -95,9 +95,9 @@ range = {
 			max = 0.5
 			modifier = {
 				stability_factor = -0.04
+				power_balance_weekly = -0.004
 				}
 			on_activate = {
-				power_balance_weekly = -0.004
 			}
 			on_deactivate = {
 			
@@ -110,9 +110,9 @@ range = {
 			max = 0.85
 			modifier = {
 				stability_factor = -0.06
+				power_balance_weekly = -0.008
 				}
 			on_activate = {
-				power_balance_weekly = -0.008
 			}
 			on_deactivate = {
 			
@@ -125,13 +125,14 @@ range = {
 			max = 1
 			modifier = {
 				stability_factor = -0.1
+				power_balance_weekly = -0.01
 				}
 			on_activate = {
-				power_balance_weekly = -0.01
 			}
 			on_deactivate = {
 			
 			}
 
 		}
+}
 }

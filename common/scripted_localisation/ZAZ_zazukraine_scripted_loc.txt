@@ -1,9 +1,7 @@
 # common/scripted_localisation/
 # Every Zazukraine-phase scripted localisation, grouped by path.
 
-#################################################################
-#  ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
-#################################################################
+# ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
 
 defined_text = {
 	name = GetSobVirulence
@@ -79,9 +77,7 @@ defined_text = {
 }
 
 
-#################################################################
-#  FUTURIST ZAZUKRAINE: THE KALEIDOSCOPE
-#################################################################
+# FUTURIST ZAZUKRAINE: THE KALEIDOSCOPE
 
 defined_text = {
 	name = GetKaleidoscope
@@ -485,9 +481,7 @@ defined_text = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
 
 defined_text = {
 	name = GetQliphoth
@@ -569,9 +563,7 @@ defined_text = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
 
 defined_text = {
 	name = GetMinistryFocus
@@ -629,9 +621,7 @@ defined_text = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
 
 defined_text = {
 	name = GetPortalFrame
@@ -707,9 +697,7 @@ defined_text = {
 }
 
 
-#################################################################
-#  ZAZUKRAINE VS JASPER: THE LONG FRONT (shown to both countries)
-#################################################################
+# ZAZUKRAINE VS JASPER: THE LONG FRONT (shown to both countries)
 
 defined_text = {
 	name = GetFrontLastState
@@ -747,9 +735,7 @@ defined_text = {
 }
 
 
-#################################################################
-#  THE HOLLOW (easter egg from the LobCorp Hallowed Man, any country)
-#################################################################
+# THE HOLLOW (easter egg from the LobCorp Hallowed Man, any country)
 
 # Hollow category description. Stage 0 on activation, then +1 every 182 days up to 3
 defined_text = {

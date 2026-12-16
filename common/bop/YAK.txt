@@ -66,7 +66,7 @@ YAK_balance_of_power = {
 		}
 		range = {
 			id = YAK_eurasianist_high_range
-			min = -0.85
+			min = -0.9
 			max = -0.55
 			modifier = {
 				breakthrough_factor = 0.065
@@ -227,11 +227,59 @@ YAK_balance_of_power = {
 				military_factory_donations = 3
 				coordination_bonus = 0.05
 				initiative_factor = 0.1
+			}
 			on_activate = {
 			}	
 			on_deactivate = {
 			}
 
+		}
+	}
+}
+ZAZ_long_front_bop = {
+	initial_value = 0
+	left_side = ZAZ_front_side_jasper
+	right_side = ZAZ_front_side_zazu
+	decision_category = ZAZ_long_front_category
+
+	range = {
+		id = ZAZ_front_deadlock
+		min = -0.25
+		max = 0.25
+		modifier = { }
+	}
+
+	side = {
+		id = ZAZ_front_side_jasper
+		icon = GFX_bop_DEN_warfare_side
+		range = {
+			id = ZAZ_front_jasper_mid
+			min = -0.6
+			max = -0.25
+			modifier = { }
+		}
+		range = {
+			id = ZAZ_front_jasper_far
+			min = -1
+			max = -0.6
+			modifier = { }
+		}
+	}
+
+	side = {
+		id = ZAZ_front_side_zazu
+		icon = GFX_bop_DEN_welfare_side
+		range = {
+			id = ZAZ_front_zazu_mid
+			min = 0.25
+			max = 0.6
+			modifier = { }
+		}
+		range = {
+			id = ZAZ_front_zazu_far
+			min = 0.6
+			max = 1
+			modifier = { }
 		}
 	}
 }

@@ -1155,63 +1155,19 @@ country_event = {
 	option = {
 		name = "You three will be exiled to Yakutia for the rest of your days."
 		hidden_effect = {
-			YAK = {
-				load_focus_tree = jasper_focus
-				set_politics = {
-					ruling_party = fascism
-					}
-					add_country_leader_role = {
-						character = YAK_jasper
-						promote_leader = yes
-							country_leader = {
-								expire = "1965.1.1"
-								ideology = fascism
-								traits = {
-									indomitable_perseverance
-									great_survivor
-									empire_builder
-								}
-							}
-					}
-				
-            set_party_name = { 
-                ideology = fascism
-                long_name = "Eurasian Supremacist Party"
-                name = Eurasianists
-                }
-			}
+			ZAZ_jasper_exile = yes
 		}
 	}
 	option = {
 		name = "You three will be exiled to Yakutia for the rest of your days. (Play as Yakutia)"
+		hidden_effect = {
+			ZAZ_jasper_exile = yes
+		}
 		YAK = {
 			change_tag_from = ZAZ
 		}
-		hidden_effect = {
-			YAK = {
-				load_focus_tree = jasper_focus
-				set_politics = {
-					ruling_party = fascism
-					}
-				set_popularities = {
-					democratic = 1
-					neutrality = 2
-					fascism = 80
-					communism = 17
-				}
-				promote_character = { 
-					character = YAK_jasper
-					ideology = supremacism
-					}
-				}
-            set_party_name = { 
-                ideology = fascism
-                long_name = "Eurasian Supremacist Party"
-                name = Eurasianists
-               }
-			}
-		}
 	}
+}
 
 country_event = {
 	id = zazu_event.27

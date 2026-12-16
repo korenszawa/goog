@@ -1,9 +1,7 @@
 # common/decisions/
 # Every Zazukraine-phase decision category, grouped by path.
 
-#################################################################
-#  FASCIST ZAZUKRAINE: THE MANSION OF OLD CARDS
-#################################################################
+# FASCIST ZAZUKRAINE: THE MANSION OF OLD CARDS
 
 ZAZ_mansion_of_old_cards = {
 
@@ -108,9 +106,7 @@ ZAZ_favor_futurist = {
 }
 
 
-#################################################################
-#  ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
-#################################################################
+# ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
 
 ZAZ_sobornist_category = {
 
@@ -280,7 +276,7 @@ ZAZ_sobornist_category = {
 		}
 		available = {
 			check_variable = { ZAZ_sob_severance < 100 }
-			has_command_power > 14
+			command_power > 14
 		}
 		modifier = {
 			war_support_weekly = 0.003
@@ -373,6 +369,7 @@ ZAZ_sobornist_category = {
 					tooltip = ZAZ_sob_virulence_less_5
 				}
 				add_stability = -0.05
+			}
 		}
 		remove_effect = {
 			hidden_effect = {
@@ -404,14 +401,11 @@ ZAZ_sobornist_category = {
 			}
 		}
 		ai_will_do = { factor = 1 }
-		}
 	}
 }
 
 
-#################################################################
-#  FUTURIST ZAZUKRAINE: THE KALEIDOSCOPE
-#################################################################
+# FUTURIST ZAZUKRAINE: THE KALEIDOSCOPE
 
 ZAZ_kaleidoscope_category = {
 
@@ -763,9 +757,7 @@ ZAZ_accelerate_urbanization = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
 
 ZAZ_enkephalin_category = {
 
@@ -2351,9 +2343,7 @@ ZAZ_enkephalin_category = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
 
 ZAZ_institutions_category = {
 
@@ -3058,9 +3048,7 @@ ZAZ_institutions_category = {
 		ai_will_do = { factor = 1 }
 	}
 
-	# =================================================================
 	# ZAZU-CANON OPERATIONS: plan, pick a canon country, then begin
-	# =================================================================
 
 	ZAZ_mss_canon_plan = {
 		icon = decision_generic_political_discourse
@@ -3790,9 +3778,7 @@ ZAZ_institutions_category = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
 
 # love slop decision categories
 ZAZ_portalna_category = {

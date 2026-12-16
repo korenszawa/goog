@@ -1006,17 +1006,20 @@ country_event = {
 	option = {
 		name = portalna_event.10.a
 		trigger = { check_variable = { ZAZ_enk > 19 } }
-		ZAZ_epac_do_convert = { AMOUNT = 20 }
+		set_temp_variable = { epac_amt = 20 }
+		ZAZ_epac_do_convert = yes
 	}
 	option = {
 		name = portalna_event.10.b
 		trigger = { check_variable = { ZAZ_enk > 49 } }
-		ZAZ_epac_do_convert = { AMOUNT = 50 }
+		set_temp_variable = { epac_amt = 50 }
+		ZAZ_epac_do_convert = yes
 	}
 	option = {
 		name = portalna_event.10.c
 		trigger = { check_variable = { ZAZ_enk > 99 } }
-		ZAZ_epac_do_convert = { AMOUNT = 100 }
+		set_temp_variable = { epac_amt = 100 }
+		ZAZ_epac_do_convert = yes
 	}
 	option = {
 		name = portalna_event.10.all

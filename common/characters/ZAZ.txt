@@ -221,7 +221,10 @@ characters={
 			idea_token = lily
 			ledger = army
 				allowed = {
+					OR = {
 					original_tag = ZAZ
+					original_tag = YAK
+					}
 				}
 				traits = {
 					army_infantry_2

@@ -2,6 +2,9 @@ characters={
 	YAK_jasper={
 		name="Jasper"
 		portraits={
+			civilian={
+				large=GFX_portrait_yak_Jasper_large
+			}
 			army={
 				large=GFX_portrait_yak_Jasper_large
 				}
@@ -17,6 +20,42 @@ characters={
 			planning_skill=5
 			logistics_skill=6
 			legacy_id=0
+		}
+	}
+	# Clones of ZAZ_lily and ZAZ_soggy, recruited by zazu_event.26.
+	YAK_lily={
+		name="Lily"
+		portraits={
+			army={
+				large=GFX_portrait_zaz_Lily_large
+				small=GFX_portrait_zaz_Lily_small
+			}
+		}
+		corps_commander={
+			traits={ trait_cautious adaptable }
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+	YAK_soggy={
+		name="Soggy Cat"
+		portraits={
+			army={
+				large=GFX_portrait_zaz_Soggy_large
+				small=GFX_portrait_zaz_Soggy_small
+			}
+		}
+		field_marshal={
+			traits={ charismatic }
+			skill=4
+			attack_skill=3
+			defense_skill=2
+			planning_skill=5
+			logistics_skill=4
 		}
 	}
 }

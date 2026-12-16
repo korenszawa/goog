@@ -1,13 +1,226 @@
-# common/decisions/
-# Every Jasper decision category, grouped by system.
-
-#################################################################
-#  JASPER: THE LONG THAW
-#################################################################
-
 YAK_thaw_category = {
- 
-	# the one decision here: the army and the economy are ready, so light the Beacon
+
+	YAK_thaw_aldan_diggings = {
+		icon = generic_construction
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 30
+		days_remove = 45
+		ai_will_do = { factor = 1 }
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_thaw_aldan_tt
+		}
+		remove_effect = {
+			add_to_variable = { var = YAK_eco_points value = 4 tooltip = YAK_eco_points_tt }
+			YAK_thaw_refresh = yes
+		}
+	}
+
+	YAK_thaw_winter_fair = {
+		icon = generic_civil_support
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+		}
+		complete_effect = {
+			add_to_variable = { var = YAK_eco_points value = 5 tooltip = YAK_tt_embers_p5 }
+			YAK_thaw_refresh = yes
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	YAK_thaw_rail_north = {
+		icon = generic_construction
+		cost = 75
+		fire_only_once = yes
+		days_remove = 90
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+		}
+		modifier = {
+			civilian_factory_use = 3
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_thaw_rail_tt
+		}
+		remove_effect = {
+			add_to_variable = { var = YAK_eco_points value = 10 tooltip = YAK_eco_points_tt }
+			YAK_thaw_refresh = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	YAK_thaw_kolyma_convoys = {
+		icon = generic_prepare_civil_war
+		cost = 100
+		fire_only_once = yes
+		days_remove = 60
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+			has_country_flag = YAK_eco_lv2
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_thaw_kolyma_tt
+		}
+		remove_effect = {
+			random_list = {
+				75 = {
+					add_to_variable = { var = YAK_eco_points value = 12 tooltip = YAK_eco_points_tt }
+					YAK_thaw_refresh = yes
+				}
+				25 = {
+					add_to_variable = { var = YAK_eco_points value = 6 tooltip = YAK_eco_points_tt }
+					YAK_thaw_refresh = yes
+					add_stability = -0.03
+					custom_effect_tooltip = YAK_thaw_convoy_lost_tt
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# IRON OATHS: the army of the north
+
+	# repeatable: steady trickle, paid in men
+	YAK_thaw_ulus_levies = {
+		icon = generic_army_support
+		cost = 40
+		fire_only_once = no
+		days_re_enable = 45
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+		}
+		available = {
+			has_manpower > 4999
+		}
+		complete_effect = {
+			add_manpower = -5000
+			add_to_variable = { var = YAK_mil_points value = 4 tooltip = YAK_tt_oaths_p4 }
+			YAK_thaw_refresh = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# once: the army trains through the worst of winter
+	YAK_thaw_fifty_below = {
+		icon = generic_army_support
+		cost = 50
+		fire_only_once = yes
+		days_remove = 60
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+		}
+		modifier = {
+			army_org_factor = -0.05
+		}
+		complete_effect = {
+			custom_effect_tooltip = YAK_thaw_fifty_tt
+		}
+		remove_effect = {
+			add_to_variable = { var = YAK_mil_points value = 8 tooltip = YAK_mil_points_tt }
+			YAK_thaw_refresh = yes
+			army_experience = 10
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# once: spend army experience on an officer corps
+	YAK_thaw_officer_school = {
+		icon = generic_army_support
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+		}
+		available = {
+			army_experience > 14
+		}
+		complete_effect = {
+			army_experience = -15
+			add_to_variable = { var = YAK_mil_points value = 8 tooltip = YAK_tt_oaths_p8 }
+			YAK_thaw_refresh = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# once, needs Iron Oaths tier 3: strip the trucks from the mines and give them to the army
+	YAK_thaw_requisition_engines = {
+		icon = generic_tank
+		cost = 75
+		fire_only_once = yes
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+			has_country_flag = YAK_mil_lv3
+		}
+		available = {
+			has_equipment = { motorized_equipment > 149 }
+		}
+		complete_effect = {
+			add_equipment_to_stockpile = { type = motorized_equipment amount = -150 }
+			add_to_variable = { var = YAK_mil_points value = 12 tooltip = YAK_tt_oaths_p12 }
+			YAK_thaw_refresh = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# CONVERSIONS: lossy, for when one track is full
+
+	YAK_thaw_furnaces_for_front = {
+		icon = generic_industry
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+		}
+		available = {
+			NOT = { check_variable = { YAK_eco_points < 6 } }
+			check_variable = { YAK_mil_points < 50 }
+		}
+		complete_effect = {
+			YAK_thaw_embers_to_oaths = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	YAK_thaw_rifles_to_mines = {
+		icon = generic_industry
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 30
+		visible = {
+			has_country_flag = YAK_thaw_active
+			NOT = { has_country_flag = YAK_beacon_lit }
+		}
+		available = {
+			NOT = { check_variable = { YAK_mil_points < 6 } }
+			check_variable = { YAK_eco_points < 50 }
+		}
+		complete_effect = {
+			YAK_thaw_oaths_to_embers = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# THE BEACON
+
 	YAK_thaw_light_beacon = {
 		icon = decision_generic_operation
 		cost = 150
@@ -24,6 +237,7 @@ YAK_thaw_category = {
 			hidden_effect = {
 				set_country_flag = YAK_beacon_lit
 				country_event = { id = yak_thaw_event.11 }
+				YAK_beacon_fire_grant = yes
 			}
 		}
 		ai_will_do = { factor = 0 }
@@ -32,13 +246,9 @@ YAK_thaw_category = {
 }
 
 
-#################################################################
-#  EURASIANIST JASPER: PASSIONARITY
-#################################################################
 
 YAK_passionarity_category = {
 
-	# ===== Channel the Ideal (one at a time, shared 45-day cooldown) =====
 	YAK_pas_ideal_sword = {
 		icon = decision_generic_political_discourse
 		cost = 40
@@ -106,7 +316,6 @@ YAK_passionarity_category = {
 		ai_will_do = { factor = 0 }
 	}
 
-	# ===== stoke the fire =====
 	YAK_pas_kindle = {
 		icon = decision_generic_political_discourse
 		cost = 30
@@ -144,8 +353,7 @@ YAK_passionarity_category = {
 			modifier = { factor = 0 NOT = { check_variable = { YAK_passion < 50 } } }
 		}
 	}
-
-	# ===== bank the fire =====
+	
 	YAK_pas_quiet = {
 		icon = decision_generic_political_discourse
 		cost = 25
@@ -184,7 +392,6 @@ YAK_passionarity_category = {
 		}
 	}
 
-	# ===== deal with the Dross =====
 	YAK_pas_cleanse = {
 		icon = decision_generic_political_discourse
 		cost = 50
@@ -223,7 +430,6 @@ YAK_passionarity_category = {
 		}
 	}
 
-	# ===== after a Breakdown =====
 	YAK_pas_inertia_rites = {
 		icon = decision_generic_political_discourse
 		cost = 30
@@ -244,7 +450,6 @@ YAK_passionarity_category = {
 		ai_will_do = { factor = 5 }
 	}
 
-	# ===== Great Deeds: Rise or higher, one at a time, each once =====
 	YAK_pas_deed_winter_march = {
 		icon = decision_generic_operation
 		cost = 60

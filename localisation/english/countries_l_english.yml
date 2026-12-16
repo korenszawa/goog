@@ -3275,25 +3275,10 @@
  ### - NETHERLANDS - ###
  
  #TAG
- HOL:0 "Netherlands"
- HOL_DEF:0 "the Netherlands"
- HOL_ADJ:0 "Dutch"
  
- HOL_democratic:0 "Kingdom of the Netherlands"
- HOL_democratic_DEF:0 "the Kingdom of the Netherlands"
- HOL_democratic_ADJ:0 "Dutch"
  
- HOL_communism:0 "Dutch Peoeple's Republic"
- HOL_communism_DEF:0 "the Dutch Peoeple's Republic"
- HOL_communism_ADJ:0 "Dutch"
  
- HOL_fascism:0 "Dutch State"
- HOL_fascism_DEF:0 "the Dutch State"
- HOL_fascism_ADJ:0 "Dutch"
  
- HOL_neutrality:0 "Kingdom of the Netherlands"
- HOL_neutrality_DEF:0 "the Kingdom of the Netherlands"
- HOL_neutrality_ADJ:0 "Dutch"
  
  
  
@@ -4468,25 +4453,10 @@
  ### - LATVIA - ###
  
  #TAG
- LAT:0 "Latvia"
- LAT_DEF:0 "Latvia"
- LAT_ADJ:0 "Latvian"
  
- LAT_democratic:0 "Republic of Latvia"
- LAT_democratic_DEF:0 "the Republic of Latvia"
- LAT_democratic_ADJ:0 "Latvian"
  
- LAT_communism:0 "Latvian Soviet Socialist Republic"
- LAT_communism_DEF:0 "the Latvian Soviet Socialist Republic"
- LAT_communism_ADJ:0 "Latvian"
  
- LAT_fascism:0 "Latvian State"
- LAT_fascism_DEF:0 "the Latvian State"
- LAT_fascism_ADJ:0 "Latvian"
  
- LAT_neutrality:0 "Republic of Latvia"
- LAT_neutrality_DEF:0 "the Republic of Latvia"
- LAT_neutrality_ADJ:0 "Latvian"
  
  
  
@@ -9119,6 +9089,5 @@
  ZZZ_neutrality:0 ""
  ZZZ_neutrality_DEF:0 ""
  ZZZ_neutrality_ADJ:0 ""
- ZZZ:0 ""
  ZZZ_fascism_DEF:0 ""
  ZZZ_fascism_ADJ:0 ""

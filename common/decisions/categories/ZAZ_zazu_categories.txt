@@ -191,8 +191,10 @@ ZAZ_kleptocracy = {
 	}
 	
 	visible = {
-		has_completed_focus = ZAZ_oligarchy_rules
-		}
+		# hidden for now: nothing sets this flag yet
+		has_country_flag = ZAZ_kleptocracy_unlocked
+		#has_completed_focus = ZAZ_oligarchy_rules   # focus does not exist yet
+	}
 }
 
 ZAZ_industrialization_program = {
@@ -203,7 +205,9 @@ ZAZ_industrialization_program = {
 	}
 
 	visible = {
-		has_completed_focus = ZAZ_baltic_industrialization_program
+		# hidden for now: nothing sets this flag yet
+		has_country_flag = ZAZ_industrialization_unlocked
+		#has_completed_focus = ZAZ_baltic_industrialization_program   # focus does not exist yet
 	}
 }
 

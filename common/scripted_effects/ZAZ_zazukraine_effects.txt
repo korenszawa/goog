@@ -1,9 +1,7 @@
 # common/scripted_effects/
 # Every Zazukraine-phase scripted effect, grouped by path.
 
-#################################################################
-#  ZAZUKRAINE: GENERAL
-#################################################################
+# ZAZUKRAINE: GENERAL
 
 ZAZ_zazukraine_initiate = {
 
@@ -41,9 +39,22 @@ ZAZ_zazukraine_initiate = {
 			}
 			BLR = {
 				white_peace = SOV
+				transfer_state = 241
+				transfer_state = 1024
+				transfer_state = 207
+				transfer_state = 1042
+				transfer_state = 204
+				transfer_state = 206
+				transfer_state = 194
+				transfer_state = 94
+				transfer_state = 95
+				transfer_state = 96
+				transfer_state = 97
+				transfer_state = 1027
 			}
 			TAT = {
 				white_peace = SOV
+				transfer_state = 249
 			}
 			BSK = {
 				white_peace = SOV
@@ -52,6 +63,7 @@ ZAZ_zazukraine_initiate = {
 				white_peace = SOV
 			}
 			BYA = {
+				transfer_state = 564
 				white_peace = SOV
 			}
 			ZAZ = {
@@ -123,6 +135,8 @@ ZAZ_zazukraine_initiate = {
 					ruling_party = neutrality
 					elections_allowed = no
 				}
+				transfer_state = 40
+				transfer_state = 654
 			}
 			KAR = {
 				add_ideas = KAR_freedom
@@ -136,6 +150,8 @@ ZAZ_zazukraine_initiate = {
 					ruling_party = neutrality
 					elections_allowed = no
 				}
+				transfer_state = 215
+				transfer_state = 216
 			}
 			AZR = {
 				add_ideas = AZR_exploited
@@ -276,6 +292,7 @@ ZAZ_zazukraine_initiate = {
 					ruling_party = democratic
 					elections_allowed = no
 				}
+				transfer_state = 256
 			}
 			ZAZ = {
 				set_autonomy = {
@@ -685,6 +702,7 @@ ZAZ_zazukraine_initiate = {
 				transfer_state = 1043
 				transfer_state = 232
 				transfer_state = 1023
+				transfer_state = 1068
 				set_cosmetic_tag = CIN_district
 				add_ideas = CIN_melting
 				every_owned_state = {
@@ -704,6 +722,8 @@ ZAZ_zazukraine_initiate = {
 				transfer_state = 879
 				transfer_state = 214
 				transfer_state = 825
+				transfer_state = 262
+				transfer_state = 397
 				set_cosmetic_tag = KOM_north
 				add_ideas = KOM_arctic
 				load_focus_tree = generic_focus
@@ -788,6 +808,7 @@ ZAZ_zazukraine_initiate = {
 				transfer_state = 516
 				transfer_state = 577
 				transfer_state = 824
+				transfer_state = 569
 				add_ideas = KHA_many
 				set_cosmetic_tag = KHA_siberia
 				every_owned_state = {
@@ -844,6 +865,13 @@ ZAZ_zazukraine_initiate = {
 			FER = {
 				set_cosmetic_tag = FER_green_ukraine
 				add_ideas = FER_amur
+				transfer_state = 563
+				transfer_state = 561
+				transfer_state = 657
+				transfer_state = 655
+				transfer_state = 560
+				transfer_state = 408
+				transfer_state = 409
 				set_capital = {
 					state = 408
 					remember_old_capital = no
@@ -1333,9 +1361,7 @@ ZAZ_strength_of_UIA = {
 }
 
 
-#################################################################
-#  FASCIST ZAZUKRAINE: THE MANSION OF OLD CARDS
-#################################################################
+# FASCIST ZAZUKRAINE: THE MANSION OF OLD CARDS
 
 ZAZ_initialize_mansion = {
 	set_variable = { ZAZ_military_support = 60 }
@@ -1346,10 +1372,6 @@ ZAZ_initialize_mansion = {
 	ZAZ_recalculate_factions = yes
  
 	set_country_flag = ZAZ_mansion_active
-	add_dynamic_modifier = { modifier = ZAZ_faction_military }
-	add_dynamic_modifier = { modifier = ZAZ_faction_technocrat }
-	add_dynamic_modifier = { modifier = ZAZ_faction_fundamentalist }
-	add_dynamic_modifier = { modifier = ZAZ_faction_futurist }
 }
 
 # Called by ZAZ_initialize_mansion and the four favour decisions, but was never defined.
@@ -1374,9 +1396,7 @@ ZAZ_recalculate_factions = {
 }
 
 
-#################################################################
-#  ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
-#################################################################
+# ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
 
 ZAZ_sob_apply_trend = {
 	if = {
@@ -1690,9 +1710,7 @@ ZAZ_sob_update = {
 }
 
 
-#################################################################
-#  FUTURIST ZAZUKRAINE: THE KALEIDOSCOPE
-#################################################################
+# FUTURIST ZAZUKRAINE: THE KALEIDOSCOPE
 
 ZAZ_maestro_recompute = {
 	if = {
@@ -1722,9 +1740,7 @@ ZAZ_maestro_init = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: GENERAL
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: GENERAL
 
 ZAZ_tec_heighten_contempt = {
 	ZAZ = {
@@ -1768,9 +1784,7 @@ ZAZ_tec_heighten_contempt = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
 
 ZAZ_lob_open_containment = {
 	set_country_flag = ZAZ_lob_wing_containment
@@ -2589,9 +2603,7 @@ ZAZ_lob_debug_max_all = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
 
 ZAZ_inst_roll_d20 = {
 	random_list = {
@@ -2779,12 +2791,7 @@ ZAZ_inst_update = {
 	}
 }
 
-# =====================================================================
-# ZAZU-CANON OPERATIONS
-# Per-target state lives ON THE TARGET COUNTRY:
-#   ZAZ_spy_depth    (0 to 5) how deeply the apparatus is embedded there
-#   ZAZ_spy_exposure (0 to 100) how close that country is to catching us
-# =====================================================================
+# ZAZU-CANON OPERATIONS. Each target country stores ZAZ_spy_depth (0 to 5, how embedded the apparatus is) and ZAZ_spy_exposure (0 to 100, how close it is to catching us).
 ZAZ_canon_init = {
 	clr_country_flag = ZAZ_canon_planning
 	set_variable = { ZAZ_canon_planner = 0 }
@@ -3072,9 +3079,7 @@ ZAZ_canon_lose_xp = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
 
 ZAZ_portalna_update = {
 	if = {
@@ -3282,9 +3287,12 @@ ZAZ_epac_try = {
 	}
 }
 
+# Set epac_amt first: set_temp_variable = { epac_amt = 20 } then ZAZ_epac_do_convert = yes. Pays 1.5 Procuration per Enkephalin.
 ZAZ_epac_do_convert = {
-	add_to_variable = { var = ZAZ_enk value = -$AMOUNT$ tooltip = ZAZ_epac_spend_tt }
-	set_temp_variable = { epac_gain = $AMOUNT$ }
+	set_temp_variable = { epac_loss = epac_amt }
+	multiply_temp_variable = { epac_loss = -1 }
+	add_to_variable = { var = ZAZ_enk value = epac_loss tooltip = ZAZ_epac_spend_tt }
+	set_temp_variable = { epac_gain = epac_amt }
 	multiply_temp_variable = { epac_gain = 1.5 }
 	add_to_variable = { var = ZAZ_procuration value = epac_gain tooltip = ZAZ_epac_gain_tt }
 }
@@ -3297,9 +3305,7 @@ ZAZ_epac_convert_all = {
 }
 
 
-#################################################################
-#  ZAZUKRAINE VS JASPER: THE LONG FRONT (shown to both countries)
-#################################################################
+# ZAZUKRAINE VS JASPER: THE LONG FRONT (shown to both countries)
 
 ZAZ_long_front_start = {
 	ZAZ = {
@@ -3334,6 +3340,7 @@ ZAZ_long_front_start = {
 				limit = { is_ai = yes }
 				add_timed_idea = { idea = YAK_westward_push days = 180 }
 			}
+			YAK_beacon_fire_grant = yes
 		}
 	}
 }
@@ -3530,37 +3537,9 @@ ZAZ_long_front_end = {
 }
 
 
-#################################################################
-#  THE HOLLOW (easter egg from the LobCorp Hallowed Man, any country)
-#################################################################
-
-# ============================================================================
-#  THE HOLLOW
-#  After earning Hollowed, every new game rolls a hidden d13 on day 1:
-#    1-5   nothing
-#    6-8   hollow_event.2 "Gazes Beyond Reckoning" on a random day, 1937.01.01 to 1943.12.31
-#    9-12  hollow_event.3 "En Joue" on a random day in the same window
-#    13    Le Trou not yet owned: Le Trou achievement + Hollow category from day 1
-#          Le Trou already owned: hollow_event.4 "Glimmering Sight" (rewards) in the same window
-#  With Le Trou already owned, events .2 and .3 also activate the Hollow category when they fire.
-#  Once active, the category advances one stage every 182 days (3 stages), each with an event.
-#
-#  Timing runs on a hidden clock event (hollow_event.1) that hops between human countries,
-#  weekly, then daily for the last few days, so it survives tag switches and annexations.
-#
-#  Global state:
-#    flag  ZAZ_hollow_rolled          the day-1 roll has happened
-#    flag  ZAZ_hollow_owned_letrou    snapshot on day 1: player already owned Le Trou
-#    flag  ZAZ_ach_le_trou            awards the Le Trou achievement
-#    flag  ZAZ_hollow_active          the Hollow category is visible for the rest of the run
-#    flag  ZAZ_hollow_clock_on        a clock event is queued
-#    var   global.ZAZ_hollow_roll     the d13 result (1-13)
-#    var   global.ZAZ_hollow_fate     pending event: 0 none, 2, 3 or 4
-#    var   global.ZAZ_hollow_fate_days  days until that event
-#    var   global.ZAZ_hollow_stage    0-3, drives the category text
-#    var   global.ZAZ_hollow_stage_days days until the next stage
-#    var   global.ZAZ_hollow_step     days the queued clock event is waiting (7 or 1)
-# ============================================================================
+# THE HOLLOW (easter egg from the LobCorp Hallowed Man, any country).
+# After Hollowed is earned, each new game rolls a hidden d13 on day 1: 6-8 fires Gazes Beyond Reckoning, 9-12 fires En Joue, and 13 gives Le Trou (or Glimmering Sight if Le Trou is already owned).
+# A hidden clock event (hollow_event.1) handles all timing and advances the Hollow category one stage every 182 days.
 
 # ---- day 1 entry point (human country scope) ----
 ZAZ_hollow_game_start = {
@@ -3836,6 +3815,7 @@ ZAZ_hollow_glimmer_rewards = {
 		}
 }
 
+# The debug effects set dbg_roll (the d13 result) and dbg_owned (1 if Le Trou is already owned, else 0) before calling ZAZ_hollow_debug_force.
 # console: effect ZAZ_hollow_debug_gazes = yes   (and the others below)
 ### ZAZ_hollow_debug_letrou gives Le Trou. debug_custom_achievements clears all mod achievements
 ZAZ_hollow_debug_force = {
@@ -3843,19 +3823,36 @@ ZAZ_hollow_debug_force = {
 	clr_global_flag = ZAZ_hollow_active
 	set_variable = { global.ZAZ_hollow_stage = 0 }
 	set_variable = { global.ZAZ_hollow_fate = 0 }
-	if = { limit = { always = $OWNED$ } set_global_flag = ZAZ_hollow_owned_letrou }
+	set_variable = { global.ZAZ_hollow_dbg_owned = dbg_owned }
+	if = { limit = { check_variable = { global.ZAZ_hollow_dbg_owned = 1 } } set_global_flag = ZAZ_hollow_owned_letrou }
 	else = { clr_global_flag = ZAZ_hollow_owned_letrou }
-	set_variable = { global.ZAZ_hollow_roll = $ROLL$ }
+	set_variable = { global.ZAZ_hollow_roll = dbg_roll }
 	ZAZ_hollow_resolve = yes
 }
 
-ZAZ_hollow_debug_gazes = { ZAZ_hollow_debug_force = { ROLL = 6 OWNED = yes } }
+ZAZ_hollow_debug_gazes = {
+	set_temp_variable = { dbg_roll = 6 }
+	set_temp_variable = { dbg_owned = 1 }
+	ZAZ_hollow_debug_force = yes
+}
 
-ZAZ_hollow_debug_enjoue = { ZAZ_hollow_debug_force = { ROLL = 9 OWNED = yes } }
+ZAZ_hollow_debug_enjoue = {
+	set_temp_variable = { dbg_roll = 9 }
+	set_temp_variable = { dbg_owned = 1 }
+	ZAZ_hollow_debug_force = yes
+}
 
-ZAZ_hollow_debug_glimmer = { ZAZ_hollow_debug_force = { ROLL = 13 OWNED = yes } }
+ZAZ_hollow_debug_glimmer = {
+	set_temp_variable = { dbg_roll = 13 }
+	set_temp_variable = { dbg_owned = 1 }
+	ZAZ_hollow_debug_force = yes
+}
 
-ZAZ_hollow_debug_letrou = { ZAZ_hollow_debug_force = { ROLL = 13 OWNED = no } }
+ZAZ_hollow_debug_letrou = {
+	set_temp_variable = { dbg_roll = 13 }
+	set_temp_variable = { dbg_owned = 0 }
+	ZAZ_hollow_debug_force = yes
+}
 
 # bring anything pending to the next tick (within 7 days)
 ZAZ_hollow_debug_skip = {

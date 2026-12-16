@@ -1,9 +1,3 @@
-# common/scripted_effects/
-# Every Jasper scripted effect, grouped by system.
-
-#################################################################
-#  JASPER: THE LONG THAW
-#################################################################
 
 YAK_thaw_init = {
 	set_country_flag = YAK_thaw_active
@@ -14,6 +8,7 @@ YAK_thaw_init = {
 	set_variable = { YAK_readiness = 0 }
 	set_variable = { YAK_passion_ready = 0 }
 	clr_country_flag = YAK_beacon_lit
+	clr_country_flag = YAK_beacon_fire_given
 	clr_country_flag = YAK_eco_lv1
 	clr_country_flag = YAK_mil_lv1
 	clr_country_flag = YAK_eco_lv2
@@ -26,17 +21,57 @@ YAK_thaw_init = {
 	clr_country_flag = YAK_mil_lv5
 }
 
-YAK_add_eco_points = {
-	add_to_variable = { var = YAK_eco_points value = $AMOUNT$ tooltip = YAK_eco_points_tt }
+# Clamp both tracks and recompute levels. Call after changing YAK_eco_points or YAK_mil_points.
+YAK_thaw_refresh = {
 	hidden_effect = {
 		clamp_variable = { var = YAK_eco_points min = 0 max = 50 }
+		clamp_variable = { var = YAK_mil_points min = 0 max = 50 }
 		YAK_thaw_update = yes
 	}
 }
 
+# For focuses: set_temp_variable = { thaw_amt = 5 } then YAK_add_eco_points = yes (parameters are not used because the game rejects them here).
+YAK_add_eco_points = {
+	add_to_variable = { var = YAK_eco_points value = thaw_amt tooltip = YAK_eco_points_tt }
+	YAK_thaw_refresh = yes
+}
+
 YAK_add_mil_points = {
-	add_to_variable = { var = YAK_mil_points value = $AMOUNT$ tooltip = YAK_mil_points_tt }
+	add_to_variable = { var = YAK_mil_points value = thaw_amt tooltip = YAK_mil_points_tt }
+	YAK_thaw_refresh = yes
+}
+
+# Beacon's Fire: once the Beacon is lit, YAK gets the spirit for 60 days the moment its war with Zazukraine is on.
+# Called from ZAZ_long_front_start (war just began) and from the Beacon decision (war already running). Fires once.
+YAK_beacon_fire_grant = {
+	if = {
+		limit = {
+			has_country_flag = YAK_beacon_lit
+			NOT = { has_country_flag = YAK_beacon_fire_given }
+			country_exists = ZAZ
+			has_war_with = ZAZ
+		}
+		set_country_flag = YAK_beacon_fire_given
+		add_timed_idea = { idea = YAK_beacon_fire days = 60 }
+	}
+}
+
+# Conversions between the two tracks (lossy, for when one track is capped)
+YAK_thaw_embers_to_oaths = {
+	add_to_variable = { var = YAK_eco_points value = -6 tooltip = YAK_tt_embers_m6 }
+	add_to_variable = { var = YAK_mil_points value = 5 tooltip = YAK_tt_oaths_p5 }
 	hidden_effect = {
+		clamp_variable = { var = YAK_eco_points min = 0 max = 50 }
+		clamp_variable = { var = YAK_mil_points min = 0 max = 50 }
+		YAK_thaw_update = yes
+	}
+}
+
+YAK_thaw_oaths_to_embers = {
+	add_to_variable = { var = YAK_mil_points value = -6 tooltip = YAK_tt_oaths_m6 }
+	add_to_variable = { var = YAK_eco_points value = 5 tooltip = YAK_tt_embers_p5 }
+	hidden_effect = {
+		clamp_variable = { var = YAK_eco_points min = 0 max = 50 }
 		clamp_variable = { var = YAK_mil_points min = 0 max = 50 }
 		YAK_thaw_update = yes
 	}
@@ -231,9 +266,7 @@ YAK_thaw_update = {
 }
 
 
-#################################################################
-#  EURASIANIST JASPER: PASSIONARITY
-#################################################################
+# EURASIANIST JASPER: PASSIONARITY
 
 YAK_passionarity_init = {
 	set_country_flag = YAK_passion_active

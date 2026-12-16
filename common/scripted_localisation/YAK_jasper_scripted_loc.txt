@@ -1,9 +1,7 @@
 # common/scripted_localisation/
 # Every Jasper scripted localisation, grouped by system.
 
-#################################################################
-#  JASPER: THE LONG THAW
-#################################################################
+# JASPER: THE LONG THAW
 
 defined_text = {
 	name = GetYakEcoName
@@ -48,9 +46,7 @@ defined_text = {
 }
 
 
-#################################################################
-#  EURASIANIST JASPER: PASSIONARITY
-#################################################################
+# EURASIANIST JASPER: PASSIONARITY
 
 defined_text = {
 	name = GetYakPasPhase

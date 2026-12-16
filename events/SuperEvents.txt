@@ -33,7 +33,6 @@ country_event = {	#ww3
 				has_global_flag = Super_WW3
 			}
 		}
-	}
 
 	option = {
 		name = super.1.a

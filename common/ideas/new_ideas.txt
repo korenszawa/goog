@@ -10556,7 +10556,6 @@ ZAZ_ecstatic_inner_circle = {
 				production_factory_efficiency_gain_factor = -0.8
 				industrial_capacity_dockyard = -0.8
 				industrial_capacity_factory = -0.8
-				army_org_factor = -0.4
 			}
 		}	
 	

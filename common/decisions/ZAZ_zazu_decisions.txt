@@ -4310,7 +4310,7 @@ ZAZ_zazu_economics = {
 				fallback = yes
 				path = { 9340 13378 9240 13382 }
 				start_province = 9340
-				end_province = 13382
+				target_province = 13382
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
@@ -4348,7 +4348,7 @@ ZAZ_zazu_economics = {
 				fallback = yes
 				path = { 9340 13378 13380 13384 13381 }
 				start_province = 9340
-				end_province = 13381
+				target_province = 13381
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
@@ -5046,10 +5046,10 @@ ZAZ_kleptocracy = {
 		fire_only_once = yes
 		days_remove = 10
 		available = {
-			has_completed_focus = ZAZ_subvert_opposition
+			#has_completed_focus = ZAZ_subvert_opposition   # focus does not exist yet
 		}
 		visible = {
-			has_completed_focus = ZAZ_subvert_opposition
+			#has_completed_focus = ZAZ_subvert_opposition   # focus does not exist yet
 		}
 		complete_effect = {
 			swap_ideas = {
@@ -5071,10 +5071,10 @@ ZAZ_kleptocracy = {
 		fire_only_once = yes
 		days_remove = 10
 		available = {
-			has_completed_focus = ZAZ_subvert_opposition
+			#has_completed_focus = ZAZ_subvert_opposition   # focus does not exist yet
 		}
 		visible = {
-			has_completed_focus = ZAZ_subvert_opposition
+			#has_completed_focus = ZAZ_subvert_opposition   # focus does not exist yet
 		}
 		complete_effect = {
 			swap_ideas = {
@@ -5096,10 +5096,10 @@ ZAZ_kleptocracy = {
 		fire_only_once = yes
 		days_remove = 10
 		available = {
-			has_completed_focus = ZAZ_subvert_opposition
+			#has_completed_focus = ZAZ_subvert_opposition   # focus does not exist yet
 		}
 		visible = {
-			has_completed_focus = ZAZ_subvert_opposition
+			#has_completed_focus = ZAZ_subvert_opposition   # focus does not exist yet
 		}
 		complete_effect = {
 			swap_ideas = {
@@ -5119,7 +5119,7 @@ ZAZ_kleptocracy = {
 		fire_only_once = yes
 		days_remove = 80
 		available = {
-			has_completed_focus = ZAZ_favor_oligarchs
+			#has_completed_focus = ZAZ_favor_oligarchs   # focus does not exist yet
 		}
 		complete_effect = {
 			swap_ideas = {
@@ -5154,7 +5154,7 @@ ZAZ_kleptocracy = {
 		days_remove = 80
 		fire_only_once = yes
 		available = {
-			has_completed_focus = ZAZ_reach_out
+			#has_completed_focus = ZAZ_reach_out   # focus does not exist yet
 		}
 		complete_effect = {
 			swap_ideas = {
@@ -5174,7 +5174,7 @@ ZAZ_kleptocracy = {
 		days_remove = 80
 		fire_only_once = yes
 		available = {
-			has_completed_focus = ZAZ_reach_out
+			#has_completed_focus = ZAZ_reach_out   # focus does not exist yet
 		}
 		complete_effect = {
 			swap_ideas = {
@@ -5195,7 +5195,7 @@ ZAZ_kleptocracy = {
 		days_remove = 80
 		fire_only_once = yes
 		available = {
-			has_completed_focus = ZAZ_reach_out
+			#has_completed_focus = ZAZ_reach_out   # focus does not exist yet
 		}
 		complete_effect = {
 			swap_ideas = {
@@ -5216,7 +5216,7 @@ ZAZ_kleptocracy = {
 		days_remove = 80
 		fire_only_once = yes
 		available = {
-			has_completed_focus = ZAZ_monopoly
+			#has_completed_focus = ZAZ_monopoly   # focus does not exist yet
 		}
 		complete_effect = {
 			swap_ideas = {
@@ -5285,7 +5285,7 @@ ZAZ_industrialization_program = {
 		fire_only_once = yes
 
 		visible = {	
-			has_completed_focus = ZAZ_baltic_industrialization_program
+			#has_completed_focus = ZAZ_baltic_industrialization_program   # focus does not exist yet
 			}
 				
 		modifier = {
@@ -5581,9 +5581,7 @@ ZAZ_ukraine_rising = {
 		available = {
 		}
 		visible = {
-			NOT = {
-				has_not_completed_focus = ZAZ_new_order
-			}
+			has_completed_focus = ZAZ_new_order
 		}
 		remove_effect = {
 			SOV = {
@@ -5607,9 +5605,7 @@ ZAZ_ukraine_rising = {
 		available = {
 		}
 		visible = {
-			NOT = {
-				has_not_completed_focus = ZAZ_new_order
-			}
+			has_completed_focus = ZAZ_new_order
 		}
 		remove_effect = {
 			SOV = {
@@ -5664,9 +5660,7 @@ ZAZ_ukraine_rising = {
 		fire_only_once = yes
 
 		visible = {	
-			NOT = {
-				has_not_completed_focus = ZAZ_ukrainian_winter_war
-			}
+			has_completed_focus = ZAZ_ukrainian_winter_war
 		}
 		cancel_trigger = {
 			has_completed_focus = ZAZ_ukrainian_winter_war
@@ -5706,9 +5700,7 @@ ZAZ_ukraine_rising = {
 		available = {	
 			has_completed_focus = ZAZ_cooperate_belarus
 			num_of_civilian_factories_available_for_projects > 3
-			NOT = {
-				has_not_completed_focus = ZAZ_ukrainian_winter_war
-			}
+			has_completed_focus = ZAZ_ukrainian_winter_war
 		}
 		cancel_trigger = {
 			has_completed_focus = ZAZ_ukrainian_winter_war
@@ -5717,9 +5709,7 @@ ZAZ_ukraine_rising = {
 		fire_only_once = yes
 
 		visible = {	
-			NOT = {
-				has_not_completed_focus = ZAZ_ukrainian_winter_war
-			}
+			has_completed_focus = ZAZ_ukrainian_winter_war
 		}
 				
 		modifier = {

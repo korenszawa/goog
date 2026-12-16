@@ -1,9 +1,7 @@
 # common/decisions/categories/
 # Every Zazukraine-phase decision category definition, grouped by path.
 
-#################################################################
-#  FASCIST ZAZUKRAINE: THE MANSION OF OLD CARDS
-#################################################################
+# FASCIST ZAZUKRAINE: THE MANSION OF OLD CARDS
 
 ZAZ_mansion_of_old_cards = {
 	icon = generic_political_support
@@ -15,9 +13,7 @@ ZAZ_mansion_of_old_cards = {
 }
 
 
-#################################################################
-#  ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
-#################################################################
+# ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
 
 ZAZ_sobornist_category = {
 	icon = generic_political_support
@@ -31,9 +27,7 @@ ZAZ_sobornist_category = {
 }
 
 
-#################################################################
-#  FUTURIST ZAZUKRAINE: THE KALEIDOSCOPE
-#################################################################
+# FUTURIST ZAZUKRAINE: THE KALEIDOSCOPE
 
 ZAZ_kaleidoscope_category = {
 	icon = generic_political_support
@@ -44,9 +38,7 @@ ZAZ_kaleidoscope_category = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
 
 ZAZ_enkephalin_category = {
 	icon = generic_research     
@@ -59,9 +51,7 @@ ZAZ_enkephalin_category = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
 
 ZAZ_institutions_category = {
 	icon = generic_research       
@@ -73,9 +63,7 @@ ZAZ_institutions_category = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
 
 ZAZ_portalna_category = {
 	icon = generic_research      
@@ -85,9 +73,7 @@ ZAZ_portalna_category = {
 }
 
 
-#################################################################
-#  TECHNOCRAT ZAZUKRAINE: TRINITY, AND THE FATES
-#################################################################
+# TECHNOCRAT ZAZUKRAINE: TRINITY, AND THE FATES
 
 ZAZ_trinity_category = {
 	icon = generic_research      
@@ -101,9 +87,7 @@ ZAZ_trinity_category = {
 }
 
 
-#################################################################
-#  ZAZUKRAINE VS JASPER: THE LONG FRONT (shown to both countries)
-#################################################################
+# ZAZUKRAINE VS JASPER: THE LONG FRONT (shown to both countries)
 
 ZAZ_long_front_category = {
 	icon = generic_industry     
@@ -120,9 +104,7 @@ ZAZ_long_front_category = {
 }
 
 
-#################################################################
-#  THE HOLLOW (easter egg from the LobCorp Hallowed Man, any country)
-#################################################################
+# THE HOLLOW (easter egg from the LobCorp Hallowed Man, any country)
 
 ZAZ_hollow_category = {
 	priority = 99

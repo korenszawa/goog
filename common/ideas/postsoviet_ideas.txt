@@ -5175,6 +5175,32 @@ UKR_antirussian_revolt = {
 				production_speed_arms_factory_factor = 0.1
 			}
 		}
+		ZAZ_contempt_awe6 = {
+			picture = the_war_to_end_all_wars
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				line_change_production_efficiency_factor = 0.15
+				war_support_factor = 0.1
+				industrial_capacity_factory = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				army_org_factor = 0.1
+				consumer_goods_factor = -0.15
+				army_morale_factor = 0.15
+				production_speed_arms_factory_factor = 0.15
+			}
+		}
 		
 		
 		ZAZ_ultramilitarization_idea = {
@@ -5845,14 +5871,13 @@ ZAZ_kaleidoscope = {
 			removal_cost = -1
 			
 			modifier = {
-				production_speed_buildings_factor = -0.75
-				consumer_goods_factor = 0.75
-				stability_factor = -0.45
-				war_support_factor = -0.45
-				production_factory_efficiency_gain_factor = -0.75
-				industrial_capacity_dockyard = -0.75
-				industrial_capacity_factory = -0.75
-				army_org_factor = -0.40
+				production_speed_buildings_factor = -0.8
+				consumer_goods_factor = 0.8
+				stability_factor = -0.5
+				war_support_factor = -0.5
+				production_factory_efficiency_gain_factor = -0.7
+				industrial_capacity_dockyard = -0.7
+				industrial_capacity_factory = -0.7
 			}
 		}	
 	
@@ -6331,6 +6356,20 @@ YAK_armory_haul = {
         industrial_capacity_factory = 0.15
     }
 }
+
+	# Light the Beacon (Long Thaw): granted for 60 days when the war with Zazukraine begins
+	YAK_beacon_fire = {
+		picture = generic_production_bonus
+		allowed = { always = no }
+		allowed_civil_war = { always = yes }
+		removal_cost = -1
+		modifier = {
+			breakthrough_factor = 0.10
+			command_power_gain_mult = 0.10
+			army_speed_factor = 0.10
+			attrition = -0.025
+		}
+	}
 
 	YAK_westward_push = {
 			picture = generic_production_bonus 

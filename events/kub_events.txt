@@ -1,8 +1,6 @@
+# events/
 add_namespace = kub_event
 add_namespace = collapse
-
-
-
 
 country_event = { 
 	id = kub_event.1
@@ -19,6 +17,7 @@ country_event = {
 		name = "You, Kuban, You Are Our Motherland"
 		}
 }
+
 country_event = { 
 	id = kub_event.2
 	title = kub_event.2.t
@@ -69,6 +68,7 @@ country_event = {
 			}
 		}
 }
+
 country_event = { 
 	id = kub_event.3
 	title = kub_event.3.t
@@ -95,6 +95,7 @@ country_event = {
 			}
 	}
 }
+
 country_event = { 
 	id = kub_event.4
 	title = kub_event.4.t
@@ -137,6 +138,7 @@ country_event = {
 			}
 	}
 }
+
 country_event = { 
 	id = kub_event.5
 	title = kub_event.5.t
@@ -179,6 +181,7 @@ country_event = {
 			}
 	}
 }
+
 country_event = { 
 	id = kub_event.6
 	title = kub_event.6.t
@@ -220,6 +223,7 @@ country_event = {
 				}
 	}
 }
+
 country_event = { 
 	id = kub_event.7
 	title = kub_event.7.t
@@ -244,6 +248,7 @@ country_event = {
 		add_equipment_to_stockpile = { type = anti_air_equipment amount = 60 producer = TUR }
 	}
 }
+
 country_event = { 
 	id = kub_event.8
 	title = kub_event.8.t
@@ -262,6 +267,7 @@ country_event = {
 			}
 	}
 }
+
 country_event = { 
 	id = kub_event.9
 	title = kub_event.9.t
@@ -286,6 +292,7 @@ country_event = {
 		add_equipment_to_stockpile = { type = anti_air_equipment amount = 60 producer = ROM }
 	}
 }
+
 country_event = { 
 	id = kub_event.10
 	title = kub_event.10.t
@@ -304,6 +311,7 @@ country_event = {
 			}
 	}
 }
+
 country_event = { 
 	id = kub_event.11
 	title = kub_event.11.t
@@ -328,6 +336,7 @@ country_event = {
 		add_equipment_to_stockpile = { type = anti_air_equipment amount = 60 producer = BUL }
 	}
 }
+
 country_event = { 
 	id = kub_event.12
 	title = kub_event.12.t
@@ -430,6 +439,7 @@ country_event = {
 				}
 	}
 }
+
 country_event = { 
 	id = kub_event.15
 	title = kub_event.15.t
@@ -454,6 +464,7 @@ country_event = {
 			}
 	}
 }
+
 country_event = { 
 	id = kub_event.100
 	title = kub_event.100.t
@@ -521,6 +532,7 @@ country_event = {
 			}
 	}
 }
+
 country_event = { 
 	id = kub_event.101
 	title = kub_event.101.t
@@ -668,6 +680,7 @@ country_event = {
             clamp_variable = { var = KUB_pop_our_homeland min = 0 max = 100 }
 	}
 }
+
 country_event = { 
 	id = kub_event.102
 	title = kub_event.102.t
@@ -779,6 +792,7 @@ country_event = {
 			}
 	}
 }
+
 country_event = { 
 	id = kub_event.103
 	title = kub_event.103.t
@@ -882,6 +896,7 @@ country_event = {
 				}
 		}
 }
+
 country_event = { 
 	id = kub_event.104
 	title = kub_event.104.t
@@ -932,6 +947,7 @@ country_event = {
 			}
 		}
 }
+
 country_event = { 
 	id = kub_event.105
 	title = kub_event.105.t
@@ -969,6 +985,7 @@ country_event = {
 				}			
 		}
 }
+
 country_event = { 
 	id = kub_event.200
 	title = kub_event.200.t

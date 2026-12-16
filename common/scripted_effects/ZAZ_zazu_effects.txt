@@ -1,9 +1,7 @@
 # common/scripted_effects/
 # Riga-era Zazu scripted effects.
 
-#################################################################
-#  RIGA-ERA ZAZU: ECONOMIC MALAISE (poverty, unemployment, inflation)
-#################################################################
+# RIGA-ERA ZAZU: ECONOMIC MALAISE (poverty, unemployment, inflation)
 
 # POVERTY EFFECTS (0-100% limits)
 ZAZ_reduce_poverty = {
@@ -86,4 +84,61 @@ ZAZ_reduce_inflation = {
 ZAZ_increase_inflation = {
     add_to_variable = { ZAZ_inflation = 0.10 }  # Increase by 10%
     custom_effect_tooltip = ZAZ_inflation_increased_tooltip
+}
+
+# JASPER'S EXILE: fired by zazu_event.26. Jasper takes over Yakutia, and Lily and Soggy Cat are replaced by YAK clones.
+ZAZ_jasper_exile = {
+	# Event 25 may already have moved these three to YAK, so check both countries.
+	every_country = {
+		limit = {
+			OR = { original_tag = ZAZ original_tag = YAK }
+		}
+		if = {
+			limit = { has_character = ZAZ_brucer }
+			retire_character = ZAZ_brucer
+		}
+		if = {
+			limit = { has_character = ZAZ_soggy }
+			retire_character = ZAZ_soggy
+		}
+		# Lily keeps her advisor role, only her general role goes.
+		if = {
+			limit = { has_character = ZAZ_lily }
+			remove_unit_leader_role = { character = ZAZ_lily }
+		}
+	}
+	YAK = {
+		load_focus_tree = jasper_focus
+		set_popularities = {
+			democratic = 1
+			neutrality = 2
+			fascism = 80
+			communism = 17
+		}
+		set_politics = { ruling_party = fascism }
+		set_party_name = {
+			ideology = fascism
+			long_name = "Eurasian Supremacist Party"
+			name = Eurasianists
+		}
+		if = {
+			limit = { NOT = { has_character = YAK_jasper } }
+			recruit_character = YAK_jasper
+		}
+		add_country_leader_role = {
+			character = YAK_jasper
+			promote_leader = yes
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = supremacism
+				traits = {
+					indomitable_perseverance
+					great_survivor
+					empire_builder
+				}
+			}
+		}
+		recruit_character = YAK_lily
+		recruit_character = YAK_soggy
+	}
 }
