@@ -1139,8 +1139,8 @@ country_event = {
 		set_nationality = {
 			target_country = YAK
 			character = ZAZ_soggy
-		}
 			}
+		}
 	}
 }
 

@@ -2,7 +2,7 @@ focus_tree = {
 	id = jasper_focus
 	
 	country = {
-		factor = 0
+		factor = 100
 		
 		modifier = {
 			add = 10
@@ -55,7 +55,9 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			country_event = { id = jasper_event.1 }
+			add_stability = 0.05
+			add_political_power = 50
+			YAK_heighten_construction = yes
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -107,6 +109,7 @@ ai_will_do = { factor = 1 }
 				}
 				add_to_variable = { var = YAK_eco_points value = 2}
 				add_to_variable = { var = YAK_mil_points value = 2}
+				add_dynamic_modifier = { modifier = YAK_economy_from_scratch_idea }
 			}
 ai_will_do = { factor = 1 }
 	}
@@ -166,6 +169,7 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_political_power = 25
 			JAP = {
 				add_opinion_modifier = { target = YAK modifier = medium_increase }
 			}
@@ -193,15 +197,12 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_political_power = 50
 			JAP = {
 				add_opinion_modifier = { target = YAK modifier = huge_increase }
 			}
 			YAK = {
 				add_opinion_modifier = { target = JAP modifier = huge_increase }
-			}
-			swap_ideas = {
-				remove_idea = YAK_nothing1
-				add_idea = YAK_nothing2
 			}
 		}
 ai_will_do = { factor = 1 }
@@ -224,6 +225,7 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_political_power = 25
 			USA = {
 				add_opinion_modifier = { target = YAK modifier = medium_increase }
 			}
@@ -252,14 +254,13 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			add_political_power = 50
 			JAP = {
 				add_opinion_modifier = { target = YAK modifier = huge_increase }
 			}
 			YAK = {
 				add_opinion_modifier = { target = JAP modifier = huge_increase }
 			}
-			custom_effect_tooltip = YAK_jasper_new_focus_tt
-			mark_focus_tree_layout_dirty = yes
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -343,14 +344,9 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			set_power_balance = {
-				id = YAK_balance_of_power
-				left_side = YAK_eurasianist_side
-				right_side = YAK_god_side
-			}
 			add_power_balance_value = {
 				id = YAK_balance_of_power
-				value = -0.05
+				value = -0.1
 			}
 		}
 ai_will_do = { factor = 1 }
@@ -374,16 +370,64 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			set_power_balance = {
-				id = YAK_balance_of_power
-				left_side = YAK_eurasianist_side
-				right_side = YAK_god_side
-			}
 			add_power_balance_value = {
 				id = YAK_balance_of_power
-				value = -0.05
+				value = -0.1
 			}
-			add_stability = 0.05
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_left3
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		x = -1
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_left1 }
+		prerequisite = { focus = YAK_left2 }
+		relative_position_id = YAK_left2
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_power_balance_value = {
+				id = YAK_balance_of_power
+				value = -0.1
+			}
+			YAK_heighten_construction = yes
+		}
+ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = YAK_left4
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		x = 0
+		y = 1
+		
+		cost = 4
+		prerequisite = { focus = YAK_left3 }
+		relative_position_id = YAK_left3
+
+		available = {	
+			
+		}		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_power_balance_value = {
+				id = YAK_balance_of_power
+				value = -0.1
+			}
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -419,7 +463,7 @@ ai_will_do = { factor = 1 }
 		}
 ai_will_do = { factor = 1 }
 	}
-	focus = {
+	#focus = {
 		id = YAK_right1
 		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
 		x = 0
@@ -451,8 +495,8 @@ ai_will_do = { factor = 1 }
 
 		}
 ai_will_do = { factor = 1 }
-	}
-	focus = {
+	#}
+	#focus = {
 		id = YAK_right2
 		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
 		x = 2
@@ -483,7 +527,7 @@ ai_will_do = { factor = 1 }
 			add_political_power = 50
 		}
 ai_will_do = { factor = 1 }
-	}
+	#}
 	focus = {
 		id = YAK_tungsten
 		icon = GFX_focus_generic_tungsten
@@ -504,13 +548,49 @@ ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_resource = {
 				type = tungsten
-				amount = 9
+				amount = 5
 				state = 574
 			}
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_nothing1
+						add_idea = YAK_nothing2
+					}
+				}
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_econ_from_scratch_fake
+						add_idea = YAK_econ_from_scratch_fake1
+					}
+				}
 				add_to_variable = {
-					var = YAK_local_resources
+					var = YAK_production_factory_efficiency_gain_factor
 					value = 0.05
-					tooltip = yak_tung_effect_tt
+					tooltip = YAK_into_mines_tt
+				}
+				add_to_variable = {
+					var = YAK_industrial_capacity_factory
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_dock
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_buildspeed
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_ws
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_st
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_consumergoods
+					value = -0.05
 				}
 			}
 ai_will_do = { factor = 1 }
@@ -869,6 +949,7 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			YAK_heighten_construction = yes
 			set_cosmetic_tag = YAK_jasper
 			ZAZ = {
 				set_autonomy = {

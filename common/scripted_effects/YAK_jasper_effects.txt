@@ -486,3 +486,40 @@ YAK_pas_breakdown = {
 	clamp_variable = { var = YAK_dross min = 0 max = 100 }
 	country_event = { id = yak_passion_event.7 }
 }
+
+YAK_heighten_construction = {
+	YAK = {
+		if = {
+			limit = {
+				NOT = {
+				has_idea = YAK_construction_state_idea 
+					}
+				}
+			add_ideas = YAK_construction_state_idea 
+			}
+		else_if = {
+			limit = { has_idea = YAK_construction_state_idea }
+			swap_ideas = { remove_idea = YAK_construction_state_idea add_idea = YAK_construction_state_idea1 }
+		}
+		else_if = {
+			limit = { has_idea = YAK_construction_state_idea1 }
+			swap_ideas = { remove_idea = YAK_construction_state_idea1 add_idea1 = YAK_construction_state_idea2 }
+		}
+		else_if = {
+			limit = { has_idea = YAK_construction_state_idea2 }
+			swap_ideas = { remove_idea = YAK_construction_state_idea2 add_idea2 = YAK_construction_state_idea3 }
+		}
+		else_if = {
+			limit = { has_idea = YAK_construction_state_idea3 }
+			swap_ideas = { remove_idea = YAK_construction_state_idea add_idea3 = YAK_construction_state_idea4 }
+		}
+		else_if = {
+			limit = { has_idea = YAK_construction_state_idea4 }
+			swap_ideas = { remove_idea = YAK_construction_state_idea add_idea4 = YAK_construction_state_idea5 }
+		}
+		else_if = {
+			limit = { has_idea = YAK_construction_state_idea5 }
+			swap_ideas = { remove_idea = YAK_construction_state_idea add_idea5 = YAK_construction_state_idea6 }
+		}
+	}
+}

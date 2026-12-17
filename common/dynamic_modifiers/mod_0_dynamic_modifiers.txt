@@ -548,6 +548,35 @@ YAK_economy_idea = {
 		production_oil_factor = YAK_oil
 		global_building_slots_factor = YAK_b_slots
 }
+YAK_economy_from_scratch_idea = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_SOV_fourth_five_year_plan
+		consumer_goods_factor = YAK_consumergoods_1
+		monthly_population = YAK_monthly_population_1
+		production_lack_of_resource_penalty_factor = YAK_production_lack_of_resource_penalty_factor_1
+		industrial_capacity_factory = YAK_industrial_capacity_factory_1
+		production_factory_efficiency_gain_factor = YAK_production_factory_efficiency_gain_factor_1
+		production_factory_max_efficiency_factor = YAK_production_factory_max_efficiency_factor_1
+		production_factory_start_efficiency_factor = YAK_production_factory_start_efficiency_factor_1
+		line_change_production_efficiency_factor = YAK_line_change_production_efficiency_factor_1
+		production_speed_buildings_factor = YAK_buildspeed_1
+		research_speed_factor = YAK_research_speed_factor_1
+		local_resources_factor = YAK_local_resources_1
+		trade_opinion_factor = YAK_trade_op_1
+		stability_factor = YAK_st_1
+		stability_weekly_factor = YAK_st_weekly_1
+		industrial_capacity_dockyard = YAK_dock_1
+		war_support_factor = YAK_ws_1
+		political_power_factor = YAK_ppf_1
+		military_factory_donations = YAK_mil_1
+		industrial_factory_donations = YAK_civ_1
+		base_fuel_gain_factor = YAK_basefuelgain_1
+		fuel_gain_factor_from_states = YAK_statefuel_1
+		max_fuel_factor = YAK_maxfuel_1
+		production_oil_factor = YAK_oil_1
+		global_building_slots_factor = YAK_b_slots_1
+}
 warszawa_redoubt = { #state modifier
 	enable = { always = yes}
 	icon = GFX_MODIFIER_ARMY_SPEED_FACTOR

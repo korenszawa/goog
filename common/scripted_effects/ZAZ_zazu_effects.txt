@@ -86,9 +86,7 @@ ZAZ_increase_inflation = {
     custom_effect_tooltip = ZAZ_inflation_increased_tooltip
 }
 
-# JASPER'S EXILE: fired by zazu_event.26. Jasper takes over Yakutia, and Lily and Soggy Cat are replaced by YAK clones.
 ZAZ_jasper_exile = {
-	# Event 25 may already have moved these three to YAK, so check both countries.
 	every_country = {
 		limit = {
 			OR = { original_tag = ZAZ original_tag = YAK }
@@ -101,7 +99,6 @@ ZAZ_jasper_exile = {
 			limit = { has_character = ZAZ_soggy }
 			retire_character = ZAZ_soggy
 		}
-		# Lily keeps her advisor role, only her general role goes.
 		if = {
 			limit = { has_character = ZAZ_lily }
 			remove_unit_leader_role = { character = ZAZ_lily }
