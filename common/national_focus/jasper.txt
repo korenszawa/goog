@@ -116,15 +116,15 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_gateway
 		icon = GFX_focus_SOV_reinforce_eastern_naval_bases
-		x = 1
-		y = 1
+		x = 0
+		y = 2
 		
 		cost = 4
 
 		available = {	
 		}		
-		prerequisite = { focus = YAK_factory }
-		relative_position_id = YAK_factory
+		prerequisite = { focus = YAK_japan_tools }
+		relative_position_id = YAK_japan_tools
 		bypass = {
 		}
 		cancel_if_invalid = yes
@@ -138,15 +138,46 @@ ai_will_do = { factor = 1 }
 					instant_build = yes
 					province = 12683
 				}
+				increase_state_category = yes
 			}
 			add_victory_points = {
 				province = 12683
 				value = 3
 			}
-			swap_ideas = {
-				remove_idea = YAK_nothing
-				add_idea = YAK_nothing1
-			}
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_nothing1
+						add_idea = YAK_nothing2
+					}
+				}
+				add_to_variable = {
+					var = YAK_production_factory_efficiency_gain_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_industrial_capacity_factory
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_dock
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_buildspeed
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_ws
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_st
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_consumergoods
+					value = -0.05
+				}
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -464,69 +495,69 @@ ai_will_do = { factor = 1 }
 ai_will_do = { factor = 1 }
 	}
 	#focus = {
-		id = YAK_right1
-		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
-		x = 0
-		y = 1
+		#id = YAK_right1
+		#icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		#x = 0
+		#y = 1
 		
-		cost = 4
-		prerequisite = { focus = YAK_right }
-		relative_position_id = YAK_right
+		#cost = 4
+		#prerequisite = { focus = YAK_right }
+		#relative_position_id = YAK_right
 
-		available = {	
+		#available = {	
 			
-		}		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			set_power_balance = {
-				id = YAK_balance_of_power
-				left_side = YAK_eurasianist_side
-				right_side = YAK_god_side
-			}
-			add_power_balance_value = {
-				id = YAK_balance_of_power
-				value = 0.05
-			}
-			add_war_support = 0.05
+		#}		
+		#bypass = {
+		#}
+		#cancel_if_invalid = yes
+		#continue_if_invalid = no
+		#available_if_capitulated = no
+		#completion_reward = {
+			#set_power_balance = {
+				#id = YAK_balance_of_power
+				#left_side = YAK_eurasianist_side
+				#right_side = YAK_god_side
+			#}
+			#add_power_balance_value = {
+				#id = YAK_balance_of_power
+				#value = 0.05
+			#}
+			#add_war_support = 0.05
 
-		}
-ai_will_do = { factor = 1 }
+		#}
+#ai_will_do = { factor = 1 }
 	#}
 	#focus = {
-		id = YAK_right2
-		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
-		x = 2
-		y = 1
+		#id = YAK_right2
+		#icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		#x = 2
+		#y = 1
 		
-		cost = 4
-		prerequisite = { focus = YAK_right }
-		relative_position_id = YAK_right
+		#cost = 4
+		#prerequisite = { focus = YAK_right }
+		#relative_position_id = YAK_right
 
-		available = {	
+		#available = {	
 			
-		}		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			set_power_balance = {
-				id = YAK_balance_of_power
-				left_side = YAK_eurasianist_side
-				right_side = YAK_god_side
-			}
-			add_power_balance_value = {
-				id = YAK_balance_of_power
-				value = -0.05
-			}
-			add_political_power = 50
-		}
-ai_will_do = { factor = 1 }
+		#}		
+		#bypass = {
+		#}
+		#cancel_if_invalid = yes
+		#continue_if_invalid = no
+		#available_if_capitulated = no
+		#completion_reward = {
+			#set_power_balance = {
+				#id = YAK_balance_of_power
+				#left_side = YAK_eurasianist_side
+				#right_side = YAK_god_side
+			#}
+			#add_power_balance_value = {
+				#id = YAK_balance_of_power
+				#value = -0.05
+			#}
+			#add_political_power = 50
+		#}
+#ai_will_do = { factor = 1 }
 	#}
 	focus = {
 		id = YAK_tungsten
@@ -569,6 +600,10 @@ ai_will_do = { factor = 1 }
 					tooltip = YAK_into_mines_tt
 				}
 				add_to_variable = {
+					var = YAK_local_resources_1
+					value = 0.05
+				}
+				add_to_variable = {
 					var = YAK_industrial_capacity_factory
 					value = 0.05
 				}
@@ -603,7 +638,6 @@ ai_will_do = { factor = 1 }
 		
 		cost = 4
 		prerequisite = { focus = YAK_tungsten }
-		prerequisite = { focus = YAK_factory }
 		relative_position_id = YAK_tungsten
 
 		available = {	
@@ -620,13 +654,57 @@ ai_will_do = { factor = 1 }
 				state = 574
 			}
 			574 = {
-				add_extra_state_shared_building_slots = 1
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = synthetic_refinery
 					level = 1
 					instant_build = yes
 				}
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_infrastructure
+					level = 1
+					instant_build = yes
+				}
 			}
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_nothing1
+						add_idea = YAK_nothing2
+					}
+				}
+				add_to_variable = {
+					var = YAK_production_factory_efficiency_gain_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_industrial_capacity_factory
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_dock
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_buildspeed
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_ws
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_st
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_consumergoods
+					value = -0.05
+				}
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -638,7 +716,8 @@ ai_will_do = { factor = 1 }
 		
 		cost = 4
 		prerequisite = { focus = YAK_gas }
-		prerequisite = { focus = YAK_japan_tools }
+		prerequisite = { focus = YAK_gateway }
+		prerequisite = { focus = YAK_factory }
 		relative_position_id = YAK_gas
 
 		available = {	
@@ -649,6 +728,48 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			every_owned_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}			
+				add_manpower = 5000
+			}
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_nothing1
+						add_idea = YAK_nothing2
+					}
+				}
+				add_to_variable = {
+					var = YAK_production_factory_efficiency_gain_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_industrial_capacity_factory
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_dock
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_buildspeed
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_ws
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_st
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_consumergoods
+					value = -0.05
+				}
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -670,47 +791,67 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_to_variable = {
-				var = YAK_industrial_capacity_factory
-				value = 0.1
-				tooltip = yak_JT_effect_tt
+			574 = {
+			increase_state_category = yes
 			}
-			add_to_variable = {
-				var = YAK_production_factory_efficiency_gain_factor
-				value = 0.1
+			
+			add_to_variable = { var = YAK_eco_points value = 3 tooltip = YAK_tt_embers_3 }
+			effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_nothing1
+						add_idea = YAK_nothing2
+					}
+				}
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_econ_from_scratch_fake1
+						add_idea = YAK_econ_from_scratch_fake2
+					}
+				}
+				add_to_variable = {
+					var = YAK_industrial_capacity_factory_1
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_production_factory_efficiency_gain_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_industrial_capacity_factory
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_dock
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_buildspeed
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_ws
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_st
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_consumergoods
+					value = -0.05
+				}
 			}
-			add_to_variable = {
-				var = YAK_dock
-				value = 0.1
-			}
-			add_to_variable = {
-				var = YAK_st
-				value = 0.05
-			}
-			add_to_variable = {
-				var = YAK_ws
-				value = 0.05
-			}
-			add_to_variable = {
-				var = YAK_buildspeed
-				value = 0.1
-			}
-			add_to_variable = {
-				var = YAK_consumergoods
-				value = -0.1
-			}
-		}
 ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_factory
 		icon = GFX_focus_generic_modernize_industry
-		x = -1
-		y = 1
+		x = 1
+		y = 2
 		
 		cost = 4
-		prerequisite = { focus = YAK_japan_tools }
-		relative_position_id = YAK_japan_tools
+		prerequisite = { focus = YAK_industry_siberia }
+		relative_position_id = YAK_industry_siberia
 
 		available = {	
 		}		
@@ -732,7 +873,63 @@ ai_will_do = { factor = 1 }
 					level = 1
 					instant_build = yes
 				}
+				increase_state_category = yes
+				add_manpower = 15000
+				add_victory_points = {
+					province = 10641
+					value = 4
+				}
 			}
+			build_railway = {
+				level = 3
+				build_only_on_allied = no
+				controller_priority = {
+					base = 1
+					modifier = {
+						tag = YAK
+						add = 2
+					}
+				}
+				fallback = yes
+				path = { 10641 10701 12623 1714 12518 12551 12683 }
+				start_province = 10641
+				target_province = 12683
+			}
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_nothing1
+						add_idea = YAK_nothing2
+					}
+				}
+				add_to_variable = {
+					var = YAK_production_factory_efficiency_gain_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_industrial_capacity_factory
+					value = 0.05
+					tooltip = YAK_factory_tt
+				}
+				add_to_variable = {
+					var = YAK_dock
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_buildspeed
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_ws
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_st
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_consumergoods
+					value = -0.05
+				}
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -1716,9 +1913,9 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			create_ship = { type = ship_hull_submarine_2_jap creator = "JAP" amount = 10 navy_name = "Raider Flotilla" }
-			create_ship = { type = ship_hull_light_1939_jap creator = "JAP" amount = 5 navy_name = "Screening Squadron" }
-			create_ship = { type = ship_hull_cruiser_1936_jap creator = "JAP" navy_name = "Flagship Division" }
+			create_ship = { type = ship_hull_submarine_2 creator = "JAP" amount = 10 navy_name = "Raider Flotilla" }
+			create_ship = { type = ship_hull_light_3 creator = "JAP" amount = 5 navy_name = "Screening Squadron" }
+			create_ship = { type = ship_hull_cruiser_2 creator = "JAP" navy_name = "Flagship Division" }
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -1746,7 +1943,7 @@ ai_will_do = { factor = 1 }
 			damage_building = { type = industrial_complex damage = 3 }
 			damage_building = { type = infrastructure damage = 2 }
 			damage_building = { type = air_base damage = 2 }
-			damage_building = { type = naval_base damage = 2 level = 0 }
+			damage_building = { type = naval_base damage = 2 }
 			add_extra_state_shared_building_slots = -1
 			set_variable = { raid_devastation = 0.3 }
 		}

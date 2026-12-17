@@ -29,7 +29,6 @@ ideas = {
 				industrial_factory_donations = 10
 				military_factory_donations = 10
 				supply_consumption_factor = -0.25
-				supply_factor = 0.25
 				surrender_limit = -0.5
 			}
 		}
@@ -5950,6 +5949,135 @@ ZAZ_kaleidoscope = {
 				political_power_factor = 0.05
 			}
 		}	
+
+		YAK_construction_state_idea2 = {
+			picture = POL_disjointed_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				drift_defence_factor = 0.075
+				fascism_drift = 0.025
+				political_power_factor = 0.05
+				party_popularity_stability_factor = 0.025
+				political_advisor_cost_factor = -0.05
+			}
+		}	
+
+		YAK_construction_state_idea3 = {
+			picture = POL_disjointed_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				drift_defence_factor = 0.075
+				fascism_drift = 0.025
+				political_power_factor = 0.05
+				party_popularity_stability_factor = 0.025
+				political_advisor_cost_factor = -0.05
+				improve_relations_maintain_cost_factor = -0.1
+				max_fuel_factor = 0.1
+			}
+		}	
+
+		YAK_construction_state_idea4 = {
+			picture = POL_disjointed_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				drift_defence_factor = 0.075
+				fascism_drift = 0.05
+				political_power_factor = 0.05
+				party_popularity_stability_factor = 0.05
+				political_advisor_cost_factor = -0.05
+				improve_relations_maintain_cost_factor = -0.1
+				max_fuel_factor = 0.1
+			}
+		}	
+
+		YAK_construction_state_idea5 = {
+			picture = POL_disjointed_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				drift_defence_factor = 0.075
+				fascism_drift = 0.05
+				political_power_factor = 0.1
+				party_popularity_stability_factor = 0.05
+				political_advisor_cost_factor = -0.075
+				improve_relations_maintain_cost_factor = -0.1
+				max_fuel_factor = 0.1
+			}
+		}	
+
+		YAK_construction_state_idea6 = {
+			picture = POL_disjointed_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				drift_defence_factor = 0.075
+				fascism_drift = 0.05
+				political_power_factor = 0.1
+				party_popularity_stability_factor = 0.05
+				political_advisor_cost_factor = -0.075
+				improve_relations_maintain_cost_factor = -0.1
+				max_fuel_factor = 0.1
+				political_power_gain = 0.05
+			}
+		}	
 	
 	
 		YAK_econ_from_scratch_fake = {
@@ -5987,6 +6115,26 @@ ZAZ_kaleidoscope = {
 			
 			modifier = {
 				local_resources_factor = 0.05
+			}
+		}
+		YAK_econ_from_scratch_fake2 = {
+			picture = POL_disjointed_industry
+		
+			allowed = {
+			}
+			available = {
+			}
+		
+			cancel = {		
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			modifier = {
+				local_resources_factor = 0.05
+				industrial_capacity_factory = 0.05
 			}
 		}	
 	
@@ -6387,19 +6535,6 @@ ZAZ_kaleidoscope = {
 				army_org_factor = -0.05
 			}
 		}	
-YAK_vehicle_production = {
-    allowed = { always = no }
-    removal_cost = -1
-    picture = generic_motorized_bonus
-    equipment_bonus = {
-        motorized_equipment = { build_cost_ic = -0.10 instant = yes }
-        armored_car_equipment = { build_cost_ic = -0.10 instant = yes }
-        mechanized_equipment = { build_cost_ic = -0.10 instant = yes }
-        light_tank_equipment = { build_cost_ic = -0.10 instant = yes }
-        medium_tank_equipment = { build_cost_ic = -0.10 instant = yes }
-        heavy_tank_equipment = { build_cost_ic = -0.10 instant = yes }
-    }
-}	
 YAK_armory_haul = {
     allowed = { always = no }
     removal_cost = -1

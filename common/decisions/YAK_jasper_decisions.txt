@@ -79,6 +79,7 @@ YAK_thaw_category = {
 		}
 		available = {
 			num_of_civilian_factories_available_for_projects > 2
+			has_completed_focus = YAK_factory
 		}
 		modifier = {
 			civilian_factory_use = 3
@@ -180,7 +181,7 @@ YAK_thaw_category = {
 			NOT = { has_country_flag = YAK_beacon_lit }
 		}
 		available = {
-			army_experience > 14
+			has_army_experience > 14
 		}
 		complete_effect = {
 			army_experience = -15

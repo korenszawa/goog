@@ -122,16 +122,20 @@ ZAZ_jasper_exile = {
 			limit = { NOT = { has_character = YAK_jasper } }
 			recruit_character = YAK_jasper
 		}
-		add_country_leader_role = {
-			character = YAK_jasper
-			promote_leader = yes
-			country_leader = {
-				expire = "1965.1.1"
-				ideology = supremacism
-				traits = {
-					indomitable_perseverance
-					great_survivor
-					empire_builder
+		# Only once Jasper is actually in Yakutia, so the tooltip pass does not log an error.
+		if = {
+			limit = { has_character = YAK_jasper }
+			add_country_leader_role = {
+				character = YAK_jasper
+				promote_leader = yes
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = supremacism
+					traits = {
+						indomitable_perseverance
+						great_survivor
+						empire_builder
+					}
 				}
 			}
 		}
