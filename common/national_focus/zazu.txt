@@ -5,7 +5,7 @@
 		factor = 0
 		
 		modifier = {
-			add = 25
+			add = 57
 			tag = ZAZ
 		}
 	}
@@ -44,7 +44,7 @@
 
 		completion_reward = {
 			add_political_power = 100
-			# country_event = { id = zazu_event.1 }   # DIAGNOSTIC: event removed
+			country_event = { id = zazu_event.1 } 
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -310,6 +310,7 @@ ai_will_do = { factor = 1 }
 
 		completion_reward = {
 			custom_effect_tooltip = destroyleftist_tt
+			custom_effect_tooltip = new_decisions_tooltip
 			add_stability = 0.03
            add_popularity = {
                 ideology = democratic
@@ -1282,12 +1283,14 @@ activate_dynamic_modifier = {
 		
 		cost = 4
 		relative_position_id = ZAZ_army_indoctrination
+		
 		prerequisite = { focus = ZAZ_new_ministry_of_culture }
 		prerequisite = { focus = ZAZ_central_planning_board }
 		prerequisite = { focus = ZAZ_army_indoctrination }
 		prerequisite = { focus = ZAZ_establish_the_national_afterwork_club }
 		prerequisite = { focus = ZAZ_god_work_fatherland }
-		ai_will_do = { factor = 1 }
+		
+		ai_will_do = { factor = 0 }
 		mutually_exclusive = { focus = ZAZ_heroes_of_the_nation }
 		bypass = {
 		}
@@ -1297,7 +1300,9 @@ activate_dynamic_modifier = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
-
+		available = {
+			always = no
+		}
 
 
 		completion_reward = {
@@ -1340,7 +1345,7 @@ activate_dynamic_modifier = {
             }
 			custom_effect_tooltip = endrevresistance_tt
 			remove_dynamic_modifier = { modifier = ZAZ_economic_malaise }
-			remove_ideas = ZAZ_food_shortages2
+			remove_ideas = ZAZ_food_shortages1
 			add_stability = 0.05
 		}		
 	}		
@@ -1382,6 +1387,7 @@ activate_dynamic_modifier = {
 
 
 		completion_reward = {
+			custom_effect_tooltip = new_decisions_tooltip
 			army_experience = 25
 			add_war_support = 0.05		
 			swap_ideas = {
@@ -2472,57 +2478,6 @@ ai_will_do = {
 			add_to_variable = {ZAZ_industrial_capacity_factory = 0.05}
 			add_to_variable = {ZAZ_experience_gain_army_unit_factor = 0.025}
 			custom_effect_tooltip = ZAZ_modify_ZAZ_war_machines_tt
-		}
-	}
-		focus = {
-		id = ZAZ_guns_of_our_own
-		icon = GFX_focus_generic_modernize_industry
-		x = -1
-		y = 1
-		relative_position_id = ZAZ_expand_the_war_machines
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_expand_the_war_machines }		
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {	
 		}
 	}
 	focus = {
@@ -5948,6 +5903,7 @@ ai_will_do = {
 			ZAZ = {
 				add_state_core = 190
 				}
+			set_cosmetic_tag = ZAZ_POPULIST_latvia
 		}
 ai_will_do = {			
 		}	

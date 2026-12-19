@@ -56,27 +56,6 @@ YAK_beacon_fire_grant = {
 	}
 }
 
-# Conversions between the two tracks (lossy, for when one track is capped)
-YAK_thaw_embers_to_oaths = {
-	add_to_variable = { var = YAK_eco_points value = -6 tooltip = YAK_tt_embers_m6 }
-	add_to_variable = { var = YAK_mil_points value = 5 tooltip = YAK_tt_oaths_p5 }
-	hidden_effect = {
-		clamp_variable = { var = YAK_eco_points min = 0 max = 50 }
-		clamp_variable = { var = YAK_mil_points min = 0 max = 50 }
-		YAK_thaw_update = yes
-	}
-}
-
-YAK_thaw_oaths_to_embers = {
-	add_to_variable = { var = YAK_mil_points value = -6 tooltip = YAK_tt_oaths_m6 }
-	add_to_variable = { var = YAK_eco_points value = 5 tooltip = YAK_tt_embers_p5 }
-	hidden_effect = {
-		clamp_variable = { var = YAK_eco_points min = 0 max = 50 }
-		clamp_variable = { var = YAK_mil_points min = 0 max = 50 }
-		YAK_thaw_update = yes
-	}
-}
-
 YAK_eco_reward_1 = {
 	add_offsite_building = { type = arms_factory level = 1 }
 	add_offsite_building = { type = industrial_complex level = 1 }

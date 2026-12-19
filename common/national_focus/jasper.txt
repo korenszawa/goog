@@ -2,7 +2,7 @@ focus_tree = {
 	id = jasper_focus
 	
 	country = {
-		factor = 100
+		factor = 0
 		
 		modifier = {
 			add = 10
@@ -140,6 +140,16 @@ ai_will_do = { factor = 1 }
 				}
 				increase_state_category = yes
 			}
+			effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_econ_from_scratch_fake4
+						add_idea = YAK_econ_from_scratch_fake5
+					}
+				}
+				add_to_variable = {
+					var = YAK_resource_trade_bonus_1
+					value = 1
+				}
 			add_victory_points = {
 				province = 12683
 				value = 3
@@ -473,9 +483,9 @@ ai_will_do = { factor = 1 }
 		relative_position_id = YAK_reach_recognition
 		mutually_exclusive = { focus = YAK_left }
 
-		available = {	
-			
-		}		
+		available = {
+			always = no
+		}
 		bypass = {
 		}
 		cancel_if_invalid = yes
@@ -653,6 +663,16 @@ ai_will_do = { factor = 1 }
 				amount = 5
 				state = 574
 			}
+			effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_econ_from_scratch_fake3
+						add_idea = YAK_econ_from_scratch_fake4
+					}
+				}
+				add_to_variable = {
+					var = YAK_basefuelgain_1
+					value = 0.05
+				}
 			574 = {
 				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
@@ -736,6 +756,16 @@ ai_will_do = { factor = 1 }
 				}			
 				add_manpower = 5000
 			}
+			effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_econ_from_scratch_fake5
+						add_idea = YAK_econ_from_scratch_fake6
+					}
+				}
+				add_to_variable = {
+					var = YAK_wintatt_1
+					value = -0.025
+				}
 				effect_tooltip = {
 					swap_ideas = {
 						remove_idea = YAK_nothing1
@@ -880,6 +910,16 @@ ai_will_do = { factor = 1 }
 					value = 4
 				}
 			}
+			effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_econ_from_scratch_fake2
+						add_idea = YAK_econ_from_scratch_fake3
+					}
+				}
+				add_to_variable = {
+					var = YAK_buildspeed_1
+					value = 0.05
+				}
 			build_railway = {
 				level = 3
 				build_only_on_allied = no
@@ -2116,17 +2156,16 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_phase3
 		icon = GFX_focus_YAK_buryat
-		x = 0
+		x = 30
 		y = 1
 		
-		cost = 3
-		prerequisite = { focus = YAK_green_ukraine }
-		relative_position_id = YAK_green_ukraine
+		cost = 2
 
 		available = {	
 			YAK = {
 				owns_state = 408
 			}
+			has_completed_focus = YAK_green_ukraine
 		}		
 		bypass = {
 		}

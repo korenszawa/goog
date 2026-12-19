@@ -576,6 +576,8 @@ YAK_economy_from_scratch_idea = {
 		max_fuel_factor = YAK_maxfuel_1
 		production_oil_factor = YAK_oil_1
 		global_building_slots_factor = YAK_b_slots_1
+		winter_attrition_factor = YAK_wintatt_1
+		resource_trade_cost_bonus_per_factory = YAK_resource_trade_bonus_1
 }
 warszawa_redoubt = { #state modifier
 	enable = { always = yes}
