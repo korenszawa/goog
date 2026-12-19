@@ -3901,3 +3901,52 @@ ZAZ_hollow_debug_skip = {
 	}
 	ZAZ_hollow_clock_start = yes
 }
+
+
+# NOVOROSSIYAN INSURGENCY
+# State scope: lowers the rebel strength modifier by one level, or pacifies the state at level 1.
+ZAZ_nov_weaken_insurgents = {
+	if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
+	}
+	else = {
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
+		set_state_flag = ZAZ_nov_pacified
+		remove_core_of = NOV
+		remove_claim_by = NOV
+	}
+}
+
+# Country scope: ends the insurgency once all four states are pacified.
+ZAZ_nov_check_pacified = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = ZAZ_novorossiya_pacified }
+			228 = { has_state_flag = ZAZ_nov_pacified }
+			227 = { has_state_flag = ZAZ_nov_pacified }
+			200 = { has_state_flag = ZAZ_nov_pacified }
+			196 = { has_state_flag = ZAZ_nov_pacified }
+		}
+		set_country_flag = ZAZ_novorossiya_pacified
+		remove_ideas = ZAZ_novorossiya
+		add_stability = 0.05
+		add_war_support = 0.05
+	}
+}

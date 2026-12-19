@@ -4467,3 +4467,137 @@ ZAZ_portalna_category = {
 		ai_will_do = { factor = 1 }
 	}
 }
+
+
+# NOVOROSSIYAN INSURGENCY: sweeps lower a state's rebel strength by one level, a sweep at strength 1 pacifies it.
+ZAZ_novorossiya_category = {
+
+	ZAZ_nov_sweep_luhansk = {
+		icon = decision_generic_operation
+		cost = 30
+		fire_only_once = no
+		days_remove = 30
+		days_re_enable = 20
+		visible = {
+			228 = { NOT = { has_state_flag = ZAZ_nov_pacified } }
+		}
+		available = {
+			controls_state = 228
+			has_manpower > 2000
+		}
+		complete_effect = {
+			add_manpower = -2000
+		}
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_nov_sweep_tt
+			hidden_effect = {
+				228 = { ZAZ_nov_weaken_insurgents = yes }
+				ZAZ_nov_check_pacified = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_nov_sweep_donetsk = {
+		icon = decision_generic_operation
+		cost = 30
+		fire_only_once = no
+		days_remove = 30
+		days_re_enable = 20
+		visible = {
+			227 = { NOT = { has_state_flag = ZAZ_nov_pacified } }
+		}
+		available = {
+			controls_state = 227
+			has_manpower > 2000
+		}
+		complete_effect = {
+			add_manpower = -2000
+		}
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_nov_sweep_tt
+			hidden_effect = {
+				227 = { ZAZ_nov_weaken_insurgents = yes }
+				ZAZ_nov_check_pacified = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_nov_sweep_zaporizhzhia = {
+		icon = decision_generic_operation
+		cost = 30
+		fire_only_once = no
+		days_remove = 30
+		days_re_enable = 20
+		visible = {
+			200 = { NOT = { has_state_flag = ZAZ_nov_pacified } }
+		}
+		available = {
+			controls_state = 200
+			has_manpower > 2000
+		}
+		complete_effect = {
+			add_manpower = -2000
+		}
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_nov_sweep_tt
+			hidden_effect = {
+				200 = { ZAZ_nov_weaken_insurgents = yes }
+				ZAZ_nov_check_pacified = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_nov_sweep_kherson = {
+		icon = decision_generic_operation
+		cost = 30
+		fire_only_once = no
+		days_remove = 30
+		days_re_enable = 20
+		visible = {
+			196 = { NOT = { has_state_flag = ZAZ_nov_pacified } }
+		}
+		available = {
+			controls_state = 196
+			has_manpower > 2000
+		}
+		complete_effect = {
+			add_manpower = -2000
+		}
+		remove_effect = {
+			custom_effect_tooltip = ZAZ_nov_sweep_tt
+			hidden_effect = {
+				196 = { ZAZ_nov_weaken_insurgents = yes }
+				ZAZ_nov_check_pacified = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	ZAZ_nov_collaborators = {
+		icon = decision_generic_political_discourse
+		cost = 50
+		fire_only_once = yes
+		available = {
+			has_stability > 0.3
+		}
+		complete_effect = {
+			add_stability = -0.05
+			custom_effect_tooltip = ZAZ_nov_collaborators_tt
+			hidden_effect = {
+				every_state = {
+					limit = {
+						OR = { state = 228 state = 227 state = 200 state = 196 }
+						NOT = { has_state_flag = ZAZ_nov_pacified }
+						is_controlled_by = ROOT
+					}
+					ZAZ_nov_weaken_insurgents = yes
+				}
+				ZAZ_nov_check_pacified = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

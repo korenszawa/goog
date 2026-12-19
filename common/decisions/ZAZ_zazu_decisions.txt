@@ -1,5 +1,3 @@
-# common/decisions/
-
 ZAZ_threeyearplan_category = {
 
 ZAZ_threeyearplan_countdown = {
@@ -48,6 +46,13 @@ ZAZ_industrial_done = {
 	cost = 0
 	fire_only_once = yes
 	complete_effect = {
+		# 4 political power per point above 90.
+		set_temp_variable = { ZAZ_tyl_pp = ZAZ_industrial_score }
+		subtract_from_temp_variable = { ZAZ_tyl_pp = 90 }
+		multiply_temp_variable = { ZAZ_tyl_pp = 4 }
+		custom_effect_tooltip = ZAZ_industrial_done_pp_tt
+		hidden_effect = { add_political_power = ZAZ_tyl_pp }
+		set_country_flag = ZAZ_industrialdone
 		}
 	ai_will_do = { factor = 1 }
 	}
@@ -61,6 +66,13 @@ ZAZ_landreform_done = {
 	cost = 0
 	fire_only_once = yes
 	complete_effect = {
+		# 4 political power per point above 90.
+		set_temp_variable = { ZAZ_tyl_pp = ZAZ_landreform_score }
+		subtract_from_temp_variable = { ZAZ_tyl_pp = 90 }
+		multiply_temp_variable = { ZAZ_tyl_pp = 4 }
+		custom_effect_tooltip = ZAZ_landreform_done_pp_tt
+		hidden_effect = { add_political_power = ZAZ_tyl_pp }
+		set_country_flag = ZAZ_landreformdone
 		}
 	ai_will_do = { factor = 1 }
 	}
@@ -371,7 +383,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -443,7 +455,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -516,7 +528,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -589,7 +601,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -661,7 +673,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -733,7 +745,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -805,7 +817,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -877,7 +889,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -949,7 +961,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -1020,7 +1032,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -1091,7 +1103,7 @@ ZAZ_diplomacy_category = {
             }
         }
 
-        cost = 75
+        cost = 50
         fire_only_once = yes
 
         complete_effect = {
@@ -1173,7 +1185,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1227,7 +1239,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1280,7 +1292,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1333,7 +1345,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1383,7 +1395,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1436,7 +1448,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1490,7 +1502,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1545,7 +1557,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1593,7 +1605,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1647,7 +1659,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1712,7 +1724,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1764,7 +1776,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1818,7 +1830,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1873,7 +1885,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1926,7 +1938,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -1985,7 +1997,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2034,7 +2046,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2087,7 +2099,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2141,7 +2153,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2197,7 +2209,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2250,7 +2262,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2304,7 +2316,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2359,7 +2371,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2411,7 +2423,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2464,7 +2476,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2519,7 +2531,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2572,7 +2584,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2623,7 +2635,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2672,7 +2684,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2724,7 +2736,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2778,7 +2790,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2828,7 +2840,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2880,7 +2892,7 @@ ZAZ_diplomacy_category = {
             NOT = { has_country_flag = ZAZ_cooperation_active }
         }
 
-        cost = 50
+        cost = 25
         days_remove = 30
         days_re_enable = 60
         fire_only_once = no
@@ -2919,7 +2931,7 @@ ZAZ_propaganda_posters_category = {
         icon = GFX_decision_generic_fascism_icon
 
         days_remove = 90
-        cost = 50
+        cost = 35
         fire_only_once = no
 
         visible = {
@@ -2957,7 +2969,7 @@ ZAZ_propaganda_posters_category = {
         icon = GFX_decision_generic_communism_icon
 
         days_remove = 90
-        cost = 50
+        cost = 35
         fire_only_once = no
 
         visible = {
@@ -2994,7 +3006,7 @@ ZAZ_propaganda_posters_category = {
         icon = GFX_decision_generic_industry
 
         days_remove = 90
-        cost = 50
+        cost = 35
         fire_only_once = no
 
         visible = {
@@ -3031,7 +3043,7 @@ ZAZ_propaganda_posters_category = {
         icon = GFX_decision_generic_fascism_icon
 
         days_remove = 90
-        cost = 50
+        cost = 35
         fire_only_once = no
 
         visible = {
@@ -3068,7 +3080,7 @@ ZAZ_propaganda_posters_category = {
         icon = GFX_decision_generic_army
 
         days_remove = 90
-        cost = 50
+        cost = 35
         fire_only_once = no
 
         visible = {
@@ -3105,7 +3117,7 @@ ZAZ_propaganda_posters_category = {
         icon = GFX_decision_generic_spy_intel
 
         days_remove = 90
-        cost = 50
+        cost = 35
         fire_only_once = no
 
         visible = {
@@ -3144,9 +3156,9 @@ ZAZ_counter_communist_category = {
     ZAZ_infiltrate_communist_party = {
         icon = GFX_decision_generic_secret_police
 		
-		days_remove = 80
+		days_remove = 70
         days_re_enable = 80
-        cost = 60
+        cost = 50
         fire_only_once = no
 
         visible = {
@@ -3215,9 +3227,9 @@ ZAZ_counter_communist_category = {
 
     ZAZ_surveillance_labor_federation = {
         icon = GFX_decision_generic_political_discourse
-		days_remove= 90
+		days_remove= 80
         days_re_enable = 90
-        cost = 40
+        cost = 30
         fire_only_once = no
 
         visible = {
@@ -3281,9 +3293,9 @@ ZAZ_counter_communist_category = {
     ZAZ_raid_printing_house = {
         icon = GFX_decision_generic_spy_intel
 		
-		days_remove = 50
+		days_remove = 40
         days_re_enable = 80
-        cost = 35
+        cost = 25
         fire_only_once = no
 
 
@@ -3398,9 +3410,9 @@ ZAZ_counter_communist_category = {
     ZAZ_interrogate_cell_leader = {
         icon = GFX_decision_generic_political_pressure
 
-		days_remove = 30
+		days_remove = 20
         days_re_enable = 70
-        cost = 30
+        cost = 20
         fire_only_once = no
 
         visible = {
@@ -3466,9 +3478,9 @@ ZAZ_counter_communist_category = {
 
     ZAZ_crackdown_youth_league = {
         icon = GFX_decision_generic_political_discourse
-		days_remove = 90
+		days_remove = 80
         days_re_enable = 90
-        cost = 45
+        cost = 35
         fire_only_once = no
 
         visible = {
@@ -3561,9 +3573,9 @@ ZAZ_counter_communist_category = {
 
     ZAZ_investigate_foreign_funding = {
         icon = GFX_decision_generic_diplomacy
-		days_remove = 90
+		days_remove = 80
         days_re_enable = 90
-        cost = 55
+        cost = 45
         fire_only_once = no
 
         visible = {
@@ -3647,9 +3659,9 @@ ZAZ_counter_communist_category = {
 
     ZAZ_stage_show_trial = {
         icon = GFX_decision_generic_political_discourse
-		days_remove = 90
+		days_remove = 80
         days_re_enable = 90
-        cost = 65
+        cost = 55
         fire_only_once = no
 
         visible = {
@@ -3729,8 +3741,8 @@ ZAZ_counter_communist_category = {
     ZAZ_find_their_leaders1 = {
         icon = GFX_decision_generic_spy_intel
 		
-		days_remove = 10
-        cost = 25
+		days_remove = 1
+        cost = 15
         fire_only_once = yes
 
 

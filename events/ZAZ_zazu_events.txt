@@ -1225,6 +1225,7 @@ country_event = {
 			add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier  } 
 		}
 		custom_effect_tooltip = novorossiya_tt
+		set_country_flag = ZAZ_novorossiyan_shit
 	}
 }
 

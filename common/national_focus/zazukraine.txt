@@ -5,7 +5,7 @@
 		factor = 0
 		
 		modifier = {
-			add = 55
+			add = 555
 			tag = ZAZ
 		}
 	}
@@ -52,6 +52,10 @@
 				country_event = {
 					id = zazu_event.25
 					days = 55
+				}
+				country_event = {
+					id = zazukraine_event.1
+					days = 22
 				}
 			}
 		}
@@ -291,31 +295,6 @@
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
-		id = ZAZ_fate_belgorod
-		icon = GFX_focus_ZAZ_belgorod_question
-		x = 1
-		y = 1
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_kharkov_tractors }
-		prerequisite = { focus = ZAZ_deport_russians }
-		relative_position_id = ZAZ_deport_russians
-
-		available = {	
-		}		
-		bypass = {
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			country_event = { id = zazukraine_event.1 }
-		}
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
 		id = ZAZ_assist_muscovy
 		icon = GFX_focus_ZAZ_small_businesses
 		x = 1
@@ -350,12 +329,13 @@
 	focus = {
 		id = ZAZ_deport_germans
 		icon = GFX_focus_ZAZ_mobilize_police
-		x = -1
+		x = 0
 		y = 1
 		
 		cost = 4
 		prerequisite = { focus = ZAZ_deport_poles }
-		relative_position_id = ZAZ_deport_poles
+		prerequisite = { focus = ZAZ_assist_muscovy }
+		relative_position_id = ZAZ_assist_baltics
 
 
 
@@ -391,12 +371,13 @@
 	focus = {
 		id = ZAZ_assist_baltics
 		icon = GFX_focus_ZAZ_counter_forest
-		x = -1
+		x = 1
 		y = 1
 		
 		cost = 4
-		prerequisite = { focus = ZAZ_deport_poles focus = ZAZ_fate_belgorod }
-		relative_position_id = ZAZ_fate_belgorod
+		prerequisite = { focus = ZAZ_deport_russians }
+		prerequisite = { focus = ZAZ_kharkov_tractors }
+		relative_position_id = ZAZ_deport_russians
 
 		available = {	
 		}		
@@ -437,82 +418,14 @@
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
-		id = ZAZ_status_report
-		icon = GFX_focus_ZAZ_statusreport
-		x = -1
-		y = 1
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_assist_muscovy focus = ZAZ_fate_belgorod }
-		relative_position_id = ZAZ_assist_muscovy
-
-		available = {	
-		}		
-		bypass = {
-		}
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-		completion_reward = {
-				country_event = {
-					id = zazu_event.27
-					days = 0
-			}
-		}
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = ZAZ_fate_crimea
-		icon = GFX_focus_ZAZ_crimean_question
-		x = 1
-		y = 1
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_assist_muscovy }
-		relative_position_id = ZAZ_assist_muscovy
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				factor = 0
-			}
-		}
-		available = {	
-		}		
-		bypass = {
-		}
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-		completion_reward = {
-			country_event = { id = zazu_event.1 }
-		}
-ai_will_do = {			
-		}
-	}
-	focus = {
 		id = ZAZ_mother_ukraine_statue
 		icon = GFX_focus_ZAZ_begin_statue
-		x = 1
+		x = 0
 		y = 1
 		
 		cost = 4
 		prerequisite = { focus = ZAZ_deport_germans }
-		prerequisite = { focus = ZAZ_assist_baltics }
-		prerequisite = { focus = ZAZ_status_report }
-		prerequisite = { focus = ZAZ_fate_crimea }
-		relative_position_id = ZAZ_assist_baltics
+		relative_position_id = ZAZ_deport_germans
 
 		available = {	
 		}		
@@ -528,7 +441,8 @@ ai_will_do = {
 
 
 		completion_reward = {
-			country_event = { id = zazu_event.1 }
+			custom_effect_tooltip = ZAZ_industrialization_zazukraine_begin_tt
+			set_country_flag = ZAZ_threeyearplan_active
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -576,7 +490,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_skies
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_goal_generic_air_fighter
 		x = -1
 		y = 3
 		
@@ -604,7 +518,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_seas
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_BRA_navy
 		x = 1
 		y = 3
 		
@@ -889,7 +803,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_fortress_ukraine
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_goal_generic_defence
 		x = 1
 		y = 1
 		
@@ -925,7 +839,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_elite_comms
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_radio_communication
 		x = 0
 		y = 1
 		
@@ -997,7 +911,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_destruction
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_mountain_training
 		x = 1
 		y = 1
 		
@@ -1138,7 +1052,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_recon_experts
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_motor_cycle
 		x = -1
 		y = 1
 		
@@ -1185,7 +1099,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_all_at_the_ready
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_SOV_mobilization_plan
 		x = 1
 		y = 1
 		
@@ -1223,7 +1137,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_new_econ_policy
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_economic_recovery
 		x = 0
 		y = 1
 		
@@ -1257,7 +1171,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_post_war_elections
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_election
 		x = 0
 		y = 1
 		
@@ -1292,7 +1206,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_maintaining_reins
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_RUS_solidify_power
 		x = 0
 		y = 1
 		
@@ -1612,7 +1526,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_bolster_patriotism
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_PER_rally_ancient_history
 		x = 1	
 		y = 1
 		
@@ -1961,7 +1875,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_future_is_fascism
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_GER_tend_to_the_future
 		x = 1	
 		y = 1
 		
@@ -2246,7 +2160,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_incinerate_the_past
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_RAJ_bathe_in_hellfire
 		x = 1
 		y = 1
 		
@@ -2299,7 +2213,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_rolling_stones
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_ITA_generic_fascist_workers
 		x = -1
 		y = 1
 		
@@ -2408,7 +2322,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_everythingism
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_goal_tfv_burn_the_royal_portraits
 		x = -1
 		y = 1
 		
@@ -2442,7 +2356,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_future_finality
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_ARG_forge_our_own_future
 		x = 0
 		y = 1
 		
@@ -2675,7 +2589,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_happily_ever_after
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_happy_cheer
 		x = 0
 		y = 1
 		
@@ -2724,7 +2638,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_ascension
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_ZAZ_united_ukrainian_race
 		x = 1	
 		y = 1
 		
@@ -2841,7 +2755,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_establish_ukrzaliznytsia
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_IRQ_found_the_iraqi_state_railways
 		x = -2
 		y = 1
 		
@@ -2869,7 +2783,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_new_railway_projects
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_generic_railroad
 		x = -1
 		y = 1
 		
@@ -2897,7 +2811,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_urbanize_sumy
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_ARG_rapid_urbanization
 		x = 1
 		y = 1
 		
@@ -2935,7 +2849,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_lviv_oil_expeditions
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_AUS_the_matzen_oil_fields
 		x = 0
 		y = 1
 		
@@ -2969,7 +2883,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_invest_in_central_ukraine
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_AFG_establish_darulaman
 		x = 0
 		y = 2
 		
@@ -2997,13 +2911,12 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_revitalize_northern_oblasts
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_goal_generic_construct_infrastructure
 		x = -1
 		y = 1
 		
 		cost = 4
 		prerequisite = { focus = ZAZ_lviv_oil_expeditions }
-		mutually_exclusive = { focus = ZAZ_rebuild_southern_oblasts }	
 		relative_position_id = ZAZ_lviv_oil_expeditions
 
 		available = {	
@@ -3039,13 +2952,12 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_rebuild_southern_oblasts
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_CHL_expand_southern_infrastructure
 		x = 1
 		y = 1
 		
 		cost = 4
 		prerequisite = { focus = ZAZ_lviv_oil_expeditions }
-		mutually_exclusive = { focus = ZAZ_revitalize_northern_oblasts }	
 		relative_position_id = ZAZ_lviv_oil_expeditions
 
 		available = {	
@@ -3081,7 +2993,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_odessa_shipyards
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_BEL_cockerill_shipyards
 		x = 1
 		y = 1
 		
@@ -3116,7 +3028,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_economic_reorganization
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_AUS_economic_resuscitation
 		x = 1
 		y = 1
 		
@@ -3150,7 +3062,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_bolster_the_service_economy
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_JAP_ministry_of_commerce_and_industry
 		x = -1
 		y = 1
 		
@@ -3186,7 +3098,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_reopening_factories
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_ZAZ_rebuild_factories
 		x = 2
 		y = 1
 		
@@ -3222,7 +3134,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_spur_domestic_production
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_goal_generic_production
 		x = 1
 		y = 1
 		
@@ -3258,7 +3170,7 @@ ai_will_do = {
 	}
 	focus = {
 		id = ZAZ_land_of_bread_and_butter
-		icon = GFX_focus_ZAZ_begin_statue
+		icon = GFX_focus_SOV_breadbasket_of_the_union
 		x = 0
 		y = 2
 		

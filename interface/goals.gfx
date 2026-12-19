@@ -63,6 +63,12 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
+	name = "GFX_focus_YAK_buryat_question"
+	texturefile = "gfx/interface/goals/focus_YAK_buryat_question.png"	
+	legacy_lazy_load = no
+	}
+	
+	SpriteType = {
 	name = "GFX_focus_ZAZ_life_liberty_victory"
 	texturefile = "gfx/interface/goals/focus_ZAZ_life_liberty_victory.png"	
 	legacy_lazy_load = no

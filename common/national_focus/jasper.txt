@@ -5,7 +5,7 @@ focus_tree = {
 		factor = 0
 		
 		modifier = {
-			add = 1
+			add = 555
 			tag = YAK
 		}
 	}
@@ -38,7 +38,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_reach_recognition
-		icon = GFX_focus_ZAZ_break_the_ice
+		icon = GFX_goal_generic_political_pressure
 		x = 0
 		y = 1
 		
@@ -116,15 +116,14 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_gateway
 		icon = GFX_focus_SOV_reinforce_eastern_naval_bases
-		x = 0
-		y = 2
+		x = 18
+		y = 5
 		
 		cost = 4
 
 		available = {	
 		}		
 		prerequisite = { focus = YAK_japan_tools }
-		relative_position_id = YAK_japan_tools
 		bypass = {
 		}
 		cancel_if_invalid = yes
@@ -368,7 +367,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_left1
-		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		icon = GFX_focus_RUS_vanguard_of_knights_of_terror
 		x = -2
 		y = 1
 		
@@ -394,7 +393,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_left2
-		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		icon = GFX_focus_RUS_neoeurasianism
 		x = 0
 		y = 1
 		
@@ -420,7 +419,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_left3
-		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		icon = GFX_focus_CHI_cradle_of_civilization
 		x = -1
 		y = 1
 		
@@ -448,7 +447,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_left4
-		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		icon = GFX_focus_RUS_soldier_with_flag
 		x = 0
 		y = 1
 		
@@ -730,7 +729,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_ice_infrastructure
-		icon = GFX_focus_YAK_refinery
+		icon = GFX_goal_generic_construct_infrastructure
 		x = 1
 		y = 1
 		
@@ -875,7 +874,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_factory
-		icon = GFX_focus_generic_modernize_industry
+		icon = GFX_focus_HUN_establish_the_mavag_aircraft_factory
 		x = 1
 		y = 2
 		
@@ -975,14 +974,13 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_wide
-		icon = GFX_focus_generic_befriend_usa
-		x = -1
-		y = 1
+		icon = GFX_focus_RUS_white_legacy
+		x = 5
+		y = 6
 		
 		cost = 4
 		prerequisite = { focus = YAK_survive }
 		prerequisite = { focus = YAK_air }
-		relative_position_id = YAK_survive
 
 		available = {	
 		}		
@@ -1017,13 +1015,12 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_call
 		icon = GFX_focus_ZAZ_guard_up
-		x = 1
-		y = 1
+		x = 5
+		y = 4
 		
 		cost = 4
 		prerequisite = { focus = YAK_american_planes }
 		prerequisite = { focus = YAK_eternal }
-		relative_position_id = YAK_american_planes
 
 		available = {	
 		}		
@@ -1048,12 +1045,11 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_air
 		icon = GFX_focus_ZAZ_scramble_bombers
-		x = 0
-		y = 2
+		x = 4
+		y = 5
 		
 		cost = 4
 		prerequisite = { focus = YAK_american_planes }
-		relative_position_id = YAK_american_planes
 
 		available = {	
 		}		
@@ -1174,6 +1170,7 @@ ai_will_do = { factor = 1 }
 		prerequisite = { focus = YAK_wide }
 		prerequisite = { focus = YAK_american_recognition }
 		prerequisite = { focus = YAK_ice_infrastructure }
+		prerequisite = { focus = YAK_left4 }
 		relative_position_id = YAK_american_recognition
 		
 
@@ -1219,7 +1216,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_rail_border
-		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		icon = GFX_focus_SOV_south_manchuria_railway
 		x = -2
 		y = 1
 		
@@ -1255,7 +1252,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_supply_border
-		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
+		icon = GFX_focus_generic_reinforcing_the_supply_network
 		x = 2
 		y = 1
 		
@@ -1327,7 +1324,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_rebel
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_CHI_guerrilla_warfare
 		x = 0
 		y = 1
 		
@@ -1356,13 +1353,12 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_rebel_propaganda
-		icon = GFX_focus_YAK_buryat
-		x = 1
-		y = 1
+		icon = GFX_goal_generic_propaganda
+		x = 8
+		y = 12
 		
 		cost = 4
 		prerequisite = { focus = YAK_rebel_left focus = YAK_rebel_right }
-		relative_position_id = YAK_rebel_left
 
 		available = {	
 			YAK = {
@@ -1385,7 +1381,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_rebel_left
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_GER_propaganda_master
 		x = -4
 		y = 1
 		
@@ -1416,7 +1412,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_rebel_left1
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_AUS_lawmaking_leniency
 		x = -2
 		y = 1
 		
@@ -1449,7 +1445,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_rebel_left2
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_PRC_urbanization
 		x = 1
 		y = 1
 		
@@ -1482,7 +1478,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_rebel_3
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_spr_crush_the_revolution
 		x = 1
 		y = 1
 		
@@ -1525,7 +1521,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_rebel_right
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_spa_no_compromise_on_carlist_ideals
 		x = -1
 		y = 1
 		
@@ -1556,7 +1552,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_rebel_right1
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_ZAZ_dealing_with_partisans
 		x = 0
 		y = 1
 		
@@ -1590,7 +1586,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_rebel_right2
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_generic_daytime_bombing
 		x = -1
 		y = 1
 		
@@ -1632,7 +1628,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_buryat_resources
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_generic_resource_extraction
 		x = 3
 		y = 1
 		
@@ -1677,7 +1673,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_connect_buryatia
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_NOR_build_the_northern_rail
 		x = -1
 		y = 1
 		
@@ -1722,7 +1718,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_infrastructure
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_goal_generic_construct_infrastructure
 		x = -1
 		y = 2
 		
@@ -1768,7 +1764,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_yakut_diamonds
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_CONGO_gold_and_diamonds
 		x = 1
 		y = 1
 		
@@ -1822,7 +1818,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_so_many_fucking_diamonds
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_CONGO_bakwanga_mine
 		x = -1
 		y = 1
 		
@@ -1850,7 +1846,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_integrate_buryat
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_YAK_buryat_question
 		x = -1
 		y = 1
 		
@@ -1886,7 +1882,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_conscript
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_generic_manpower
 		x = -3
 		y = 1
 		
@@ -1913,7 +1909,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_chita
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_FIN_the_cold_front
 		x = -2
 		y = 1
 		
@@ -1936,7 +1932,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_buy_old_ships
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_GER_japanese_naval_cooperation
 		x = 2
 		y = 1
 		
@@ -1961,7 +1957,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_green_ukraine_raids
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_goal_generic_occupy_start_war
 		x = 3
 		y = 1
 		
@@ -1993,7 +1989,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_prepare_winter
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_generic_winter_warfare
 		x = -2
 		y = 1
 		
@@ -2016,7 +2012,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_raid_their_armories
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_PRC_raid_weapon_depots
 		x = 2
 		y = 1
 		
@@ -2054,7 +2050,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_seize_north_sakhalin
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_generic_naval_invasion
 		x = 0
 		y = 3
 		
@@ -2114,7 +2110,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_green_ukraine
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_goal_generic_occupy_states_coastal
 		x = 0
 		y = 1
 		
@@ -2211,12 +2207,11 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_united_against_imperialism
 		icon = GFX_focus_ZAZ_into_fire
-		x = -1
-		y = 1
+		x = 20
+		y = 4
 		
 		cost = 4
 		prerequisite = { focus = YAK_fed_reg focus = YAK_the_third_empire }
-		relative_position_id = YAK_fed_reg
 
 		available = {	
 		}		
@@ -2879,12 +2874,11 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_eurasian_storm
 		icon = GFX_focus_YAK_buryat
-		x = 1
-		y = 1
+		x = 32
+		y = 4
 		
 		cost = 4
 		prerequisite = { focus = YAK_advanced_research }
-		relative_position_id = YAK_advanced_research
 
 		available = {	
 			
@@ -3272,12 +3266,11 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_an_eye_on_everything
 		icon = GFX_focus_YAK_buryat
-		x = -1
-		y = 1
+		x = 40
+		y = 4
 		
 		cost = 4
 		prerequisite = { focus = YAK_all_loyalty }
-		relative_position_id = YAK_all_loyalty
 
 		available = {	
 		}		
@@ -3294,12 +3287,11 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_intensify_propaganda
 		icon = GFX_focus_YAK_buryat
-		x = 1
-		y = 1
+		x = 42
+		y = 4
 		
 		cost = 4
 		prerequisite = { focus = YAK_all_loyalty }
-		relative_position_id = YAK_all_loyalty
 
 		available = {	
 		}		
@@ -3316,13 +3308,12 @@ ai_will_do = { factor = 1 }
 	focus = {
 		id = YAK_army_with_state
 		icon = GFX_focus_YAK_buryat
-		x = 0
-		y = 2
+		x = 41
+		y = 5
 		
 		cost = 4
 		prerequisite = { focus = YAK_an_eye_on_everything }
 		prerequisite = { focus = YAK_intensify_propaganda }
-		relative_position_id = YAK_all_loyalty
 
 		available = {	
 		}		

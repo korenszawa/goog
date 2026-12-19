@@ -110,3 +110,17 @@ ZAZ_hollow_category = {
 		has_global_flag = ZAZ_hollow_active
 	}
 }
+
+
+# ZAZUKRAINE: NOVOROSSIYAN INSURGENCY
+
+ZAZ_novorossiya_category = {
+	icon = generic_prepare_civil_war
+	priority = 19
+	allowed = { original_tag = ZAZ }
+	visible_when_empty = yes
+	visible = {
+		has_country_flag = ZAZ_novorossiyan_shit
+		NOT = { has_country_flag = ZAZ_novorossiya_pacified }
+	}
+}

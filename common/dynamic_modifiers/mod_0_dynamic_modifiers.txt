@@ -228,7 +228,7 @@ ZAZ_economic_malaise = {
 		production_factory_start_efficiency_factor = ZAZ_mal_starteff
 		production_speed_buildings_factor = ZAZ_mal_line_effchange
 }
-ZAZ_zazunomics ={
+ZAZ_zazunomics = {
 	enable = { always = yes }
 	
 	icon = GFX_idea_SOV_fourth_five_year_plan

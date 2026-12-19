@@ -105,7 +105,6 @@ ZAZ_jasper_exile = {
 		}
 	}
 	YAK = {
-		load_focus_tree = jasper_focus
 		set_popularities = {
 			democratic = 1
 			neutrality = 2
@@ -118,27 +117,25 @@ ZAZ_jasper_exile = {
 			long_name = "Eurasian Supremacist Party"
 			name = Eurasianists
 		}
+		# Jasper is made leader before the tree loads, so a later failure cannot stop it.
 		if = {
 			limit = { NOT = { has_character = YAK_jasper } }
 			recruit_character = YAK_jasper
 		}
-		# Only once Jasper is actually in Yakutia, so the tooltip pass does not log an error.
-		if = {
-			limit = { has_character = YAK_jasper }
-			add_country_leader_role = {
-				character = YAK_jasper
-				promote_leader = yes
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = supremacism
-					traits = {
-						indomitable_perseverance
-						great_survivor
-						empire_builder
-					}
+		add_country_leader_role = {
+			character = YAK_jasper
+			promote_leader = yes
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = supremacism
+				traits = {
+					indomitable_perseverance
+					great_survivor
+					empire_builder
 				}
 			}
 		}
+		load_focus_tree = jasper_focus
 		recruit_character = YAK_lily
 		recruit_character = YAK_soggy
 	}
