@@ -6106,27 +6106,13 @@ ai_will_do = {
 
 
 
-
-
-
-
-
 		available = {
-			SOV = {
-				owns_state = 91
-			}
+			has_completed_focus = ZAZ_the_baltics_are_ours
 		}		
 		
 		
 		bypass = {
 		}
-
-
-
-
-
-
-
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -7701,13 +7687,6 @@ ai_will_do = {
 			}
 		}
 
-
-
-
-
-
-
-
 		available = {
 		}		
 		
@@ -7716,22 +7695,9 @@ ai_will_do = {
 		}
 
 
-
-
-
-
-
-
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
-
-
-
-
-
-
-
 
 		completion_reward = {
 			custom_effect_tooltip = ZAZ_odessa_resistance_begins
@@ -7776,12 +7742,6 @@ ai_will_do = {
 		}
 
 
-
-
-
-
-
-
 		available = {
 		}		
 		
@@ -7790,21 +7750,9 @@ ai_will_do = {
 		}
 
 
-
-
-
-
-
-
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
-
-
-
-
-
-
 
 
 		completion_reward = {
@@ -8006,6 +7954,7 @@ ai_will_do = {
 			SOV = {
 				add_ideas = SOV_LOSE_NOW
 				}
+			1027 = { transfer_state_to = BLR }
 			}
 		}
 ai_will_do = {			
@@ -8158,74 +8107,6 @@ ai_will_do = {
 		y = 1
 		relative_position_id = ZAZ_our_time
 		prerequisite = { focus = ZAZ_our_time }
-		cost = 3
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-			}
-		}
-
-		available = {
-			NOT = {
-				has_idea = ZAZ_operation_ongoing
-			}
-		}		
-		
-		
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-		completion_reward = {
-			custom_effect_tooltip = ZAZ_blacksea_tt
-			}
-ai_will_do = {			
-		}	
-	}
-		focus = {
-		id = ZAZ_destroy_blockade
-		icon = GFX_focus_ZAZ_destroyblockade
-		x = -2
-		y = 1
-		relative_position_id = ZAZ_control_black_sea
-		prerequisite = { focus = ZAZ_control_black_sea }
-		cost = 3
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-			}
-		}
-
-		available = {
-			NOT = {
-				has_idea = ZAZ_operation_ongoing
-			}
-		}		
-		
-		
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-		completion_reward = {
-			custom_effect_tooltip = ZAZ_blacksea_tt
-			}
-ai_will_do = {			
-		}	
-	}
-		focus = {
-		id = ZAZ_strategic_destruction
-		icon = GFX_focus_ZAZ_strategic_annihilation
-		x = 2
-		y = 1
-		relative_position_id = ZAZ_control_black_sea
-		prerequisite = { focus = ZAZ_control_black_sea }
 		cost = 3
 		
 		ai_will_do = {

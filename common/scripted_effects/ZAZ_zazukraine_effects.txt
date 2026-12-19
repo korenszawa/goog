@@ -6,6 +6,41 @@
 ZAZ_zazukraine_initiate = {
 
 			ZAZ = {
+				remove_ideas = ZAZ_thunderyouth
+				remove_ideas = goober_reform_plan
+				remove_ideas = goober_reform_plan2
+				remove_ideas = goober_reform_plan3
+				remove_ideas = brucer_reform_plan
+				remove_ideas = brucer_reform_plan2
+				remove_ideas = brucer_reform_plan3
+				remove_ideas = george_reform_plan
+				remove_ideas = george_reform_plan2
+				remove_ideas = george_reform_plan3
+				remove_ideas = zero_army
+				remove_ideas = zero_army2
+				remove_ideas = zero_army3
+				remove_ideas = zero_army4
+				remove_ideas = zero_army5
+				remove_ideas = eastern_troubles
+				remove_ideas = ZAZ_corporatist_council
+				remove_ideas = ZAZ_labor_discipline_act
+				remove_ideas = ZAZ_ministry_of_culture
+				remove_ideas = ZAZ_italian_trade_deal
+				remove_ideas = ZAZ_strength_through_joy
+				remove_ideas = ZAZ_teutonic_spirit
+				remove_ideas = ZAZ_central_planning_board
+				remove_ideas = ZAZ_organic_transformation5
+				remove_ideas = ZAZ_revolutionary_resistance3
+				remove_ideas = new_zazu_army
+				remove_ideas = ZAZ_sovietpapertrail
+				remove_ideas = joint_operations_command
+				remove_ideas = joint_operations_command2
+				remove_ideas = joint_operations_command3
+				remove_ideas = ZAZ_the_ukrainian_rebirth3
+				remove_ideas = ZAZ_our_greatest_hour3
+				remove_ideas = SWE_ball_bearing_idea_research_partner
+				remove_ideas = ZAZ_in_this_together3
+				remove_dynamic_modifier = { modifier = ZAZ_zazunomics }
 				white_peace = SOV
 				set_country_flag = ZAZ_zazukraine_formed
 				set_variable = { var = UKR_mod_arms value = -0.1 }
@@ -36,6 +71,7 @@ ZAZ_zazukraine_initiate = {
 			}
 			UKR = {
 				white_peace = SOV
+				delete_unit = {} 
 			}
 			BLR = {
 				white_peace = SOV
@@ -696,7 +732,6 @@ ZAZ_zazukraine_initiate = {
 			CIN = {
 				transfer_state = 821
 				transfer_state = 828
-				transfer_state = 834
 				transfer_state = 827
 				transfer_state = 233
 				transfer_state = 1043

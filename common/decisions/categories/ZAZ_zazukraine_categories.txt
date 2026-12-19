@@ -1,6 +1,3 @@
-# common/decisions/categories/
-# Every Zazukraine-phase decision category definition, grouped by path.
-
 # FASCIST ZAZUKRAINE: THE MANSION OF OLD CARDS
 
 ZAZ_mansion_of_old_cards = {
@@ -38,7 +35,7 @@ ZAZ_kaleidoscope_category = {
 }
 
 
-# TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION (ENKEPHALIN)
+# TECHNOCRAT ZAZUKRAINE: LOBOTOMY CORPORATION 
 
 ZAZ_enkephalin_category = {
 	icon = generic_research     
@@ -104,7 +101,7 @@ ZAZ_long_front_category = {
 }
 
 
-# THE HOLLOW (easter egg from the LobCorp Hallowed Man, any country)
+# THE HOLLOW (easter egg from Limbus Hollowed Man, any country gets this)
 
 ZAZ_hollow_category = {
 	priority = 99

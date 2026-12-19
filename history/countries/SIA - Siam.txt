@@ -1,5 +1,5 @@
 capital = 868
-
+load_focus_tree = generic_focus
 oob = "SIA_1936"
 if = {
 	limit = { has_dlc = "Man the Guns" }

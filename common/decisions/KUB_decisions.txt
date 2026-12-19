@@ -428,6 +428,7 @@ KUB_constructing_russia = {
 				tooltip = KUB_less_01_zealweekly_tt
 				}					
 		}
+		ai_will_do = { factor = 1 }
 	}
 }
 
@@ -606,6 +607,7 @@ KUB_the_corruption_rises = {
 			}
         }
     }
+    ai_will_do = { factor = 1 }
 }
 	KUB_debate_land_redistribution_bill = {
 		icon = generic_political
@@ -637,6 +639,7 @@ KUB_the_corruption_rises = {
 			add_to_variable = { KUB_pp_cost = -0.005  }
 			add_to_variable = { KUB_driftdef = 0.02  }
 		}
+		ai_will_do = { factor = 1 }
 	}
 	KUB_investigate_bribery = {
 		icon = GFX_decisions_generic_counter_infiltration
@@ -686,6 +689,7 @@ KUB_the_corruption_rises = {
 				}				
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
     KUB_anticorruption_tribunal = {
         icon = GFX_decision_generic_assassination
@@ -1015,6 +1019,7 @@ KUB_visit_kyiv = {
         clamp_variable = { var = KUB_zaz_patience min = 0 max = 40 }
         add_to_variable = { KUB_kyiv_visits = 1 }
 		}
+    ai_will_do = { factor = 1 }
 	}
 }
 
@@ -1067,6 +1072,7 @@ KUB_export_viticulture = {
 				tooltip = KUB_less_1_econgrowth_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_krasnodar_mining = {
     icon = GFX_decision_tungsten
@@ -1119,6 +1125,7 @@ KUB_krasnodar_mining = {
 				tooltip = KUB_add_3_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_novorossiysk_mining = {
     icon = GFX_decision_steel
@@ -1171,6 +1178,7 @@ KUB_novorossiysk_mining = {
 				tooltip = KUB_add_3_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_stavropol_mining = {
     icon = GFX_decision_chromium
@@ -1222,6 +1230,7 @@ KUB_stavropol_mining = {
 				tooltip = KUB_add_3_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_expand_oil_drilling = {
     icon = GFX_decision_oil
@@ -1285,6 +1294,7 @@ KUB_expand_oil_drilling = {
 				tooltip = KUB_add_3_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_chemical_industry = {
     icon = GFX_decision_generic_factory
@@ -1328,6 +1338,7 @@ KUB_chemical_industry = {
 				tooltip = KUB_add_3_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_modernize_refineries = {
     icon = GFX_decision_category_generic_prospect_for_resources
@@ -1372,6 +1383,7 @@ KUB_modernize_refineries = {
 				tooltip = KUB_add_5_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_invest_businesses = {
     icon = GFX_decision_generic_consumer_goods
@@ -1410,6 +1422,7 @@ KUB_invest_businesses = {
 				tooltip = KUB_add_5_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_heavy_industry = {
     icon = GFX_decision_generic_construction
@@ -1462,6 +1475,7 @@ KUB_heavy_industry = {
 				tooltip = KUB_add_5_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 }
 
@@ -1509,6 +1523,7 @@ KUB_search_for_manpower = {
 		tooltip = KUB_add_2_econgrowth_tt
 		}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_deploy_recruits = {
     icon = generic_prepare_civil_war
@@ -1541,6 +1556,7 @@ KUB_deploy_recruits = {
 				tooltip = KUB_less_2_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_war_games = {
     icon = generic_prepare_civil_war
@@ -1574,6 +1590,7 @@ KUB_war_games = {
 				tooltip = KUB_less_2_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_new_guns = {
     icon = generic_prepare_civil_war
@@ -1604,6 +1621,7 @@ KUB_new_guns = {
 				days = 60
 			}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_the_partisans = {
     icon = generic_prepare_civil_war
@@ -1641,6 +1659,7 @@ KUB_the_partisans = {
 				tooltip = KUB_less_2_econ_tt
 				}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_importing_weapons = {
     icon = generic_prepare_civil_war
@@ -1690,6 +1709,7 @@ KUB_importing_weapons = {
 				}
 			}
 		}
+    ai_will_do = { factor = 1 }
 	}
 KUB_paint_the_town_red = {
     icon = decision_generic_operation
@@ -1745,12 +1765,14 @@ KUB_electionover = {
     timeout_effect = {
        add_political_power = 25
     }
+    ai_will_do = { factor = 1 }
 }
 KUB_opposition_makes_moves = {
     icon = generic_prepare_civil_war
     
     visible = {
         original_tag = KUB
+        has_country_flag = KUB_elections_season
     }
     
     available = {
@@ -1759,6 +1781,11 @@ KUB_opposition_makes_moves = {
     
     activation = {
         original_tag = KUB
+        has_country_flag = KUB_elections_season
+    }
+    # stop once the election is over and its balance of power is gone
+    cancel_trigger = {
+        NOT = { has_power_balance = { id = KUB_elections_balance } }
     }
     
 	fire_only_once = no
@@ -1767,6 +1794,8 @@ KUB_opposition_makes_moves = {
 	priority = 20
     
     timeout_effect = {
+        if = {
+        limit = { has_power_balance = { id = KUB_elections_balance } }
         random_list = {
             30 = { 
         add_power_balance_value = {
@@ -1795,6 +1824,8 @@ KUB_opposition_makes_moves = {
 			}
         }
     }
+    }
+    ai_will_do = { factor = 1 }
 }
 KUB_lineitsy_campaigns = {
     icon = generic_political_rally
@@ -1802,8 +1833,10 @@ KUB_lineitsy_campaigns = {
     visible = {
         original_tag = KUB
         has_country_flag = KUB_lineitsysweep
+        has_country_flag = KUB_elections_season
     }
     available = {
+        has_power_balance = { id = KUB_elections_balance }
     }
     
     cost = 20
@@ -1816,5 +1849,6 @@ KUB_lineitsy_campaigns = {
 			value = 0.07
 			}
 		}
+    ai_will_do = { factor = 1 }
 	}
 }

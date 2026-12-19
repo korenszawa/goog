@@ -165,6 +165,7 @@ DON_tripartite_council_category = {
 				tooltip = CSK_add_1_to_H_tt
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 
 	DON_address_russian_grievances = {
@@ -192,6 +193,7 @@ DON_tripartite_council_category = {
 			add_to_variable = { var = DON_ukrainian_hawkishness value = 2 }
 			add_to_variable = { var = DON_cossack_hawkishness value = 2 }
 		}
+		ai_will_do = { factor = 1 }
 	}
 
 	DON_address_cossack_grievances = {
@@ -219,6 +221,7 @@ DON_tripartite_council_category = {
 			add_to_variable = { var = DON_ukrainian_hawkishness value = 2 }
 			add_to_variable = { var = DON_russian_hawkishness value = 2 }
 		}
+		ai_will_do = { factor = 1 }
 	}
 
 	DON_calm_the_hawkish_voices = {
@@ -247,6 +250,7 @@ DON_tripartite_council_category = {
 			add_to_variable = { var = DON_cossack_hawkishness value = -5 }
 			add_stability = -0.03
 		}
+		ai_will_do = { factor = 1 }
 	}
 
 	DON_tripartite_diplomatic_mission = {
@@ -274,6 +278,7 @@ DON_tripartite_council_category = {
 			add_to_variable = { var = DON_cossack_loyalty value = 3 }
 			add_stability = 0.02
 		}
+		ai_will_do = { factor = 1 }
 	}
 
 	DON_equalize_the_three_powers = {
@@ -307,6 +312,7 @@ DON_tripartite_council_category = {
 			add_stability = -0.05
 			add_political_power = -50
 		}
+		ai_will_do = { factor = 1 }
 	}
 }
 
@@ -364,6 +370,7 @@ DON_perfect_the_apparatus = {
 				}
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	DON_bribery = {
 		icon = generic_political
@@ -407,6 +414,7 @@ DON_perfect_the_apparatus = {
 				}
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 
 		DON_redraw_districts = {
@@ -489,6 +497,7 @@ DON_perfect_the_apparatus = {
 				}
 			}
 		}
+			ai_will_do = { factor = 1 }
 	}
 		DON_new_mayors = {
 			icon = generic_political
@@ -566,6 +575,7 @@ DON_perfect_the_apparatus = {
 				}
 			}
 		}
+			ai_will_do = { factor = 1 }
 	}
 		DON_new_governors = {
 			icon = generic_political
@@ -644,6 +654,7 @@ DON_perfect_the_apparatus = {
 				}
 			}
 		}
+			ai_will_do = { factor = 1 }
 	}
 		DON_inflate_paperwork = {
 			icon = generic_political
@@ -703,6 +714,7 @@ DON_perfect_the_apparatus = {
 				}
 			}
 		}
+			ai_will_do = { factor = 1 }
 	}
 		DON_work_for_you = {
 			icon = generic_political
@@ -762,6 +774,7 @@ DON_perfect_the_apparatus = {
 				}
 			}
 		}
+			ai_will_do = { factor = 1 }
 	}
 		DON_redefine_meritocracy = {
 			icon = generic_political
@@ -822,6 +835,7 @@ DON_perfect_the_apparatus = {
 				}
 			}
 		}
+			ai_will_do = { factor = 1 }
 	}
 }
 
@@ -1836,6 +1850,7 @@ DON_military_category = {
             set_variable = { DON_army_pen_neg = DON_army_pen }
             multiply_variable = { DON_army_pen_neg = -1 }
         }
+        ai_will_do = { factor = 1 }
     }
     DON_progress1 = {
         icon = decision_generic_army_support
@@ -1858,6 +1873,7 @@ DON_military_category = {
 				tooltip = DON_reformation_progress5_tt
 			}
         }
+        ai_will_do = { factor = 1 }
     }
     DON_progress2 = {
         icon = decision_generic_army_support
@@ -1888,6 +1904,7 @@ DON_military_category = {
 				tooltip = DON_reformation_progress10_tt
 			}
         }
+        ai_will_do = { factor = 1 }
     }
 }
 
@@ -1922,6 +1939,7 @@ DON_security_situation_report = {
             25 = { country_event = { id = don_event.12 } }
         }
     }
+    ai_will_do = { factor = 1 }
 }
 DON_hold_peoples_assembly = {
     icon = generic_political_rally
@@ -1975,6 +1993,7 @@ DON_hold_peoples_assembly = {
 				tooltip = CSK_subtract_2_to_H_tt
 			}
     }
+    ai_will_do = { factor = 1 }
 }
 
 DON_emergency_grain_distribution = {
@@ -2034,6 +2053,7 @@ DON_emergency_grain_distribution = {
 			}
         DON_clamp_tripartite_vars = yes
     }
+    ai_will_do = { factor = 1 }
 }
 
 DON_censor_the_pamphleteers = {
@@ -2135,6 +2155,7 @@ DON_censor_the_pamphleteers = {
 		}
 			DON_clamp_tripartite_vars = yes
 	}
+    ai_will_do = { factor = 1 }
 }
 
 DON_patriotic_work_brigades = {
@@ -2168,6 +2189,7 @@ DON_patriotic_work_brigades = {
 			}
         add_manpower = 500
     }
+    ai_will_do = { factor = 1 }
 }
 DON_zazoonian_technical_advisors = {
     icon = GFX_decision_category_generic_crisis
@@ -2199,6 +2221,7 @@ DON_zazoonian_technical_advisors = {
         add_to_variable = { DON_russian_hawkishness = 4 }  
         DON_clamp_tripartite_vars = yes
     }
+    ai_will_do = { factor = 1 }
 }
 
 DON_joint_investment_fund = {
@@ -2237,6 +2260,7 @@ DON_joint_investment_fund = {
 		}
         add_to_variable = { DON_council_power = 5 }
     }
+    ai_will_do = { factor = 1 }
 }
 DON_krasnodar_rostov_road = {
     icon = GFX_decision_category_ger_mefo_bills
@@ -2260,6 +2284,7 @@ DON_krasnodar_rostov_road = {
 			value = -0.04
 		}
     }
+    ai_will_do = { factor = 1 }
 }
 
 DON_worker_settlement_housing = {
@@ -2286,6 +2311,7 @@ DON_worker_settlement_housing = {
         add_to_variable = { DON_russian_loyalty = 2 }
         DON_clamp_tripartite_vars = yes
     }
+    ai_will_do = { factor = 1 }
 }
 
 DON_employ_the_reserve = {
@@ -2313,5 +2339,6 @@ DON_employ_the_reserve = {
         DON_clamp_tripartite_vars = yes
         add_to_variable = { DON_council_power = 2 }
 		}
+    ai_will_do = { factor = 1 }
 	}	
 }

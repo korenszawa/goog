@@ -36,6 +36,7 @@ ZAZ_threeyearplan_countdown = {
     
     timeout_effect = {
     }
+    ai_will_do = { factor = 1 }
 }
 ZAZ_industrial_done = {
 	icon = ger_mefo_bills
@@ -48,6 +49,7 @@ ZAZ_industrial_done = {
 	fire_only_once = yes
 	complete_effect = {
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_landreform_done = {
 	icon = ger_mefo_bills
@@ -60,6 +62,7 @@ ZAZ_landreform_done = {
 	fire_only_once = yes
 	complete_effect = {
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_industry_subsidies = {
 	icon = generic_electricity
@@ -82,6 +85,7 @@ ZAZ_industry_subsidies = {
 				tooltip = ZAZ_industrialscore_more3
 			} 
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_agricultural_mechanization = {
 	icon = generic_motorized
@@ -103,6 +107,7 @@ ZAZ_agricultural_mechanization = {
 				tooltip = ZAZ_landreformscore_more8
 			} 
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_slash_regulations = {
 	icon = generic_fundraising
@@ -126,6 +131,7 @@ ZAZ_slash_regulations = {
 				tooltip = ZAZ_industrialscore_more5
 			} 
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_split_large_estates = {
 	icon = generic_wreckers
@@ -150,6 +156,7 @@ ZAZ_split_large_estates = {
 				tooltip = ZAZ_landreformscore_more7
 			} 
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_industrial_heartland_project = {
 	icon = generic_construction
@@ -189,6 +196,7 @@ ZAZ_industrial_heartland_project = {
 				}
 			}
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_rural_credit_banks = {
 	icon = generic_consumer_goods
@@ -210,6 +218,7 @@ ZAZ_rural_credit_banks = {
 				tooltip = ZAZ_landreformscore_more9
 			} 
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_revive_dniprohes_dam = {
 	icon = generic_industry
@@ -240,6 +249,7 @@ ZAZ_revive_dniprohes_dam = {
 				tooltip = ZAZ_industrialscore_more7
 			} 
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_expand_healthcare = {
 	icon = generic_welfare
@@ -261,6 +271,7 @@ ZAZ_expand_healthcare = {
 				tooltip = ZAZ_landreformscore_more6
 			} 
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_kharkiv_steelworks = {
     icon = steel
@@ -300,6 +311,7 @@ ZAZ_kharkiv_steelworks = {
 				tooltip = ZAZ_industrialscore_more3
 			} 
 		}
+    ai_will_do = { factor = 1 }
 	}
 ZAZ_great_western_railways = {
 	icon = generic_construction
@@ -339,6 +351,7 @@ ZAZ_great_western_railways = {
 				}
 			}
 		}
+	ai_will_do = { factor = 1 }
 	}
 }
 
@@ -3794,6 +3807,7 @@ ZAZ_zazu_economics = {
 			add_to_variable = {ZAZ_mal_line_effchange = -0.02}
 			add_to_variable = {ZAZ_mal_starteff = -0.02}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_mil_construct_focus = {
 	
@@ -3816,6 +3830,7 @@ ZAZ_zazu_economics = {
 			production_speed_arms_factory_factor = 0.3
 			production_speed_industrial_complex_factor = -0.3
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_civ_construct_focus = {
 	
@@ -3839,6 +3854,7 @@ ZAZ_zazu_economics = {
 			production_speed_industrial_complex_factor = 0.3
 			production_speed_arms_factory_factor = -0.3
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_new_heavy_industry = {		
 
@@ -3882,6 +3898,7 @@ ZAZ_zazu_economics = {
 			}
 			clr_country_flag = ZAZ_heavy_industry_check
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_riga_steel_mining_1 = {
 	
@@ -3911,6 +3928,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 
 
@@ -3946,6 +3964,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_riga_rubber_extracting_1 = {
 	
@@ -3974,6 +3993,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 
 	ZAZ_riga_tungsten_mining_1 = {
@@ -4003,6 +4023,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 
 	ZAZ_riga_aluminum_mining_1 = {
@@ -4037,6 +4058,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 
 	ZAZ_riga_chromium_mining_1 = {
@@ -4066,6 +4088,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 
 
@@ -4107,6 +4130,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_riga_aizkraukle_railway = {
 	
@@ -4145,6 +4169,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_adazi_development = {
 	
@@ -4171,6 +4196,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_ogre_development = {
 	
@@ -4197,6 +4223,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_salisplis_refinery = {
 	
@@ -4218,7 +4245,7 @@ ZAZ_zazu_economics = {
 			add_ideas = ZAZ_ongoing_project
 		}
 		remove_effect = {
-			2019 = {
+			1019 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = synthetic_refinery
@@ -4228,6 +4255,7 @@ ZAZ_zazu_economics = {
 			}
 			remove_ideas = ZAZ_ongoing_project
 		}	
+		ai_will_do = { factor = 1 }
 	}
 }
 
@@ -4258,6 +4286,7 @@ ZAZ_zazu_defense_force = {
 			add_war_support = -0.02
 			add_stability = -0.02
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_overclock_production = {
 	
@@ -4284,6 +4313,7 @@ ZAZ_zazu_defense_force = {
 			military_factory_donations = 2
 			production_factory_max_efficiency_factor = 0.15
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_gooberreform_1 = {
 	
@@ -4317,6 +4347,7 @@ ZAZ_zazu_defense_force = {
 	               category = cat_superior_firepower
                 }
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_gooberreform_2 = {
 	
@@ -4353,6 +4384,7 @@ ZAZ_zazu_defense_force = {
 				category = artillery
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_gooberreform_3 = {
 	
@@ -4390,6 +4422,7 @@ ZAZ_zazu_defense_force = {
 			}
 			custom_effect_tooltip = armyunlock_focus_tooltip
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_jasperreform_1 = {
 	
@@ -4423,6 +4456,7 @@ ZAZ_zazu_defense_force = {
 	               category = cat_mass_assault
                 }
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_jasperreform_2 = {
 	
@@ -4454,6 +4488,7 @@ ZAZ_zazu_defense_force = {
 				add_idea = zero_army4
 				}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_jasperreform_3 = {
 	
@@ -4490,6 +4525,7 @@ ZAZ_zazu_defense_force = {
 				category = infantry_weapons
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_georgereform_1 = {
 	
@@ -4523,6 +4559,7 @@ ZAZ_zazu_defense_force = {
 	               category = cat_mobile_warfare
                 }
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_georgereform_2 = {
 	
@@ -4559,6 +4596,7 @@ ZAZ_zazu_defense_force = {
 				category = armor
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_georgereform_3 = {
 	
@@ -4627,6 +4665,7 @@ division_template = {
 				category = cat_mechanized_equipment
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 }
 
@@ -4703,6 +4742,7 @@ ZAZ_pacify_frontier = {
 					}
 			}
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_operations_in_ogre = {
 	
@@ -4775,6 +4815,7 @@ ZAZ_pacify_frontier = {
 					}
 			}
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_secure_the_frontier = {
 	
@@ -4826,6 +4867,7 @@ ZAZ_pacify_frontier = {
 		remove_effect = {
 			remove_ideas = eastern_troubles
 		}	
+		ai_will_do = { factor = 1 }
 	}
 }
 
@@ -4855,6 +4897,7 @@ ZAZ_kleptocracy = {
 				add_to_variable = {ZAZ_klept_stability = 0.01}
 			}
 		}	
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_bribe_communists = {
 	
@@ -4880,6 +4923,7 @@ ZAZ_kleptocracy = {
 				add_to_variable = {ZAZ_klept_stability = 0.01}
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_bribe_democrats = {
 	
@@ -4905,6 +4949,7 @@ ZAZ_kleptocracy = {
 				add_to_variable = {ZAZ_klept_stability = 0.01}
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_favor_from_oligarch = {
 		icon = GFX_decision_category_eng_concessions_to_the_trade_unions
@@ -4940,6 +4985,7 @@ ZAZ_kleptocracy = {
 				add_to_variable = {ZAZ_klept_consumergoods = -0.04}
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_mexican_riches = {
 		icon = GFX_decision_oil
@@ -4960,6 +5006,7 @@ ZAZ_kleptocracy = {
 				add_to_variable = {ZAZ_klept_consumergoods = 0.025}
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_chilean_steel = {
 		icon = GFX_decision_steel
@@ -4981,6 +5028,7 @@ ZAZ_kleptocracy = {
 				add_to_variable = {ZAZ_klept_consumergoods = 0.03}
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_malay_exploit = {
 		icon = GFX_decision_category_SOV_merge_designers
@@ -5002,6 +5050,7 @@ ZAZ_kleptocracy = {
 				add_to_variable = {ZAZ_klept_consumergoods = 0.03}
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_acquire = {
 		icon = GFX_decision_generic_confiscation
@@ -5021,6 +5070,7 @@ ZAZ_kleptocracy = {
 				add_to_variable = {ZAZ_klept_consumergoods = 0.03}
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 	ZAZ_monopoly = {
 		icon = GFX_decision_category_power_struggle
@@ -5044,6 +5094,7 @@ ZAZ_kleptocracy = {
 				add_to_variable = {ZAZ_klept_consumergoods = 0.03}
 			}
 		}
+		ai_will_do = { factor = 1 }
 	}
 }
 
@@ -5074,6 +5125,7 @@ ZAZ_ukraine_rising = {
 			navy_experience = 20
 			air_experience = 20
 		}	
+	ai_will_do = { factor = 1 }
 	}
 	ZAZ_redirect_grain = {
 	
@@ -5100,6 +5152,7 @@ ZAZ_ukraine_rising = {
 				days = 100
 			}
 		}
+	ai_will_do = { factor = 1 }
 	}
 	ZAZ_expand_UIA_activity = {		
 
@@ -5160,6 +5213,7 @@ ZAZ_ukraine_rising = {
 					set_demilitarized_zone = yes
 				}
 			}
+		ai_will_do = { factor = 1 }
 		}
 	ZAZ_expand_belarus_resistance = {		
 
@@ -5206,6 +5260,7 @@ ZAZ_ukraine_rising = {
 					set_demilitarized_zone = yes
 				}
 			}
+		ai_will_do = { factor = 1 }
 		}
 	ZAZ_arm_UIA = {
 	
@@ -5237,6 +5292,7 @@ ZAZ_ukraine_rising = {
 				target = UKR
 			}
 		}
+	ai_will_do = { factor = 1 }
 	}
 	ZAZ_train_UIA = {
 	
@@ -5260,6 +5316,7 @@ ZAZ_ukraine_rising = {
 		remove_effect = {
 			ZAZ_strength_of_UIA	 = yes
 		}
+	ai_will_do = { factor = 1 }
 	}
 	ZAZ_break_ice = {
 		icon = GFX_decision_CHL_carabineros
@@ -5542,9 +5599,12 @@ ZAZ_ukraine_rising = {
 					days = 100
 				}
 		}	
+		ai_will_do = { factor = 1 }
 	}
 }
 
 ZAZ_economic_indicators = {
-ZAZ_view_poverty = { }
+ZAZ_view_poverty = { 
+	ai_will_do = { factor = 1 }
+}
 }

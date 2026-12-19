@@ -1,6 +1,3 @@
-# common/decisions/
-# Every Zazukraine-phase decision category, grouped by path.
-
 # FASCIST ZAZUKRAINE: THE MANSION OF OLD CARDS
 
 ZAZ_mansion_of_old_cards = {
@@ -30,6 +27,7 @@ ZAZ_favor_military = {
 		clamp_variable = { var = ZAZ_futurist_support min = 0 max = 100 }
 		ZAZ_recalculate_factions = yes
 	}
+	ai_will_do = { factor = 1 }
 }
  
 ZAZ_favor_technocrat = {
@@ -54,6 +52,7 @@ ZAZ_favor_technocrat = {
 		clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
 		ZAZ_recalculate_factions = yes
 	}
+	ai_will_do = { factor = 1 }
 }
  
 ZAZ_favor_fundamentalist = {
@@ -78,6 +77,7 @@ ZAZ_favor_fundamentalist = {
 		clamp_variable = { var = ZAZ_futurist_support min = 0 max = 100 }
 		ZAZ_recalculate_factions = yes
 	}
+	ai_will_do = { factor = 1 }
 }
  
 ZAZ_favor_futurist = {
@@ -102,6 +102,7 @@ ZAZ_favor_futurist = {
 		clamp_variable = { var = ZAZ_military_support min = 0 max = 100 }
 		ZAZ_recalculate_factions = yes
 		}
+	ai_will_do = { factor = 1 }
 	}
 }
 
@@ -425,6 +426,7 @@ ZAZ_mark_of_apotheosis = {
 		add_ideas = ZAZ_kaleidoscope
 		clr_country_flag = ZAZ_kaleidoscope_dc_active
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_encroachment_decision = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -462,6 +464,7 @@ ZAZ_encroachment_decision = {
 						tooltip = ZAZ_maelstrom_potency_less1_tt
 					}
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_overwork_artists = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -493,6 +496,7 @@ ZAZ_overwork_artists = {
 					tooltip = ZAZ_kaleidoscope_fragment_2_tt
 				}
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_conquer_nature = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -524,6 +528,7 @@ ZAZ_conquer_nature = {
 					tooltip = ZAZ_kaleidoscope_fragment_1_tt
 				}
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_riknul = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -560,6 +565,7 @@ ZAZ_riknul = {
 				}
 			country_event = { id = futurist_event.1 }
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_dynamogorod = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -595,6 +601,7 @@ ZAZ_dynamogorod = {
 				}
 			country_event = { id = futurist_event.2 }
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_electropolis = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -631,6 +638,7 @@ ZAZ_electropolis = {
 				}
 			country_event = { id = futurist_event.3 }
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_marinettigrad = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -667,6 +675,7 @@ ZAZ_marinettigrad = {
 				}
 			country_event = { id = futurist_event.4 }
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_nationwide_festivals = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -684,6 +693,7 @@ ZAZ_nationwide_festivals = {
  
 	remove_effect = {
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_spur_cultural_acceleration = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -701,6 +711,7 @@ ZAZ_spur_cultural_acceleration = {
 	remove_effect = {
 	
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_excavate_the_underworld = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -718,6 +729,7 @@ ZAZ_excavate_the_underworld = {
 	remove_effect = {
 	
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_quaternary_sector = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -735,6 +747,7 @@ ZAZ_quaternary_sector = {
 	remove_effect = {
 	
 		}
+	ai_will_do = { factor = 1 }
 	}
 ZAZ_accelerate_urbanization = {
 	icon = GFX_decision_ZAZ_faction_military
@@ -753,6 +766,7 @@ ZAZ_accelerate_urbanization = {
 	remove_effect = {
 	
 		}
+	ai_will_do = { factor = 1 }
 	}
 }
 

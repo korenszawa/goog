@@ -1,5 +1,5 @@
 capital = 334 #Jakarta
-
+load_focus_tree = generic_focus
 oob = "INS_1936"
 
 # Starting Tech

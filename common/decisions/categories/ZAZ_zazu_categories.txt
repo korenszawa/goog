@@ -1,4 +1,3 @@
-# common/decisions/categories/
 
 ZAZ_threeyearplan_category = {
 	icon = generic_political_support
@@ -205,9 +204,7 @@ ZAZ_industrialization_program = {
 	}
 
 	visible = {
-		# hidden for now: nothing sets this flag yet
 		has_country_flag = ZAZ_industrialization_unlocked
-		#has_completed_focus = ZAZ_baltic_industrialization_program   # focus does not exist yet
 	}
 }
 
