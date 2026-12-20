@@ -10,8 +10,8 @@ set_oob = "ZAZ_1936"
 set_convoys = 47
 
 add_ideas = {
+    a_certain_zazu
     zero_army
-	# the_port_of_riga   
     political_nightmare
     eastern_troubles
 	civilian_economy

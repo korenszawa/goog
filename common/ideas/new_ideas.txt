@@ -1,5 +1,33 @@
 ideas = {
 	 country = {
+		a_certain_zazu = {
+			picture = generic_constitutional_guarantees
+			
+			allowed = {
+				tag = ZAZ
+			}
+
+
+
+			available = {
+			}
+			
+			cancel = {
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			rule = {
+				can_join_factions = no
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+			}
+		}
 		ZAZ_bright_minds_idea_fake = {
 			picture = generic_constitutional_guarantees
 			

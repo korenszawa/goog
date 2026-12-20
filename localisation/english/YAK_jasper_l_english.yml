@@ -183,7 +183,8 @@
  YAK_green_ukraine:0 "OPERATION: §gNEP§1TUNE§W"
  YAK_green_ukraine_desc:0 "§WGreen Ukraine has been severely weakened and disconnected from the rest of the Zazuan Empire. They are a sitting duck, "
  YAK_phase3:0 "Foothold In The East"
- YAK_phase3_desc:0 ""
+ YAK_phase3_desc:0 "The second step of our plan is complete: the whole Far East is ours. Yet, we can not celebrate for long. The ultimate goal is to march all the way to Kyiv and shoot Zazu in the head. For now though, we must gather our strength in the region and prepare to take advantage of the destabilizing Siberian republic."
+ YAK_crazybuffs:0 "The Great Militarization"
  YAK_diamonds_idea:0 "Endless Diamonds"
  YAK_diamonds_idea1:0 "Endless Diamonds"
  YAK_awakening:0 "Eurasian Awakening"
@@ -298,6 +299,8 @@
  YAK_war_economy_desc:0 ""
  YAK_avalanche:0 "Avalanche Of Hate And Justice"
  YAK_avalanche_desc:0 ""
+ YAK_claims_onall_tt:0 "§RThe Jasper-Zazu War shall begin!§!\n\nUnlocks £decision_icon_small §YDecision Category:§! The Long Front\n\nWe will gain claims on all territory Zazu and his allies control\n\n"
+ 
 
  # JASPER: THE LONG THAW. Economy Points are shown as Embers, Military Points as Iron Oaths.
  YAK_thaw_category:0 "The Long Thaw"
@@ -529,3 +532,4 @@
  YAK_rebel_propaganda:0 "Anti-Rebel Propaganda"
  YAK_rebel_propaganda_desc:0 ""The Jasperian regime is pretty chill. Maybe you could like, join it or something.""
  YAK_armory_haul:0 "Armory Haul"
+ YAK_oneday_tt:0 "This path will be unlocked in a §Rfuture update.§!"

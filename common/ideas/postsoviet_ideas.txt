@@ -6665,6 +6665,18 @@ YAK_armory_haul = {
 				army_attack_factor = 0.15
 			}
 		}
+		
+	YAK_crazybuffs = {
+			picture = generic_production_bonus 
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.3
+				training_time_army_factor = -0.30
+				ai_desired_divisions_factor = 0.75
+			}
+		}
 	
 		KAL_russian_immigrants = {
 			picture = prc_low_popular_support3

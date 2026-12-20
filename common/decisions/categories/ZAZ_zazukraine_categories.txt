@@ -89,6 +89,7 @@ ZAZ_trinity_category = {
 ZAZ_long_front_category = {
 	icon = generic_industry     
 	visible_when_empty = yes
+	priority = 102
 	allowed = {
 		OR = {
 			original_tag = ZAZ

@@ -116,11 +116,11 @@ ZAZ_sobornist_category = {
 		icon = decision_generic_political_discourse
 		cost = 75
 		fire_only_once = no
-		days_re_enable = 60
+		days_re_enable = 1
 		visible = {
 			has_country_flag = ZAZ_sobornist_active
-			NOT = { has_country_flag = ZAZ_sobornist_ended }
-			has_completed_focus = ZAZ_ultramilitarization
+			NOT = { has_idea = ZAZ_perma_mobilization2 }
+			has_completed_focus = ZAZ_perma_mob
 		}
 		available = {
 		}
@@ -380,6 +380,7 @@ ZAZ_sobornist_category = {
 		}
 		ai_will_do = { factor = 1 }
 	}
+	
 	
 	ZAZ_sob_switch_progress = {
 		icon = decision_generic_political_discourse

@@ -443,6 +443,7 @@
 		completion_reward = {
 			custom_effect_tooltip = ZAZ_industrialization_zazukraine_begin_tt
 			set_country_flag = ZAZ_threeyearplan_active
+			activate_mission = ZAZ_mother_ukraine_construction
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -3667,12 +3668,22 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			custom_effect_tooltip = YAK_claims_onall_tt
+			ZAZ_long_front_start = yes
 			declare_war_on = {
 				target = YAK
 				type = annex_everything
 			}			
 			custom_effect_tooltip = ZAZ_preemptive_tt
 			country_event = { id = sobornist_event.3 }
+			hidden_effect = {
+				YAK = {
+					add_timed_idea = {
+						idea = YAK_westward_push
+						days = 60
+					}
+				}
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -3710,6 +3721,9 @@
 	
 	focus = {
 		id = ZAZ_theendhascome
+		allow_branch = {
+			has_country_flag = ZAZ_jaspers_in_ukraine
+		}
 		icon = GFX_focus_ZAZ_the_end_has_come
 		x = 30
 		y = 0

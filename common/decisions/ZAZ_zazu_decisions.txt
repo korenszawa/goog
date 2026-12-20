@@ -365,6 +365,31 @@ ZAZ_great_western_railways = {
 		}
 	ai_will_do = { factor = 1 }
 	}
+
+	ZAZ_mother_ukraine_construction = {
+		icon = decision_generic_construction
+		allowed = { original_tag = ZAZ }
+		activation = { always = no }
+		available = { always = no }
+		days_mission_timeout = 730
+		fire_only_once = yes
+		is_good = yes
+		timeout_effect = {
+			custom_effect_tooltip = ZAZ_mother_ukraine_construction_tt
+			hidden_effect = {
+				1070 = {
+					add_building_construction = {
+						type = landmark_mother_ukraine
+						level = 1
+						province = 525
+						instant_build = yes
+					}
+				}
+			}
+			set_country_flag = ZAZ_mother_ukraine_built
+		}
+		ai_will_do = { factor = 1 }
+	}
 }
 
 ZAZ_diplomacy_category = {
