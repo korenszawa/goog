@@ -3440,8 +3440,6 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_stability = -0.15
-			custom_effect_tooltip = ZAZ_bos_tt
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -3513,9 +3511,31 @@
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = ZAZ_together_tt
+			# Paragon Rewards, only if every condition is met.
+			if = {
+				limit = {
+					OR = {
+						has_stability > 0.99
+						has_war_support > 0.99
+						has_political_power > 300
+					}
+					check_variable = { ZAZ_sob_virulence > 99.9 }
+					check_variable = { ZAZ_sob_severance > 69 }
+					OR = {
+						check_variable = { ZAZ_sob_temperance < 5 }
+						check_variable = { ZAZ_sob_temperance > 55 }
+					}
+					check_variable = { ZAZ_sob_potency > 9.9 }
+					check_variable = { ZAZ_sob_trend1_uses > 1 }
+					check_variable = { ZAZ_sob_trend2_uses > 1 }
+					check_variable = { ZAZ_sob_trend3_uses > 1 }
+				}
+				hidden_effect = { ZAZ_together_paragon = yes }
+			}
 			add_stability = 0.05
-			add_war_support 0.05
+			add_war_support = 0.05
 			custom_effect_tooltip = ZAZ_together1_tt
+			hidden_effect = { ZAZ_together_regular = yes }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -3639,8 +3659,7 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_stability = -0.15
-			custom_effect_tooltip = ZAZ_bos_tt
+			custom_effect_tooltip = ZAZ_watch_on_dnieper_tt
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -3655,8 +3674,10 @@
 		prerequisite = { focus = ZAZ_ukraine_prosper }
 		prerequisite = { focus = ZAZ_watch_on_dnieper }
 		relative_position_id = ZAZ_together
-		available = {	
-		}		
+		available = {
+			check_variable = { ZAZ_sob_severance > 90 }
+		}
+		cancelable = no
 		bypass = {
 		}
 		allow_branch = {
@@ -3664,12 +3685,11 @@
 			has_completed_focus = ZAZ_ascension
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
+		cancel_if_invalid = no
+		continue_if_invalid = yes
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = YAK_claims_onall_tt
-			ZAZ_long_front_start = yes
 			declare_war_on = {
 				target = YAK
 				type = annex_everything
@@ -3677,6 +3697,7 @@
 			custom_effect_tooltip = ZAZ_preemptive_tt
 			country_event = { id = sobornist_event.3 }
 			hidden_effect = {
+				ZAZ_long_front_start = yes
 				YAK = {
 					add_timed_idea = {
 						idea = YAK_westward_push

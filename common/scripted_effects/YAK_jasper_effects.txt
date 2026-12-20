@@ -473,46 +473,50 @@ YAK_heighten_construction = {
 				NOT = {
 				has_idea = YAK_construction_state_idea 
 					}
+				NOT = {
+				has_country_flag = YAK_csi_passed 
+					}
 				}
 			add_ideas = YAK_construction_state_idea 
+			set_country_flag = YAK_csi_passed
 			}
 		else_if = {
-			limit = { has_idea = YAK_construction_state_idea }
+			limit = { has_idea = YAK_construction_state_idea  has_country_flag = YAK_csi_passed }
 			swap_ideas = {
 				remove_idea = YAK_construction_state_idea 
 				add_idea = YAK_construction_state_idea1 
 				}
 		}
 		else_if = {
-			limit = { has_idea = YAK_construction_state_idea1 }
+			limit = { has_idea = YAK_construction_state_idea1  has_country_flag = YAK_csi_passed }
 			swap_ideas = { 
 				remove_idea = YAK_construction_state_idea1 
 				add_idea = YAK_construction_state_idea2 
 				}
 		}
 		else_if = {
-			limit = { has_idea = YAK_construction_state_idea2 }
+			limit = { has_idea = YAK_construction_state_idea2  has_country_flag = YAK_csi_passed }
 			swap_ideas = { 
 				remove_idea = YAK_construction_state_idea2 
 				add_idea = YAK_construction_state_idea3 
 				}
 		}
 		else_if = {
-			limit = { has_idea = YAK_construction_state_idea3 }
+			limit = { has_idea = YAK_construction_state_idea3 has_country_flag = YAK_csi_passed  }
 			swap_ideas = { 
 				remove_idea = YAK_construction_state_idea3 
 				add_idea = YAK_construction_state_idea4 
 				}
 		}
 		else_if = {
-			limit = { has_idea = YAK_construction_state_idea4 }
+			limit = { has_idea = YAK_construction_state_idea4  has_country_flag = YAK_csi_passed }
 			swap_ideas = { 
 				remove_idea = YAK_construction_state_idea4 
 				add_idea = YAK_construction_state_idea5 
 				}
 		}
 		else_if = {
-			limit = { has_idea = YAK_construction_state_idea5 }
+			limit = { has_idea = YAK_construction_state_idea5  has_country_flag = YAK_csi_passed }
 			swap_ideas = {
 				remove_idea = YAK_construction_state_idea5 
 				add_idea = YAK_construction_state_idea6 

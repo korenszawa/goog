@@ -9,6 +9,25 @@ on_actions = {
 				YAK_pas_weekly = yes
 			}
 
+			# scripted peace with Manchukuo after Drop The Mask
+			if = {
+				limit = {
+					has_completed_focus = YAK_drop_the_mask
+					NOT = { has_country_flag = YAK_manchuria_peace_done }
+					has_war_with = MAN
+					OR = {
+						MAN = { surrender_progress > 0.49 }
+						AND = {
+							761 = { is_controlled_by = YAK }
+							714 = { is_controlled_by = YAK }
+							717 = { is_controlled_by = YAK }
+						}
+					}
+				}
+				set_country_flag = YAK_manchuria_peace_done
+				country_event = { id = jasper_event.4 }
+			}
+
 
 			# start the Long Front as soon as Zazukraine and Jasper are at war, whoever declared
 			if = {

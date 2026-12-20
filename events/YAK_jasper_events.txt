@@ -92,6 +92,37 @@ country_event = {
 }
 
 
+# Scripted peace with Manchukuo after Drop The Mask. Fired from on_weekly_YAK.
+country_event = {
+	id = jasper_event.4
+	title = jasper_event.4.t
+	desc = jasper_event.4.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = jasper_event.4.a
+		MAN = { country_event = { id = jasper_event.5 } }
+		white_peace = MAN
+		transfer_state = 761
+		transfer_state = 714
+		transfer_state = 717
+	}
+}
+
+# Manchukuo's side of the same peace.
+country_event = {
+	id = jasper_event.5
+	title = jasper_event.5.t
+	desc = jasper_event.5.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = jasper_event.5.a
+	}
+}
+
 add_namespace = yak_thaw_event
 
 

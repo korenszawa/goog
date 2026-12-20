@@ -239,6 +239,11 @@ on_actions = {
 					NOT = { has_country_flag = ZAZ_sobornist_ended }
 				}
 				ZAZ_sob_trend_tick_monthly = yes
+				# months spent in Efflorescence of Empire, paid out by the Together focus
+				if = {
+					limit = { check_variable = { ZAZ_lunacy_trend = 3 } }
+					add_to_variable = { ZAZ_sob_eoe_months = 1 }
+				}
 				ZAZ_sob_update = yes
 				ZAZ_sob_monthly_potency = yes
 				ZAZ_sob_monthly_drift = yes

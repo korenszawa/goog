@@ -1,7 +1,7 @@
 # common/ideas/
 ideas = {
 	country = {
-		# timed, 365 days, from hollow_event.4 "Glimmering Sight"
+		# timed, 365 days, from hollow_event.5 "Glimmering Sight"
 		ZAZ_glimmering_sight = {
 			# picture = your_sprite_here    # placeholder
 			allowed = { always = no }

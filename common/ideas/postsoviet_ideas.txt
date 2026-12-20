@@ -6533,14 +6533,22 @@ ZAZ_kaleidoscope = {
 				always = yes
 			}
 			removal_cost = -1
+			# -10% production cost for vehicles.
 			equipment_bonus = {
 				motorized_equipment = {
-					cic_construction_boost_factor = --0.1 instant = yes
+					build_cost_ic = -0.1 instant = yes
 				}
-			}
-			equipment_bonus = {
-				mechanized_infantry = {
-					cic_construction_boost_factor = --0.1 instant = yes
+				motorbike_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				mechanized_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				amphibious_mechanized_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				armored_car_equipment = {
+					build_cost_ic = -0.1 instant = yes
 				}
 			}
 		}	
@@ -6560,14 +6568,38 @@ ZAZ_kaleidoscope = {
 				always = yes
 			}
 			removal_cost = -1
+			# -10% production cost for vehicles and all aircraft.
 			equipment_bonus = {
 				motorized_equipment = {
-					cic_construction_boost_factor = --0.1 instant = yes
+					build_cost_ic = -0.1 instant = yes
 				}
-			}
-			equipment_bonus = {
-				mechanized_infantry = {
-					cic_construction_boost_factor = --0.1 instant = yes
+				motorbike_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				mechanized_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				amphibious_mechanized_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				armored_car_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				# aircraft
+				small_plane_airframe = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				cv_small_plane_airframe = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				medium_plane_airframe = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				large_plane_airframe = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				transport_plane_equipment = {
+					build_cost_ic = -0.1 instant = yes
 				}
 			}
 		}	
@@ -6675,6 +6707,39 @@ YAK_armory_haul = {
 				industrial_capacity_factory = 0.3
 				training_time_army_factor = -0.30
 				ai_desired_divisions_factor = 0.75
+				weekly_manpower = 300
+			}
+		}
+		
+	YAK_eurasian_awakening = {
+			picture = generic_production_bonus 
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.05
+			}
+		}
+		
+	YAK_eurasian_awakening1 = {
+			picture = generic_production_bonus 
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.05
+			}
+		}
+		
+	YAK_lessons_in_desert_warfare_idea = {
+			picture = generic_production_bonus 
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				heat_attrition_factor = -0.075
+				supply_consumption_factor = -0.05
+				acclimatization_hot_climate_gain_factor = 0.1
 			}
 		}
 	
@@ -7966,18 +8031,6 @@ YAK_armory_haul = {
 				terrain_penalty_reduction = 0.05
 			}
 		}
-	ZAZ_pathei_mathos_idea = {
-			allowed = { always = no }
-			removal_cost = -1
-			picture = generic_research_bonus
-			modifier = {
-				stability_factor = -0.05
-				war_stability_factor = -0.05
-				production_speed_buildings_factor = -0.05
-				political_power_factor = -0.05
-			}
-		}
-	}
 	economy = {
  
 		ZAZ_perma_mobilization = {
@@ -7994,7 +8047,7 @@ YAK_armory_haul = {
 			removal_cost = -1
 			default = no
 			can_be_randomly_selected = no
-			ai_will_do = { factor = 0 }  
+			ai_will_do = { factor = 500 }  
  
 			modifier = {
 				consumer_goods_expected_value = 0.25
@@ -8013,14 +8066,14 @@ YAK_armory_haul = {
 			visible = { 
 				has_idea = ZAZ_perma_mobilization1
 			}
-			available = { has_country_flag = ZAZ_perma_mob_restricted }
+			available = { has_completed_focus = ZAZ_perma_mob }
  
 			cost = 150
 			level = 6                       
 			removal_cost = -1
 			default = no
 			can_be_randomly_selected = no
-			ai_will_do = { factor = 0 }  
+			ai_will_do = { factor = 501 }  
  
 			modifier = {
 				consumer_goods_expected_value = 0.2
@@ -8041,14 +8094,14 @@ YAK_armory_haul = {
 			visible = { 
 				has_idea = ZAZ_perma_mobilization2
 			}
-			available = { has_country_flag = ZAZ_perma_mob_restricted }
+			available = { has_completed_focus = ZAZ_perma_mob }
  
 			cost = 150
 			level = 6                       
 			removal_cost = -1
 			default = no
 			can_be_randomly_selected = no
-			ai_will_do = { factor = 0 }  
+			ai_will_do = { factor = 502 }  
  
 			modifier = {
 				consumer_goods_expected_value = 0.2

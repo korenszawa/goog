@@ -1524,6 +1524,10 @@ ZAZ_sob_trend_tick_monthly = {
 }
 
 ZAZ_sob_do_switch = {
+	# count trend uses for the Together paragon check
+	if = { limit = { check_variable = { ZAZ_lunacy_trend = 1 } } add_to_variable = { ZAZ_sob_trend1_uses = 1 } }
+	if = { limit = { check_variable = { ZAZ_lunacy_trend = 2 } } add_to_variable = { ZAZ_sob_trend2_uses = 1 } }
+	if = { limit = { check_variable = { ZAZ_lunacy_trend = 3 } } add_to_variable = { ZAZ_sob_trend3_uses = 1 } }
 	add_to_variable = { var = ZAZ_sob_potency value = -2 tooltip = ZAZ_sob_potency_switch_tt }
 	clamp_variable = { var = ZAZ_sob_potency min = 0 max = 10 }
 	ZAZ_sob_apply_trend = yes
@@ -1551,6 +1555,12 @@ ZAZ_sobornist_init = {
 	set_variable = { ZAZ_sob_severance = 0 }
 	set_variable = { ZAZ_sob_temperance = 30 }
 	set_variable = { ZAZ_lunacy_trend = 1 }
+	set_variable = { ZAZ_sob_trend1_uses = 1 }
+	set_variable = { ZAZ_sob_trend2_uses = 0 }
+	set_variable = { ZAZ_sob_trend3_uses = 0 }
+	set_variable = { ZAZ_sob_eoe_months = 0 }
+	set_variable = { ZAZ_sob_par_supply = 0 }
+	set_variable = { ZAZ_sob_par_rail = 0 }
 	set_variable = { ZAZ_sob_potency = 10 }
 	set_variable = { ZAZ_sob_threshold = 6 }
 	set_variable = { ZAZ_sob_sev_prev = 0 }
@@ -1739,6 +1749,63 @@ ZAZ_sob_update = {
 			limit = { has_country_flag = ZAZ_sob_family_sponsored }
 			multiply_variable = { ZAZ_sob_mult = 0.85 }
 		}
+}
+
+
+ZAZ_together_paragon = {
+	set_country_flag = ZAZ_together_paragon
+	# 1: get whichever of Life and Liberty / Victory we are missing
+	if = {
+		limit = {
+			has_idea = ZAZ_life_liberty_idea
+			NOT = { has_idea = ZAZ_victory_idea }
+		}
+		add_ideas = ZAZ_victory_idea
+	}
+	else_if = {
+		limit = {
+			has_idea = ZAZ_victory_idea
+			NOT = { has_idea = ZAZ_life_liberty_idea }
+		}
+		add_ideas = ZAZ_life_liberty_idea
+	}
+	# 2: clear the All Hands On Deck civilian factory debuff
+	set_variable = {
+		var = ZAZ_sob_civfac
+		value = 0
+		}
+	# 3: double every Fortress modifier currently active
+	every_owned_state = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_sob_the_fortress_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_sob_the_fortress_modifier }
+		add_dynamic_modifier = { modifier = ZAZ_sob_the_fortress_modifier1 }
+	}
+	# 5: construction bonuses on The Sobornist Revolution
+	set_variable = { ZAZ_sob_par_supply = 0.25 }
+	set_variable = { ZAZ_sob_par_rail = 0.1 }
+	force_update_dynamic_modifier = yes
+}
+
+# Together (ZAZ_together) regular rewards, besides the stability and war support in the focus.
+ZAZ_together_regular = {
+	add_to_variable = { ZAZ_sob_threshold = 0.5 }
+	if = {
+		limit = { check_variable = { ZAZ_sob_pace < 3 } }
+		add_stability = -0.075
+	}
+	# reset S.T. Pace by moving this month's snapshots up to the current values
+	set_variable = { ZAZ_sob_sev_prev = ZAZ_sob_severance }
+	set_variable = { ZAZ_sob_tem_prev = ZAZ_sob_temperance }
+	set_variable = { ZAZ_sob_pace_exempt = 0 }
+	set_variable = { ZAZ_sob_pace = 0 }
+	# 10 army experience per month spent in Efflorescence of Empire
+	set_temp_variable = { tog_months = ZAZ_sob_eoe_months }
+	while_loop_effect = {
+		limit = { check_variable = { tog_months > 0 } }
+		army_experience = 10
+		subtract_from_temp_variable = { tog_months = 1 }
+	}
+	ZAZ_sob_update = yes
 }
 
 
@@ -3571,7 +3638,7 @@ ZAZ_long_front_end = {
 
 # THE HOLLOW (easter egg from the LobCorp Hallowed Man, any country).
 # After Hollowed is earned, each new game rolls a hidden d13 on day 1: 6-8 fires Gazes Beyond Reckoning, 9-12 fires En Joue, and 13 gives Le Trou (or Glimmering Sight if Le Trou is already owned).
-# A hidden clock event (hollow_event.1) handles all timing and advances the Hollow category one stage every 182 days.
+# A hidden clock event (hollow_event.2) handles all timing and advances the Hollow category one stage every 182 days.
 
 # ---- day 1 entry point (human country scope) ----
 ZAZ_hollow_game_start = {
@@ -3695,17 +3762,17 @@ ZAZ_hollow_activate = {
 ZAZ_hollow_fate_arrives = {
 	if = {
 		limit = { check_variable = { global.ZAZ_hollow_fate = 2 } }
-		every_country = { limit = { is_ai = no } country_event = { id = hollow_event.2 } }
-		if = { limit = { has_global_flag = ZAZ_hollow_owned_letrou } ZAZ_hollow_activate = yes }
-	}
-	else_if = {
-		limit = { check_variable = { global.ZAZ_hollow_fate = 3 } }
 		every_country = { limit = { is_ai = no } country_event = { id = hollow_event.3 } }
 		if = { limit = { has_global_flag = ZAZ_hollow_owned_letrou } ZAZ_hollow_activate = yes }
 	}
 	else_if = {
-		limit = { check_variable = { global.ZAZ_hollow_fate = 4 } }
+		limit = { check_variable = { global.ZAZ_hollow_fate = 3 } }
 		every_country = { limit = { is_ai = no } country_event = { id = hollow_event.4 } }
+		if = { limit = { has_global_flag = ZAZ_hollow_owned_letrou } ZAZ_hollow_activate = yes }
+	}
+	else_if = {
+		limit = { check_variable = { global.ZAZ_hollow_fate = 4 } }
+		every_country = { limit = { is_ai = no } country_event = { id = hollow_event.5 } }
 	}
 	set_variable = { global.ZAZ_hollow_fate = 0 }
 }
@@ -3721,14 +3788,14 @@ ZAZ_hollow_next_stage = {
 		limit = { is_ai = no }
 		if = {
 			limit = { check_variable = { global.ZAZ_hollow_stage = 1 } }
-			country_event = { id = hollow_event.5 }
+			country_event = { id = hollow_event.6 }
 		}
 		else_if = {
 			limit = { check_variable = { global.ZAZ_hollow_stage = 2 } }
-			country_event = { id = hollow_event.6 }
+			country_event = { id = hollow_event.7 }
 		}
 		else = {
-			country_event = { id = hollow_event.7 }
+			country_event = { id = hollow_event.8 }
 		}
 	}
 }
@@ -3744,7 +3811,7 @@ ZAZ_hollow_clock_start = {
 	}
 }
 
-# one tick (run by hollow_event.1): count down, fire what is due, queue the next tick
+# one tick (run by hollow_event.2): count down, fire what is due, queue the next tick
 ZAZ_hollow_tick = {
 	# time that passed while this tick was queued
 	if = {
@@ -3824,10 +3891,10 @@ ZAZ_hollow_clock_continue = {
 ZAZ_hollow_queue_tick = {
 	if = {
 		limit = { check_variable = { global.ZAZ_hollow_step = 1 } }
-		country_event = { id = hollow_event.1 days = 1 }
+		country_event = { id = hollow_event.2 days = 1 }
 	}
 	else = {
-		country_event = { id = hollow_event.1 days = 7 }
+		country_event = { id = hollow_event.2 days = 7 }
 	}
 }
 

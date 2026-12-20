@@ -640,6 +640,31 @@ ZAZ_novorossiya_strength_5_state_modifier = { #state modifier
 	production_speed_buildings_factor  = -0.15
 	industry_repair_factor = -0.35
 }
+
+ZAZ_sob_the_fortress_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_fortify_the_borders
+	land_bunker_effectiveness_factor = 0.1
+	local_supplies_for_controller = 0.1
+	army_speed_factor_for_controller = 0.1
+	enemy_attrition = 0.1
+	enemy_army_speed_factor = -0.1
+	enemy_local_supplies = -0.1
+	enemy_truck_attrition_factor = 0.1
+}
+ZAZ_sob_the_fortress_modifier1 = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_fortify_the_borders
+	land_bunker_effectiveness_factor = 0.2
+	local_supplies_for_controller = 0.2
+	army_speed_factor_for_controller = 0.2
+	enemy_attrition = 0.2
+	enemy_army_speed_factor = -0.2
+	enemy_local_supplies = -0.2
+	enemy_truck_attrition_factor = 0.2
+}
+
+
 UKR_ministry_of_defence = {
 	enable = { always = yes }
 	icon = GFX_idea_UKR_ministry_of_defence
@@ -1277,14 +1302,24 @@ ZAZ_sobornist_revolution = {
 	# Virulence
 	war_support_factor = ZAZ_sob_ws
 	conscription_factor = ZAZ_sob_conscript
+	
 	# Temperance (and low Virulence for stability)
 	stability_factor = ZAZ_sob_stab
 	resistance_activity = ZAZ_sob_resist
 	opinion_gain_monthly_factor = ZAZ_sob_opinion
+	
 	# Severance
 	army_morale_factor = ZAZ_sob_morale
 	political_power_factor = ZAZ_sob_pp
 	research_speed_factor = ZAZ_sob_research
+	
+	# Misc
+	industrial_capacity_factory = ZAZ_sob_facout
+	production_speed_industrial_complex_factor = ZAZ_sob_civfac
+		
+	# Together paragon rewards
+	production_speed_supply_node_factor = ZAZ_sob_par_supply
+	production_speed_rail_way_factor = ZAZ_sob_par_rail
 }
 ZAZ_enkephalin_facility = {
 	enable = { always = yes }
