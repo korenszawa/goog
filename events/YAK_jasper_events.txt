@@ -188,10 +188,27 @@ country_event = {
 		name = jasper_event.8.a
 		MAP = {
 			every_owned_state = { add_core_of = YAK }
+			# bring Maple home before MAP disappears
+			if = {
+				limit = { has_character = YAK_maple }
+				set_nationality = {
+					target_country = YAK
+					character = YAK_maple
+				}
+			}
 		}
 		annex_country = {
 			target = MAP
 			transfer_troops = yes
+		}
+		if = {
+			limit = { NOT = { has_character = YAK_maple } }
+			recruit_character = YAK_maple
+		}
+		# Maple goes back to being a general, not a leader candidate
+		remove_country_leader_role = {
+			character = YAK_maple
+			ideology = despotism
 		}
 	}
 }

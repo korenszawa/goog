@@ -3202,7 +3202,7 @@ ZAZ_counter_communist_category = {
 		}
 		remove_effect = {
             random_list = {
-                58 = {
+                50 = {
                     # Operative successfully embedded
                     custom_effect_tooltip = ZAZ_infiltration_success_tooltip
 					clr_country_flag = ZAZ_investigation_ongoing
@@ -3215,7 +3215,7 @@ ZAZ_counter_communist_category = {
 					set_country_flag = ZAZ_raidchanceplus
                 }
 				
-                20 = {
+                35 = {
                     # Embedded informant rises in party ranks
                     custom_effect_tooltip = ZAZ_infiltration_promoted_tooltip
                     add_political_power = 25
@@ -3228,7 +3228,7 @@ ZAZ_counter_communist_category = {
 					clr_country_flag = ZAZ_investigation_ongoing
                 }
 				
-                22 = {
+                15 = {
                     # operative compromised
                     custom_effect_tooltip = ZAZ_infiltration_blown_tooltip
                     add_political_power = -30
@@ -3276,24 +3276,29 @@ ZAZ_counter_communist_category = {
 			}
 		remove_effect ={
             random_list = {
-                56 = {
+                65 = {
                     custom_effect_tooltip = ZAZ_surveillance_strike_preempted_tooltip
                     add_stability = 0.02
-					remove_ideas = ZAZ_labor_wiretap_program
+					swap_ideas = {
+						remove_idea = ZAZ_labor_wiretap_program
+						add_idea = ZAZ_labortap
+					}
 				add_popularity = {
 					ideology = communism
 					popularity = -0.01
 				}
 					clr_country_flag = ZAZ_investigation_ongoing
                 }
-                21 = {
+                20 = {
                     custom_effect_tooltip = ZAZ_surveillance_foreign_link_tooltip
+					remove_ideas = ZAZ_labor_wiretap_program
                     add_political_power = 25
 					set_country_flag = ZAZ_foreign_contact_discovered
 					clr_country_flag = ZAZ_investigation_ongoing
                 }
-                23 = {
+                15 = {
                     custom_effect_tooltip = ZAZ_surveillance_exposed_tooltip
+					remove_ideas = ZAZ_labor_wiretap_program
                     add_stability = -0.02
                     add_political_power = -15
 				add_popularity = {
@@ -3343,7 +3348,7 @@ ZAZ_counter_communist_category = {
 			remove_effect = {
 				remove_ideas = ZAZ_prepareforraid
             random_list = {
-                57 = {
+                60 = {
                     modifier = {
                         factor = 1.25
                         ZAZ = {
@@ -3376,7 +3381,7 @@ ZAZ_counter_communist_category = {
 					set_country_flag = ZAZ_ladiesandgentlemenwegothim
 					clr_country_flag = ZAZ_investigation_ongoing
                 }
-                26 = {
+                30 = {
                     # Membership rolls and contact lists found
                     custom_effect_tooltip = ZAZ_printing_membership_seized_tooltip
 					ZAZ = {
@@ -3408,7 +3413,7 @@ ZAZ_counter_communist_category = {
 					set_country_flag = ZAZ_ladiesandgentlemenwegothim
 					clr_country_flag = ZAZ_investigation_ongoing
                 }
-                17 = {
+                10 = {
                     # Workers nearby riot, brief street violence
                     custom_effect_tooltip = ZAZ_printing_riot_tooltip
                     add_stability = -0.02
@@ -3458,15 +3463,16 @@ ZAZ_counter_communist_category = {
 		}
 		remove_effect = {
             random_list = {
-                30 = {
+                40 = {
                     custom_effect_tooltip = ZAZ_interrogation_names_tooltip
 					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
 					clr_country_flag = ZAZ_investigation_ongoing
 					add_ideas = ZAZ_commieintel
                 }
-                25 = {
+                35 = {
                     custom_effect_tooltip = ZAZ_interrogation_full_break_tooltip
 					custom_effect_tooltip = ZAZ_raidchanceplusplusplus_tooltip
+					set_country_flag = ZAZ_raidchanceplusplusplus
                     add_political_power = 25
                     add_popularity = {
                         ideology = communism
@@ -3476,13 +3482,13 @@ ZAZ_counter_communist_category = {
 					add_ideas = ZAZ_morecommieintel
 					clr_country_flag = ZAZ_investigation_ongoing
                 }
-                25 = {
+                15 = {
                     custom_effect_tooltip = ZAZ_interrogation_silence_tooltip
                     add_political_power = -10
 					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
 					clr_country_flag = ZAZ_investigation_ongoing
                 }
-                20 = {
+                10 = {
                     custom_effect_tooltip = ZAZ_interrogation_died_tooltip
                     add_stability = -0.02
                     add_named_threat = {
@@ -3528,7 +3534,7 @@ ZAZ_counter_communist_category = {
 
 			remove_effect = {
             random_list = {
-                40 = {
+                50 = {
                     modifier = {
                         factor = 1.3
                         ZAZ = {
@@ -3560,6 +3566,7 @@ ZAZ_counter_communist_category = {
 					clr_country_flag = ZAZ_investigation_ongoing
 					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
 					set_country_flag = ZAZ_llkjs1
+					set_country_flag = ZAZ_intelfromyouthleague
                 }
                 30 = {
                     custom_effect_tooltip = ZAZ_youth_redirected_tooltip
@@ -3579,7 +3586,7 @@ ZAZ_counter_communist_category = {
 					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
 					clr_country_flag = ZAZ_investigation_ongoing
                 }
-                30 = {
+                20 = {
                     custom_effect_tooltip = ZAZ_youth_protests_tooltip
                     add_stability = -0.04
 					add_timed_idea = {
@@ -3621,13 +3628,12 @@ ZAZ_counter_communist_category = {
                 popularity = -0.01
             }
 			set_country_flag = ZAZ_investigation_ongoing
-		}
-
             add_stability = 0.01
+		}
 
 			remove_effect ={
             random_list = {
-                32 = {
+                40 = {
                    modifier = {
                         factor = 1.3
                         ZAZ = {
@@ -3658,7 +3664,7 @@ ZAZ_counter_communist_category = {
 				add_ideas = ZAZ_sovietpapertrail
 				clr_country_flag = ZAZ_investigation_ongoing
                 }
-                26 = {
+                35 = {
                     custom_effect_tooltip = ZAZ_funding_documented_tooltip
                     add_war_support = 0.02
                     add_popularity = {
@@ -3668,7 +3674,7 @@ ZAZ_counter_communist_category = {
 					add_ideas = ZAZ_sovietpapertrail
 					clr_country_flag = ZAZ_investigation_ongoing
                 }
-                42 = {
+                25 = {
                     custom_effect_tooltip = ZAZ_funding_dead_end_tooltip
                     add_political_power = -20
 					clr_country_flag = ZAZ_investigation_ongoing
@@ -3711,27 +3717,26 @@ ZAZ_counter_communist_category = {
                 popularity = 0.01
             }
 			set_country_flag = ZAZ_investigation_ongoing
-		}
-
             # Mass deterrent effect
             add_stability = 0.02
             add_war_support = 0.01
+		}
 			remove_effect= {
             random_list = {
-                50 = {
+                65 = {
                     clr_country_flag = ZAZ_ladiesandgentlemenwegothim
 					clr_country_flag = ZAZ_investigation_ongoing
                     custom_effect_tooltip = ZAZ_show_trial_success_tooltip
 					set_country_flag = ZAZ_successful_trial
                 }
-                25 = {
+                20 = {
                     custom_effect_tooltip = ZAZ_show_trial_retraction_tooltip
                     add_stability = -0.02
                     add_political_power = -25
 					clr_country_flag = ZAZ_ladiesandgentlemenwegothim
 					clr_country_flag = ZAZ_investigation_ongoing
                 }
-                25 = {
+                15 = {
                     custom_effect_tooltip = ZAZ_show_trial_outcry_tooltip
                     add_named_threat = {
                         threat = 1
@@ -3766,7 +3771,7 @@ ZAZ_counter_communist_category = {
     ZAZ_find_their_leaders1 = {
         icon = GFX_decision_generic_spy_intel
 		
-		days_remove = 1
+		days_remove = 10
         cost = 15
         fire_only_once = yes
 
@@ -3797,8 +3802,6 @@ ZAZ_counter_communist_category = {
 
 			remove_effect = {
 				country_event = zazu_event.222
-				custom_effect_tooltip = new_decisions1_tooltip
-				set_country_flag = ZAZ_commie_manhunt
 			}
 			ai_will_do = { factor = 1 }
 	}
@@ -5248,6 +5251,7 @@ ZAZ_ukraine_rising = {
 					add_resistance = 30
 					add_resistance_target = 50
 					set_demilitarized_zone = yes
+					set_state_flag = ZAZ_keep_demilitarized
 				}
 			}
 		ai_will_do = { factor = 1 }
@@ -5295,6 +5299,7 @@ ZAZ_ukraine_rising = {
 					add_resistance = 30
 					add_resistance_target = 50
 					set_demilitarized_zone = yes
+					set_state_flag = ZAZ_keep_demilitarized
 				}
 			}
 		ai_will_do = { factor = 1 }

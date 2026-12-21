@@ -664,8 +664,6 @@ ZAZ_sob_the_fortress_modifier1 = {
 	enemy_truck_attrition_factor = 0.2
 }
 
-
-# Zazukraine army debuffs during the Long Front. Values set by ZAZ_mother_ukraine_statue.
 ZAZ_the_rupture = {
 	enable = { always = yes }
 	icon = GFX_idea_generic_army_problems

@@ -173,6 +173,14 @@ on_actions = {
 
 	on_weekly_ZAZ = {
 		effect = {
+			# states hit by Expand UIA Activity / Expand Belarusian Resistance stay demilitarized
+			every_state = {
+				limit = {
+					has_state_flag = ZAZ_keep_demilitarized
+					NOT = { is_demilitarized_zone = yes }
+				}
+				set_demilitarized_zone = yes
+			}
 			if = {
 				limit = {
 					has_country_flag = ZAZ_sobornist_active
@@ -263,6 +271,10 @@ on_actions = {
 
 	on_state_control_changed = {
 		effect = {
+			if = {
+				limit = { FROM.FROM = { has_state_flag = ZAZ_keep_demilitarized } }
+				FROM.FROM = { set_demilitarized_zone = yes }
+			}
 			if = {
 				limit = { has_global_flag = ZAZ_long_front_active }
 				FROM.FROM = { ZAZ_front_state_changed = yes }

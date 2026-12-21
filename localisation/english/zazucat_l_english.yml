@@ -40,28 +40,28 @@
  ZAZ_counter_communist_category_desc:0 "The Rigan Revolutionary Front, their leadership and all of their members must be investigated and destroyed. They are a dangerous, hostile mob of brutes who wish to take away everything we care for.\n\nThere are various actions we can take to find those criminals and throw them in prison or into a grave. Investigations, fake trials, and raids are all at our disposal. §RWe need to find their leadership, and we need them all to eat lead.§!"
 
  ZAZ_infiltrate_communist_party:0 "Infiltrate LKP Chapters"
- ZAZ_infiltrate_communist_party_desc:0 "Place a §Ylong-term operative§! inside chapters of the Communist Party of Latvia in Riga. Embedded over months, the agent will report on cell structure, foreign contacts, and internal disputes, providing intelligence that no raid could ever produce.\n\n§HCooldown:§! 80 days"
+ ZAZ_infiltrate_communist_party_desc:0 "Place a §Ylong-term operative§! inside chapters of the Communist Party of Latvia in Riga. Embedded over months, the agent will report on cell structure, foreign contacts, and internal disputes, providing intelligence that no raid could ever produce."
  ZAZ_cpz_informant_network:0 "Anti-Communist Informant Network Developing"
  ZAZ_cpz_information:0 "Anti-Communist Informant Network"
  ZAZ_surveillance_labor_federation:0 "Surveillance of the Labor Federation"
- ZAZ_surveillance_labor_federation_desc:0 "Tap the telephone lines of the §YGeneral Federation of Rigan Labor§!, intercept their mail, and station plainclothes officers at every meeting. Unbeknownst to strike organizers, they will be watched and they will fall silent.\n\n§HCooldown:§! 90 days"
+ ZAZ_surveillance_labor_federation_desc:0 "Tap the telephone lines of the §YGeneral Federation of Rigan Labor§!, intercept their mail, and station plainclothes officers at every meeting. Unbeknownst to strike organizers, they will be watched and they will fall silent."
 
  ZAZ_raid_printing_house:0 "Night Raid on the Printing House"
- ZAZ_raid_printing_house_desc:0 "A §Ydawn raid§! on the suspected location of an underground press. Officers will smash the typeset, seize manuscripts, and arrest editors before the next edition can be distributed.\n\n§HCooldown:§! 80 days"
+ ZAZ_raid_printing_house_desc:0 "A §Ydawn raid§! on the suspected location of an underground press. Officers will smash the typeset, seize manuscripts, and arrest editors before the next edition can be distributed."
  ZAZ_ladiesandgentlemenwegothim:0 "Printing house jits are locked up"
  ZAZ_commieintel:0 "List of Agitators' Names"
  ZAZ_morecommieintel:0 "Lists of Names and Hideouts"
  ZAZ_interrogate_cell_leader:0 "Interrogate a Suspected Cell Leader"
- ZAZ_interrogate_cell_leader_desc:0 "Bring in a detained §Ycell organizer§! for §Yextended questioning§!. The methods are not entered into the official record. If they reveal names, safehouses, or foreign contacts, they will determine the success of future operations.\n\n§HCooldown:§! 70 days"
+ ZAZ_interrogate_cell_leader_desc:0 "Bring in a detained §Ycell organizer§! for §Yextended questioning§!. The methods are not entered into the official record. If they reveal names, safehouses, or foreign contacts, they will determine the success of future operations."
  ZAZ_sovietpapertrail:0 "Russian Agents In MY Country?"
  ZAZ_crackdown_youth_league:0 "Crack Down on the LĻKJS"
- ZAZ_crackdown_youth_league_desc:0 "Time to move against the §YLeninist Young Communist League of Latvia§!. Although stationed in Daugavpils, our intelligence speaks of chapters across our territory. They will be expelled from universities and conscripted into state labor programs. The next generation of Zazoonians will not march under the red banner.\n\n§HCooldown:§! 90 days"
+ ZAZ_crackdown_youth_league_desc:0 "Time to move against the §YLeninist Young Communist League of Latvia§!. Although stationed in Daugavpils, our intelligence speaks of chapters across our territory. They will be expelled from universities and conscripted into state labor programs. The next generation of Zazoonians will not march under the red banner."
 
  ZAZ_investigate_foreign_funding:0 "Investigate Foreign Currency Transfers"
- ZAZ_investigate_foreign_funding_desc:0 "Open a §Yfinancial investigation§! into suspicious currency transfers from abroad. Comintern funding does not arrive directly, it moves through bank accounts across Europe. Tracing the route will take months, but the diplomatic ammunition will be invaluable.\n\n§HCooldown:§! 90 days"
+ ZAZ_investigate_foreign_funding_desc:0 "Open a §Yfinancial investigation§! into suspicious currency transfers from abroad. Comintern funding does not arrive directly, it moves through bank accounts across Europe. Tracing the route will take months, but the diplomatic ammunition will be invaluable."
 
  ZAZ_stage_show_trial:0 "Stage a Show Trial"
- ZAZ_stage_show_trial_desc:0 "Bring §Ycaptured cell leaders§! before a public tribunal. Newspapers will print scripted confessions, newsreels will document their humiliation, and the message will be unmistakable: communism in Zazoonia is finished. §YRequires 30%+ Stability and 80+ PP§!.\n\n§HCooldown:§! 90 days"
+ ZAZ_stage_show_trial_desc:0 "Bring §Ycaptured cell leaders§! before a public tribunal. Newspapers will print scripted confessions, newsreels will document their humiliation, and the message will be unmistakable: communism in Zazoonia is finished. §YRequires 30%+ Stability and 80+ PP§!."
 
  # Outcome tooltips
  ZAZ_infiltration_success_tooltip:0 "The operative is successfully embedded in a Riga cell."
@@ -112,51 +112,13 @@
  ZAZ_communist_manhunt_category:0 "The Great Manhunt"
  ZAZ_communist_manhunt_category_desc:0 "The §RRigan Revolutionary Front§! has existed for far too long. The largest underground communist organization in the country, directed by a Central Committee of three revolutionaries operating from safehouses across the country, and potentially abroad. Identifying and capturing each member will systematically dismantle the entire movement, but the further up the chain, the more desperate they become."
 
- ZAZ_hunt_communist_leaders_category:0 "Hunt for the CPZ Leadership"
- ZAZ_hunt_communist_leaders_category_desc:0 "Our infiltrator inside the §YCommunist Party of Zazoonia§! has identified three figures at the heart of the underground movement. Each one must be tracked, identified, and brought to justice. Cut the head from the snake, and the body will wither.\n\n§YThe Theorist§! shapes the movement's ideology.\n§YThe Organizer§! controls its lifelines.\n§YThe Saboteur§! commands its violence.\n\nAll three must fall."
-
- # Theorist
- ZAZ_trace_theorist_writings:0 "Trace the Theorist's Writings"
- ZAZ_trace_theorist_writings_desc:0 "Pseudonymous essays in §Yunderground party journals§! reveal a distinctive ideological voice. Linguistic analysis and footnoted references may yet expose the author behind the pen name 'Klāvs.'"
-
- ZAZ_raid_university_archives:0 "Raid the University Archives"
- ZAZ_raid_university_archives_desc:0 "Cross-reference his writing style against §Yold doctoral theses§! at the University of Riga. The faculty will resist — but a state security warrant will overcome their objections."
-
- ZAZ_arrest_theorist:0 "Arrest Aleksandrs Kalniņš"
- ZAZ_arrest_theorist_desc:0 "We have his name. We have his address. Send the §YThunder Police§! to bring him in. If necessary, to ensure he never speaks again."
-
- ZAZ_theorist_trace_progress_tooltip:0 "A pattern emerges in the §Yfootnoted references§! — the author cites obscure Latvian-language Marxist works."
- ZAZ_theorist_trace_setback_tooltip:0 "The investigation runs into bureaucratic friction at the State Library."
- ZAZ_theorist_identified_tooltip:0 "His name is §YAleksandrs Kalniņš§! — a former lecturer in political economy."
- ZAZ_theorist_faculty_obstruction_tooltip:0 "The §Rfaculty obstructs the investigation§!. Public sympathy for academic freedom grows."
- ZAZ_sweeps_in_limbazi:0 "Sweeps in Limbazi"
- ZAZ_sweeps_in_limbazi_desc:0 "Addresses taken from intel operations and interrogations will be used to conduct various raids in Limbazi. A curfew will be declared on the town beforehand."
- ZAZ_limbazisweep_tooltip:0 "Several men are taken into custody and a high-ranking official is captured."
- ZAZ_limbazisweepfail_tooltip:0 "Targeted places listed in the address are devoid of people and intel."
- ZAZ_sweeps_in_lielvarde:0 "Sweeps in Limbazi"
- ZAZ_sweeps_in_lielvarde_desc:0 "Intelligence tells us that some Revolutionaries hide within inconspicuous single-family homes across Lielvarde. Riot police will be given search warrants."
- ZAZ_sweeps_in_keipene:0 "Sweeps in Keipene"
- ZAZ_sweeps_in_keipene_desc:0 "Previous operations gave us insight as to what goes on in Keipene. The RRF supposedly have bases in Red Latvian territory. The bastards will be smoked out."
- ZAZ_lielvardesweep_tooltip:0 "Riot police discover a basement full of Revolutionaries. They are arrested."
- ZAZ_lielvardesweepfail_tooltip:0 "Thorough searches of homes yield no results."
- ZAZ_investigation_ongoing1:0 "Manhunt Investigation Ongoing"
- ZAZ_commie_manhunt:0 "The Search For The Bastards is ongoing"
- 
- ZAZ_limbazisweepsuccess:0 "The Limbazi Sweep was a success"
- ZAZ_extensive_questioning:0 "Extensive Questioning"
- ZAZ_ecstatic_inner_circle:0 "Ecstatic Inner Circle"
- ZAZ_firstleaderinfo_tooltip:0 "During questioning, the RRF senior official §Yreveals the location of one of the leaders.§!"
- ZAZ_firstleaderinfofail_tooltip:0 "After extensive questioning and various torture methods, the RRF official remains silent. We'll get him to speak eventually."
- ZAZ_adazi_warehouse_raid:0 "§RAdazi Warehouse Raid§!"
- ZAZ_adazi_warehouse_raid_desc:0 "New intel suggests that this warehouse is where one of the RRF's leaders reside. Zazu and his top generals will personally lead the raid into this warehouse."
- ZAZ_firstleaderinfo_success:0 "We acquired intel on an RRF leader"
- ZAZ_revelations_tooltip:0 "The long arm of Justice cannot be escaped."
  zazu_event.223.t:0 "Blood Moon"
- zazu_event.224.t:0 "The Red Flood"
- zazu_event.224.d:0 "It had been weeks since the arrest of Panko, one of the three leaders of the RRF. The shock in the Zazoonian government has not waned yet"
+ zazu_event.223.d:0 "Blood Moon"
  
  # Threat name
  ZAZ_diplomatic_incident:0 "Diplomatic Incident"
+ 
+ 
  # Establish decisions
  ZAZ_establish_ties_POL:0 "Establish Diplomatic Ties with Poland"
  ZAZ_establish_ties_POL_desc:0 "Open a §Ydiplomatic mission§! in Warsaw. Polish nationalists will likely welcome a fellow anti-communist regime.\n\n§HSuccess Rate:§! Higher with positive Polish opinion, neutrality government, or §Yfascist§! regime."
@@ -455,6 +417,7 @@
  ZAZ_strength_through_joy:0 "Strength through Joy"
  ZAZ_god_work_fatherland:0 "God, Work, Fatherland"
  ZAZ_god_work_fatherland_desc:0 ""
+ ZAZ_econ_stabilize_tt:0 "The Malaise halts."
  ZAZ_god_work_fatherland_spirit:0 "Three Principles of the Organic State" 
  ZAZ_the_battle_for_autarky:0 "The Battle for Self-Sufficiency"
  ZAZ_the_battle_for_autarky_desc:0 "We cannot let foreign influences infiltrate our economy. Moreover, we do not need to rely on foreign markets to fill our coffers. The ambitions I have for the Zazoonian state demand a large amount of domestic resources to ensure stable war production and maintain the flow of civilian goods. While Riga may be home to barely any natural resources now, we can always find ways to make more."

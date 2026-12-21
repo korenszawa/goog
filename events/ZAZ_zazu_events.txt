@@ -291,7 +291,7 @@ country_event = {
     
     option = {
         name = zazu_event.20.a
-        
+		1027 = { transfer_state_to = BLR }        
         ZAZ = {
             declare_war_on = { 
                 target = SOV 
@@ -1363,6 +1363,10 @@ country_event = {
 	
 	option = {
 		name = "We will find them."
+		country_event = {
+			id = zazu_event.223
+			days = 10
+		}		
 	}
 }
 
@@ -1375,22 +1379,19 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = "They asked her questions until they arrived at Riga."
+		name = "Our greatest victory!"
+		remove_dynamic_modifier = { modifier = ZAZ_political_dissent_modifier }
+		add_popularity = {
+			ideology = communism
+			popularity = -0.1
+			}
+		add_popularity = {
+			ideology = democratic
+			popularity = -0.1
+			}
 	}
 }
 
-country_event = {
-	id = zazu_event.224
-	title = zazu_event.224.t
-	desc = zazu_event.224.d
-	picture = GFX_report_event_hol_cabinet_gerbrandy
-	
-	is_triggered_only = yes
-	
-	option = {
-		name = "Time to begin emptying those prisons!"
-	}
-}
 
 country_event = {
 	id = zazu_event.10000
