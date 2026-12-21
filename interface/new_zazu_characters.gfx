@@ -4,6 +4,10 @@ spriteTypes = {
 		texturefile = "gfx/leaders/ZAZ/portrait_large_Soggy.dds"
 	}
 	spriteType = {
+		name = "GFX_portrait_yak_Maple_large" 
+		texturefile = "gfx/leaders/YAK/portrait_large_Maple.dds"
+	}
+	spriteType = {
 		name = "GFX_portrait_yak_Jasper_large" 
 		texturefile = "gfx/leaders/YAK/portrait_large_Jasper.dds"
 	}
