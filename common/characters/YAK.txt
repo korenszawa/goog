@@ -22,7 +22,7 @@ characters={
 			legacy_id=0
 		}
 	}
-	# Clones of ZAZ_lily and ZAZ_soggy, recruited by zazu_event.26.
+	
 	YAK_lily={
 		name="Lily"
 		portraits={
@@ -56,6 +56,26 @@ characters={
 			defense_skill=2
 			planning_skill=5
 			logistics_skill=4
+		}
+	}
+	YAK_maple={
+		name="Maple"
+		portraits={
+			civilian={
+				large=GFX_portrait_yak_Maple_large
+			}
+			army={
+				large=GFX_portrait_yak_Maple_large
+				small=GFX_portrait_yak_Maple_small
+			}
+		}
+		field_marshal={
+			traits={ infantry_officer }
+			skill=4
+			attack_skill=2
+			defense_skill=2
+			planning_skill=5
+			logistics_skill=5
 		}
 	}
 }

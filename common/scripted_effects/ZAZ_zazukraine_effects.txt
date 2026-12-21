@@ -3416,6 +3416,14 @@ ZAZ_long_front_start = {
 				right_side = ZAZ_front_side_zazu
 			}
 		}
+		# The Rupture, values set by Mother Ukraine Statue
+		if = {
+			limit = {
+				has_completed_focus = ZAZ_new_order
+				NOT = { has_dynamic_modifier = { modifier = ZAZ_the_rupture } }
+			}
+			add_dynamic_modifier = { modifier = ZAZ_the_rupture }
+		}
 	}
 	YAK = {
 		if = {
@@ -3631,6 +3639,13 @@ ZAZ_long_front_end = {
 		if = {
 			limit = { country_exists = YAK }
 			YAK = { remove_ideas = YAK_westward_push }
+		}
+		if = {
+			limit = {
+				country_exists = ZAZ
+				ZAZ = { has_dynamic_modifier = { modifier = ZAZ_the_rupture } }
+			}
+			ZAZ = { remove_dynamic_modifier = { modifier = ZAZ_the_rupture } }
 		}
 	}
 }

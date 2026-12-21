@@ -855,6 +855,10 @@ YAK = {
 	color = rgb { 0 255 255 }
 	color_ui = rgb { 0 179 179 }
 }
+MAP = {
+	color = rgb { 55 55 55 }
+	color_ui = rgb { 110 110 110 }
+}
 VLA = {
 	color = rgb { 255 204 0 }
 	color_ui = rgb { 204 163 0 }

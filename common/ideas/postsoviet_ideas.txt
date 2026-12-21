@@ -6519,6 +6519,33 @@ ZAZ_kaleidoscope = {
 		}	
 	
 		
+		# From YAK_slaughter_siberia: lets Jasper reinforce Maple.
+		YAK_maple_volunteers = {
+			picture = generic_volunteer_expedition_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				send_volunteer_size = 5
+				send_volunteer_divisions_required = -1
+				send_volunteers_tension = -1
+			}
+		}
+
+		# From YAK_slaughter_siberia: Khakassia fights Maple alone.
+		KHA_maple_war_isolation = {
+			picture = isolation
+			allowed = { always = no }
+			removal_cost = -1
+			rule = {
+				can_join_factions = no
+				can_create_factions = no
+			}
+			modifier = {
+				ai_call_ally_desire_factor = -1000
+				ai_join_ally_desire_factor = -1000
+			}
+		}
+
 		YAK_vehicle_production = {
 			picture = YAK_diamond
 		

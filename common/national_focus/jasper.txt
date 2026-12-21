@@ -389,6 +389,11 @@ ai_will_do = { factor = 1 }
 				id = YAK_balance_of_power
 				value = -0.1
 			}
+			add_to_variable = {
+				var = YAK_passion
+				value = 4
+				tooltip = YAK_passion_p4
+			}
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -414,6 +419,11 @@ ai_will_do = { factor = 1 }
 			add_power_balance_value = {
 				id = YAK_balance_of_power
 				value = -0.1
+			}
+			add_to_variable = {
+				var = YAK_dross
+				value = -4
+				tooltip = YAK_dross_m4
 			}
 		}
 ai_will_do = { factor = 1 }
@@ -468,6 +478,15 @@ ai_will_do = { factor = 1 }
 			add_power_balance_value = {
 				id = YAK_balance_of_power
 				value = -0.1
+			}
+			# Star of Eurasia landmark in Yakutsk city.
+			574 = {
+				add_building_construction = {
+					type = landmark_star_of_eurasia
+					level = 1
+					province = 10641
+					instant_build = yes
+				}
 			}
 		}
 ai_will_do = { factor = 1 }
@@ -2156,7 +2175,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_phase3
-		icon = GFX_focus_YAK_buryat
+		icon = GFX_focus_YAK_buryat_question
 		x = 30
 		y = 1
 		
@@ -2236,7 +2255,7 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = YAK_eurasian_awakening
+			YAK_heighten_construction = yes
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -2259,7 +2278,7 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = YAK_eurasian_awakening
+			YAK_heighten_construction = yes
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -2281,7 +2300,7 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = YAK_eurasian_awakening
+			YAK_heighten_construction = yes
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -2327,7 +2346,7 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = YAK_eurasian_awakening
+			YAK_heighten_construction = yes
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -2524,35 +2543,41 @@ ai_will_do = { factor = 1 }
 				remove_idea = YAK_eurasionomics_idea
 				add_idea = YAK_eurasionomics_idea1
 			}
-			add_to_variable = {
-				var = YAK_industrial_capacity_factory
-				value = 0.1
-				tooltip = yak_JT_effect_tt
-			}
-			add_to_variable = {
-				var = YAK_production_factory_efficiency_gain_factor
-				value = 0.1
-			}
-			add_to_variable = {
-				var = YAK_dock
-				value = 0.1
-			}
-			add_to_variable = {
-				var = YAK_st
-				value = 0.05
-			}
-			add_to_variable = {
-				var = YAK_ws
-				value = 0.05
-			}
-			add_to_variable = {
-				var = YAK_buildspeed
-				value = 0.1
-			}
-			add_to_variable = {
-				var = YAK_consumergoods
-				value = -0.1
-			}
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_nothing1
+						add_idea = YAK_nothing2
+					}
+				}
+				add_to_variable = {
+					var = YAK_production_factory_efficiency_gain_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_industrial_capacity_factory
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_dock
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_buildspeed
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_ws
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_st
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_consumergoods
+					value = -0.05
+				}
+
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -2574,7 +2599,59 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = YAK_eurasian_awakening
+			408 = {
+				increase_state_category = yes
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_nothing1
+						add_idea = YAK_nothing2
+					}
+				}
+				add_to_variable = {
+					var = YAK_production_factory_efficiency_gain_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_industrial_capacity_factory
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_dock
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_buildspeed
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_ws
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_st
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_consumergoods
+					value = -0.05
+				}
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -2601,35 +2678,40 @@ ai_will_do = { factor = 1 }
 				remove_idea = YAK_eurasionomics_idea1
 				add_idea = YAK_eurasionomics_idea2
 			}
-			add_to_variable = {
-				var = YAK_industrial_capacity_factory
-				value = 0.1
-				tooltip = yak_JT_effect_tt
-			}
-			add_to_variable = {
-				var = YAK_production_factory_efficiency_gain_factor
-				value = 0.1
-			}
-			add_to_variable = {
-				var = YAK_dock
-				value = 0.1
-			}
-			add_to_variable = {
-				var = YAK_st
-				value = 0.05
-			}
-			add_to_variable = {
-				var = YAK_ws
-				value = 0.05
-			}
-			add_to_variable = {
-				var = YAK_buildspeed
-				value = 0.1
-			}
-			add_to_variable = {
-				var = YAK_consumergoods
-				value = -0.1
-			}
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = YAK_nothing1
+						add_idea = YAK_nothing2
+					}
+				}
+				add_to_variable = {
+					var = YAK_production_factory_efficiency_gain_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_industrial_capacity_factory
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_dock
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_buildspeed
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_ws
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_st
+					value = 0.05
+				}
+				add_to_variable = {
+					var = YAK_consumergoods
+					value = -0.05
+				}
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -2685,7 +2767,7 @@ ai_will_do = { factor = 1 }
 	}
 		focus = {
 		id = YAK_motherland
-		icon = GFX_focus_CHI_enforce_virtues
+		icon = GFX_focus_RUS_krestostrel
 		x = 0
 		y = 4
 		
@@ -2705,7 +2787,7 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = YAK_eurasian_awakening
+			remove_dynamic_modifier = { modifier = YAK_economy_idea }
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -2731,7 +2813,6 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = YAK_bloody_rage
 			swap_ideas = {
 				remove_idea = YAK_oldguard_fake
 				add_idea = YAK_eaf_fake
@@ -2871,7 +2952,7 @@ ai_will_do = { factor = 1 }
 	}
 	focus = {
 		id = YAK_march_forwards
-		icon = GFX_focus_PRC_long_march_to_recovery
+		icon = GFX_focus_RUS_third_angel
 		x = -1
 		y = 1
 		
@@ -3070,9 +3151,9 @@ ai_will_do = { factor = 1 }
 		
 		cost = 4
 		prerequisite = { focus = YAK_phase3 }
-	relative_position_id = YAK_phase3
-	allow_branch = { has_completed_focus = YAK_phase3 }
-
+		relative_position_id = YAK_phase3
+		allow_branch = { has_completed_focus = YAK_phase3 }
+	
 
 		available = {
 			always = no
@@ -3620,15 +3701,22 @@ ai_will_do = { factor = 1 }
 		prerequisite = { focus = YAK_attu_island }
 		relative_position_id = YAK_attu_island
 
-		available = {	
-		}		
+		available = {
+			has_manpower > 30000
+		}
+		cancelable = no
 		bypass = {
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		select_effect = {
+			566 = { set_demilitarized_zone = yes }
+			567 = { set_demilitarized_zone = yes }
+		}
 		completion_reward = {
-			
+			custom_effect_tooltip = YAK_slaughter_siberia_tt
+			hidden_effect = { YAK_create_maple = yes }
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -3697,7 +3785,14 @@ ai_will_do = { factor = 1 }
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			annex_country = {
+				target = TAN
+				transfer_troops = yes
+			}
+			annex_country = {
+				target = ALT
+				transfer_troops = yes
+			}			
 		}
 ai_will_do = { factor = 1 }
 	}
@@ -3752,7 +3847,9 @@ ai_will_do = { factor = 1 }
 				idea = YAK_westward_push
 				days = 60
 			}
-			ZAZ_long_front_start = yes
+			hidden_effect = {
+				ZAZ_long_front_start = yes
+			}
 		}
 ai_will_do = { factor = 1 }
 	}

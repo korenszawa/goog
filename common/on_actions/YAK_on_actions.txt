@@ -28,6 +28,21 @@ on_actions = {
 				country_event = { id = jasper_event.4 }
 			}
 
+			if = {
+				limit = {
+					NOT = { has_global_flag = YAK_maple_peace_done }
+					country_exists = MAP
+					country_exists = KHA
+					MAP = { has_war_with = KHA }
+					OR = {
+						KHA = { surrender_progress > 0.79 }
+						570 = { is_controlled_by = MAP }
+					}
+				}
+				set_global_flag = YAK_maple_peace_done
+				MAP = { country_event = { id = jasper_event.7 } }
+			}
+
 
 			# start the Long Front as soon as Zazukraine and Jasper are at war, whoever declared
 			if = {

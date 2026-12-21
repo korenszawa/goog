@@ -1,0 +1,31 @@
+# Jasper landmarks.
+buildings = {
+	# Built in Yakutsk city by The Symbol of Eurasia (YAK_left4).
+	landmark_star_of_eurasia = {
+		show_on_map = 0
+		base_cost = 20000
+		damage_factor = 0
+		icon_frame = 22
+		value = 5
+		is_buildable = no
+		disable_grow_animation = yes
+		spawn_point = landmark_spawn
+		repair_speed_factor = 0.15
+		only_display_if_exists = yes
+		special_icon = GFX_hakko_ichiu_monument_icon_small
+		level_cap = {
+			province_max = 1
+		}
+		always_shown = yes
+		show_modifier = yes
+		country_modifiers = {
+			enable_for_controllers = { YAK }
+			modifiers = {
+				stability_factor = 0.05
+				political_power_factor = 0.1
+				research_speed_factor = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+	}
+}

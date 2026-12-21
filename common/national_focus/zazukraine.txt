@@ -58,6 +58,15 @@
 					days = 22
 				}
 			}
+			
+			hidden_effect = {
+				set_variable = { ZAZ_rupture_attack = -0.25 }
+				set_variable = { ZAZ_rupture_defence = -0.25 }
+				set_variable = { ZAZ_rupture_breakthrough = -0.25 }
+				set_variable = { ZAZ_rupture_org = -0.25 }
+				set_variable = { ZAZ_rupture_morale = -0.25 }
+				set_variable = { ZAZ_rupture_speed = -0.25 }
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}

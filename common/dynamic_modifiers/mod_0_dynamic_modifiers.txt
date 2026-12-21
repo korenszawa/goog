@@ -665,6 +665,18 @@ ZAZ_sob_the_fortress_modifier1 = {
 }
 
 
+# Zazukraine army debuffs during the Long Front. Values set by ZAZ_mother_ukraine_statue.
+ZAZ_the_rupture = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_army_problems
+	army_attack_factor = ZAZ_rupture_attack
+	army_defence_factor = ZAZ_rupture_defence
+	breakthrough_factor = ZAZ_rupture_breakthrough
+	army_org_factor = ZAZ_rupture_org
+	army_morale_factor = ZAZ_rupture_morale
+	army_speed_factor = ZAZ_rupture_speed
+}
+
 UKR_ministry_of_defence = {
 	enable = { always = yes }
 	icon = GFX_idea_UKR_ministry_of_defence
@@ -719,16 +731,6 @@ UKR_special_operations_forces = {
 	terrain_penalty_reduction = UKR_sof_terrain
 	initiative_factor = UKR_sof_initiative
 	recon_factor = UKR_sof_recon
-}
-YAK_cultural_zone = { #state modifier
-	enable = { always = yes}
-	icon = GFX_MODIFIER_ARMY_SPEED_FACTOR
-	local_manpower = -0.1
-	local_factories  = -0.1
-	production_speed_buildings_factor  = 0.05
-	stability_factor = 0.025
-	army_core_defence_factor = 0.1
-	local_resources_factor = -0.05
 }
 ARM_regional_development = { #STATE MODIFIER
 	enable = { always = yes }

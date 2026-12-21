@@ -92,7 +92,6 @@ country_event = {
 }
 
 
-# Scripted peace with Manchukuo after Drop The Mask. Fired from on_weekly_YAK.
 country_event = {
 	id = jasper_event.4
 	title = jasper_event.4.t
@@ -104,13 +103,13 @@ country_event = {
 		name = jasper_event.4.a
 		MAN = { country_event = { id = jasper_event.5 } }
 		white_peace = MAN
+		white_peace = JAP
 		transfer_state = 761
 		transfer_state = 714
 		transfer_state = 717
 	}
 }
 
-# Manchukuo's side of the same peace.
 country_event = {
 	id = jasper_event.5
 	title = jasper_event.5.t
@@ -120,6 +119,80 @@ country_event = {
 
 	option = {
 		name = jasper_event.5.a
+	}
+}
+
+country_event = {
+	id = jasper_event.6
+	title = jasper_event.6.t
+	desc = jasper_event.6.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = "We'll always welcome new recruits."
+		recruit_character = YAK_maple
+			YAK = {
+				division_template = {
+					name = "Maple's Militia"
+					division_names_group = SOV_INF_01
+					force_allow_recruiting = yes
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+				}
+			}
+		}
+			564 = {
+					create_unit = {
+						division = "name = \"Maple's Militia\" division_template = \"Maple's Militia\" start_experience_factor = 0.6 start_equipment_factor = 0.85"
+						allow_spawning_on_enemy_provs = yes
+						owner = YAK
+						count = 2
+			}
+		}
+	}
+}
+
+country_event = {
+	id = jasper_event.7
+	title = jasper_event.7.t
+	desc = jasper_event.7.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = jasper_event.7.a
+		annex_country = {
+			target = KHA
+			transfer_troops = yes
+		}
+		YAK = { country_event = { id = jasper_event.8 days = 1 } }
+	}
+}
+
+country_event = {
+	id = jasper_event.8
+	title = jasper_event.8.t
+	desc = jasper_event.8.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = jasper_event.8.a
+		MAP = {
+			every_owned_state = { add_core_of = YAK }
+		}
+		annex_country = {
+			target = MAP
+			transfer_troops = yes
+		}
 	}
 }
 
