@@ -4782,7 +4782,7 @@ UKR_antirussian_revolt = {
 		}
 
 		ZAZ_novorossiya = {
-			picture = SIA_civillian_rebellious
+			picture = bul_bulgarian_irredentism
 		
 			allowed = {
 			}
@@ -5352,7 +5352,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_revived_ukraine_culture = {
-			picture = AST_australian_culture_investments
+			picture = BEL_burgundian_heritage_ns
 		
 			allowed = {
 			}
@@ -5373,7 +5373,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_revived_ukraine_culture1 = {
-			picture = AST_australian_culture_investments
+			picture = BEL_burgundian_heritage_ns
 		
 			allowed = {
 			}
@@ -5396,7 +5396,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_revived_ukraine_culture2 = {
-			picture = AST_australian_culture_investments
+			picture = BEL_burgundian_heritage_ns
 		
 			allowed = {
 			}
@@ -5419,7 +5419,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_revived_ukraine_culture3 = {
-			picture = AST_australian_culture_investments
+			picture = BEL_burgundian_heritage_ns
 		
 			allowed = {
 			}

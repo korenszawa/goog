@@ -33,3 +33,128 @@ country_event = {
 		trigger = { NOT = { original_tag = YAK } }
 	}
 }
+
+# .3 Zazukraine surrenders
+country_event = {
+	id = long_front_event.3
+	title = long_front_event.3.t
+	desc = long_front_event.3.d
+	picture = GFX_report_event_generic_army    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = long_front_event.3.a
+		YAK = { country_event = { id = long_front_event.4 } }
+	}
+}
+
+# .4 Jasper's victory: Zazukraine, its subjects and its faction are absorbed
+country_event = {
+	id = long_front_event.4
+	title = long_front_event.4.t
+	desc = long_front_event.4.d
+	picture = GFX_report_event_generic_army    # placeholder
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			every_country = {
+				limit = {
+					NOT = { tag = ZAZ }
+					NOT = { tag = YAK }
+					NOT = { is_subject_of = YAK }
+					OR = {
+						is_subject_of = ZAZ
+						is_in_faction_with = ZAZ
+					}
+				}
+				YAK = { annex_country = { target = PREV transfer_troops = no } }
+			}
+			if = {
+				limit = { country_exists = ZAZ }
+				annex_country = { target = ZAZ transfer_troops = no }
+			}
+		}
+	}
+	option = {
+		name = long_front_event.4.a
+		custom_effect_tooltip = long_front_event.4.tt
+	}
+}
+
+# .5 Jasper surrenders
+country_event = {
+	id = long_front_event.5
+	title = long_front_event.5.t
+	desc = long_front_event.5.d
+	picture = GFX_report_event_generic_army    # placeholder
+	is_triggered_only = yes
+	option = {
+		name = long_front_event.5.a
+		ZAZ = { country_event = { id = long_front_event.6 } }
+	}
+}
+
+# .6 Zazukraine's victory: Jasper's empire is carved up
+country_event = {
+	id = long_front_event.6
+	title = long_front_event.6.t
+	desc = long_front_event.6.d
+	picture = GFX_report_event_generic_army    # placeholder
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { country_exists = MAN }
+				every_state = {
+					limit = {
+						OR = { state = 761 state = 714 state = 717 }
+						is_owned_by = YAK
+					}
+					MAN = { transfer_state = PREV }
+				}
+			}
+			if = {
+				limit = { country_exists = JAP }
+				every_state = {
+					limit = {
+						OR = { state = 537 state = 655 state = 555 }
+						NOT = { is_owned_by = JAP }
+					}
+					JAP = { transfer_state = PREV }
+				}
+			}
+			if = {
+				limit = { country_exists = YAK }
+				FER = {
+				transfer_state = 563
+				transfer_state = 561
+				transfer_state = 657
+				transfer_state = 655
+				transfer_state = 560
+				transfer_state = 408
+				transfer_state = 409
+				every_owned_state = {
+						FER = { add_core_of = FER }
+					}
+				set_capital = {
+					state = 408
+					remember_old_capital = no
+						}
+					}
+				}
+				# Siberia is freed and given everything left
+				if = {
+					limit = { NOT = { country_exists = KHA } }
+					YAK = { release = KHA }
+				}
+				YAK = {
+					every_owned_state = {
+						KHA = { transfer_state = PREV }
+					}
+				}
+			}
+		}
+	option = {
+		name = long_front_event.6.a
+		custom_effect_tooltip = long_front_event.6.tt
+	}
+}

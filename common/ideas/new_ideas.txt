@@ -672,7 +672,7 @@ LIM_battlefield_of_lords = {
 			}
 		}	
 		ZAZ_knows_best = {
-			picture = SIA_order_discipline_and_unity
+			picture = RAJ_loyal_government
 			
 			allowed = {
 				tag = ZAZ
@@ -697,7 +697,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_knows_best1 = {
-			picture = SIA_order_discipline_and_unity
+			picture = RAJ_loyal_government
 			
 			allowed = {
 				tag = ZAZ
@@ -725,7 +725,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_knows_best2 = {
-			picture = SIA_order_discipline_and_unity
+			picture = RAJ_loyal_government
 			
 			allowed = {
 				tag = ZAZ
@@ -1592,7 +1592,7 @@ ZAZ_prepareforraid = {
 			allowed = {
 				tag = ZAZ
 			}
-    picture = INS_the_peoples_security_army
+    picture = NOR_royal_guards_battalion_ns
 
     modifier = {
         consumer_goods_factor= 0.025

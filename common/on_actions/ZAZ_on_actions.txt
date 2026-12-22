@@ -26,6 +26,11 @@ on_actions = {
 
 	on_daily_ZAZ = {
 		effect = {
+			# Mark of Apotheosis needs exactly 100, so Fragments can never overshoot
+			if = {
+				limit = { has_variable = ZAZ_kaleidoscope_fragments }
+				clamp_variable = { var = ZAZ_kaleidoscope_fragments min = 0 max = 100 }
+			}
 			set_variable          = { ZAZ_military_mod = ZAZ_military_support }
 			subtract_from_variable = { ZAZ_military_mod = 50 }
 			divide_variable       = { ZAZ_military_mod = 250 }
@@ -181,6 +186,18 @@ on_actions = {
 
 	on_weekly_ZAZ = {
 		effect = {
+			# Sobornist: the first time Severance hits 100, the army must already be over 1 million
+			if = {
+				limit = {
+					NOT = { has_country_flag = ZAZ_sob_manpower_checked }
+					NOT = { check_variable = { ZAZ_sob_severance < 100 } }
+				}
+				set_country_flag = ZAZ_sob_manpower_checked
+				if = {
+					limit = { has_army_manpower = { size < 1000000 } }
+					country_event = { id = sobornist_event.7 }
+				}
+			}
 			# states hit by Expand UIA Activity / Expand Belarusian Resistance stay demilitarized,
 			# only during the Ukrainian enclave period before Zazukraine
 			if = {
@@ -218,8 +235,12 @@ on_actions = {
 			}
 
 
+			# Wading Dream stops weekly Procuration
 			if = {
-				limit = { has_country_flag = ZAZ_portalna_active }
+				limit = {
+					has_country_flag = ZAZ_portalna_active
+					NOT = { has_country_flag = ZAZ_wading_dream_locked }
+				}
 				add_to_variable = {
 					var = ZAZ_procuration
 					value = ZAZ_procuration_weekly

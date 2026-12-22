@@ -2205,6 +2205,8 @@ ZAZ_lob_resolve_work = {
 		multiply_temp_variable = { work_yield = wy_u }
 		if = { limit = { check_variable = { abn_meltdown = 1 } } multiply_temp_variable = { work_yield = 1.5 } }
 		if = { limit = { has_country_flag = ZAZ_lob_wing_extraction } multiply_temp_variable = { work_yield = 1.15 } }
+		# New Industrial Revolution
+		if = { limit = { has_country_flag = ZAZ_lob_yield_boost } multiply_temp_variable = { work_yield = 1.1 } }
 		set_variable = { ZAZ_lob_last_yield = work_yield }
 		add_to_variable = { var = ZAZ_enk value = work_yield tooltip = ZAZ_lob_enk_gain_tt }
 		add_to_variable = { var = ZAZ_enk_month value = work_yield tooltip = ZAZ_lob_enk_gain_tt }
@@ -2472,7 +2474,11 @@ ZAZ_lob_monthly_quota = {
 		limit = { NOT = { check_variable = { ZAZ_enk_month < ZAZ_enk_quota } } }
 		# --- quota met ---
 		add_to_variable = { ZAZ_lob_depth = 1 }
-		add_to_variable = { ZAZ_enk_quota = 15 }
+		# Wading Dream freezes the quota
+		if = {
+			limit = { NOT = { has_country_flag = ZAZ_wading_dream_locked } }
+			add_to_variable = { ZAZ_enk_quota = 15 }
+		}
 		clamp_variable = { var = ZAZ_enk_quota min = 30 max = 180 }
 		set_variable = { ZAZ_lob_strikes = 0 }
 		add_stability = 0.02
@@ -2923,6 +2929,18 @@ ZAZ_inst_update = {
 		multiply_variable = { ZAZ_web_d_decrypt = 100 }
 		set_variable = { ZAZ_web_d_pp = ZAZ_web_pp }
 		multiply_variable = { ZAZ_web_d_pp = 100 }
+		# Interchangeable Parts: 2% political power per Institution
+		set_variable = { ZAZ_cogs_pp = ZAZ_inst_count }
+		multiply_variable = { ZAZ_cogs_pp = 0.02 }
+		# Borderless Engineering: 3% research per canon target at Web Depth 3+, max 5 targets
+		set_temp_variable = { be_count = 0 }
+		every_country = {
+			limit = { check_variable = { ZAZ_spy_depth > 2 } }
+			add_to_temp_variable = { be_count = 1 }
+		}
+		if = { limit = { check_variable = { be_count > 5 } } set_temp_variable = { be_count = 5 } }
+		set_variable = { ZAZ_borderless_res = be_count }
+		multiply_variable = { ZAZ_borderless_res = 0.03 }
 
 		force_update_dynamic_modifier = yes
 	}
@@ -3044,6 +3062,16 @@ ZAZ_canon_hit = {
 	if = { limit = { check_variable = { canon_inst = 5 } check_variable = { ZAZ_spy_depth < 2 } } subtract_from_temp_variable = { canon_succ = 20 } }
 	if = { limit = { check_variable = { canon_succ < 5 } } set_temp_variable = { canon_succ = 5 } }
 	if = { limit = { check_variable = { canon_succ > 95 } } set_temp_variable = { canon_succ = 95 } }
+	# Post Mortem: the next 3 Laevateinn operations get +15
+	if = {
+		limit = {
+			check_variable = { canon_inst = 5 }
+			ROOT = { check_variable = { ZAZ_laev_autopsy > 0 } }
+		}
+		add_to_temp_variable = { canon_succ = 15 }
+		if = { limit = { check_variable = { canon_succ > 95 } } set_temp_variable = { canon_succ = 95 } }
+		ROOT = { subtract_from_variable = { ZAZ_laev_autopsy = 1 } }
+	}
 
 	ZAZ_inst_roll_d20 = yes
 	if = {
@@ -4051,6 +4079,144 @@ ZAZ_nov_weaken_insurgents = {
 	}
 }
 
+# State scope: raises the rebel strength modifier by one level, up to 5.
+ZAZ_nov_strengthen_insurgents = {
+	if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier }
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
+	}
+	else_if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
+	}
+}
+
+# Country scope (ZAZ): Novorossiyan Raids hit one random uncleared state.
+ZAZ_nov_raid = {
+	random_state = {
+		limit = {
+			OR = { state = 228 state = 227 state = 200 state = 196 }
+			NOT = { has_state_flag = ZAZ_nov_pacified }
+			is_owned_by = ROOT
+			OR = {
+				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
+				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
+				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
+				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
+				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier }
+			}
+		}
+		damage_building = { type = industrial_complex damage = 1 }
+		damage_building = { type = arms_factory damage = 1 }
+		damage_building = { type = infrastructure damage = 1 }
+		ZAZ_nov_strengthen_insurgents = yes
+	}
+}
+
+# Country scope (ZAZ): the Uprising. NOV takes every state still holding insurgents and ZAZ goes to war with it.
+ZAZ_nov_uprising = {
+	set_country_flag = ZAZ_nov_uprising
+	every_state = {
+		limit = {
+			OR = { state = 228 state = 227 state = 200 state = 196 }
+			NOT = { has_state_flag = ZAZ_nov_pacified }
+			is_owned_by = ROOT
+			OR = {
+				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
+				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
+				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
+				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
+				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier }
+			}
+		}
+		set_state_flag = ZAZ_nov_rising
+		add_core_of = NOV
+	}
+	release = NOV
+	# anything else NOV got from old cores goes straight back
+	every_state = {
+		limit = {
+			is_owned_by = NOV
+			NOT = { has_state_flag = ZAZ_nov_rising }
+		}
+		ROOT = { transfer_state = PREV }
+	}
+	NOV = {
+		set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+		division_template = {
+			name = "Novorossiyan Militia"
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+		}
+	}
+	# more divisions the stronger the insurgency was in that state
+	every_state = {
+		limit = {
+			has_state_flag = ZAZ_nov_rising
+			is_owned_by = NOV
+		}
+		if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier } }
+			create_unit = {
+				division = "name = \"Novorossiyan Militia\" division_template = \"Novorossiyan Militia\" start_experience_factor = 0.2"
+				owner = NOV
+				count = 2
+			}
+		}
+		if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier } }
+			create_unit = {
+				division = "name = \"Novorossiyan Militia\" division_template = \"Novorossiyan Militia\" start_experience_factor = 0.2"
+				owner = NOV
+				count = 3
+			}
+		}
+		if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier } }
+			create_unit = {
+				division = "name = \"Novorossiyan Militia\" division_template = \"Novorossiyan Militia\" start_experience_factor = 0.2"
+				owner = NOV
+				count = 4
+			}
+		}
+		if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier } }
+			create_unit = {
+				division = "name = \"Novorossiyan Militia\" division_template = \"Novorossiyan Militia\" start_experience_factor = 0.2"
+				owner = NOV
+				count = 6
+			}
+		}
+		if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier } }
+			create_unit = {
+				division = "name = \"Novorossiyan Militia\" division_template = \"Novorossiyan Militia\" start_experience_factor = 0.2"
+				owner = NOV
+				count = 8
+			}
+		}
+	}
+	declare_war_on = { target = NOV type = annex_everything }
+}
+
 # Country scope: ends the insurgency once all four states are pacified.
 ZAZ_nov_check_pacified = {
 	if = {
@@ -4243,4 +4409,104 @@ ZAZ_sob_prosper_stockpile = {
 		add_equipment_to_stockpile = { type = infantry_equipment amount = ZAZ_prosper_inf }
 		add_equipment_to_stockpile = { type = artillery_equipment amount = ZAZ_prosper_art }
 	}
+}
+
+
+# TECHNOCRAT ZAZUKRAINE: LATE INSTITUTION FOCUSES
+
+# Cogs: every active Institution gains a Level, those at Level 3+ also get a little Experience.
+ZAZ_tec_cogs = {
+	if = {
+		limit = { has_country_flag = ZAZ_inst_mss_active check_variable = { ZAZ_inst_mss_level < 5 } }
+		add_to_variable = { ZAZ_inst_mss_level = 1 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_sixeyes_active check_variable = { ZAZ_inst_sixeyes_level < 5 } }
+		add_to_variable = { ZAZ_inst_sixeyes_level = 1 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_mid_active check_variable = { ZAZ_inst_mid_level < 5 } }
+		add_to_variable = { ZAZ_inst_mid_level = 1 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_gaze_active check_variable = { ZAZ_inst_gaze_level < 5 } }
+		add_to_variable = { ZAZ_inst_gaze_level = 1 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_laev_active check_variable = { ZAZ_inst_laev_level < 5 } }
+		add_to_variable = { ZAZ_inst_laev_level = 1 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_mss_active check_variable = { ZAZ_inst_mss_level > 2 } }
+		add_to_variable = { ZAZ_inst_mss_exp = 10 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_sixeyes_active check_variable = { ZAZ_inst_sixeyes_level > 2 } }
+		add_to_variable = { ZAZ_inst_sixeyes_exp = 10 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_mid_active check_variable = { ZAZ_inst_mid_level > 2 } }
+		add_to_variable = { ZAZ_inst_mid_exp = 10 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_gaze_active check_variable = { ZAZ_inst_gaze_level > 2 } }
+		add_to_variable = { ZAZ_inst_gaze_exp = 10 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_laev_active check_variable = { ZAZ_inst_laev_level > 2 } }
+		add_to_variable = { ZAZ_inst_laev_exp = 10 }
+	}
+	ZAZ_inst_update = yes
+	force_update_dynamic_modifier = yes
+}
+
+ZAZ_tec_post_mortem = {
+	set_temp_variable = { pm_exp = 0 }
+	every_country = {
+		limit = { check_variable = { ZAZ_spy_exposure > 0 } }
+		add_to_temp_variable = { pm_exp = ZAZ_spy_exposure }
+		set_variable = { ZAZ_spy_exposure = 0 }
+	}
+	multiply_temp_variable = { pm_exp = 0.25 }
+	if = { limit = { check_variable = { pm_exp > 30 } } set_temp_variable = { pm_exp = 30 } }
+	add_to_variable = { ZAZ_inst_gaze_exp = pm_exp }
+	set_variable = { ZAZ_laev_autopsy = 3 }
+	add_to_variable = { ZAZ_qliphoth = -10 }
+	clamp_variable = { var = ZAZ_qliphoth min = 0 max = 100 }
+	add_to_variable = { ZAZ_enk = 40 }
+	ZAZ_inst_update = yes
+}
+
+# Laevateinn operations: Post Mortem charges add +15 to the roll. Temp in/out: op_succ
+ZAZ_laev_autopsy_roll = {
+	if = {
+		limit = { check_variable = { ZAZ_laev_autopsy > 0 } }
+		add_to_temp_variable = { op_succ = 15 }
+		subtract_from_variable = { ZAZ_laev_autopsy = 1 }
+	}
+}
+
+# Greatest Story, Thousandfold side: every active Institution gains 15 Experience.
+ZAZ_tec_story_told = {
+	if = {
+		limit = { has_country_flag = ZAZ_inst_mss_active }
+		add_to_variable = { ZAZ_inst_mss_exp = 15 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_sixeyes_active }
+		add_to_variable = { ZAZ_inst_sixeyes_exp = 15 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_mid_active }
+		add_to_variable = { ZAZ_inst_mid_exp = 15 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_gaze_active }
+		add_to_variable = { ZAZ_inst_gaze_exp = 15 }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_laev_active }
+		add_to_variable = { ZAZ_inst_laev_exp = 15 }
+	}
+	ZAZ_inst_update = yes
 }

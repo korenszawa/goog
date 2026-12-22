@@ -1366,6 +1366,47 @@ ZAZ_canon_decapitated = {
 	political_power_factor = -0.25
 	stability_factor = -0.05
 }
+# Cogs: grows with the Institution count
+ZAZ_interchangeable_parts = {
+	enable = { always = yes }
+	icon = GFX_idea_eng_spirit_of_the_industrial_revolution
+	political_advisor_cost_factor = -0.1
+	political_power_factor = ZAZ_cogs_pp
+}
+# Post-National Tech: grows with the number of deep webs
+ZAZ_borderless_engineering = {
+	enable = { always = yes }
+	icon = GFX_idea_SOV_rubin_design_bureau
+	research_speed_factor = ZAZ_borderless_res
+}
+# New Industrial Revolution
+ZAZ_machine_dawn = {
+	icon = GFX_idea_generic_industrial_concern_3
+	industrial_capacity_factory = 0.1
+	production_speed_buildings_factor = 0.1
+	consumer_goods_factor = -0.1
+}
+# Greatest Story, Thousandfold side
+ZAZ_story_told = {
+	icon = GFX_idea_CHL_unified_in_spirit
+	political_power_factor = 0.15
+}
+# Greatest Story, Destroy, Reforge side
+ZAZ_story_enacted = {
+	icon = GFX_idea_ROM_iron_guard
+	army_attack_factor = 0.05
+}
+# Wading Dream countdown
+ZAZ_dreamer_wades = {
+	icon = GFX_idea_GER_holy_roman_empire_of_the_german_nation
+	research_speed_factor = 0.2
+	stability_factor = -0.1
+}
+# Install a Subsidiary at Web Depth 5
+ZAZ_subsidiary_boom = {
+	icon = GFX_idea_CZE_bata_corporation
+	production_speed_buildings_factor = 0.1
+}
 YAK_passionarity = {
 	enable = { always = yes }
 	icon = GFX_idea_generic_economic_crisis    

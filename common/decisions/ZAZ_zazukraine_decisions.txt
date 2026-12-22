@@ -250,7 +250,6 @@ ZAZ_sobornist_category = {
 					var = ZAZ_sob_facout
 					value = 0.015
 				}
-			# +0.10 S.T. Pace (added through the exempt share so the update keeps it) and -3 Virulence
 			custom_effect_tooltip = ZAZ_st_pace_0_10
 			subtract_from_variable = { ZAZ_sob_pace_exempt = 0.1 }
 			add_to_variable = {
@@ -734,14 +733,14 @@ ZAZ_dynamogorod = {
 	remove_effect = {
 		add_war_support = 0.05
 		set_province_name = {
-			id = 418
+			id = 6474
 			name = "Dynamogorod"
 			}
 			set_victory_points = {
-				province = 418
+				province = 6474
 				value = 50
 			}
-			221 = {
+			227 = {
 				set_state_name = "Dynamogorod"
 				increase_state_category = yes
 			}
@@ -841,8 +840,21 @@ ZAZ_nationwide_festivals = {
 	days_remove = 60
 	fire_only_once = no
 	days_re_enable = 70
- 
+	modifier = {
+		consumer_goods_factor = 0.05
+		war_support_weekly = 0.002
+		political_power_gain = 0.1
+	}
+	complete_effect = {
+		add_political_power = -15
+		}
 	remove_effect = {
+			add_stability = 0.05
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 1
+					tooltip = ZAZ_kaleidoscope_fragment_1_tt
+				}
 		}
 	ai_will_do = { factor = 1 }
 	}
@@ -858,9 +870,30 @@ ZAZ_spur_cultural_acceleration = {
 	cost = 50
 	days_remove = 30
 	fire_only_once = yes
- 
+	modifier = {
+		research_speed_factor = -0.05
+		stability_factor = -0.05
+	}
+	complete_effect = {
+		add_stability = -0.05
+		}
 	remove_effect = {
-	
+			add_war_support = 0.05
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}
+			add_tech_bonus = {
+				name = ZAZ_cultural_acceleration_bonus
+				bonus = 0.5
+				uses = 1
+				category = electronics
+			}
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 2
+					tooltip = ZAZ_kaleidoscope_fragment_2_tt
+				}
 		}
 	ai_will_do = { factor = 1 }
 	}
@@ -876,9 +909,30 @@ ZAZ_excavate_the_underworld = {
 	cost = 75
 	days_remove = 30
 	fire_only_once = yes
- 
+	modifier = {
+		production_speed_buildings_factor = -0.1
+		monthly_population = -0.05
+	}
+	complete_effect = {
+		add_stability = -0.05
+		}
 	remove_effect = {
-	
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_resource = {
+					type = steel
+					amount = 12
+				}
+				add_resource = {
+					type = tungsten
+					amount = 6
+				}
+			}
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 2
+					tooltip = ZAZ_kaleidoscope_fragment_2_tt
+				}
 		}
 	ai_will_do = { factor = 1 }
 	}
@@ -894,9 +948,25 @@ ZAZ_quaternary_sector = {
 	cost = 50
 	days_remove = 30
 	fire_only_once = yes
- 
+	modifier = {
+		consumer_goods_factor = 0.05
+	}
+	complete_effect = {
+		add_stability = -0.03
+		}
 	remove_effect = {
-	
+			add_stability = 0.05
+			add_tech_bonus = {
+				name = ZAZ_quaternary_sector_bonus
+				bonus = 0.5
+				uses = 2
+				category = industry
+			}
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 1
+					tooltip = ZAZ_kaleidoscope_fragment_1_tt
+				}
 		}
 	ai_will_do = { factor = 1 }
 	}
@@ -913,9 +983,28 @@ ZAZ_accelerate_urbanization = {
 	days_remove = 30
 	fire_only_once = no
 	days_re_enable = 75
- 
+	modifier = {
+		monthly_population = 0.1
+		stability_weekly = -0.002
+	}
+	complete_effect = {
+		add_stability = -0.03
+		}
 	remove_effect = {
-	
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					NOT = { has_state_flag = ZAZ_futurist_urbanized }
+				}
+				set_state_flag = ZAZ_futurist_urbanized
+				increase_state_category = yes
+				add_extra_state_shared_building_slots = 1
+			}
+				add_to_variable = {
+					var = ZAZ_kaleidoscope_fragments
+					value = 1
+					tooltip = ZAZ_kaleidoscope_fragment_1_tt
+				}
 		}
 	ai_will_do = { factor = 1 }
 	}
@@ -3105,6 +3194,7 @@ ZAZ_institutions_category = {
 			custom_effect_tooltip = ZAZ_laev_op_mark_tt
 			hidden_effect = {
 				set_temp_variable = { op_succ = 70 }
+				ZAZ_laev_autopsy_roll = yes
 				ZAZ_inst_roll_d20 = yes
 				if = {
 					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
@@ -3133,6 +3223,7 @@ ZAZ_institutions_category = {
 			custom_effect_tooltip = ZAZ_laev_op_silence_tt
 			hidden_effect = {
 				set_temp_variable = { op_succ = 55 }
+				ZAZ_laev_autopsy_roll = yes
 				ZAZ_inst_roll_d20 = yes
 				if = {
 					limit = { check_variable = { ZAZ_inst_roll < op_succ } }
@@ -3940,15 +4031,58 @@ ZAZ_institutions_category = {
 		}
 		ai_will_do = { factor = 1 }
 	}
+	# Weave the Corporate Web: one Subsidiary per canon target.
+	ZAZ_install_subsidiary = {
+		icon = decision_generic_construction
+		cost = 50
+		fire_only_once = yes
+		days_remove = 90
+		targets = { OVO KBK KAL DON KOM YAM KHA LAT EST CIN TAY YAK FER TAT }
+		target_trigger = {
+			FROM = {
+				exists = yes
+				check_variable = { ZAZ_spy_depth > 2 }
+			}
+		}
+		visible = {
+			has_country_flag = ZAZ_institutions_active
+			has_completed_focus = ZAZ_weave_the_corporate_web
+		}
+		available = {
+			NOT = { check_variable = { ZAZ_procuration < 5 } }
+		}
+		modifier = {
+			trade_opinion_factor = 0.15
+		}
+		complete_effect = {
+			subtract_from_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_subsidiary_procuration_tt }
+		}
+		remove_effect = {
+			hidden_effect = { add_to_variable = { ZAZ_subsidiaries = 1 } }
+			if = {
+				limit = { FROM = { check_variable = { ZAZ_spy_depth > 4 } } }
+				add_offsite_building = { type = industrial_complex level = 2 }
+				if = {
+					limit = { has_dynamic_modifier = { modifier = ZAZ_subsidiary_boom } }
+					remove_dynamic_modifier = { modifier = ZAZ_subsidiary_boom }
+				}
+				add_dynamic_modifier = { modifier = ZAZ_subsidiary_boom days = 90 }
+			}
+			else = {
+				custom_effect_tooltip = ZAZ_subsidiary_shallow_tt
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
 }
 
 
 # TECHNOCRAT ZAZUKRAINE: PORTALNA MASHYNA
+# i love slop decision categories
 
-# love slop decision categories
 ZAZ_portalna_category = {
 
-	# ===== focus toggles: choose which component receives your investments =====
+	# toggles: choose which component receives your investments
 	ZAZ_portal_toggle_frame = {
 		icon = decision_generic_construction
 		cost = 0
@@ -4617,7 +4751,7 @@ ZAZ_portalna_category = {
 		}
 		ai_will_do = { factor = 1 }
 	}
-	# Spires That Pierce The Sky: one city at a time.
+	
 	ZAZ_portal_spire_project = {
 		icon = decision_generic_construction
 		state_target = yes
@@ -4654,11 +4788,11 @@ ZAZ_portalna_category = {
 		remove_effect = {
 			clr_country_flag = ZAZ_spire_project_active
 			FROM = {
-				increase_state_category = yes
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
-				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+				set_state_category = megalopolis
+				add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+				add_manpower = 100000
 			}
 		}
 		ai_will_do = { factor = 1 }
@@ -4668,6 +4802,54 @@ ZAZ_portalna_category = {
 
 # NOVOROSSIYAN INSURGENCY: sweeps lower a state's rebel strength by one level, a sweep at strength 1 pacifies it.
 ZAZ_novorossiya_category = {
+
+	# repeats every 45 days until every state is cleared
+	ZAZ_nov_mission_raids = {
+		icon = generic_prepare_civil_war
+		is_good = no
+		allowed = { original_tag = ZAZ }
+		activation = {
+			has_country_flag = ZAZ_novorossiyan_shit
+			NOT = { has_country_flag = ZAZ_novorossiya_pacified }
+			NOT = { has_country_flag = ZAZ_nov_uprising }
+		}
+		available = { always = no }
+		days_mission_timeout = 45
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				has_country_flag = ZAZ_novorossiya_pacified
+				has_country_flag = ZAZ_nov_uprising
+			}
+		}
+		timeout_effect = {
+			custom_effect_tooltip = ZAZ_nov_mission_raids_tt
+			hidden_effect = { ZAZ_nov_raid = yes }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# starts with the category and only stops once every state is cleared
+	ZAZ_nov_mission_uprising = {
+		icon = generic_prepare_civil_war
+		is_good = no
+		allowed = { original_tag = ZAZ }
+		activation = {
+			has_country_flag = ZAZ_novorossiyan_shit
+			NOT = { has_country_flag = ZAZ_novorossiya_pacified }
+		}
+		available = { always = no }
+		days_mission_timeout = 365
+		fire_only_once = yes
+		cancel_trigger = {
+			has_country_flag = ZAZ_novorossiya_pacified
+		}
+		timeout_effect = {
+			custom_effect_tooltip = ZAZ_nov_mission_uprising_tt
+			hidden_effect = { ZAZ_nov_uprising = yes }
+		}
+		ai_will_do = { factor = 1 }
+	}
 
 	ZAZ_nov_sweep_luhansk = {
 		icon = decision_generic_operation

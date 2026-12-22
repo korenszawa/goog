@@ -44,6 +44,27 @@ on_actions = {
 			}
 
 
+			# Long Front scripted peace: whoever passes 90% surrender progress first gives up
+			if = {
+				limit = {
+					has_global_flag = ZAZ_long_front_active
+					NOT = { has_global_flag = ZAZ_long_front_peace_done }
+					ZAZ_front_war_ongoing = yes
+					OR = {
+						ZAZ = { surrender_progress > 0.9 }
+						YAK = { surrender_progress > 0.9 }
+					}
+				}
+				set_global_flag = ZAZ_long_front_peace_done
+				if = {
+					limit = { ZAZ = { surrender_progress > 0.9 } }
+					ZAZ = { country_event = { id = long_front_event.3 } }
+				}
+				else = {
+					YAK = { country_event = { id = long_front_event.5 } }
+				}
+			}
+
 			# start the Long Front as soon as Zazukraine and Jasper are at war, whoever declared
 			if = {
 				limit = {

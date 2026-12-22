@@ -699,7 +699,19 @@ country_event = {
 	option = { name = institutions_event.15.a }
 }
 
-# events/
+country_event = {
+	id = institutions_event.20
+	title = institutions_event.20.t
+	desc = institutions_event.20.d
+	picture = GFX_report_event_generic_intelligence
+	is_triggered_only = yes
+	option = {
+		name = institutions_event.20.a
+		custom_effect_tooltip = institutions_event.20.tt
+		hidden_effect = { ZAZ_tec_post_mortem = yes }
+	}
+}
+
 add_namespace = enkephalin_event
 
 country_event = {
@@ -1122,4 +1134,79 @@ country_event = {
 	}
 }
 
+# Severance reached 100 with under 1 million soldiers deployed
+country_event = {
+	id = sobornist_event.7
+	title = sobornist_event.7.t
+	desc = sobornist_event.7.d
+	picture = GFX_report_event_generic_focus_rally
+	is_triggered_only = yes
 
+	option = {
+		name = sobornist_event.7.a
+		add_stability = -0.15
+		add_war_support = -0.15
+	}
+}
+
+add_namespace = technocrat_event
+
+# Wading Dream: picks the ending by the current Trinity side, falling back to the Greatest Story side
+country_event = {
+	id = technocrat_event.1
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = {
+				OR = {
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_mid }
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_far }
+				}
+			}
+			country_event = { id = technocrat_event.2 }
+		}
+		else_if = {
+			limit = {
+				OR = {
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_right_mid }
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_right_far }
+				}
+			}
+			country_event = { id = technocrat_event.3 }
+		}
+		else_if = {
+			limit = { has_country_flag = ZAZ_story_told }
+			country_event = { id = technocrat_event.2 }
+		}
+		else = {
+			country_event = { id = technocrat_event.3 }
+		}
+	}
+}
+
+# Thus Come One, Trisahasramahasahasra side
+country_event = {
+	id = technocrat_event.2
+	title = technocrat_event.2.t
+	desc = technocrat_event.2.d
+	picture = GFX_report_event_generic_focus_rally
+	is_triggered_only = yes
+
+	option = {
+		name = technocrat_event.2.a
+	}
+}
+
+# Thus Come One, Nayuta Asamkhyeya side
+country_event = {
+	id = technocrat_event.3
+	title = technocrat_event.3.t
+	desc = technocrat_event.3.d
+	picture = GFX_report_event_generic_focus_rally
+	is_triggered_only = yes
+
+	option = {
+		name = technocrat_event.3.a
+	}
+}
