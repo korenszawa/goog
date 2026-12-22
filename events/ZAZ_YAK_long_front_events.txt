@@ -1,3 +1,5 @@
+add_namespace = long_front_event
+
 # .1 Zazukraine's side takes an objective
 country_event = {
 	id = long_front_event.1

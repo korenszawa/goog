@@ -495,6 +495,8 @@
 			add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
 			add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
 			add_to_variable = { ZAZ_re_army_org_regain = 0.05 }
+			custom_effect_tooltip = ZAZ_army_readiness_tt
+			hidden_effect = { ZAZ_rupture_ready = yes }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -598,6 +600,8 @@
 				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
 				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
 				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }
+			custom_effect_tooltip = ZAZ_army_readiness_tt
+			hidden_effect = { ZAZ_rupture_ready = yes }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -644,6 +648,8 @@
 				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
 				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
 				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }		
+			custom_effect_tooltip = ZAZ_army_readiness_tt
+			hidden_effect = { ZAZ_rupture_ready = yes }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -693,6 +699,8 @@
 				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
 				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
 				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }		
+			custom_effect_tooltip = ZAZ_army_readiness_tt
+			hidden_effect = { ZAZ_rupture_ready = yes }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -739,6 +747,8 @@
 				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
 				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
 				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }		
+			custom_effect_tooltip = ZAZ_army_readiness_tt
+			hidden_effect = { ZAZ_rupture_ready = yes }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -1057,6 +1067,8 @@
 				add_to_variable = { ZAZ_re_army_strength_factor = 0.05 }
 				add_to_variable = { ZAZ_re_army_morale_factor = 0.05 }
 				add_to_variable = { ZAZ_re_army_org_regain = 0.05 }					
+			custom_effect_tooltip = ZAZ_army_readiness_tt
+			hidden_effect = { ZAZ_rupture_ready = yes }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -1142,6 +1154,8 @@
 			add_to_variable = { UKR_af_atk = 0.05 }
 			add_to_variable = { UKR_af_def = 0.05 }
 			remove_dynamic_modifier = { modifier = ZAZ_reorganizing_army }
+			custom_effect_tooltip = ZAZ_army_readiness_tt
+			hidden_effect = { ZAZ_rupture_ready = yes }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -3449,6 +3463,12 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			custom_effect_tooltip = ZAZ_prosper_stockpile_tt
+			hidden_effect = { ZAZ_sob_prosper_stockpile = yes }
+			if = {
+				limit = { has_idea = ZAZ_pathei_mathos_idea }
+				remove_ideas = ZAZ_pathei_mathos_idea
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -3694,11 +3714,14 @@
 			has_completed_focus = ZAZ_ascension
 		}
 
+		select_effect = {
+			hidden_effect = { ZAZ_rupture_preemptive = yes }
+		}
 		cancel_if_invalid = no
 		continue_if_invalid = yes
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = YAK_claims_onall_tt
+			custom_effect_tooltip = ZAZ_warstart_tt
 			declare_war_on = {
 				target = YAK
 				type = annex_everything
@@ -3709,6 +3732,7 @@
 				limit = {
 					has_army_manpower = { size < 1000000 }
 				}
+				custom_effect_tooltip = ZAZ_no_army_tt
 				add_stability = -0.15
 				add_war_support = -0.15
 			}
@@ -4603,7 +4627,16 @@
 		prerequisite = { focus = ZAZ_spires }
 		prerequisite = { focus = ZAZ_new_industrial_revolution }
 		relative_position_id = ZAZ_post_mortem
-		available = {	
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ZAZ_greatest_story_trinity_tt
+				OR = {
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_mid }
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_far }
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_right_mid }
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_right_far }
+				}
+			}
 		}		
 		bypass = {
 		}
@@ -4630,6 +4663,21 @@
 		prerequisite = { focus = ZAZ_greatest_story }
 		relative_position_id = ZAZ_greatest_story
 		available = {	
+			NOT = {
+				country_exists = YAK
+			}
+			custom_trigger_tooltip = {
+				tooltip = ZAZ_wading_portalna_tt
+				has_country_flag = ZAZ_portalna_complete
+			}
+			custom_trigger_tooltip = {
+				tooltip = ZAZ_wading_institutions_tt
+				NOT = { check_variable = { ZAZ_institutions_established < 5 } }
+			}
+			custom_trigger_tooltip = {
+				tooltip = ZAZ_wading_lobcorp_tt
+				NOT = { check_variable = { ZAZ_lob_depth < 6 } }
+			}
 		}		
 		bypass = {
 		}

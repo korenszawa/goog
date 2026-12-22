@@ -54,9 +54,9 @@ autonomy_state = {
 		always = yes
 	}
 
-	# only ever set by script, never offered in the diplomacy screen
+	# only for Zazukraine's subjects; can_take_level and can_lose_level keep it script-only
 	allowed = {
-		has_autonomy_state = autonomy_klyn
+		OVERLORD = { original_tag = ZAZ }
 	}
 
 	can_take_level = {

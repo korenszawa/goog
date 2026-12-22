@@ -94,7 +94,8 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			country_lock_all_division_template = yes
+			on_add = { country_lock_all_division_template = yes }
+			on_remove = { country_lock_all_division_template = { is_locked = no } }
 			modifier = {
 				political_power_gain = -0.25
 				stability_factor = -0.15
@@ -118,7 +119,8 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			country_lock_all_division_template = yes
+			on_add = { country_lock_all_division_template = yes }
+			on_remove = { country_lock_all_division_template = { is_locked = no } }
 			modifier = {
 				political_power_gain = -0.2
 				stability_factor = -0.1
@@ -142,7 +144,8 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			country_lock_all_division_template = yes
+			on_add = { country_lock_all_division_template = yes }
+			on_remove = { country_lock_all_division_template = { is_locked = no } }
 			modifier = {
 				political_power_gain = -0.1
 				stability_factor = -0.05
@@ -1785,11 +1788,10 @@ ideas = {
 			
 			modifier = {
 				army_morale_factor = -0.05
-				army_core_defence_factor = 0.1
+				army_core_defence_factor = 0.25
 				experience_loss_factor = -0.1
 				attrition = 0.05
 				experience_gain_army_factor = 0.05
-				army_core_defence_factor = 0.15
 				conscription_factor = 0.05
 			}   
 		}		
@@ -1810,11 +1812,10 @@ ideas = {
 			
 			modifier = {
 				army_morale_factor = -0.05
-				army_core_defence_factor = 0.1
+				army_core_defence_factor = 0.2
 				experience_loss_factor = -0.1
 				attrition = 0.05
 				experience_gain_army_factor = 0.05
-				army_core_defence_factor = 0.1
 				army_defence_factor = 0.05
 				cas_damage_reduction = 0.1
 			}   
@@ -1836,11 +1837,10 @@ ideas = {
 			
 			modifier = {
 				army_morale_factor = -0.05
-				army_core_defence_factor = 0.1
+				army_core_defence_factor = 0.2
 				experience_loss_factor = -0.1
 				attrition = 0.05
 				experience_gain_army_factor = 0.05
-				army_core_defence_factor = 0.1
 				org_loss_when_moving = -0.05
 				army_armor_attack_factor = 0.05
 			}   
@@ -1862,11 +1862,10 @@ ideas = {
 			
 			modifier = {
 				army_morale_factor = -0.05
-				army_core_defence_factor = 0.1
+				army_core_defence_factor = 0.2
 				experience_loss_factor = -0.1
 				attrition = 0.05
 				experience_gain_army_factor = 0.05
-				army_core_defence_factor = 0.1
 				army_defence_factor = 0.05
 				army_attack_factor = 0.05
 			}   
@@ -1888,10 +1887,9 @@ ideas = {
 			
 			modifier = {
 				army_morale_factor = -0.05
-				army_core_defence_factor = 0.1
+				army_core_defence_factor = 0.2
 				experience_loss_factor = -0.1
 				experience_gain_army_factor = 0.05
-				army_core_defence_factor = 0.1
 				coordination_bonus = 0.025
 				max_planning = 0.05
 			}   
@@ -1988,7 +1986,7 @@ ideas = {
 			removal_cost = -1
 			equipment_bonus = {
 				infantry_equipment = {
-					cic_construction_boost_factor = --0.1 instant = yes
+					build_cost_ic = -0.1 instant = yes
 				}
 			}			
 			modifier = {
@@ -2573,7 +2571,7 @@ ideas = {
 				stability_factor = -0.05
 				war_support_factor = -0.05
 				resistance_target = 0.05
-				ideology_drift_defence_factor = -0.10
+				drift_defence_factor = -0.10
 			}
 		}
 		KUB_communists = {
@@ -4298,7 +4296,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_mr_fake = {
-			picture = national_defence_committee
+			picture = YUG_federal_defense_council
 		
 			allowed = {
 			}
@@ -4321,7 +4319,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_mr_fake1 = {
-			picture = national_defence_committee
+			picture = YUG_federal_defense_council
 		
 			allowed = {
 			}
@@ -4343,7 +4341,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_mr_fake2 = {
-			picture = national_defence_committee
+			picture = YUG_federal_defense_council
 		
 			allowed = {
 			}
@@ -4366,7 +4364,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_mr_fake3 = {
-			picture = national_defence_committee
+			picture = YUG_federal_defense_council
 		
 			allowed = {
 			}
@@ -4387,7 +4385,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_afu_fake = {
-			picture = proud_army
+			picture = ETH_the_common_soldier
 		
 			allowed = {
 			}
@@ -4412,7 +4410,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_afu_fake1 = {
-			picture = proud_army
+			picture = ETH_the_common_soldier
 		
 			allowed = {
 			}
@@ -4437,7 +4435,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_afu_fake2 = {
-			picture = proud_army
+			picture = ETH_the_common_soldier
 		
 			allowed = {
 			}
@@ -4464,7 +4462,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_afu_fake3 = {
-			picture = proud_army
+			picture = ETH_the_common_soldier
 		
 			allowed = {
 			}
@@ -4492,7 +4490,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_afu_fake4 = {
-			picture = proud_army
+			picture = ETH_the_common_soldier
 		
 			allowed = {
 			}
@@ -4655,7 +4653,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_sof_fake = {
-			picture = new_generation_of_troops
+			picture = PER_special_units_division_idea
 		
 			allowed = {
 			}
@@ -4677,7 +4675,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_sof_fake1 = {
-			picture = new_generation_of_troops
+			picture = PER_special_units_division_idea
 		
 			allowed = {
 			}
@@ -4698,7 +4696,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_sof_fake2 = {
-			picture = new_generation_of_troops
+			picture = PER_special_units_division_idea
 		
 			allowed = {
 			}
@@ -4721,7 +4719,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_sof_fake3 = {
-			picture = new_generation_of_troops
+			picture = PER_special_units_division_idea
 		
 			allowed = {
 			}
@@ -4784,7 +4782,7 @@ UKR_antirussian_revolt = {
 		}
 
 		ZAZ_novorossiya = {
-			picture = naxalite_insurgency
+			picture = SIA_civillian_rebellious
 		
 			allowed = {
 			}
@@ -4806,7 +4804,7 @@ UKR_antirussian_revolt = {
 		}	
 	
 		ZAZ_patriotic_education_idea = {
-			picture = nationalist_education
+			picture = FIN_patriotic_peoples_movement
 		
 			allowed = {
 			}
@@ -4997,7 +4995,7 @@ UKR_antirussian_revolt = {
 		
 		
 		ZAZ_contempt_awe = {
-			picture = dissent_outlawed
+			picture = SOV_opiate_of_the_masses
 		
 			allowed = {
 			}
@@ -5030,7 +5028,7 @@ UKR_antirussian_revolt = {
 		}
 		
 		ZAZ_contempt_awe1 = {
-			picture = dissent_outlawed
+			picture = SOV_opiate_of_the_masses
 		
 			allowed = {
 			}
@@ -5062,7 +5060,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_contempt_awe2 = {
-			picture = dissent_outlawed
+			picture = SOV_opiate_of_the_masses
 		
 			allowed = {
 			}
@@ -5093,7 +5091,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_contempt_awe3 = {
-			picture = dissent_outlawed
+			picture = SOV_opiate_of_the_masses
 		
 			allowed = {
 			}
@@ -5121,7 +5119,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_contempt_awe4 = {
-			picture = dissent_outlawed
+			picture = SOV_opiate_of_the_masses
 		
 			allowed = {
 			}
@@ -5149,7 +5147,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_contempt_awe5 = {
-			picture = dissent_outlawed
+			picture = SOV_opiate_of_the_masses
 		
 			allowed = {
 			}
@@ -5175,7 +5173,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_contempt_awe6 = {
-			picture = dissent_outlawed
+			picture = SOV_opiate_of_the_masses
 		
 			allowed = {
 			}
@@ -5203,7 +5201,7 @@ UKR_antirussian_revolt = {
 		
 		
 		ZAZ_ultramilitarization_idea = {
-			picture = strong_military
+			picture = warrior_traditions_idea
 		
 			allowed = {
 			}
@@ -5223,7 +5221,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_take_the_past = {
-			picture = mussolini_history
+			picture = PER_legacy_of_greatness_modifier
 		
 			allowed = {
 			}
@@ -5256,7 +5254,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_take_the_past1 = {
-			picture = mussolini_history
+			picture = PER_legacy_of_greatness_modifier
 		
 			allowed = {
 			}
@@ -5286,7 +5284,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_take_the_past2 = {
-			picture = mussolini_history
+			picture = PER_legacy_of_greatness_modifier
 		
 			allowed = {
 			}
@@ -5313,7 +5311,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_technocrats_in_government = {
-			picture = advisory_councils
+			picture = jap_supremacy_of_technology
 		
 			allowed = {
 			}
@@ -5334,7 +5332,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_technocrats_in_government1 = {
-			picture = advisory_councils
+			picture = jap_supremacy_of_technology
 		
 			allowed = {
 			}
@@ -5354,7 +5352,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_revived_ukraine_culture = {
-			picture = renewed_patriotism
+			picture = AST_australian_culture_investments
 		
 			allowed = {
 			}
@@ -5375,7 +5373,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_revived_ukraine_culture1 = {
-			picture = renewed_patriotism
+			picture = AST_australian_culture_investments
 		
 			allowed = {
 			}
@@ -5398,7 +5396,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_revived_ukraine_culture2 = {
-			picture = renewed_patriotism
+			picture = AST_australian_culture_investments
 		
 			allowed = {
 			}
@@ -5421,7 +5419,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_revived_ukraine_culture3 = {
-			picture = renewed_patriotism
+			picture = AST_australian_culture_investments
 		
 			allowed = {
 			}
@@ -5447,7 +5445,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_ramp_up_security = {
-			picture = security_agency
+			picture = HUN_state_protection_authority_idea
 		
 			allowed = {
 			}
@@ -5471,7 +5469,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_ramp_up_security1 = {
-			picture = security_agency
+			picture = HUN_state_protection_authority_idea
 		
 			allowed = {
 			}
@@ -5496,7 +5494,7 @@ UKR_antirussian_revolt = {
 		}
 
 		ZAZ_looking_glass = {
-			picture = future_minds
+			picture = leningrad_polytechnical_institute
 		
 			allowed = {
 				tag = ZAZ
@@ -5570,7 +5568,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_realize = {
-			picture = better_future
+			picture = generic_economic_recovery
 		
 			allowed = {
 			}
@@ -5594,7 +5592,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_realize1 = {
-			picture = better_future
+			picture = generic_economic_recovery
 		
 			allowed = {
 			}
@@ -5618,7 +5616,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_realize2 = {
-			picture = better_future
+			picture = generic_economic_recovery
 		
 			allowed = {
 			}
@@ -5643,7 +5641,7 @@ UKR_antirussian_revolt = {
 		}
 		# From Our Agents Permeate the Earth.
 		ZAZ_permeating_agents = {
-			picture = shared_intel_idea
+			picture = PER_fund_state_intelligence_idea
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -5653,7 +5651,7 @@ UKR_antirussian_revolt = {
 
 		# From Rolling Stones Don't Collect Moss: -1 Maelstrom Potency monthly (ZAZ_on_actions).
 		ZAZ_rolling_stones_idea = {
-			picture = free_movement_idea
+			picture = SPR_anarchist_public_transport
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
@@ -5662,7 +5660,7 @@ UKR_antirussian_revolt = {
 		}
 
 		ZAZ_realize3 = {
-			picture = better_future
+			picture = generic_economic_recovery
 		
 			allowed = {
 			}
@@ -5685,7 +5683,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_vozhd_idea = {
-			picture = egy_cult_of_personality
+			picture = CHI_cult_of_shek
 		
 			allowed = {
 				tag = ZAZ
@@ -5835,7 +5833,7 @@ ZAZ_kaleidoscope = {
 			}
 		}
 		YAK_mil_surge_1 = {
-			picture = war_economy  
+			picture = totaler_krieg_economy
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.05
@@ -5843,7 +5841,7 @@ ZAZ_kaleidoscope = {
 			}
 		}
 		YAK_mil_surge_2 = {
-			picture = war_economy   
+			picture = totaler_krieg_economy
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.06
@@ -5851,7 +5849,7 @@ ZAZ_kaleidoscope = {
 			}
 		}
 		YAK_mil_surge_3 = {
-			picture = war_economy   
+			picture = totaler_krieg_economy
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.08
@@ -5859,7 +5857,7 @@ ZAZ_kaleidoscope = {
 			}
 		}
 		YAK_mil_surge_4 = {
-			picture = war_economy   
+			picture = totaler_krieg_economy
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.1
@@ -5867,7 +5865,7 @@ ZAZ_kaleidoscope = {
 			}
 		}
 		YAK_mil_surge_5 = {
-			picture = war_economy
+			picture = totaler_krieg_economy
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.12
@@ -8061,7 +8059,7 @@ YAK_armory_haul = {
 	ZAZ_life_liberty_idea = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = freedom_enshrined
+			picture = CHL_popular_freedom_alliance_in_power
 			modifier = {
 				stability_weekly_factor = 0.001
 				production_speed_infrastructure_factor = 0.075
@@ -8078,10 +8076,11 @@ YAK_armory_haul = {
 				terrain_penalty_reduction = 0.05
 			}
 		}
+	}
 	economy = {
  
 		ZAZ_perma_mobilization = {
-			picture = war_economy         
+			picture = por_nation_in_arms
  
 			allowed = { original_tag = ZAZ }
 			visible = { 
@@ -8107,7 +8106,7 @@ YAK_armory_haul = {
 			}
 		}
 		ZAZ_perma_mobilization1 = {
-			picture = war_economy         
+			picture = por_nation_in_arms
  
 			allowed = { original_tag = ZAZ }
 			visible = { 
@@ -8135,7 +8134,7 @@ YAK_armory_haul = {
 			}
 		}
 		ZAZ_perma_mobilization2 = {
-			picture = war_economy         
+			picture = por_nation_in_arms
  
 			allowed = { original_tag = ZAZ }
 			visible = { 

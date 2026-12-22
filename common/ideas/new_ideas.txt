@@ -619,7 +619,7 @@ LIM_battlefield_of_lords = {
 		}
 
 		ZAZ_temp_construction = {
-			picture = modern_construction_methods
+			picture = ARG_construction_guilds
 			
 			allowed = {
 				tag = ZAZ
@@ -645,7 +645,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_smite_the_elite = {
-			picture = elite_society
+			picture = trotskyite_plot_purged
 			
 			allowed = {
 				tag = ZAZ
@@ -672,7 +672,7 @@ LIM_battlefield_of_lords = {
 			}
 		}	
 		ZAZ_knows_best = {
-			picture = government_knows_best
+			picture = SIA_order_discipline_and_unity
 			
 			allowed = {
 				tag = ZAZ
@@ -697,7 +697,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_knows_best1 = {
-			picture = government_knows_best
+			picture = SIA_order_discipline_and_unity
 			
 			allowed = {
 				tag = ZAZ
@@ -725,7 +725,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_knows_best2 = {
-			picture = government_knows_best
+			picture = SIA_order_discipline_and_unity
 			
 			allowed = {
 				tag = ZAZ
@@ -755,7 +755,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_factorymaxxing = {
-			picture = increased_output
+			picture = stalingrad_tractor_factory
 			
 			allowed = {
 				tag = ZAZ
@@ -782,7 +782,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_rigan_culture_separate_latvia_idea = {
-			picture = national_pride
+			picture = BEL_language_barriers
 			
 			allowed = {
 				tag = LAT
@@ -807,7 +807,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_rigan_culture_separate_latvia_idea1 = {
-			picture = national_pride
+			picture = BEL_language_barriers
 			
 			allowed = {
 				tag = LAT
@@ -832,7 +832,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_sharing_our_wealth_idea = {
-			picture = generic_welfare_state
+			picture = FIN_socialist_welfare
 			
 			allowed = {
 				tag = LAT
@@ -861,7 +861,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_sharing_our_wealth_idea1 = {
-			picture = generic_welfare_state
+			picture = FIN_socialist_welfare
 			
 			allowed = {
 				tag = LAT
@@ -892,7 +892,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_sharing_our_wealth_idea2 = {
-			picture = generic_welfare_state
+			picture = FIN_socialist_welfare
 			
 			allowed = {
 				tag = LAT
@@ -1025,7 +1025,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_revolutionary_resistance = {
-			picture = defence_of_the_people
+			picture = FRA_national_resistance_council
 			
 			allowed = {
 				tag = ZAZ
@@ -1058,7 +1058,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_revolutionary_resistance1 = {
-			picture = defence_of_the_people
+			picture = FRA_national_resistance_council
 			
 			allowed = {
 				tag = ZAZ
@@ -1091,7 +1091,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_revolutionary_resistance2 = {
-			picture = defence_of_the_people
+			picture = FRA_national_resistance_council
 			
 			allowed = {
 				tag = ZAZ
@@ -1123,7 +1123,7 @@ LIM_battlefield_of_lords = {
 			}
 		}
 		ZAZ_revolutionary_resistance3 = {
-			picture = defence_of_the_people
+			picture = FRA_national_resistance_council
 			
 			allowed = {
 				tag = ZAZ
@@ -1172,7 +1172,7 @@ ZAZ_corporatist_council = {
         production_factory_efficiency_gain_factor = 0.04
         production_factory_start_efficiency_factor = 0.04
         trade_opinion_factor = 0.10
-        political_power_gain_factor = 0.08
+        political_power_factor = 0.08
     }
 }
 ZAZ_god_work_fatherland_spirit = {
@@ -1426,7 +1426,7 @@ ZAZ_god_work_fatherland_spirit = {
 			}
 		}
 		ZAZ_italian_trade_deal = {
-			picture = ita_trade_empire
+			picture = HUN_wuw_HUN_gombos_trade_treaty
 			
 			allowed = {
 				tag = ZAZ
@@ -1457,7 +1457,7 @@ ZAZ_god_work_fatherland_spirit = {
 			}
 		}
 		ZAZ_strength_through_joy = {
-			picture = booming_tourism
+			picture = ARG_social_welfare_fund_ns
 			
 			allowed = {
 				tag = ZAZ
@@ -1510,7 +1510,7 @@ ZAZ_god_work_fatherland_spirit = {
 			}
 		}
 		ZAZ_austrian_research = {
-			picture = scientific_research_idea
+			picture = socialist_science_focus
 			
 			allowed = {
 				tag = ZAZ
@@ -1566,7 +1566,7 @@ ZAZ_labor_wiretap_program = {
 			allowed = {
 				tag = ZAZ
 			}
-    picture = work_monitored
+    picture = generic_spy_political
 
     modifier = {
         political_advisor_cost_factor = -0.05
@@ -1579,7 +1579,7 @@ ZAZ_labortap = {
 			allowed = {
 				tag = ZAZ
 			}
-    picture = stasi_icon
+    picture = PRC_the_internal_enemy
 
     modifier = {
         political_advisor_cost_factor = -0.1
@@ -1592,7 +1592,7 @@ ZAZ_prepareforraid = {
 			allowed = {
 				tag = ZAZ
 			}
-    picture = quick_actions_idea
+    picture = INS_the_peoples_security_army
 
     modifier = {
         consumer_goods_factor= 0.025
@@ -1625,7 +1625,7 @@ ZAZ_research_slowed = {
 			allowed = {
 				tag = ZAZ
 			}
-    picture = slowing_down_country_idea
+    picture = jap_duplicate_research
 
     modifier = {
         research_speed_factor = -0.075
@@ -1635,7 +1635,7 @@ ZAZ_sovietpapertrail = {
 			allowed = {
 				tag = ZAZ
 			}
-    picture = infiltrated_government
+    picture = saf_soviet_advisers
 
     modifier = {
         enemy_operative_detection_chance_factor = 0.2
@@ -1645,7 +1645,7 @@ ZAZ_ecstatic_inner_circle = {
 			allowed = {
 				tag = ZAZ
 			}
-    picture = grand_council
+    picture = PRC_mediating_general_secretary_idea
 
     modifier = {
         party_popularity_stability_factor = 0.05
@@ -1653,7 +1653,7 @@ ZAZ_ecstatic_inner_circle = {
     }
 }
 		ZAZ_indoctrinate_army = {
-			picture = loyal_army
+			picture = tur_kemalist_army_officers_powerful_loyal
 			
 			allowed = {
 				tag = ZAZ
@@ -1684,7 +1684,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}
 		ZAZ_thunderyouth = {
-			picture = new_generations
+			picture = SOV_war_heroes
 			
 			allowed = {
 				tag = ZAZ
@@ -1712,7 +1712,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}
 		ZAZ_central_planning_board = {
-			picture = central_planning
+			picture = PRC_finalize_industrial_plan_idea
 			
 			allowed = {
 				tag = ZAZ
@@ -3339,7 +3339,7 @@ ZAZ_ecstatic_inner_circle = {
 		}	
 	
 		ZAZ_threeyearplan_fake = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3365,7 +3365,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}
 		ZAZ_threeyearplan_fake10 = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3395,7 +3395,7 @@ ZAZ_ecstatic_inner_circle = {
 
 
 		ZAZ_threeyearplan_fake1 = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3422,7 +3422,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}
 		ZAZ_threeyearplan_fake2 = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3451,7 +3451,7 @@ ZAZ_ecstatic_inner_circle = {
 			}  
 		}
 		ZAZ_threeyearplan_fake3 = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3481,7 +3481,7 @@ ZAZ_ecstatic_inner_circle = {
 			}  
 		}
 		ZAZ_threeyearplan_fake4 = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3512,7 +3512,7 @@ ZAZ_ecstatic_inner_circle = {
 			}  
 		}
 		ZAZ_threeyearplan_fake5 = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3545,7 +3545,7 @@ ZAZ_ecstatic_inner_circle = {
 			}  
 		}
 		ZAZ_threeyearplan_fake6 = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3579,7 +3579,7 @@ ZAZ_ecstatic_inner_circle = {
 			}  
 		}
 		ZAZ_threeyearplan_fake7 = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3613,7 +3613,7 @@ ZAZ_ecstatic_inner_circle = {
 			}  
 		}
 		ZAZ_threeyearplan_fake8 = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3647,7 +3647,7 @@ ZAZ_ecstatic_inner_circle = {
 			}  
 		}
 		ZAZ_threeyearplan_fake9 = {
-			picture = zaz_decimated_industry
+			picture = SOV_second_five_year_plan
 		
 			allowed = {
 				tag = ZAZ
@@ -3707,7 +3707,7 @@ ZAZ_ecstatic_inner_circle = {
 			}  
 		}
 		the_port_of_riga_fake = {
-			picture = zaz_decimated_industry
+			picture = SOV_sevastopol_marine_plant
 		
 			allowed = {
 				tag = ZAZ
@@ -3735,7 +3735,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}	
 		the_port_of_riga_fake1 = {
-			picture = zaz_decimated_industry
+			picture = SOV_sevastopol_marine_plant
 		
 			allowed = {
 				tag = ZAZ
@@ -3764,7 +3764,7 @@ ZAZ_ecstatic_inner_circle = {
 		}
 
 		the_port_of_riga_fake3 = {
-			picture = zaz_decimated_industry
+			picture = SOV_sevastopol_marine_plant
 		
 			allowed = {
 				tag = ZAZ
@@ -3793,7 +3793,7 @@ ZAZ_ecstatic_inner_circle = {
 		}
 	
 		the_port_of_riga_fake4 = {
-			picture = zaz_decimated_industry
+			picture = SOV_sevastopol_marine_plant
 		
 			allowed = {
 				tag = ZAZ
@@ -3821,7 +3821,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}	 
 		the_port_of_riga_fake5 = {
-			picture = zaz_decimated_industry
+			picture = SOV_sevastopol_marine_plant
 		
 			allowed = {
 				tag = ZAZ
@@ -3850,7 +3850,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}
 		ZAZ_national_literacy_efforts = {
-			picture = eth_literacy_program
+			picture = PER_adult_literacy_idea
 		
 			allowed = {
 				tag = ZAZ
@@ -3946,7 +3946,7 @@ ZAZ_ecstatic_inner_circle = {
 	
 	 
 		ZAZ_roses_idea = {
-			picture = power_to_the_people
+			picture = CHL_popular_front_in_power
 		
 			allowed = {
 				tag = ZAZ
@@ -3984,7 +3984,7 @@ ZAZ_ecstatic_inner_circle = {
 	
 	 
 		ZAZ_anti_fascist_diplomacy = {
-			picture = fascism_crush
+			picture = SPR_anti_fascist_crusade
 		
 			allowed = {
 				tag = ZAZ
@@ -4019,7 +4019,7 @@ ZAZ_ecstatic_inner_circle = {
 	
 	 
 		ZAZ_towards_marxism = {
-			picture = the_marxist_model
+			picture = AUS_austromarxism
 		
 			allowed = {
 				tag = ZAZ
@@ -4133,7 +4133,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}
 		ZAZ_our_own_agitprop_idea = {
-			picture = state_media
+			picture = ARG_anti_american_propaganda
 		
 			allowed = {
 				tag = ZAZ
@@ -4182,7 +4182,7 @@ ZAZ_ecstatic_inner_circle = {
 	
 	 
 		ZAZ_confiscate_their_wealth_idea = {
-			picture = rapid_nationalisation
+			picture = EST_exploit_the_banks
 		
 			allowed = {
 				tag = ZAZ
@@ -4229,7 +4229,7 @@ ZAZ_ecstatic_inner_circle = {
 	
 	 
 		ZAZ_indoctrinate_schools = {
-			picture = disciplinary_education
+			picture = PRC_three_rules_of_discipline_idea
 		
 			allowed = {
 				tag = ZAZ
@@ -4472,7 +4472,7 @@ ZAZ_ecstatic_inner_circle = {
 	
 	 
 		ZAZ_revolution_secured_idea = {
-			picture = socialism_forever
+			picture = eng_for_the_good_of_the_revolution
 		
 			allowed = {
 				tag = ZAZ
@@ -5703,7 +5703,7 @@ ZAZ_ecstatic_inner_circle = {
 	
 		 
 		ZAZ_fascist_regime_idea = {
-			picture = iron_fisted_rule
+			picture = FIN_a_fascist_regime
 		
 			allowed = {
 				tag = ZAZ
@@ -8984,7 +8984,7 @@ ZAZ_ecstatic_inner_circle = {
 	
 		 
 		ZAZ_chemical_weapons_idea = {
-			picture = the_final_struggle
+			picture = CHI_yongli_chemical_industries
 		
 			allowed = {
 				tag = ZAZ
@@ -9033,7 +9033,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}	
 		ZAZ_all_eyes_on_zazu = {
-			picture = public_opinion
+			picture = imperial_glory_idea
 		
 			allowed = {
 				tag = ZAZ
@@ -9064,7 +9064,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}
 		ZAZ_all_eyes_on_zazu1 = {
-			picture = public_opinion
+			picture = imperial_glory_idea
 		
 			allowed = {
 				tag = ZAZ
@@ -9095,7 +9095,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}
 		ZAZ_all_eyes_on_zazu2 = {
-			picture = public_opinion
+			picture = imperial_glory_idea
 		
 			allowed = {
 				tag = ZAZ
@@ -9126,7 +9126,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}
 		ZAZ_all_eyes_on_zazu3 = {
-			picture = public_opinion
+			picture = imperial_glory_idea
 		
 			allowed = {
 				tag = ZAZ
@@ -9157,7 +9157,7 @@ ZAZ_ecstatic_inner_circle = {
 			}
 		}
 		ZAZ_all_eyes_on_zazu4 = {
-			picture = public_opinion
+			picture = imperial_glory_idea
 		
 			allowed = {
 				tag = ZAZ
@@ -10000,7 +10000,7 @@ ZAZ_ecstatic_inner_circle = {
 		}
 		 
 		AZR_baron_without_oil = {
-			picture = zaz_decimated_industry
+			picture = generic_exploit_mines
 		
 			allowed = {
 			}
