@@ -2170,7 +2170,7 @@
 	}
 	focus = {
 		id = ZAZ_incinerate_the_past
-		icon = GFX_focus_RAJ_bathe_in_hellfire
+		icon = GFX_focus_ZAZ_benevolent
 		x = 1
 		y = 1
 		
@@ -2223,7 +2223,7 @@
 	}
 	focus = {
 		id = ZAZ_rolling_stones
-		icon = GFX_focus_ITA_generic_fascist_workers
+		icon = GFX_focus_ZAZ_dynamic_hieroglyphic
 		x = -1
 		y = 1
 		
@@ -2244,7 +2244,7 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			custom_effect_tooltip = ZAZ_monthly_potency_less1_tt
+			add_ideas = ZAZ_rolling_stones_idea
 			add_to_variable = {
 				var = ZAZ_kaleidoscope_fragments
 				value = -2
@@ -2332,7 +2332,7 @@
 	}
 	focus = {
 		id = ZAZ_everythingism
-		icon = GFX_goal_tfv_burn_the_royal_portraits
+		icon = GFX_focus_ZAZ_paradigm_hyperworld
 		x = -1
 		y = 1
 		
@@ -2366,7 +2366,7 @@
 	}
 	focus = {
 		id = ZAZ_future_finality
-		icon = GFX_focus_ARG_forge_our_own_future
+		icon = GFX_focus_ZAZ_experiment
 		x = 0
 		y = 1
 		
@@ -2599,7 +2599,7 @@
 	}
 	focus = {
 		id = ZAZ_happily_ever_after
-		icon = GFX_focus_generic_happy_cheer
+		icon = GFX_focus_ZAZ_revengeance
 		x = 0
 		y = 1
 		
@@ -3704,6 +3704,14 @@
 				type = annex_everything
 			}			
 			custom_effect_tooltip = ZAZ_preemptive_tt
+			# punished for going to war with a small army
+			if = {
+				limit = {
+					has_army_manpower = { size < 1000000 }
+				}
+				add_stability = -0.15
+				add_war_support = -0.15
+			}
 			country_event = { id = sobornist_event.3 }
 			hidden_effect = {
 				ZAZ_long_front_start = yes
@@ -3743,6 +3751,7 @@
 		available_if_capitulated = no
 		completion_reward = {
 			custom_effect_tooltip = ZAZ_sob_finale_tt
+			country_event = { id = sobornist_event.4 }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -4314,9 +4323,9 @@
 					tooltip = ZAZ_procuration_gain_10_tt
 				}
 		}
+		}
 		ai_will_do = { factor = 1 }
 	}
-}
 	focus = {
 		id = ZAZ_permeate
 		icon = GFX_focus_ZAZ_permeate
@@ -4339,7 +4348,10 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			custom_effect_tooltip = ZAZ_permeate_gaze_tt
+			custom_effect_tooltip = ZAZ_permeate_web_tt
+			add_ideas = ZAZ_permeating_agents
+			hidden_effect = { ZAZ_tec_permeate = yes }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -4373,6 +4385,16 @@
 					value = 1
 					var = ZAZ_procuration_weekly
 					tooltip = ZAZ_weekly_procuration_up1_tt
+				}
+				add_to_variable = {
+					value = 5
+					var = ZAZ_enk
+					tooltip = ZAZ_enkephalin_p5
+				}
+				add_to_variable = {
+					value = -5
+					var = ZAZ_qliphoth
+					tooltip = ZAZ_qliphoth_m5
 				}
 		}
 		ai_will_do = { factor = 1 }
@@ -4477,7 +4499,12 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			ZAZ_tec_heighten_contempt = yes
+			add_research_slot = 1
+			subtract_from_variable = { var = ZAZ_enk_quota value = 10 tooltip = ZAZ_enk_quota_m10_tt }
+			clamp_variable = { var = ZAZ_enk_quota min = 30 max = 180 }
+			add_to_variable = { var = ZAZ_qliphoth value = -2 tooltip = ZAZ_qliphoth_m2 }
+			clamp_variable = { var = ZAZ_qliphoth min = 0 max = 100 }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -4503,7 +4530,12 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-		
+			add_to_variable = {
+				var = ZAZ_procuration_weekly
+				value = 2
+				tooltip = ZAZ_weekly_procuration_up2_tt
+			}
+			custom_effect_tooltip = ZAZ_spires_tt
 		}
 		ai_will_do = { factor = 1 }
 	}

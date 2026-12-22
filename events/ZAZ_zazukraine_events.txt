@@ -1086,6 +1086,43 @@ country_event = {
 
 	option = {
 		name = "A thousand years of Ukrainian supremacy... begins now?"
+		country_event = { id = sobornist_event.5 days = 1 }
+	}
+}
+
+country_event = {
+	id = sobornist_event.5
+	title = sobornist_event.5.t
+	desc = sobornist_event.5.d
+	picture = GFX_report_event_generic_focus_rally
+	is_triggered_only = yes
+
+	option = {
+		name = sobornist_event.5.a
+		every_state = {
+			limit = {
+				OR = {
+					is_owned_by = DON
+					is_owned_by = KAL
+				}
+			}
+			add_core_of = ZAZ
+		}
+		country_event = { id = sobornist_event.6 days = 1 }
+	}
+}
+
+country_event = {
+	id = sobornist_event.6
+	title = sobornist_event.6.t
+	desc = sobornist_event.6.d
+	picture = GFX_report_event_generic_focus_rally
+	is_triggered_only = yes
+
+	option = {
+		name = sobornist_event.6.a
+		custom_effect_tooltip = sobornist_event.6.tt
+		hidden_effect = { ZAZ_sob_blood_state_finale = yes }
 	}
 }
 

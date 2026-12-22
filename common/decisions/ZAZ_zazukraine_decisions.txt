@@ -133,6 +133,14 @@ ZAZ_sobornist_category = {
 				limit = { has_completed_focus = ZAZ_together }
 				add_political_power = 5
 			}
+			# penalty only if Pathei Mathos is already running
+			if = {
+				limit = {
+					has_idea = ZAZ_pathei_mathos_idea
+				}
+				add_stability = -0.1
+				add_political_power = -80
+			}
 			add_timed_idea = {
 				idea = ZAZ_pathei_mathos_idea
 				days = 160
@@ -156,13 +164,6 @@ ZAZ_sobornist_category = {
 				}
 			}
 			
-			if = {
-				limit = {
-					has_idea = ZAZ_pathei_mathos_idea
-				}
-				add_stability = -0.1
-				add_political_power = -80
-			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -184,6 +185,7 @@ ZAZ_sobornist_category = {
 		modifier = {
 			production_speed_arms_factory_factor = 0.15
 			consumer_goods_expected_value = -0.075
+			production_speed_industrial_complex_factor = -0.1
 			production_speed_air_base_factor = 0.1
 		}
 		complete_effect = {
@@ -195,7 +197,6 @@ ZAZ_sobornist_category = {
 				limit = { has_completed_focus = ZAZ_together }
 				add_political_power = 5
 			}
-			set_country_flag = ZAZ_military_parades_active
 			if = {
 				limit = { NOT = { has_country_flag = ZAZ_together_paragon } }
 				add_to_variable = {
@@ -205,7 +206,6 @@ ZAZ_sobornist_category = {
 			}
 		}
 		remove_effect = {
-			clr_country_flag = ZAZ_military_parades_active
 			if = {
 				limit = { has_dynamic_modifier = { modifier = ZAZ_sob_all_hands_civ_debuff } }
 				remove_dynamic_modifier = { modifier = ZAZ_sob_all_hands_civ_debuff }
@@ -250,6 +250,15 @@ ZAZ_sobornist_category = {
 					var = ZAZ_sob_facout
 					value = 0.015
 				}
+			# +0.10 S.T. Pace (added through the exempt share so the update keeps it) and -3 Virulence
+			custom_effect_tooltip = ZAZ_st_pace_0_10
+			subtract_from_variable = { ZAZ_sob_pace_exempt = 0.1 }
+			add_to_variable = {
+				var = ZAZ_sob_virulence
+				value = -3
+				tooltip = ZAZ_sob_virulence_less_3
+			}
+			ZAZ_sob_update = yes
 		}
 		ai_will_do = { factor =1 }
 	}
@@ -348,10 +357,14 @@ ZAZ_sobornist_category = {
 				limit = { has_completed_focus = ZAZ_together }
 				add_political_power = 5
 			}
+			custom_effect_tooltip = ZAZ_sob_parades_sev_tt
 			set_country_flag = ZAZ_military_parades_active
+			add_command_power = -15
+			hidden_effect = { ZAZ_sob_update = yes }
 		}
 		remove_effect = {
 			clr_country_flag = ZAZ_military_parades_active
+			hidden_effect = { ZAZ_sob_update = yes }
 		}
 		ai_will_do = { factor =1 }
 	}
@@ -400,11 +413,10 @@ ZAZ_sobornist_category = {
 							ZAZ_FTR_decision_overheat > 2
 						}
 					}
-				add_to_variable = {
-					var = ZAZ_FTR_decision_overheat
-					value = 1
-					tooltip = ZAZ_st_pace_0_35
-					}			
+				# from the third completion on, adds to this month's S.T. Pace
+				custom_effect_tooltip = ZAZ_st_pace_0_35
+				subtract_from_variable = { ZAZ_sob_pace_exempt = 0.35 }
+				ZAZ_sob_update = yes			
 				}
 			}
 		ai_will_do = { factor = 1 }
@@ -424,6 +436,7 @@ ZAZ_sobornist_category = {
 		modifier = {
 			stability_weekly = 0.002
 			monthly_population = 0.2
+			party_popularity_stability_factor = 0.05
 		}
 		complete_effect = {
 			if = {
@@ -552,7 +565,7 @@ ZAZ_mark_of_apotheosis = {
 	allowed = { original_tag = ZAZ }
 	visible = { has_country_flag = ZAZ_kaleidoscope_dc_active }
 	available = {
-		check_variable = { ZAZ_kaleidoscope_fragments > 100 }
+		check_variable = { ZAZ_kaleidoscope_fragments = 100 }
 		has_completed_focus = ZAZ_future_finality
 	}
 	cost = 150
@@ -561,6 +574,7 @@ ZAZ_mark_of_apotheosis = {
 	complete_effect = {
 		country_event = { id = futurist_event.999 }
 		add_ideas = ZAZ_kaleidoscope
+		remove_ideas = ZAZ_rolling_stones_idea
 		clr_country_flag = ZAZ_kaleidoscope_dc_active
 		}
 	ai_will_do = { factor = 1 }
@@ -891,7 +905,7 @@ ZAZ_accelerate_urbanization = {
 	allowed = { original_tag = ZAZ }
 	visible = { 
 		has_country_flag = ZAZ_kaleidoscope_dc_active 
-		has_completed_focus = ZAZ_hieroglyphic
+		has_completed_focus = ZAZ_everywhere
 		}
 	available = {
 	}
@@ -2516,7 +2530,7 @@ ZAZ_institutions_category = {
 				set_country_flag = ZAZ_inst_sixeyes_active
 				set_variable = { ZAZ_inst_sixeyes_level = 1 }
 				set_variable = { ZAZ_inst_sixeyes_exp = 0 }
-				add_to_temp_variable = { ZAZ_institutions_established = 1 }
+				add_to_variable = { ZAZ_institutions_established = 1 }
 				ZAZ_inst_update = yes
 				force_update_dynamic_modifier = yes
 				country_event = { id = institutions_event.2 }
@@ -2543,7 +2557,7 @@ ZAZ_institutions_category = {
 				set_country_flag = ZAZ_inst_mid_active
 				set_variable = { ZAZ_inst_mid_level = 1 }
 				set_variable = { ZAZ_inst_mid_exp = 0 }
-				add_to_temp_variable = { ZAZ_institutions_established = 1 }
+				add_to_variable = { ZAZ_institutions_established = 1 }
 				ZAZ_inst_update = yes
 				force_update_dynamic_modifier = yes
 				country_event = { id = institutions_event.2 }
@@ -2570,7 +2584,7 @@ ZAZ_institutions_category = {
 				set_country_flag = ZAZ_inst_gaze_active
 				set_variable = { ZAZ_inst_gaze_level = 1 }
 				set_variable = { ZAZ_inst_gaze_exp = 0 }
-				add_to_temp_variable = { ZAZ_institutions_established = 1 }
+				add_to_variable = { ZAZ_institutions_established = 1 }
 				ZAZ_inst_update = yes
 				force_update_dynamic_modifier = yes
 				country_event = { id = institutions_event.2 }
@@ -2597,7 +2611,7 @@ ZAZ_institutions_category = {
 				set_country_flag = ZAZ_inst_laev_active
 				set_variable = { ZAZ_inst_laev_level = 1 }
 				set_variable = { ZAZ_inst_laev_exp = 0 }
-				add_to_temp_variable = { ZAZ_institutions_established = 1 }
+				add_to_variable = { ZAZ_institutions_established = 1 }
 				ZAZ_inst_update = yes
 				force_update_dynamic_modifier = yes
 				country_event = { id = institutions_event.2 }
@@ -4600,6 +4614,52 @@ ZAZ_portalna_category = {
 		complete_effect = {
 			custom_effect_tooltip = ZAZ_epac_convert_tt
 			country_event = { id = portalna_event.10 } 
+		}
+		ai_will_do = { factor = 1 }
+	}
+	# Spires That Pierce The Sky: one city at a time.
+	ZAZ_portal_spire_project = {
+		icon = decision_generic_construction
+		state_target = yes
+		on_map_mode = map_and_decisions_view
+		targets = {
+			state = 91
+			state = 1070
+			state = 221
+			state = 226
+		}
+		cost = 50
+		days_remove = 60
+		fire_only_once = yes
+		visible = {
+			has_completed_focus = ZAZ_spires
+		}
+		target_trigger = {
+			FROM = {
+				is_owned_by = ROOT
+				NOT = { has_state_flag = ZAZ_spire_built }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = ZAZ_spire_project_active }
+			FROM = { is_controlled_by = ROOT }
+		}
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+		complete_effect = {
+			set_country_flag = ZAZ_spire_project_active
+			FROM = { set_state_flag = ZAZ_spire_built }
+		}
+		remove_effect = {
+			clr_country_flag = ZAZ_spire_project_active
+			FROM = {
+				increase_state_category = yes
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}

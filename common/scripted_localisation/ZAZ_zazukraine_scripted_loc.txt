@@ -1,6 +1,3 @@
-# common/scripted_localisation/
-# Every Zazukraine-phase scripted localisation, grouped by path.
-
 # ETHNONATIONALIST ZAZUKRAINE: SOBORNIST REVOLUTION
 
 defined_text = {

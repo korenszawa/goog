@@ -677,7 +677,7 @@ ZAZ_the_rupture = {
 
 UKR_ministry_of_defence = {
 	enable = { always = yes }
-	icon = GFX_idea_UKR_ministry_of_defence
+	icon = GFX_idea_national_defence_committee
  
 	production_speed_arms_factory_factor       = UKR_mod_arms
 	production_factory_start_efficiency_factor = UKR_mod_starteff
@@ -689,7 +689,7 @@ UKR_ministry_of_defence = {
  
 UKR_general_staff = {
 	enable = { always = yes }
-	icon = GFX_idea_UKR_general_staff
+	icon = GFX_idea_PRC_central_military_commission_idea
  
 	max_planning_factor   = UKR_gs_maxplan
 	planning_speed  = UKR_gs_planspeed
@@ -704,7 +704,7 @@ UKR_general_staff = {
  
 UKR_armed_forces = {
 	enable = { always = yes }
-	icon = GFX_idea_UKR_armed_forces
+	icon = GFX_idea_proud_army
  
 	army_attack_factor          = UKR_af_atk
 	army_defence_factor         = UKR_af_def
@@ -721,7 +721,7 @@ UKR_armed_forces = {
  
 UKR_special_operations_forces = {
 	enable = { always = yes }
-	icon = GFX_idea_UKR_special_operations_forces
+	icon = GFX_idea_new_generation_of_troops
  
 	special_forces_cap                  = UKR_sof_cap
 	special_forces_out_of_supply_factor = UKR_sof_oos

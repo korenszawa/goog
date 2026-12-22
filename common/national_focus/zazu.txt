@@ -7234,6 +7234,15 @@ ai_will_do = {
 
 
 		select_effect = {
+			137 = {
+				add_core_of = UKR
+				}
+			196 = {
+				add_core_of = UKR
+				}
+			1027 = {
+				set_demilitarized_zone = yes
+				}
 			96 = {
 				set_demilitarized_zone = yes
 				}

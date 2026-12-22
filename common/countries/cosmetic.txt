@@ -74,6 +74,10 @@ ZAZ_GREATUKRAINE = {
     color = rgb { 22 1 76 }
     color_ui = rgb { 22  1  76 }
 }
+ZAZ_UUPC = {
+    color = rgb { 22 1 76 }
+    color_ui = rgb { 22  1  76 }
+}
 ZAZ_zazukraine_technate = {
     color = rgb { 22 1 76 }
     color_ui = rgb { 22  1  76 }

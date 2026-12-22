@@ -4254,7 +4254,7 @@ UKR_antirussian_revolt = {
 }
 
 		ZAZ_reorg_army_fake = {
-			picture = the_war_to_end_all_wars
+			picture = generic_army_problems
 		
 			allowed = {
 			}
@@ -4276,7 +4276,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_reorg_army_fake1 = {
-			picture = the_war_to_end_all_wars
+			picture = generic_army_problems
 		
 			allowed = {
 			}
@@ -4298,7 +4298,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_mr_fake = {
-			picture = the_war_to_end_all_wars
+			picture = national_defence_committee
 		
 			allowed = {
 			}
@@ -4321,7 +4321,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_mr_fake1 = {
-			picture = the_war_to_end_all_wars
+			picture = national_defence_committee
 		
 			allowed = {
 			}
@@ -4343,7 +4343,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_mr_fake2 = {
-			picture = the_war_to_end_all_wars
+			picture = national_defence_committee
 		
 			allowed = {
 			}
@@ -4366,7 +4366,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_mr_fake3 = {
-			picture = the_war_to_end_all_wars
+			picture = national_defence_committee
 		
 			allowed = {
 			}
@@ -4387,7 +4387,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_afu_fake = {
-			picture = the_war_to_end_all_wars
+			picture = proud_army
 		
 			allowed = {
 			}
@@ -4412,7 +4412,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_afu_fake1 = {
-			picture = the_war_to_end_all_wars
+			picture = proud_army
 		
 			allowed = {
 			}
@@ -4437,7 +4437,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_afu_fake2 = {
-			picture = the_war_to_end_all_wars
+			picture = proud_army
 		
 			allowed = {
 			}
@@ -4464,7 +4464,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_afu_fake3 = {
-			picture = the_war_to_end_all_wars
+			picture = proud_army
 		
 			allowed = {
 			}
@@ -4492,7 +4492,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_afu_fake4 = {
-			picture = the_war_to_end_all_wars
+			picture = proud_army
 		
 			allowed = {
 			}
@@ -4518,7 +4518,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_gsf_fake = {
-			picture = the_war_to_end_all_wars
+			picture = PRC_central_military_commission_idea
 		
 			allowed = {
 			}
@@ -4542,7 +4542,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_gsf_fake1 = {
-			picture = the_war_to_end_all_wars
+			picture = PRC_central_military_commission_idea
 		
 			allowed = {
 			}
@@ -4564,7 +4564,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_gsf_fake2 = {
-			picture = the_war_to_end_all_wars
+			picture = PRC_central_military_commission_idea
 		
 			allowed = {
 			}
@@ -4587,7 +4587,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_gsf_fake3 = {
-			picture = the_war_to_end_all_wars
+			picture = PRC_central_military_commission_idea
 		
 			allowed = {
 			}
@@ -4609,7 +4609,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_gsf_fake4 = {
-			picture = the_war_to_end_all_wars
+			picture = PRC_central_military_commission_idea
 		
 			allowed = {
 			}
@@ -4631,7 +4631,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_gsf_fake5 = {
-			picture = the_war_to_end_all_wars
+			picture = PRC_central_military_commission_idea
 		
 			allowed = {
 			}
@@ -4655,7 +4655,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_sof_fake = {
-			picture = the_war_to_end_all_wars
+			picture = new_generation_of_troops
 		
 			allowed = {
 			}
@@ -4677,7 +4677,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_sof_fake1 = {
-			picture = the_war_to_end_all_wars
+			picture = new_generation_of_troops
 		
 			allowed = {
 			}
@@ -4698,7 +4698,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_sof_fake2 = {
-			picture = the_war_to_end_all_wars
+			picture = new_generation_of_troops
 		
 			allowed = {
 			}
@@ -4721,7 +4721,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_sof_fake3 = {
-			picture = the_war_to_end_all_wars
+			picture = new_generation_of_troops
 		
 			allowed = {
 			}
@@ -4743,7 +4743,7 @@ UKR_antirussian_revolt = {
 			}
 		}		
 		ZAZ_european_immigration = {
-			picture = the_war_to_end_all_wars
+			picture = generic_immigration
 		
 			allowed = {
 			}
@@ -4763,7 +4763,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_european_immigration1 = {
-			picture = the_war_to_end_all_wars
+			picture = generic_immigration
 		
 			allowed = {
 			}
@@ -4784,7 +4784,7 @@ UKR_antirussian_revolt = {
 		}
 
 		ZAZ_novorossiya = {
-			picture = the_war_to_end_all_wars
+			picture = naxalite_insurgency
 		
 			allowed = {
 			}
@@ -4806,7 +4806,7 @@ UKR_antirussian_revolt = {
 		}	
 	
 		ZAZ_patriotic_education_idea = {
-			picture = the_war_to_end_all_wars
+			picture = nationalist_education
 		
 			allowed = {
 			}
@@ -4827,7 +4827,7 @@ UKR_antirussian_revolt = {
 		}	
 		
 		ZAZ_ukraine_meritocracy = {
-			picture = the_war_to_end_all_wars
+			picture = AFG_timurid_bureaucracy
 		
 			allowed = {
 			}
@@ -4848,7 +4848,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_ukraine_meritocracy1 = {
-			picture = the_war_to_end_all_wars
+			picture = AFG_timurid_bureaucracy
 		
 			allowed = {
 			}
@@ -4872,7 +4872,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_ukraine_meritocracy2 = {
-			picture = the_war_to_end_all_wars
+			picture = AFG_timurid_bureaucracy
 		
 			allowed = {
 			}
@@ -4899,7 +4899,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_ukraine_meritocracy3 = {
-			picture = the_war_to_end_all_wars
+			picture = AFG_timurid_bureaucracy
 		
 			allowed = {
 			}
@@ -4929,7 +4929,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_ukraine_meritocracy4 = {
-			picture = the_war_to_end_all_wars
+			picture = AFG_timurid_bureaucracy
 		
 			allowed = {
 			}
@@ -4962,7 +4962,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_ukraine_meritocracy5 = {
-			picture = the_war_to_end_all_wars
+			picture = AFG_timurid_bureaucracy
 		
 			allowed = {
 			}
@@ -4997,7 +4997,7 @@ UKR_antirussian_revolt = {
 		
 		
 		ZAZ_contempt_awe = {
-			picture = the_war_to_end_all_wars
+			picture = dissent_outlawed
 		
 			allowed = {
 			}
@@ -5030,7 +5030,7 @@ UKR_antirussian_revolt = {
 		}
 		
 		ZAZ_contempt_awe1 = {
-			picture = the_war_to_end_all_wars
+			picture = dissent_outlawed
 		
 			allowed = {
 			}
@@ -5062,7 +5062,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_contempt_awe2 = {
-			picture = the_war_to_end_all_wars
+			picture = dissent_outlawed
 		
 			allowed = {
 			}
@@ -5093,7 +5093,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_contempt_awe3 = {
-			picture = the_war_to_end_all_wars
+			picture = dissent_outlawed
 		
 			allowed = {
 			}
@@ -5121,7 +5121,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_contempt_awe4 = {
-			picture = the_war_to_end_all_wars
+			picture = dissent_outlawed
 		
 			allowed = {
 			}
@@ -5149,7 +5149,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_contempt_awe5 = {
-			picture = the_war_to_end_all_wars
+			picture = dissent_outlawed
 		
 			allowed = {
 			}
@@ -5175,7 +5175,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_contempt_awe6 = {
-			picture = the_war_to_end_all_wars
+			picture = dissent_outlawed
 		
 			allowed = {
 			}
@@ -5203,7 +5203,7 @@ UKR_antirussian_revolt = {
 		
 		
 		ZAZ_ultramilitarization_idea = {
-			picture = the_war_to_end_all_wars
+			picture = strong_military
 		
 			allowed = {
 			}
@@ -5223,7 +5223,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_take_the_past = {
-			picture = the_war_to_end_all_wars
+			picture = mussolini_history
 		
 			allowed = {
 			}
@@ -5256,7 +5256,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_take_the_past1 = {
-			picture = the_war_to_end_all_wars
+			picture = mussolini_history
 		
 			allowed = {
 			}
@@ -5286,7 +5286,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_take_the_past2 = {
-			picture = the_war_to_end_all_wars
+			picture = mussolini_history
 		
 			allowed = {
 			}
@@ -5313,7 +5313,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_technocrats_in_government = {
-			picture = the_war_to_end_all_wars
+			picture = advisory_councils
 		
 			allowed = {
 			}
@@ -5334,7 +5334,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_technocrats_in_government1 = {
-			picture = the_war_to_end_all_wars
+			picture = advisory_councils
 		
 			allowed = {
 			}
@@ -5354,7 +5354,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_revived_ukraine_culture = {
-			picture = the_war_to_end_all_wars
+			picture = renewed_patriotism
 		
 			allowed = {
 			}
@@ -5375,7 +5375,7 @@ UKR_antirussian_revolt = {
 			}
 		}	
 		ZAZ_revived_ukraine_culture1 = {
-			picture = the_war_to_end_all_wars
+			picture = renewed_patriotism
 		
 			allowed = {
 			}
@@ -5398,7 +5398,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_revived_ukraine_culture2 = {
-			picture = the_war_to_end_all_wars
+			picture = renewed_patriotism
 		
 			allowed = {
 			}
@@ -5421,7 +5421,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_revived_ukraine_culture3 = {
-			picture = the_war_to_end_all_wars
+			picture = renewed_patriotism
 		
 			allowed = {
 			}
@@ -5447,7 +5447,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_ramp_up_security = {
-			picture = the_war_to_end_all_wars
+			picture = security_agency
 		
 			allowed = {
 			}
@@ -5471,7 +5471,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_ramp_up_security1 = {
-			picture = the_war_to_end_all_wars
+			picture = security_agency
 		
 			allowed = {
 			}
@@ -5496,7 +5496,7 @@ UKR_antirussian_revolt = {
 		}
 
 		ZAZ_looking_glass = {
-			picture = generic_purge
+			picture = future_minds
 		
 			allowed = {
 				tag = ZAZ
@@ -5529,7 +5529,7 @@ UKR_antirussian_revolt = {
 		}
 
 		ZAZ_shut_your_eyes = {
-			picture = the_war_to_end_all_wars
+			picture = RAJ_a_policy_of_silence
 		
 			allowed = {
 			}
@@ -5549,7 +5549,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_shut_your_eyes1 = {
-			picture = the_war_to_end_all_wars
+			picture = RAJ_a_policy_of_silence
 		
 			allowed = {
 			}
@@ -5570,7 +5570,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_realize = {
-			picture = the_war_to_end_all_wars
+			picture = better_future
 		
 			allowed = {
 			}
@@ -5594,7 +5594,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_realize1 = {
-			picture = the_war_to_end_all_wars
+			picture = better_future
 		
 			allowed = {
 			}
@@ -5618,7 +5618,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_realize2 = {
-			picture = the_war_to_end_all_wars
+			picture = better_future
 		
 			allowed = {
 			}
@@ -5641,8 +5641,28 @@ UKR_antirussian_revolt = {
 				breakthrough_factor = 0.15
 			}
 		}
+		# From Our Agents Permeate the Earth.
+		ZAZ_permeating_agents = {
+			picture = shared_intel_idea
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				operative_slot = 1
+			}
+		}
+
+		# From Rolling Stones Don't Collect Moss: -1 Maelstrom Potency monthly (ZAZ_on_actions).
+		ZAZ_rolling_stones_idea = {
+			picture = free_movement_idea
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				custom_modifier_tooltip = ZAZ_monthly_potency_less1_tt
+			}
+		}
+
 		ZAZ_realize3 = {
-			picture = the_war_to_end_all_wars
+			picture = better_future
 		
 			allowed = {
 			}
@@ -5665,7 +5685,7 @@ UKR_antirussian_revolt = {
 			}
 		}
 		ZAZ_vozhd_idea = {
-			picture = generic_purge
+			picture = egy_cult_of_personality
 		
 			allowed = {
 				tag = ZAZ
@@ -5697,7 +5717,7 @@ UKR_antirussian_revolt = {
 ZAZ_kaleidoscope = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_research_bonus
+			picture = FRA_market_dynamism
 			modifier = {
 				hidden_modifier = {
 					monthly_population = 0.15
@@ -8021,7 +8041,7 @@ YAK_armory_haul = {
 	ZAZ_pathei_mathos_idea = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_research_bonus
+			picture = SOV_siberian_lessons_ccp_sov_compatibility
 			modifier = {
 				political_power_factor = -0.05
 				stability_factor = -0.05
@@ -8041,7 +8061,7 @@ YAK_armory_haul = {
 	ZAZ_life_liberty_idea = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_research_bonus
+			picture = freedom_enshrined
 			modifier = {
 				stability_weekly_factor = 0.001
 				production_speed_infrastructure_factor = 0.075
@@ -8051,7 +8071,7 @@ YAK_armory_haul = {
 	ZAZ_victory_idea = {
 			allowed = { always = no }
 			removal_cost = -1
-			picture = generic_research_bonus
+			picture = triumphant_will
 			modifier = {
 				war_support_weekly_factor = 0.001
 				army_org_factor = 0.05

@@ -1,6 +1,10 @@
 # ZAZUKRAINE: GENERAL
 
 ZAZ_zazukraine_initiate = {
+			every_state = {
+				limit = { has_state_flag = ZAZ_keep_demilitarized }
+				clr_state_flag = ZAZ_keep_demilitarized
+			}
 
 			ZAZ = {
 				remove_ideas = ZAZ_thunderyouth
@@ -72,6 +76,7 @@ ZAZ_zazukraine_initiate = {
 			}
 			BLR = {
 				white_peace = SOV
+				delete_unit = {} 
 				transfer_state = 241
 				transfer_state = 1024
 				transfer_state = 207
@@ -1552,7 +1557,7 @@ ZAZ_sob_monthly_potency = {
 ZAZ_sobornist_init = {
 	set_country_flag = ZAZ_sobornist_active
 	set_variable = { ZAZ_sob_virulence = 90 }
-	set_variable = { ZAZ_sob_severance = 0 }
+	set_variable = { ZAZ_sob_severance = 5 }
 	set_variable = { ZAZ_sob_temperance = 30 }
 	set_variable = { ZAZ_lunacy_trend = 1 }
 	set_variable = { ZAZ_sob_trend1_uses = 1 }
@@ -1563,7 +1568,7 @@ ZAZ_sobornist_init = {
 	set_variable = { ZAZ_sob_par_rail = 0 }
 	set_variable = { ZAZ_sob_potency = 10 }
 	set_variable = { ZAZ_sob_threshold = 6 }
-	set_variable = { ZAZ_sob_sev_prev = 0 }
+	set_variable = { ZAZ_sob_sev_prev = 5 }
 	set_variable = { ZAZ_sob_tem_prev = 30 }
 	set_variable = { ZAZ_sob_pace = 0 }
 	set_variable = { ZAZ_sob_pace_exempt = 0 }
@@ -1748,6 +1753,10 @@ ZAZ_sob_update = {
 		if = {
 			limit = { has_country_flag = ZAZ_sob_family_sponsored }
 			multiply_variable = { ZAZ_sob_mult = 0.85 }
+		}
+		if = {
+			limit = { has_country_flag = ZAZ_military_parades_active }
+			multiply_variable = { ZAZ_sob_mult = 1.15 }
 		}
 }
 
@@ -4027,5 +4036,109 @@ ZAZ_nov_check_pacified = {
 		remove_ideas = ZAZ_novorossiya
 		add_stability = 0.05
 		add_war_support = 0.05
+	}
+}
+
+# Our Agents Permeate the Earth: found or level the Gaze Service, deepen every existing web.
+ZAZ_tec_permeate = {
+	if = {
+		limit = { NOT = { has_country_flag = ZAZ_inst_gaze_active } }
+		set_country_flag = ZAZ_inst_gaze_active
+		set_variable = { ZAZ_inst_gaze_level = 1 }
+		set_variable = { ZAZ_inst_gaze_exp = 0 }
+		add_to_variable = { ZAZ_institutions_established = 1 }
+		country_event = { id = institutions_event.2 }
+	}
+	else_if = {
+		limit = { check_variable = { ZAZ_inst_gaze_level < 5 } }
+		add_to_variable = { ZAZ_inst_gaze_level = 1 }
+	}
+	if = {
+		limit = { country_exists = OVO OVO = { check_variable = { ZAZ_spy_depth > 0 } } }
+		OVO = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = KBK KBK = { check_variable = { ZAZ_spy_depth > 0 } } }
+		KBK = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = KAL KAL = { check_variable = { ZAZ_spy_depth > 0 } } }
+		KAL = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = DON DON = { check_variable = { ZAZ_spy_depth > 0 } } }
+		DON = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = KOM KOM = { check_variable = { ZAZ_spy_depth > 0 } } }
+		KOM = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = YAM YAM = { check_variable = { ZAZ_spy_depth > 0 } } }
+		YAM = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = KHA KHA = { check_variable = { ZAZ_spy_depth > 0 } } }
+		KHA = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = LAT LAT = { check_variable = { ZAZ_spy_depth > 0 } } }
+		LAT = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = EST EST = { check_variable = { ZAZ_spy_depth > 0 } } }
+		EST = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = CIN CIN = { check_variable = { ZAZ_spy_depth > 0 } } }
+		CIN = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = TAY TAY = { check_variable = { ZAZ_spy_depth > 0 } } }
+		TAY = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = YAK YAK = { check_variable = { ZAZ_spy_depth > 0 } } }
+		YAK = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = FER FER = { check_variable = { ZAZ_spy_depth > 0 } } }
+		FER = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	if = {
+		limit = { country_exists = TAT TAT = { check_variable = { ZAZ_spy_depth > 0 } } }
+		TAT = { add_to_variable = { ZAZ_spy_depth = 1 } clamp_variable = { var = ZAZ_spy_depth min = 0 max = 5 } }
+	}
+	ZAZ_inst_update = yes
+	force_update_dynamic_modifier = yes
+}
+
+# Blood-State finale, sobornist_event.6: absorb the Don-Kuban and Yellow Ukraine, bind Grey and Green Ukraine as Klyns.
+ZAZ_sob_blood_state_finale = {
+	if = {
+		limit = { country_exists = DON }
+		annex_country = { target = DON transfer_troops = yes }
+	}
+	if = {
+		limit = { country_exists = KAL }
+		annex_country = { target = KAL transfer_troops = yes }
+	}
+	set_cosmetic_tag = ZAZ_UUPC
+	every_owned_state = { add_core_of = ZAZ }
+	if = {
+		limit = { country_exists = YAM }
+		if = {
+			limit = { NOT = { YAM = { is_subject_of = ZAZ } } }
+			puppet = YAM
+		}
+		set_autonomy = { target = YAM autonomous_state = autonomy_klyn }
+	}
+	if = {
+		limit = { country_exists = FER }
+		if = {
+			limit = { NOT = { FER = { is_subject_of = ZAZ } } }
+			puppet = FER
+		}
+		set_autonomy = { target = FER autonomous_state = autonomy_klyn }
 	}
 }

@@ -12,6 +12,14 @@ on_actions = {
 					ZAZ_hollow_game_start = yes
 				}
 			}
+			# opening event for whoever plays Zazu
+			if = {
+				limit = {
+					country_exists = ZAZ
+					ZAZ = { is_ai = no }
+				}
+				ZAZ = { country_event = zazu_event.606 }
+			}
 
 		}
 	}
@@ -173,13 +181,21 @@ on_actions = {
 
 	on_weekly_ZAZ = {
 		effect = {
-			# states hit by Expand UIA Activity / Expand Belarusian Resistance stay demilitarized
-			every_state = {
+			# states hit by Expand UIA Activity / Expand Belarusian Resistance stay demilitarized,
+			# only during the Ukrainian enclave period before Zazukraine
+			if = {
 				limit = {
-					has_state_flag = ZAZ_keep_demilitarized
-					NOT = { is_demilitarized_zone = yes }
+					has_completed_focus = ZAZ_revolution_of_dignity
+					192 = { is_owned_by = SOV }
+					NOT = { has_cosmetic_tag = ZAZ_GREATUKRAINE }
 				}
-				set_demilitarized_zone = yes
+				every_state = {
+					limit = {
+						has_state_flag = ZAZ_keep_demilitarized
+						NOT = { is_demilitarized_zone = yes }
+					}
+					set_demilitarized_zone = yes
+				}
 			}
 			if = {
 				limit = {
@@ -240,6 +256,12 @@ on_actions = {
 
 	on_monthly_ZAZ = {
 		effect = {
+			# Rolling Stones Don't Collect Moss: -1 Maelstrom Potency each month
+			if = {
+				limit = { has_idea = ZAZ_rolling_stones_idea }
+				add_to_variable = { ZAZ_maelstrom_potency = -1 }
+				ZAZ_maestro_recompute = yes
+			}
 			# --- Sobornist Revolution: monthly trend, Lunacy Potency, Virulence drift ---
 			if = {
 				limit = {
@@ -272,7 +294,15 @@ on_actions = {
 	on_state_control_changed = {
 		effect = {
 			if = {
-				limit = { FROM.FROM = { has_state_flag = ZAZ_keep_demilitarized } }
+				limit = {
+					FROM.FROM = { has_state_flag = ZAZ_keep_demilitarized }
+					country_exists = ZAZ
+					ZAZ = {
+						has_completed_focus = ZAZ_revolution_of_dignity
+						NOT = { has_cosmetic_tag = ZAZ_GREATUKRAINE }
+					}
+					192 = { is_owned_by = SOV }
+				}
 				FROM.FROM = { set_demilitarized_zone = yes }
 			}
 			if = {
