@@ -6772,7 +6772,100 @@ YAK_armory_haul = {
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
 			modifier = {
-				fascism_drift = 0.05
+				fascism_drift = 0.08
+				stability_factor = 0.03
+				political_power_factor = 0.05
+			}
+		}
+
+	YAK_eurasian_awakening2 = {
+			picture = generic_production_bonus 
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.1
+				stability_factor = 0.05
+				political_power_factor = 0.1
+				war_support_factor = 0.05
+			}
+		}
+
+
+	# The Long Front: momentum bonuses, added and removed by ZAZ_long_front_bop ranges
+	YAK_front_momentum_mid = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ZAZ
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+
+	YAK_front_momentum_far = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ZAZ
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+		}
+
+	ZAZ_front_momentum_mid = {
+			picture = ETH_the_common_soldier
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = YAK
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+
+	ZAZ_front_momentum_far = {
+			picture = ETH_the_common_soldier
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = YAK
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+		}
+
+	# The Third Empire
+	YAK_bloody_rage = {
+			picture = generic_production_bonus 
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ZAZ
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = KAL
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = DON
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = YAM
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
 			}
 		}
 		

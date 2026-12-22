@@ -1,6 +1,10 @@
 # ZAZUKRAINE: GENERAL
 
 ZAZ_zazukraine_initiate = {
+
+		ZAZ = {
+			create_faction = "Zazoonian Realm"
+		}
 			every_state = {
 				limit = { has_state_flag = ZAZ_keep_demilitarized }
 				clr_state_flag = ZAZ_keep_demilitarized
@@ -452,11 +456,11 @@ ZAZ_zazukraine_initiate = {
 			}
 			if = {
 				limit = {
-					ZAZ = { owns_state = 202 }
+					ZAZ = { owns_state = 1070 }
 				}
 				ZAZ = {
 					set_capital = {
-						state = 202
+						state = 1070
 						remember_old_capital = no
 					}
 				}
@@ -2229,6 +2233,8 @@ ZAZ_lob_resolve_work = {
 }
 
 ZAZ_lob_breach_cost = {
+	# Post Mortem counter
+	add_to_variable = { ZAZ_pm_breaches = 1 }
 	set_temp_variable = { staff_loss = abn_tier }
 	multiply_temp_variable = { staff_loss = 5 }
 	if = { limit = { has_country_flag = ZAZ_lob_wing_training } multiply_temp_variable = { staff_loss = 0.5 } }
@@ -2749,6 +2755,18 @@ ZAZ_lob_debug_max_all = {
 # TECHNOCRAT ZAZUKRAINE: INSTITUTIONS
 
 ZAZ_inst_roll_d20 = {
+	ZAZ_inst_roll_d20_inner = yes
+	# Post Mortem counter: generic missions set op_succ before rolling
+	if = {
+		limit = {
+			check_variable = { op_succ > 0 }
+			NOT = { check_variable = { ZAZ_inst_roll < op_succ } }
+		}
+		add_to_variable = { ZAZ_pm_inst_fails = 1 }
+	}
+}
+
+ZAZ_inst_roll_d20_inner = {
 	random_list = {
 		1 = { set_variable = { ZAZ_inst_roll = 0 } }
 		1 = { set_variable = { ZAZ_inst_roll = 5 } }
@@ -3094,7 +3112,7 @@ ZAZ_canon_hit = {
 		ROOT = { ZAZ_canon_give_xp = yes }
 	}
 	else = {
-		ROOT = { set_variable = { ZAZ_canon_last_result = 2 } }
+		ROOT = { set_variable = { ZAZ_canon_last_result = 2 } add_to_variable = { ZAZ_pm_inst_fails = 1 } }
 		set_temp_variable = { cexp = canon_exp }
 		if = { limit = { tag = YAK } multiply_temp_variable = { cexp = 2 } }
 		if = { limit = { tag = DON check_variable = { canon_don = 3 } } add_to_temp_variable = { cexp = 5 } }
@@ -3425,6 +3443,7 @@ ZAZ_proc_run_op = {
 	else = {
 		add_to_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_proc_op_salvage_tt }
 		add_stability = -0.02
+		add_to_variable = { ZAZ_pm_proc_fails = 1 }
 		country_event = { id = portalna_event.7 }
 	}
 }
@@ -3448,6 +3467,7 @@ ZAZ_epac_try = {
 	else = {
 		add_to_variable = { ZAZ_epac_chance = 10 }
 		clamp_variable = { var = ZAZ_epac_chance min = 10 max = 100 }
+		add_to_variable = { ZAZ_pm_epac_fails = 1 }
 		country_event = { id = portalna_event.8 }
 	}
 }
@@ -3644,57 +3664,57 @@ ZAZ_front_set_last = {
 ZAZ_front_shift_zazu_highest_full = {
 	add_to_variable = { var = global.ZAZ_front_momentum value = 0.15 tooltip = ZAZ_front_momentum_tt }
 	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
-	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.15 tooltip_side = ZAZ_front_side_zazu } }
-	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.15 tooltip_side = ZAZ_front_side_zazu } }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.075 tooltip_side = ZAZ_front_side_zazu } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.075 tooltip_side = ZAZ_front_side_zazu } }
 }
 
 ZAZ_front_shift_zazu_highest_small = {
 	add_to_variable = { var = global.ZAZ_front_momentum value = 0.06 tooltip = ZAZ_front_momentum_tt }
 	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
-	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.06 tooltip_side = ZAZ_front_side_zazu } }
-	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.06 tooltip_side = ZAZ_front_side_zazu } }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.03 tooltip_side = ZAZ_front_side_zazu } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.03 tooltip_side = ZAZ_front_side_zazu } }
 }
 
 ZAZ_front_shift_zazu_high_full = {
 	add_to_variable = { var = global.ZAZ_front_momentum value = 0.08 tooltip = ZAZ_front_momentum_tt }
 	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
-	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.08 tooltip_side = ZAZ_front_side_zazu } }
-	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.08 tooltip_side = ZAZ_front_side_zazu } }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.04 tooltip_side = ZAZ_front_side_zazu } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.04 tooltip_side = ZAZ_front_side_zazu } }
 }
 
 ZAZ_front_shift_zazu_high_small = {
 	add_to_variable = { var = global.ZAZ_front_momentum value = 0.03 tooltip = ZAZ_front_momentum_tt }
 	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
-	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.03 tooltip_side = ZAZ_front_side_zazu } }
-	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.03 tooltip_side = ZAZ_front_side_zazu } }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.015 tooltip_side = ZAZ_front_side_zazu } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = 0.015 tooltip_side = ZAZ_front_side_zazu } }
 }
 
 ZAZ_front_shift_jasper_highest_full = {
 	add_to_variable = { var = global.ZAZ_front_momentum value = -0.15 tooltip = ZAZ_front_momentum_tt }
 	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
-	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.15 tooltip_side = ZAZ_front_side_jasper } }
-	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.15 tooltip_side = ZAZ_front_side_jasper } }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.075 tooltip_side = ZAZ_front_side_jasper } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.075 tooltip_side = ZAZ_front_side_jasper } }
 }
 
 ZAZ_front_shift_jasper_highest_small = {
 	add_to_variable = { var = global.ZAZ_front_momentum value = -0.06 tooltip = ZAZ_front_momentum_tt }
 	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
-	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.06 tooltip_side = ZAZ_front_side_jasper } }
-	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.06 tooltip_side = ZAZ_front_side_jasper } }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.03 tooltip_side = ZAZ_front_side_jasper } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.03 tooltip_side = ZAZ_front_side_jasper } }
 }
 
 ZAZ_front_shift_jasper_high_full = {
 	add_to_variable = { var = global.ZAZ_front_momentum value = -0.08 tooltip = ZAZ_front_momentum_tt }
 	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
-	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.08 tooltip_side = ZAZ_front_side_jasper } }
-	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.08 tooltip_side = ZAZ_front_side_jasper } }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.04 tooltip_side = ZAZ_front_side_jasper } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.04 tooltip_side = ZAZ_front_side_jasper } }
 }
 
 ZAZ_front_shift_jasper_high_small = {
 	add_to_variable = { var = global.ZAZ_front_momentum value = -0.03 tooltip = ZAZ_front_momentum_tt }
 	clamp_variable = { var = global.ZAZ_front_momentum min = -1 max = 1 }
-	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.03 tooltip_side = ZAZ_front_side_jasper } }
-	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.03 tooltip_side = ZAZ_front_side_jasper } }
+	ZAZ = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.015 tooltip_side = ZAZ_front_side_jasper } }
+	YAK = { add_power_balance_value = { id = ZAZ_long_front_bop value = -0.015 tooltip_side = ZAZ_front_side_jasper } }
 }
 
 # War over
@@ -3705,6 +3725,21 @@ ZAZ_long_front_end = {
 		if = {
 			limit = { country_exists = YAK }
 			YAK = { remove_ideas = YAK_westward_push }
+		}
+		# momentum bonuses end with the war
+		every_country = {
+			limit = {
+				OR = {
+					has_idea = YAK_front_momentum_mid
+					has_idea = YAK_front_momentum_far
+					has_idea = ZAZ_front_momentum_mid
+					has_idea = ZAZ_front_momentum_far
+				}
+			}
+			if = { limit = { has_idea = YAK_front_momentum_mid } remove_ideas = YAK_front_momentum_mid }
+			if = { limit = { has_idea = YAK_front_momentum_far } remove_ideas = YAK_front_momentum_far }
+			if = { limit = { has_idea = ZAZ_front_momentum_mid } remove_ideas = ZAZ_front_momentum_mid }
+			if = { limit = { has_idea = ZAZ_front_momentum_far } remove_ideas = ZAZ_front_momentum_far }
 		}
 		if = {
 			limit = {
@@ -4471,10 +4506,60 @@ ZAZ_tec_post_mortem = {
 	if = { limit = { check_variable = { pm_exp > 30 } } set_temp_variable = { pm_exp = 30 } }
 	add_to_variable = { ZAZ_inst_gaze_exp = pm_exp }
 	set_variable = { ZAZ_laev_autopsy = 3 }
-	add_to_variable = { ZAZ_qliphoth = -10 }
+	# the four audits, using the values ZAZ_tec_post_mortem_tally worked out
+	ZAZ_tec_post_mortem_tally = yes
+	set_temp_variable = { pm_q = ZAZ_pm_q }
+	multiply_temp_variable = { pm_q = -1 }
+	add_to_variable = { ZAZ_qliphoth = pm_q }
 	clamp_variable = { var = ZAZ_qliphoth min = 0 max = 100 }
-	add_to_variable = { ZAZ_enk = 40 }
+	if = {
+		limit = { has_country_flag = ZAZ_inst_mss_active }
+		add_to_variable = { ZAZ_inst_mss_exp = ZAZ_pm_xp }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_sixeyes_active }
+		add_to_variable = { ZAZ_inst_sixeyes_exp = ZAZ_pm_xp }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_mid_active }
+		add_to_variable = { ZAZ_inst_mid_exp = ZAZ_pm_xp }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_gaze_active }
+		add_to_variable = { ZAZ_inst_gaze_exp = ZAZ_pm_xp }
+	}
+	if = {
+		limit = { has_country_flag = ZAZ_inst_laev_active }
+		add_to_variable = { ZAZ_inst_laev_exp = ZAZ_pm_xp }
+	}
+	add_to_variable = { ZAZ_enk = ZAZ_pm_enk }
+	add_to_variable = { ZAZ_procuration = ZAZ_pm_proc }
+	add_to_variable = { ZAZ_procuration_weekly = ZAZ_pm_weekly }
 	ZAZ_inst_update = yes
+}
+
+# Post Mortem: turns the failure counters into capped rewards, stored for the event tooltip.
+ZAZ_tec_post_mortem_tally = {
+	# -3 Qliphoth per breach, max 15
+	set_variable = { ZAZ_pm_q = ZAZ_pm_breaches }
+	multiply_variable = { ZAZ_pm_q = 3 }
+	clamp_variable = { var = ZAZ_pm_q min = 0 max = 15 }
+	# 5 Experience per failed mission, max 50
+	set_variable = { ZAZ_pm_xp = ZAZ_pm_inst_fails }
+	multiply_variable = { ZAZ_pm_xp = 5 }
+	clamp_variable = { var = ZAZ_pm_xp min = 0 max = 50 }
+	# 5 Enkephalin (max 30) and 3 Procuration (max 12) per failed experiment
+	set_variable = { ZAZ_pm_enk = ZAZ_pm_epac_fails }
+	multiply_variable = { ZAZ_pm_enk = 5 }
+	clamp_variable = { var = ZAZ_pm_enk min = 0 max = 30 }
+	set_variable = { ZAZ_pm_proc = ZAZ_pm_epac_fails }
+	multiply_variable = { ZAZ_pm_proc = 3 }
+	clamp_variable = { var = ZAZ_pm_proc min = 0 max = 12 }
+	# +1 weekly Procuration per two failed operations, max 3
+	set_variable = { ZAZ_pm_weekly = 0 }
+	if = { limit = { check_variable = { ZAZ_pm_proc_fails > 5 } } set_variable = { ZAZ_pm_weekly = 3 } }
+	else_if = { limit = { check_variable = { ZAZ_pm_proc_fails > 3 } } set_variable = { ZAZ_pm_weekly = 2 } }
+	else_if = { limit = { check_variable = { ZAZ_pm_proc_fails > 1 } } set_variable = { ZAZ_pm_weekly = 1 } }
 }
 
 # Laevateinn operations: Post Mortem charges add +15 to the roll. Temp in/out: op_succ

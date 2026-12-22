@@ -4604,6 +4604,7 @@ ZAZ_portalna_category = {
 				else = {
 					add_to_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_proc_op_salvage_tt }
 					add_stability = -0.02
+					add_to_variable = { ZAZ_pm_proc_fails = 1 }
 					country_event = { id = portalna_event.7 }
 				}
 			}
@@ -4639,6 +4640,7 @@ ZAZ_portalna_category = {
 				else = {
 					add_to_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_proc_op_salvage_tt }
 					add_stability = -0.02
+					add_to_variable = { ZAZ_pm_proc_fails = 1 }
 					country_event = { id = portalna_event.7 }
 				}
 			}
@@ -4674,6 +4676,7 @@ ZAZ_portalna_category = {
 				else = {
 					add_to_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_proc_op_salvage_tt }
 					add_stability = -0.02
+					add_to_variable = { ZAZ_pm_proc_fails = 1 }
 					country_event = { id = portalna_event.7 }
 				}
 			}
@@ -4709,6 +4712,7 @@ ZAZ_portalna_category = {
 				else = {
 					add_to_variable = { var = ZAZ_procuration value = 5 tooltip = ZAZ_proc_op_salvage_tt }
 					add_stability = -0.02
+					add_to_variable = { ZAZ_pm_proc_fails = 1 }
 					country_event = { id = portalna_event.7 }
 				}
 			}

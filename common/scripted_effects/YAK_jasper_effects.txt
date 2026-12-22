@@ -618,3 +618,15 @@ YAK_create_maple = {
 		}
 	}
 }
+
+# Million Voices / Solarist Order: Eurasian Awakening moves up one form.
+YAK_upgrade_awakening = {
+	if = {
+		limit = { has_idea = YAK_eurasian_awakening }
+		swap_ideas = { remove_idea = YAK_eurasian_awakening add_idea = YAK_eurasian_awakening1 }
+	}
+	else_if = {
+		limit = { has_idea = YAK_eurasian_awakening1 }
+		swap_ideas = { remove_idea = YAK_eurasian_awakening1 add_idea = YAK_eurasian_awakening2 }
+	}
+}
