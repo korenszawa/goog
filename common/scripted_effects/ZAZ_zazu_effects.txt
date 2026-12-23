@@ -104,6 +104,8 @@ ZAZ_jasper_exile = {
 			remove_unit_leader_role = { character = ZAZ_lily }
 		}
 	}
+	if = {
+		limit = { country_exists = YAK }
 	YAK = {
 		set_popularities = {
 			democratic = 1
@@ -122,21 +124,26 @@ ZAZ_jasper_exile = {
 			limit = { NOT = { has_character = YAK_jasper } }
 			recruit_character = YAK_jasper
 		}
-		add_country_leader_role = {
-			character = YAK_jasper
-			promote_leader = yes
-			country_leader = {
-				expire = "1965.1.1"
-				ideology = supremacism
-				traits = {
-					indomitable_perseverance
-					great_survivor
-					empire_builder
+		# only once he is really there: tooltips run this before the recruit happens, and promoting a missing character crashes
+		if = {
+			limit = { has_character = YAK_jasper }
+			add_country_leader_role = {
+				character = YAK_jasper
+				promote_leader = yes
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = supremacism
+					traits = {
+						indomitable_perseverance
+						great_survivor
+						empire_builder
+					}
 				}
 			}
 		}
 		load_focus_tree = jasper_focus
 		recruit_character = YAK_lily
 		recruit_character = YAK_soggy
+	}
 	}
 }

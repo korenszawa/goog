@@ -3245,7 +3245,7 @@ ZAZ_counter_communist_category = {
             }
         }
 
-        ai_will_do = { factor = 1 }
+        ai_will_do = { factor = 2 }
     }
 
     # ── 2. SURVEILLANCE OF THE LABOR FEDERATION ──────────────────────────
@@ -3315,7 +3315,7 @@ ZAZ_counter_communist_category = {
 		}
         
 
-        ai_will_do = { factor = 1 }
+        ai_will_do = { factor = 2 }
     }
 
     # ── 3. NIGHT RAID ON THE PRINTING HOUSE ──────────────────────────────
@@ -3432,7 +3432,7 @@ ZAZ_counter_communist_category = {
 			}
         
 
-        ai_will_do = { factor = 1 }
+        ai_will_do = { factor = 2 }
     }
 
     # ── 4. INTERROGATE A SUSPECTED CELL LEADER ───────────────────────────
@@ -3502,7 +3502,7 @@ ZAZ_counter_communist_category = {
 			}
         
 
-        ai_will_do = { factor = 1 }
+        ai_will_do = { factor = 2 }
     }
 
     # ── 5. CRACK DOWN ON THE COMMUNIST YOUTH LEAGUE ──────────────────────
@@ -3600,7 +3600,7 @@ ZAZ_counter_communist_category = {
 			}
         
 
-        ai_will_do = { factor = 1 }
+        ai_will_do = { factor = 2 }
     }
 
     ZAZ_investigate_foreign_funding = {
@@ -3683,7 +3683,7 @@ ZAZ_counter_communist_category = {
 			}
         
 
-        ai_will_do = { factor = 1 }
+        ai_will_do = { factor = 2 }
     }
 
     # ── 7. STAGE A SHOW TRIAL ─────────────────────────────────────────────
@@ -3765,7 +3765,7 @@ ZAZ_counter_communist_category = {
 					}
 				}
 			}
-			 ai_will_do = { factor = 1 }
+			 ai_will_do = { factor = 2 }
         }
     
     ZAZ_find_their_leaders1 = {
@@ -3803,7 +3803,7 @@ ZAZ_counter_communist_category = {
 			remove_effect = {
 				country_event = zazu_event.222
 			}
-			ai_will_do = { factor = 1 }
+			ai_will_do = { factor = 6 }
 	}
 
 }
@@ -4387,7 +4387,7 @@ ZAZ_zazu_defense_force = {
 	               category = cat_superior_firepower
                 }
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = { factor = 3 }
 	}
 	ZAZ_gooberreform_2 = {
 	
@@ -4424,7 +4424,7 @@ ZAZ_zazu_defense_force = {
 				category = artillery
 			}
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = { factor = 3 }
 	}
 	ZAZ_gooberreform_3 = {
 	
@@ -4462,7 +4462,7 @@ ZAZ_zazu_defense_force = {
 			}
 			custom_effect_tooltip = armyunlock_focus_tooltip
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = { factor = 3 }
 	}
 	ZAZ_jasperreform_1 = {
 	
@@ -4496,7 +4496,7 @@ ZAZ_zazu_defense_force = {
 	               category = cat_mass_assault
                 }
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = { factor = 3 }
 	}
 	ZAZ_jasperreform_2 = {
 	
@@ -4528,7 +4528,7 @@ ZAZ_zazu_defense_force = {
 				add_idea = zero_army4
 				}
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = { factor = 3 }
 	}
 	ZAZ_jasperreform_3 = {
 	
@@ -4565,7 +4565,7 @@ ZAZ_zazu_defense_force = {
 				category = infantry_weapons
 			}
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = { factor = 3 }
 	}
 	ZAZ_georgereform_1 = {
 	
@@ -4599,7 +4599,7 @@ ZAZ_zazu_defense_force = {
 	               category = cat_mobile_warfare
                 }
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = { factor = 3 }
 	}
 	ZAZ_georgereform_2 = {
 	
@@ -4636,7 +4636,7 @@ ZAZ_zazu_defense_force = {
 				category = armor
 			}
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = { factor = 3 }
 	}
 	ZAZ_georgereform_3 = {
 	
@@ -4671,6 +4671,7 @@ division_template = {
     regiments = {
         light_armor = { x = 0 y = 0 }
         light_armor = { x = 0 y = 1 }
+        light_armor = { x = 0 y = 2 }
         light_armor = { x = 1 y = 0 }
         light_armor = { x = 1 y = 1 }
     }
@@ -4705,7 +4706,7 @@ division_template = {
 				category = cat_mechanized_equipment
 			}
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = { factor = 3 }
 	}
 }
 

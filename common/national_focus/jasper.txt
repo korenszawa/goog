@@ -5,7 +5,7 @@ focus_tree = {
 		factor = 0
 		
 		modifier = {
-			add = 5
+			add = 10
 			tag = YAK
 		}
 	}
@@ -1243,12 +1243,14 @@ ai_will_do = { factor = 1 }
 			}
 			hidden_effect = {
 				add_ideas = a_certain_zazu		
-				ZAZ = {
+				YAK = {
 					create_faction = "Jasperian League"
 				}
+			}
 		}
 ai_will_do = { factor = 1 }
 	}
+
 	focus = {
 		id = YAK_rail_border
 		icon = GFX_focus_SOV_south_manchuria_railway

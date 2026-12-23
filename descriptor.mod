@@ -5,7 +5,7 @@ tags={
 	"National Focuses"
 	"Gameplay"
 }
-name="Hearts of Zazu 2.0"
+name="The Zazu Mod"
 supported_version="1.17.*"
 remote_file_id="3699459408"
 replace_path="history/states"

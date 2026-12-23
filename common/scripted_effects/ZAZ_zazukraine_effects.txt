@@ -41,6 +41,7 @@ ZAZ_zazukraine_initiate = {
 				transfer_state = 200
 				transfer_state = 196
 				remove_ideas = ZAZ_thunderyouth
+				remove_ideas = eastern_troubles
 				remove_ideas = goober_reform_plan
 				remove_ideas = goober_reform_plan2
 				remove_ideas = goober_reform_plan3
@@ -137,8 +138,6 @@ ZAZ_zazukraine_initiate = {
 				transfer_state = 564
 				white_peace = SOV
 			}
-			ZAZ = {
-			}
 			766 = {
 				remove_core_of = UKR
 			}
@@ -174,6 +173,67 @@ ZAZ_zazukraine_initiate = {
 			release = AZR
 			release = FIN
 			release = ROM
+			# if any of these already existed, release may leave cores behind with the Soviets
+			if = {
+				limit = { country_exists = ARM }
+				every_state = {
+					limit = {
+						is_core_of = ARM
+						is_owned_by = SOV
+					}
+					ARM = { transfer_state = PREV }
+				}
+			}
+			if = {
+				limit = { country_exists = BSK }
+				every_state = {
+					limit = {
+						is_core_of = BSK
+						is_owned_by = SOV
+					}
+					BSK = { transfer_state = PREV }
+				}
+			}
+			if = {
+				limit = { country_exists = CHU }
+				every_state = {
+					limit = {
+						is_core_of = CHU
+						is_owned_by = SOV
+					}
+					CHU = { transfer_state = PREV }
+				}
+			}
+			if = {
+				limit = { country_exists = UDM }
+				every_state = {
+					limit = {
+						is_core_of = UDM
+						is_owned_by = SOV
+					}
+					UDM = { transfer_state = PREV }
+				}
+			}
+			if = {
+				limit = { country_exists = GEO }
+				every_state = {
+					limit = {
+						is_core_of = GEO
+						is_owned_by = SOV
+					}
+					GEO = { transfer_state = PREV }
+				}
+			}
+			if = {
+				limit = { country_exists = AZR }
+				every_state = {
+					limit = {
+						is_core_of = AZR
+						is_owned_by = SOV
+					}
+					AZR = { transfer_state = PREV }
+				}
+			}
 			DAG = {
 				add_ideas = DAG_emirate
 				add_popularity = {
@@ -345,6 +405,12 @@ ZAZ_zazukraine_initiate = {
 			ZAZ = {
 				puppet = {
 					target = BYA
+					end_wars = yes
+				}
+			}
+			ZAZ = {
+				puppet = {
+					target = BLR
 					end_wars = yes
 				}
 			}
@@ -679,8 +745,15 @@ ZAZ_zazukraine_initiate = {
 					long_name = "Liberal Democratic Party of Muscovy"
 					name = LDPM
 				}
+				
+				##coming in a future update##
+				#every_owned_state = {
+					#add_resistance = 30
+				#}
+				
+				
 				every_owned_state = {
-					add_resistance = 30
+					add_core_of = KBK
 				}
 				219 = {
 					add_core_of = KBK

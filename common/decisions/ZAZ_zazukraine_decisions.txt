@@ -1075,6 +1075,7 @@ ZAZ_enkephalin_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = ZAZ_lob_build_training_tt
+			ZAZ_tec_heighten_contempt = yes
 			hidden_effect = {
 				subtract_from_variable = { var = ZAZ_enk value = 120 tooltip = ZAZ_lob_enk_spend_tt }
 				ZAZ_lob_open_training = yes

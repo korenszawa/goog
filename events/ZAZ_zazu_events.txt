@@ -66,6 +66,10 @@ country_event = {
 				ideology = fascism
 				popularity = 0.05
 			}
+			ai_chance = {
+				base = 11
+
+			}
 		}
 }
 
@@ -120,6 +124,10 @@ country_event = {
 		add_popularity = {
 				ideology = neutrality
 				popularity = 0.10
+			}
+			ai_chance = {
+				base = 11
+
 			}
 		}
 }
@@ -202,6 +210,10 @@ country_event = {
 			}
 			add_stability = -0.05
 			add_manpower = -1592
+			ai_chance = {
+				base = 11
+
+			}
 		}
 }
 
@@ -1266,19 +1278,23 @@ country_event = {
 					id = zazu_event.26
 					days = 30
 				}
-		set_nationality = {
-			target_country = YAK
-			character = ZAZ_brucer
-		}
-		set_nationality = {
-			target_country = YAK
-			character = ZAZ_lily
-		}
-		set_nationality = {
-			target_country = YAK
-			character = ZAZ_soggy
+				# moving characters to a country that doesn't exist can crash
+				if = {
+					limit = { country_exists = YAK }
+					set_nationality = {
+						target_country = YAK
+						character = ZAZ_brucer
+					}
+					set_nationality = {
+						target_country = YAK
+						character = ZAZ_lily
+					}
+					set_nationality = {
+						target_country = YAK
+						character = ZAZ_soggy
+					}
+				}
 			}
-		}
 	}
 }
 
@@ -1298,6 +1314,8 @@ country_event = {
 	}
 	option = {
 		name = "You three will be exiled to Yakutia for the rest of your days. (Play as Yakutia)"
+		# switching to a country that doesn't exist crashes the game
+		trigger = { country_exists = YAK }
 		hidden_effect = {
 			ZAZ_jasper_exile = yes
 		}
@@ -1519,6 +1537,7 @@ country_event = {
 	option = {
 		name = "Our greatest victory!"
 		remove_dynamic_modifier = { modifier = ZAZ_political_dissent_modifier }
+		set_country_flag = ZAZ_its_over_1_tt
 		add_popularity = {
 			ideology = communism
 			popularity = -0.1

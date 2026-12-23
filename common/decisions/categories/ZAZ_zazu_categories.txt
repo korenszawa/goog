@@ -48,7 +48,7 @@ ZAZ_counter_communist_category = {
          has_completed_focus = ZAZ_destroy_leftist_influence
 		 has_government = fascism
 	NOT = {
-		 has_country_flag = ZAZ_commie_manhunt
+		 has_country_flag = ZAZ_its_over_1_tt
 		}
         NOT = {
 			has_country_flag = ZAZ_zazukraine_formed
@@ -59,27 +59,11 @@ ZAZ_counter_communist_category = {
     available = {
         has_government = fascism
 	NOT = {
-		 has_country_flag = ZAZ_commie_manhunt
+		 has_country_flag = ZAZ_its_over_1_tt
 		}
     }
 }
 
-ZAZ_communist_manhunt_category = {
-    icon = GFX_decision_cat_generic_secret_police
-    priority = 7
-
-    allowed = { tag = ZAZ }
-
-    visible = {
-           has_country_flag = ZAZ_commie_manhunt
-    }
-    available = {
-           has_country_flag = ZAZ_commie_manhunt
-        NOT = {
-			has_country_flag = ZAZ_zazukraine_formed
-		}
-    }
-}
 
 ZAZ_economic_indicators = {
     icon = generic_economic_development
