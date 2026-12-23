@@ -2322,51 +2322,6 @@ ai_will_do = {
 	}		
 		
 		focus = {
-		id = ZAZ_new_military_academy
-		icon = GFX_focus_generic_military_academy
-		x = 0
-		y = 2
-		relative_position_id = ZAZ_improve_logistics
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_improve_logistics }		
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-		available = {
-			has_completed_focus = ZAZ_the_new_army	
-		}		
-		bypass = {
-		}
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-		completion_reward = {			
-			add_war_support = 0.01		
-			add_to_variable = {ZAZ_army_org_factor = 0.05}
-			custom_effect_tooltip = ZAZ_modify_ZAZ_new_military_academy_tt
-		}
-ai_will_do = {			
-		}
-	}		
-		focus = {
 		id = ZAZ_improve_logistics
 		icon = GFX_focus_FIN_motti_tactics
 		x = -2
@@ -2428,6 +2383,123 @@ ai_will_do = {
 		}
 	}		
 		focus = {
+		id = ZAZ_new_military_academy
+		icon = GFX_focus_generic_military_academy
+		x = 0
+		y = 2
+		relative_position_id = ZAZ_improve_logistics
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_improve_logistics }		
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+ 
+				factor = 0
+			}
+		}
+
+
+
+
+		available = {
+			has_completed_focus = ZAZ_the_new_army	
+		}		
+		bypass = {
+		}
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+
+		completion_reward = {			
+			add_war_support = 0.01		
+			add_to_variable = {ZAZ_army_org_factor = 0.05}
+			custom_effect_tooltip = ZAZ_modify_ZAZ_new_military_academy_tt
+		}
+ai_will_do = {			
+		}
+	}		
+		focus = {
+		id = ZAZ_winter_warfare
+		icon = GFX_focus_generic_winter_warfare
+		x = -1
+		y = 1
+		relative_position_id = ZAZ_improve_logistics
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_improve_logistics }				
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+ 
+				factor = 0
+			}
+		}
+
+
+
+
+
+
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+
+
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+
+
+
+
+		completion_reward = {			
+			add_to_variable = {ZAZ_attrition = -0.02}
+			add_to_variable = {ZAZ_winter_attrition_factor = -0.10}
+			add_to_variable = {ZAZ_unit_upkeep_attrition_factor	 = -0.04}
+			custom_effect_tooltip = FIN_winter_warfare_battalion_tt
+			custom_effect_tooltip = ZAZ_modify_ZAZ_winterwarfare_tt
+
+
+
+
+
+
+
+
+			hidden_effect = {
+				set_technology = {
+					winter_logistics_support_tech = 1
+					popup = no
+				}
+			}
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
 		id = ZAZ_expand_the_war_machines
 		icon = GFX_focus_generic_modernize_industry
 		x = -1
@@ -2482,6 +2554,7 @@ ai_will_do = {
 			custom_effect_tooltip = ZAZ_modify_ZAZ_war_machines_tt
 		}
 	}
+	
 	focus = {
 		id = ZAZ_efficient_supply_management
 		icon = GFX_focus_generic_supply_line
@@ -2544,8 +2617,7 @@ ai_will_do = {
 			}
 		ai_will_do = {			
 		}
-	}
-	
+	}				
 		focus = {
 		id = ZAZ_capture_and_retool
 		icon = GFX_focus_NORDIC_mon_materiel
@@ -2592,121 +2664,7 @@ ai_will_do = {
 		}
 ai_will_do = {			
 		}
-	}				
-		focus = {
-		id = ZAZ_for_zazu
-		icon = GFX_focus_ITA_corpo_volontari_della_liberta
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_we_shall_never_surrender
-		
-		cost = 5
-		prerequisite = { focus = ZAZ_we_shall_never_surrender }
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {
-						
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {		
-				add_ideas = zazu_motherland
-				}	
-ai_will_do = {			
-		}
 	}	
-		focus = {
-		id = ZAZ_purchase_artillery
-		icon = GFX_goal_generic_army_artillery2
-		x = -2
-		y = 1
-		relative_position_id = ZAZ_begin_the_reforms
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_begin_the_reforms }		
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {
-						
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {		
-				add_equipment_to_stockpile = {
-					type = artillery_equipment
-					amount = 1250
-					producer = ENG					
-					}
-				}		
-ai_will_do = {			
-		}
-	}
 		focus = {
 		id = ZAZ_fortify_riga
 		icon = GFX_focus_generic_home_defense
@@ -2769,6 +2727,244 @@ ai_will_do = {
 				
 ai_will_do = {			
 		}	
+	}
+		focus = {
+		id = ZAZ_advanced_tactics
+		icon = GFX_focus_generic_limited_social_mobilization
+		x = 1
+		y = 1
+		relative_position_id = ZAZ_fortify_riga
+		prerequisite = { focus = ZAZ_fortify_riga }
+		prerequisite = { focus = ZAZ_intelligence_advantage }			
+		
+		cost = 4			
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+ 
+				factor = 0
+			}
+		}
+
+
+
+
+
+
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+
+
+
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+
+
+
+
+		completion_reward = {			
+			add_to_variable = {ZAZ_land_night_attack = 0.1}		
+			add_to_variable = {ZAZ_sickness_chance = -0.07}		
+			add_to_variable = {ZAZ_wounded_chance_factor = -0.07}		
+			add_to_variable = {ZAZ_max_planning_factor = 0.08}		
+			add_to_variable = {ZAZ_experience_gain_army_unit_factor = 0.06}		
+			custom_effect_tooltip = ZAZ_modify_ZAZ_tactics_tt
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_we_shall_never_surrender
+		icon = GFX_focus_ARG_defense_and_democracy
+		x = 2
+		y = 1
+		relative_position_id = ZAZ_advanced_tactics
+		
+		cost = 10
+		prerequisite = { focus = ZAZ_terrain_training }			
+		prerequisite = { focus = ZAZ_advanced_tactics }			
+		prerequisite = { focus = ZAZ_ultimate_firepower }		
+		prerequisite = { focus = ZAZ_reorganize_airforce_structure }		
+		prerequisite = { focus = ZAZ_expand_pilot_schools }			
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+			}
+		}
+
+
+
+
+
+
+
+
+		available = {	
+			 has_war_with_major = yes
+		}		
+		bypass = {
+		}
+
+
+
+
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+
+
+
+
+		completion_reward = {			
+			add_to_variable = {ZAZ_army_org_factor = 0.01}
+			add_to_variable = {ZAZ_surrender_limit = 0.10}
+			add_to_variable = {ZAZ_army_attack_factor = 0.025}
+			add_to_variable = {ZAZ_army_defence_factor = 0.05}
+			add_to_variable = {ZAZ_max_dig_in_factor = 0.025}
+			add_to_variable = {ZAZ_land_night_attack = 0.025}
+			add_to_variable = {ZAZ_pocket_penalty = -0.05}
+			custom_effect_tooltip = ZAZ_modify_ZAZ_nosurrender_tt
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
+		id = ZAZ_for_zazu
+		icon = GFX_focus_ITA_corpo_volontari_della_liberta
+		x = 0
+		y = 1
+		relative_position_id = ZAZ_we_shall_never_surrender
+		
+		cost = 5
+		prerequisite = { focus = ZAZ_we_shall_never_surrender }
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+ 
+				factor = 0
+			}
+		}
+
+
+
+
+
+
+
+
+		available = {
+						
+		}		
+		bypass = {
+		}
+
+
+
+
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+
+
+
+
+		completion_reward = {		
+				add_ideas = zazu_motherland
+				}	
+ai_will_do = {			
+		}
+	}
+		focus = {
+		id = ZAZ_purchase_artillery
+		icon = GFX_goal_generic_army_artillery2
+		x = -2
+		y = 1
+		relative_position_id = ZAZ_begin_the_reforms
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_begin_the_reforms }		
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+ 
+				factor = 0
+			}
+		}
+
+
+
+
+
+
+
+
+		available = {
+						
+		}		
+		bypass = {
+		}
+
+
+
+
+
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+
+
+
+
+		completion_reward = {		
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 1250
+					producer = ENG					
+					}
+				}		
+ai_will_do = {			
+		}
 	}
 		focus = {
 		id = ZAZ_full_steam_ahead
@@ -2934,135 +3130,6 @@ ai_will_do = {
 		}
 	}
 		focus = {
-		id = ZAZ_defensive_training
-		icon = GFX_goal_generic_defence
-		x = 1
-		y = 1
-		relative_position_id = ZAZ_river_crossing
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_river_crossing focus = ZAZ_efficient_supply_management}				
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {	
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {			
-			add_to_variable = {ZAZ_dig_in_speed_factor = 0.10}
-			add_to_variable = {ZAZ_max_dig_in_factor  = 0.10}
-			add_to_variable = {ZAZ_experience_loss_factor  = -0.075}
-			custom_effect_tooltip = ZAZ_modify_ZAZ_defensive_training_tt
-		}
-ai_will_do = {			
-		}			
-	}
-		focus = {
-		id = ZAZ_winter_warfare
-		icon = GFX_focus_generic_winter_warfare
-		x = -1
-		y = 1
-		relative_position_id = ZAZ_improve_logistics
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_improve_logistics }				
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
- 
-				factor = 0
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {	
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {			
-			add_to_variable = {ZAZ_attrition = -0.02}
-			add_to_variable = {ZAZ_winter_attrition_factor = -0.10}
-			add_to_variable = {ZAZ_unit_upkeep_attrition_factor	 = -0.04}
-			custom_effect_tooltip = FIN_winter_warfare_battalion_tt
-			custom_effect_tooltip = ZAZ_modify_ZAZ_winterwarfare_tt
-
-
-
-
-
-
-
-
-			hidden_effect = {
-				set_technology = {
-					winter_logistics_support_tech = 1
-					popup = no
-				}
-			}
-		}
-ai_will_do = {			
-		}			
-	}
-		focus = {
 		id = ZAZ_river_crossing
 		icon = GFX_focus_hol_prepare_the_inundation_lines
 		x = 1
@@ -3119,15 +3186,14 @@ ai_will_do = {
 		}			
 	}
 		focus = {
-		id = ZAZ_advanced_tactics
-		icon = GFX_focus_generic_limited_social_mobilization
+		id = ZAZ_defensive_training
+		icon = GFX_goal_generic_defence
 		x = 1
 		y = 1
-		relative_position_id = ZAZ_fortify_riga
-		prerequisite = { focus = ZAZ_fortify_riga }
-		prerequisite = { focus = ZAZ_intelligence_advantage }			
+		relative_position_id = ZAZ_river_crossing
 		
-		cost = 4			
+		cost = 4
+		prerequisite = { focus = ZAZ_river_crossing focus = ZAZ_efficient_supply_management}				
 		
 		ai_will_do = {
 			factor = 1
@@ -3168,12 +3234,10 @@ ai_will_do = {
 
 
 		completion_reward = {			
-			add_to_variable = {ZAZ_land_night_attack = 0.1}		
-			add_to_variable = {ZAZ_sickness_chance = -0.07}		
-			add_to_variable = {ZAZ_wounded_chance_factor = -0.07}		
-			add_to_variable = {ZAZ_max_planning_factor = 0.08}		
-			add_to_variable = {ZAZ_experience_gain_army_unit_factor = 0.06}		
-			custom_effect_tooltip = ZAZ_modify_ZAZ_tactics_tt
+			add_to_variable = {ZAZ_dig_in_speed_factor = 0.10}
+			add_to_variable = {ZAZ_max_dig_in_factor  = 0.10}
+			add_to_variable = {ZAZ_experience_loss_factor  = -0.075}
+			custom_effect_tooltip = ZAZ_modify_ZAZ_defensive_training_tt
 		}
 ai_will_do = {			
 		}			
@@ -3241,7 +3305,7 @@ ai_will_do = {
 		}
 ai_will_do = {			
 		}			
-	}
+	}			
 		focus = {
 		id = ZAZ_terrain_training
 		icon = GFX_focus_ETH_peacekeeping_forces
@@ -3294,70 +3358,6 @@ ai_will_do = {
 			add_to_variable = {ZAZ_acclimatization_hot_climate_gain_factor = 0.075}
 			add_to_variable = {ZAZ_terrain_penalty_reduction = 0.05}
 			custom_effect_tooltip = ZAZ_modify_ZAZ_terrain_tt
-		}
-ai_will_do = {			
-		}			
-	}			
-		focus = {
-		id = ZAZ_we_shall_never_surrender
-		icon = GFX_focus_ARG_defense_and_democracy
-		x = 2
-		y = 1
-		relative_position_id = ZAZ_advanced_tactics
-		
-		cost = 10
-		prerequisite = { focus = ZAZ_terrain_training }			
-		prerequisite = { focus = ZAZ_advanced_tactics }			
-		prerequisite = { focus = ZAZ_ultimate_firepower }		
-		prerequisite = { focus = ZAZ_reorganize_airforce_structure }		
-		prerequisite = { focus = ZAZ_expand_pilot_schools }			
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-			}
-		}
-
-
-
-
-
-
-
-
-		available = {	
-			 has_war_with_major = yes
-		}		
-		bypass = {
-		}
-
-
-
-
-
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {			
-			add_to_variable = {ZAZ_army_org_factor = 0.01}
-			add_to_variable = {ZAZ_surrender_limit = 0.10}
-			add_to_variable = {ZAZ_army_attack_factor = 0.025}
-			add_to_variable = {ZAZ_army_defence_factor = 0.05}
-			add_to_variable = {ZAZ_max_dig_in_factor = 0.025}
-			add_to_variable = {ZAZ_land_night_attack = 0.025}
-			add_to_variable = {ZAZ_pocket_penalty = -0.05}
-			custom_effect_tooltip = ZAZ_modify_ZAZ_nosurrender_tt
 		}
 ai_will_do = {			
 		}			
@@ -3622,10 +3622,12 @@ ai_will_do = {
 		ai_will_do = { factor = 1 }
 
 		completion_reward = {
-			808 = {
-				add_extra_state_shared_building_slots = 1
-				add_ideas = ZAZ_factorymaxxing
-			}
+		
+		# This will be fixed later
+			#808 = {
+				#add_extra_state_shared_building_slots = 1
+				#add_ideas = ZAZ_factorymaxxing
+			#}
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = the_port_of_riga_fake
@@ -3638,6 +3640,53 @@ ai_will_do = {
 			add_to_variable = {ZAZ_mal_maxeff = 0.02}
 			}
 		}		
+		focus = {
+		id = ZAZ_a_new_nationalist_capitalism
+		icon = GFX_focus_ZAZ_restore_banks
+		x = -1
+		y = 1
+		
+		cost = 4
+		relative_position_id = ZAZ_total_authority
+		prerequisite = { focus = ZAZ_fight_the_food_crisis }
+		prerequisite = { focus = ZAZ_total_authority }
+
+		available = {		
+		}		
+		bypass = {
+		}
+		allow_branch = {
+			has_country_flag = ZAZ_oligarchz
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		ai_will_do = { factor = 1 }
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = zaznomics_fake
+					add_idea = zaznomics_natcap
+				}
+			}
+			add_to_variable = {ZAZ_typ_ws = 0.075}
+			add_to_variable = {ZAZ_typ_maxeff = 0.05}
+			add_war_support = 0.2
+		
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake4
+				}
+			}
+			add_to_variable = {ZAZ_mal_line_effchange = 0.04}
+			add_to_variable = {ZAZ_mal_facout = 0.04}
+			add_to_variable = {ZAZ_mal_starteff = 0.04}
+			add_to_variable = {ZAZ_mal_maxeff = 0.04}
+		}
+	}
 		focus = {
 		id = ZAZ_a_perfect_oligarchy
 		icon = GFX_focus_AUS_disregard_the_treaties
@@ -3703,53 +3752,6 @@ ai_will_do = {
 				popularity = 1
 			}		
 		}		
-	}
-		focus = {
-		id = ZAZ_a_new_nationalist_capitalism
-		icon = GFX_focus_ZAZ_restore_banks
-		x = -1
-		y = 1
-		
-		cost = 4
-		relative_position_id = ZAZ_total_authority
-		prerequisite = { focus = ZAZ_fight_the_food_crisis }
-		prerequisite = { focus = ZAZ_total_authority }
-
-		available = {		
-		}		
-		bypass = {
-		}
-		allow_branch = {
-			has_country_flag = ZAZ_oligarchz
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		ai_will_do = { factor = 1 }
-
-		completion_reward = {
-			effect_tooltip = {
-				swap_ideas = {
-					remove_idea = zaznomics_fake
-					add_idea = zaznomics_natcap
-				}
-			}
-			add_to_variable = {ZAZ_typ_ws = 0.075}
-			add_to_variable = {ZAZ_typ_maxeff = 0.05}
-			add_war_support = 0.2
-		
-			effect_tooltip = {
-				swap_ideas = {
-					remove_idea = the_port_of_riga_fake
-					add_idea = the_port_of_riga_fake4
-				}
-			}
-			add_to_variable = {ZAZ_mal_line_effchange = 0.04}
-			add_to_variable = {ZAZ_mal_facout = 0.04}
-			add_to_variable = {ZAZ_mal_starteff = 0.04}
-			add_to_variable = {ZAZ_mal_maxeff = 0.04}
-		}
 	}
 		focus = {
 		id = ZAZ_the_national_revolution
@@ -4539,15 +4541,49 @@ ai_will_do = {
 
 		completion_reward = {
 			add_ideas = ZAZ_towards_marxism
-			hidden_effect = {
-				country_event = {
-				id = zazu_event.10
-				days = 150
-				}
-		}	
 		}
 	}
 
+	focus = {
+		id = ZAZ_under_the_earth
+		icon = GFX_focus_generic_resource_extraction
+		x = 0
+		y = 1
+		relative_position_id = ZAZ_towards_marxism
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_towards_marxism }
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+			}
+		}
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = new_decisions_tooltip
+			add_political_power = 10
+			add_stability = 0.01
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_threeyearplan_fake
+					add_idea = ZAZ_threeyearplan_fake10
+				}
+			}
+			add_to_variable = {ZAZ_typ_resourcegain = 0.05}
+		}	
+	}
+	
 	focus = {
 		id = ZAZ_distance_from_moscow
 		icon = GFX_focus_SOV_the_defense_of_moscow
@@ -4591,7 +4627,6 @@ ai_will_do = {
 			add_political_power = 50
 		}	
 	}
-	
 	focus = {
 		id = ZAZ_liberation_of_the_women
 		icon = GFX_focus_PER_women_vote
@@ -4741,6 +4776,81 @@ ai_will_do = {
 		}	
 	}
 	focus = {
+		id = ZAZ_promote_trade
+		icon = GFX_focus_ZAZ_more_trade
+		x = 0
+		y = 1
+		relative_position_id = ZAZ_distance_from_moscow
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_distance_from_moscow }
+		prerequisite = { focus = ZAZ_assist_poorer_regions }
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+			}
+		}
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = the_port_of_riga_fake
+					add_idea = the_port_of_riga_fake3
+				}
+				add_ideas = export_focus
+			}	
+		}
+	}
+	focus = {
+		id = ZAZ_teach_the_revolution
+		icon = GFX_focus_generic_university_1
+		x = 1
+		y = 1
+		relative_position_id = ZAZ_promote_trade
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_promote_trade }
+		prerequisite = { focus = ZAZ_urbanise_riga }
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+			}
+		}
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_research_slot = 1
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_threeyearplan_fake3
+					add_idea = ZAZ_threeyearplan_fake4
+				}
+			}
+			add_to_variable = {ZAZ_typ_research = 0.05}
+		}	
+	}
+	focus = {
 		id = ZAZ_rigan_welfare_state
 		icon = GFX_focus_generic_field_hostpital
 		x = 1
@@ -4784,43 +4894,6 @@ ai_will_do = {
 		}	
 	}
 	focus = {
-		id = ZAZ_promote_trade
-		icon = GFX_focus_ZAZ_more_trade
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_distance_from_moscow
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_distance_from_moscow }
-		prerequisite = { focus = ZAZ_assist_poorer_regions }
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-			}
-		}
-
-
-		available = {	
-		}		
-		bypass = {
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			effect_tooltip = {
-				swap_ideas = {
-					remove_idea = the_port_of_riga_fake
-					add_idea = the_port_of_riga_fake3
-				}
-				add_ideas = export_focus
-			}	
-		}
-	}
-	focus = {
 		id = ZAZ_export_more_resources
 		icon = GFX_focus_TAT_resource_efficient
 		x = -2
@@ -4855,6 +4928,63 @@ ai_will_do = {
 			add_stability = 0.05
 			add_political_power = 50
 			
+		}	
+	}
+	focus = {
+		id = ZAZ_assist_poorer_regions
+		icon = GFX_focus_generic_road_investment
+		x = 1
+		y = 1
+		relative_position_id = ZAZ_under_the_earth
+		
+		cost = 4
+		prerequisite = { focus = ZAZ_under_the_earth }
+		prerequisite = { focus = ZAZ_rigan_heavy_industry }
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+			}
+		}
+
+
+		available = {	
+		}		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			1018 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			1017 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+            add_popularity = {
+                ideology = communism
+                popularity = 0.04
+            }
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = ZAZ_threeyearplan_fake1
+					add_idea = ZAZ_threeyearplan_fake2
+				}
+			}
+			add_to_variable = {ZAZ_typ_monpop = 0.05}
+			add_to_variable = {ZAZ_typ_line_effchange = 0.05}
+			add_stability = 0.05
 		}	
 	}
 	focus = {
@@ -4989,44 +5119,6 @@ ai_will_do = {
 			}
 			add_to_variable = {ZAZ_typ_maxeff = 0.05}
 			add_to_variable = {ZAZ_typ_effgain = 0.05}
-		}	
-	}
-	focus = {
-		id = ZAZ_teach_the_revolution
-		icon = GFX_focus_generic_university_1
-		x = 1
-		y = 1
-		relative_position_id = ZAZ_promote_trade
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_promote_trade }
-		prerequisite = { focus = ZAZ_urbanise_riga }
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-			}
-		}
-
-
-		available = {	
-		}		
-		bypass = {
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			add_research_slot = 1
-			effect_tooltip = {
-				swap_ideas = {
-					remove_idea = ZAZ_threeyearplan_fake3
-					add_idea = ZAZ_threeyearplan_fake4
-				}
-			}
-			add_to_variable = {ZAZ_typ_research = 0.05}
 		}	
 	}
 	focus = {
@@ -5253,102 +5345,6 @@ ai_will_do = {
 			add_to_variable = {ZAZ_typ_civfac_buildspeed = -0.05}
 			add_to_variable = {ZAZ_typ_milfac_buildspeed = 0.05}
 			add_to_variable = {ZAZ_typ_effgain = 0.025}
-		}	
-	}
-	focus = {
-		id = ZAZ_assist_poorer_regions
-		icon = GFX_focus_generic_road_investment
-		x = 1
-		y = 1
-		relative_position_id = ZAZ_under_the_earth
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_under_the_earth }
-		prerequisite = { focus = ZAZ_rigan_heavy_industry }
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-			}
-		}
-
-
-		available = {	
-		}		
-		bypass = {
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			1018 = {
-				add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
-				}
-			}
-			1017 = {
-				add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
-				}
-			}
-            add_popularity = {
-                ideology = communism
-                popularity = 0.04
-            }
-			effect_tooltip = {
-				swap_ideas = {
-					remove_idea = ZAZ_threeyearplan_fake1
-					add_idea = ZAZ_threeyearplan_fake2
-				}
-			}
-			add_to_variable = {ZAZ_typ_monpop = 0.05}
-			add_to_variable = {ZAZ_typ_line_effchange = 0.05}
-			add_stability = 0.05
-		}	
-	}
-	focus = {
-		id = ZAZ_under_the_earth
-		icon = GFX_focus_generic_resource_extraction
-		x = 0
-		y = 1
-		relative_position_id = ZAZ_towards_marxism
-		
-		cost = 4
-		prerequisite = { focus = ZAZ_towards_marxism }
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-			}
-		}
-
-
-		available = {	
-		}		
-		bypass = {
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			custom_effect_tooltip = new_decisions_tooltip
-			add_political_power = 10
-			add_stability = 0.01
-			effect_tooltip = {
-				swap_ideas = {
-					remove_idea = ZAZ_threeyearplan_fake
-					add_idea = ZAZ_threeyearplan_fake10
-				}
-			}
-			add_to_variable = {ZAZ_typ_resourcegain = 0.05}
 		}	
 	}
 	focus = {
@@ -5631,6 +5627,57 @@ ai_will_do = {
 		}			
 	}
 		focus = {
+		id = ZAZ_latvian_defections
+		icon = GFX_focus_generic_manpower
+		prerequisite = { focus = ZAZ_prepare_daugava }
+		
+		x = 1
+		y = 1
+		relative_position_id = ZAZ_prepare_daugava		
+		cost = 3		
+		
+
+		available = {
+			NOT = {
+				has_completed_focus = ZAZ_victory_day
+			}
+		}		
+		
+		
+		bypass = {
+		}
+
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+
+
+
+
+
+
+		completion_reward = {
+			add_manpower = 4000
+			add_command_power = 60
+			LAT = {
+				add_manpower = -2000
+				add_stability = -0.05
+				add_command_power = -30
+			}	
+			LPR = {
+				add_manpower = -2000
+				add_stability = -0.05
+				add_command_power = -30
+			}	
+		}
+ai_will_do = {			
+		}			
+	}
+		focus = {
 		id = ZAZ_airforce_refresher_exercises
 		icon = GFX_focus_ZAZ_airforce_exercises
 		x = 0
@@ -5686,7 +5733,7 @@ ai_will_do = {
 			}						
 ai_will_do = {			
 		}			
-	}
+	}	
 		focus = {
 		id = ZAZ_demoralize_their_army
 		icon = GFX_focus_generic_annex_country
@@ -5727,57 +5774,6 @@ ai_will_do = {
 				add_stability = -0.05
 				add_political_power = -75
 			}
-		}
-ai_will_do = {			
-		}			
-	}	
-		focus = {
-		id = ZAZ_latvian_defections
-		icon = GFX_focus_generic_manpower
-		prerequisite = { focus = ZAZ_prepare_daugava }
-		
-		x = 1
-		y = 1
-		relative_position_id = ZAZ_prepare_daugava		
-		cost = 3		
-		
-
-		available = {
-			NOT = {
-				has_completed_focus = ZAZ_victory_day
-			}
-		}		
-		
-		
-		bypass = {
-		}
-
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-
-
-
-
-
-
-
-		completion_reward = {
-			add_manpower = 4000
-			add_command_power = 60
-			LAT = {
-				add_manpower = -2000
-				add_stability = -0.05
-				add_command_power = -30
-			}	
-			LPR = {
-				add_manpower = -2000
-				add_stability = -0.05
-				add_command_power = -30
-			}	
 		}
 ai_will_do = {			
 		}			

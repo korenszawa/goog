@@ -78,4 +78,37 @@ characters={
 			logistics_skill=5
 		}
 	}
+	# recruited by jasper_event.9, 60 days after Eurasian Awakening
+	YAK_pooch={
+		name="Pooch"
+		portraits={
+			army={
+				large=GFX_portrait_yak_Pooch_large
+				small=GFX_portrait_yak_Pooch_small
+			}
+		}
+		corps_commander={
+			traits={ career_officer winter_specialist hill_fighter }
+			skill=4
+			attack_skill=4
+			defense_skill=3
+			planning_skill=4
+			logistics_skill=3
+			legacy_id=0
+		}
+		advisor={
+			slot = army_chief
+			idea_token = pooch
+			allowed = {
+				original_tag = YAK
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+			cost = 100
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+	}
 }

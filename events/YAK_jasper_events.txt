@@ -10,9 +10,6 @@ country_event = { #If you're reading this, you're going to hell.
 
 	is_triggered_only = yes
 		
-	mean_time_to_happen = {
-		days = 0
-	}
 	
 	fire_only_once = no
 	
@@ -31,9 +28,6 @@ country_event = {
 
 	is_triggered_only = yes
 		
-	mean_time_to_happen = {
-		days = 30
-	}
 	
 	fire_only_once = no
 	
@@ -76,9 +70,6 @@ country_event = {
 
 	is_triggered_only = yes
 		
-	mean_time_to_happen = {
-		days = 30
-	}
 	
 	fire_only_once = no
 	
@@ -209,6 +200,22 @@ country_event = {
 		remove_country_leader_role = {
 			character = YAK_maple
 			ideology = despotism
+		}
+	}
+}
+
+country_event = {
+	id = jasper_event.9
+	title = jasper_event.9.t
+	desc = jasper_event.9.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = jasper_event.9.a
+		if = {
+			limit = { NOT = { any_country = { has_character = YAK_pooch } } }
+			recruit_character = YAK_pooch
 		}
 	}
 }

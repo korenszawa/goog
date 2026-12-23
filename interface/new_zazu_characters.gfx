@@ -1,5 +1,13 @@
 spriteTypes = {
 	spriteType = {
+		name = "GFX_portrait_yak_Pooch_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_Pooch.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_yak_Pooch_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Pooch.dds"
+	}
+	spriteType = {
 		name = "GFX_portrait_zaz_Fat_large"
 		texturefile = "gfx/leaders/ZAZ/portrait_large_Fat.dds"
 	}

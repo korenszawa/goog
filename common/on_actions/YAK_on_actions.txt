@@ -65,6 +65,19 @@ on_actions = {
 				}
 			}
 
+			# Jasper's forces are on Zazukraine's soil once ZAZ hits 1% surrender progress
+			if = {
+				limit = {
+					has_global_flag = ZAZ_long_front_active
+					country_exists = ZAZ
+					ZAZ = {
+						NOT = { has_country_flag = ZAZ_jaspers_in_ukraine }
+						NOT = { surrender_progress < 0.01 }
+					}
+				}
+				ZAZ = { set_country_flag = ZAZ_jaspers_in_ukraine }
+			}
+
 			# start the Long Front as soon as Zazukraine and Jasper are at war, whoever declared
 			if = {
 				limit = {

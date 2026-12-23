@@ -141,9 +141,6 @@ country_event = {
 
 	is_triggered_only = yes
 		
-	mean_time_to_happen = {
-		days = 0
-	}
 	
 	fire_only_once = no
 
@@ -175,9 +172,6 @@ country_event = {
 	
 	is_triggered_only = yes
 		
-	mean_time_to_happen = {
-		days = 0
-	}
 	
 	fire_only_once = no
 	
@@ -225,9 +219,6 @@ country_event = {
 	
 	is_triggered_only = yes
 		
-	mean_time_to_happen = {
-		days = 0
-	}
 	
 	fire_only_once = no
 	
@@ -248,9 +239,6 @@ country_event = {
 	
 	is_triggered_only = yes
 		
-	mean_time_to_happen = {
-		days = 0
-	}
 	
 	fire_only_once = yes
 	
@@ -270,9 +258,6 @@ country_event = {
 	
 	is_triggered_only = yes
 		
-	mean_time_to_happen = {
-		days = 0
-	}
 	
 	fire_only_once = yes
 	
@@ -295,9 +280,6 @@ country_event = {
     
     is_triggered_only = yes
     
-    mean_time_to_happen = {
-        days = 0
-    }
     
     fire_only_once = yes
     
@@ -321,7 +303,7 @@ country_event = {
                     infantry = { x = 1 y = 1 }
                     infantry = { x = 1 y = 2 }
                     infantry = { x = 2 y = 0 }
-                    artillery = { x = 2 y = 1 }
+                    artillery_brigade = { x = 2 y = 1 }
                 }
                 support = {
                     artillery = { x = 0 y = 0 }
@@ -371,7 +353,7 @@ country_event = {
                         infantry = { x = 1 y = 1 }
                         infantry = { x = 1 y = 2 }
                         infantry = { x = 2 y = 0 }
-                        artillery = { x = 2 y = 1 }
+                        artillery_brigade = { x = 2 y = 1 }
                     }
                     support = {
                         artillery = { x = 0 y = 0 }
@@ -408,7 +390,7 @@ country_event = {
                         infantry = { x = 1 y = 1 }
                         infantry = { x = 1 y = 2 }
                         infantry = { x = 2 y = 1 }
-                        artillery = { x = 2 y = 2 }
+                        artillery_brigade = { x = 2 y = 2 }
                     }
                     support = {
                         artillery = { x = 0 y = 0 }
@@ -1237,6 +1219,7 @@ country_event = {
 	option = {
 		name = "Out of the ashes..."
 		custom_effect_tooltip = ZAZ_end_for_now_tt
+		ZAZ_initialize_mansion = yes
 	}
 }
 

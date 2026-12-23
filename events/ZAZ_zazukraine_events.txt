@@ -73,7 +73,7 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = "A new world begins here!"
+		name = "The Future Is Unending"
 			swap_ideas = {
 				remove_idea = ZAZ_realize1
 				add_idea = ZAZ_realize2
@@ -91,7 +91,8 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = "A new world begins here!"
+		name = "Marinetti will not be forgotten..."
+		add_political_power = 20
 	}
 }
 
@@ -105,6 +106,10 @@ country_event = {
 	
 	option = {
 		name = "So begins the descent."
+		country_event = {
+			id = futurist_event.443
+			days = 11
+		}
 		set_party_name = {
 			ideology = neutrality
 			long_name = ZAZ_effervescents_party_long
@@ -120,6 +125,14 @@ country_event = {
 				recruit_character = ZAZ_jezper
 			}
 			# only once he is really ours, so the tooltip never touches a missing character
+			# the starting despot still heads the neutrality party, so clear him out first
+			if = {
+				limit = {
+					has_character = ZAZ_jezper
+					NOT = { has_government = neutrality }
+				}
+				retire_ideology_leader = neutrality
+			}
 			if = {
 				limit = { has_character = ZAZ_jezper }
 				add_country_leader_role = {
@@ -176,6 +189,10 @@ country_event = {
 	
 	option = {
 		name = "As my god commands."
+		country_event = {
+			id = futurist_event.442
+			days = 11
+		}
 		custom_effect_tooltip = futurist_event.443.tt
 		hidden_effect = {
 			every_country = {
@@ -213,6 +230,12 @@ country_event = {
 	option = {
 		name = "Entangled in the threads of life, I continue the endless descent. Until the Future dissolves my soul."
 		custom_effect_tooltip = futurist_event.442.tt
+		# back to the default neutrality party name
+		set_party_name = {
+			ideology = neutrality
+			long_name = neutrality
+			name = neutrality
+		}
 		# the Effervescents are gone
 		add_popularity = {
 			ideology = neutrality
@@ -319,6 +342,10 @@ country_event = {
 	
 	option = {
 		name = "A new world begins here!"
+		country_event = {
+			id = futurist_event.7778
+			days = 1
+		}
 	}
 }
 
@@ -504,7 +531,13 @@ country_event = {
 		name = "So, was this really a good call?"
 		custom_effect_tooltip = faust_event_tt
 		set_country_flag = ZAZ_wtf
-		set_country_flag = ZAZ_wtf_1
+		if = {
+			limit = { has_country_flag = ZAZ_secret_ending }
+			set_country_flag = ZAZ_wtf_3
+		}
+		else = {
+			set_country_flag = ZAZ_wtf_1
+		}
 	}
 }
 
@@ -559,7 +592,13 @@ country_event = {
 		name = futurist_event.986.a
 		custom_effect_tooltip = faust_event_tt
 		set_country_flag = ZAZ_wtf
-		set_country_flag = ZAZ_wtf_2
+		if = {
+			limit = { has_country_flag = ZAZ_secret_ending }
+			set_country_flag = ZAZ_wtf_3
+		}
+		else = {
+			set_country_flag = ZAZ_wtf_2
+		}
 	}
 }
 
@@ -575,6 +614,7 @@ country_event = {
 		name = "I saw myself."
 		country_event = {
 			id = futurist_event.7777
+			days = 1
 		}
 	}
 }
@@ -591,6 +631,7 @@ country_event = {
 		name = "And I saw myself, dazzled and bewildered through my own million faces."
 		country_event = {
 			id = futurist_event.7776
+			days = 1
 		}
 	}
 }
@@ -605,6 +646,7 @@ country_event = {
 	
 	option = {
 		name = "I better get ready for the day."
+		custom_effect_tooltip = ZAZ_wtf_ending_3_tt
 	}
 }
 

@@ -34,4 +34,11 @@ ZAZ_spy_exposed = {
 	value = -30
 	decay = 1
 	}
+	# Jasper's land grabs in the Pacific
+	YAK_attu_seized = {
+		value = -150
+	}
+	YAK_sakhalin_seized = {
+		value = -150
+	}
 }

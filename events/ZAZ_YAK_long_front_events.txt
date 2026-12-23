@@ -132,8 +132,8 @@ country_event = {
 				transfer_state = 408
 				transfer_state = 409
 				every_owned_state = {
-						FER = { add_core_of = FER }
-					}
+					add_core_of = FER
+				}
 				set_capital = {
 					state = 408
 					remember_old_capital = no

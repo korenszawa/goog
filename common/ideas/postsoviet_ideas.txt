@@ -8185,7 +8185,6 @@ YAK_armory_haul = {
 			level = 6                       
 			removal_cost = -1
 			default = no
-			can_be_randomly_selected = no
 			ai_will_do = { factor = 500 }  
  
 			modifier = {
@@ -8211,7 +8210,6 @@ YAK_armory_haul = {
 			level = 6                       
 			removal_cost = -1
 			default = no
-			can_be_randomly_selected = no
 			ai_will_do = { factor = 501 }  
  
 			modifier = {
@@ -8239,7 +8237,6 @@ YAK_armory_haul = {
 			level = 6                       
 			removal_cost = -1
 			default = no
-			can_be_randomly_selected = no
 			ai_will_do = { factor = 502 }  
  
 			modifier = {

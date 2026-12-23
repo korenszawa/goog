@@ -75,7 +75,10 @@ ZAZ_zazukraine_initiate = {
 				remove_ideas = ZAZ_our_greatest_hour3
 				remove_ideas = SWE_ball_bearing_idea_research_partner
 				remove_ideas = ZAZ_in_this_together3
-				remove_dynamic_modifier = { modifier = ZAZ_zazunomics }
+				if = {
+					limit = { has_dynamic_modifier = { modifier = ZAZ_zazunomics } }
+					remove_dynamic_modifier = { modifier = ZAZ_zazunomics }
+				}
 				white_peace = SOV
 				set_country_flag = ZAZ_zazukraine_formed
 				set_variable = { var = UKR_mod_arms value = -0.1 }
@@ -4435,6 +4438,24 @@ ZAZ_rupture_apply = {
 	clamp_variable = { var = ZAZ_rupture_morale min = -1 max = 0 }
 	clamp_variable = { var = ZAZ_rupture_speed min = -1 max = 0 }
 	force_update_dynamic_modifier = yes
+}
+
+# Every 2 weeks of the Long Front the Rupture fades by 1%; once every debuff is at 0 it is gone.
+ZAZ_rupture_decay = {
+	set_variable = { ZAZ_rupture_step = 0.01 }
+	ZAZ_rupture_apply = yes
+	if = {
+		limit = {
+			NOT = { check_variable = { ZAZ_rupture_attack < 0 } }
+			NOT = { check_variable = { ZAZ_rupture_defence < 0 } }
+			NOT = { check_variable = { ZAZ_rupture_breakthrough < 0 } }
+			NOT = { check_variable = { ZAZ_rupture_org < 0 } }
+			NOT = { check_variable = { ZAZ_rupture_morale < 0 } }
+			NOT = { check_variable = { ZAZ_rupture_speed < 0 } }
+		}
+		remove_dynamic_modifier = { modifier = ZAZ_the_rupture }
+		clear_variable = ZAZ_rupture_weeks
+	}
 }
 
 # Seven army focuses each shave 0.1 off the Rupture.

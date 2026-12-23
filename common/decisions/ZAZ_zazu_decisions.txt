@@ -3158,7 +3158,7 @@ ZAZ_propaganda_posters_category = {
             political_power_gain = -0.1
             resistance_target = -0.10
             stability_factor = 0.04
-            counter_intelligence_network_strength = 0.20
+            civilian_intel_to_others = -5
             enemy_operative_detection_chance_factor = 0.15
         }
 
@@ -4676,7 +4676,7 @@ division_template = {
         light_armor = { x = 1 y = 1 }
     }
     support = {
-        engineering_company = { x = 0 y = 0 }
+        engineer = { x = 0 y = 0 }
     }
 }
 808 = {

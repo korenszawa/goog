@@ -186,6 +186,17 @@ on_actions = {
 
 	on_weekly_ZAZ = {
 		effect = {
+			# The Rupture fades every 2 weeks while it is active
+			if = {
+				limit = { has_dynamic_modifier = { modifier = ZAZ_the_rupture } }
+				add_to_variable = { ZAZ_rupture_weeks = 1 }
+				if = {
+					limit = { check_variable = { ZAZ_rupture_weeks > 1 } }
+					set_variable = { ZAZ_rupture_weeks = 0 }
+					ZAZ_rupture_decay = yes
+				}
+			}
+
 			# Sobornist: the first time Severance hits 100, the army must already be over 1 million
 			if = {
 				limit = {

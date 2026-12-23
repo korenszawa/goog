@@ -113,7 +113,7 @@ HoZ_tricolor = {
     }
 
     happened = {
-		has_completed_focus = KUB_ecstacy_touch_liberty
+		has_completed_focus = KUB_ecstacy_liberty
     }
 }
 

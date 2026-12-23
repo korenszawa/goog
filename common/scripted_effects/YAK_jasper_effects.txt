@@ -557,12 +557,16 @@ YAK_create_maple = {
 		else = {
 			recruit_character = YAK_maple
 		}
-		add_country_leader_role = {
-			character = YAK_maple
-			promote_leader = yes
-			country_leader = {
-				ideology = despotism
-				expire = "1965.1.1"
+		# only once Maple is MAP's, otherwise she would lead YAK instead
+		if = {
+			limit = { has_character = YAK_maple }
+			add_country_leader_role = {
+				character = YAK_maple
+				promote_leader = yes
+				country_leader = {
+					ideology = despotism
+					expire = "1965.1.1"
+				}
 			}
 		}
 		# 5 divisions of Maple's Militia, same template as jasper_event.6

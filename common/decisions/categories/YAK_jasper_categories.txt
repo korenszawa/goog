@@ -1,5 +1,3 @@
-# common/decisions/categories/
-# Every Jasper decision category definition, grouped by system.
 
 # JASPER: BALANCE OF POWER
 
@@ -8,11 +6,17 @@ YAK_balance_of_power_category = {
 	
 	allowed = {
 		original_tag = YAK
-		has_completed_focus = YAK_balance
+		OR = {
+			has_completed_focus = YAK_left
+			has_completed_focus = YAK_right
+		}
 	}
 
 	available = {
-		has_completed_focus = YAK_balance
+		OR = {
+			has_completed_focus = YAK_left
+			has_completed_focus = YAK_right
+		}
 	}
 	
 	priority = 100
