@@ -47,7 +47,7 @@ ZAZ_jasper_wins = {
     }
 
     happened = {
-		has_completed_focus = YAK_avalanche
+		has_completed_focus = YAK_black_hole_sun
     }
 }
 HoZ_the_boss = {

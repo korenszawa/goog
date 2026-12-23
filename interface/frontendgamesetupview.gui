@@ -43,7 +43,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "spirit_idea_entry"
-		size = { width=60 height=68 }
+		size = { width=60 height=49 }
 		clipping = no
 
 		iconType = {
@@ -112,7 +112,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "focus_entry"
-		size = { width=60 height=80}
+		size = { width=60 height=60}
 		clipping = no
 
 		iconType = {
@@ -123,10 +123,8 @@ guiTypes = {
 		}
 	}
 
-	### country entry
 	containerWindowType = {
 		name = "country_entry"
-		# Hearts of Zazu: bookmark cards shifted 515 right for the custom bookmark.
 
 		buttonType = {
 			name = "country_leader"
@@ -179,7 +177,7 @@ guiTypes = {
 		iconType = {
 			name = "country_flag"
 			quadTextureSprite ="GFX_shield_medium"
-			position = { x = 26 y = 22 }
+			position = { x = 26 y = 1 }
 			Orientation = "UPPER_LEFT"
 			alwaystransparent = yes
 		}
@@ -187,13 +185,13 @@ guiTypes = {
 		buttonType = {
 			name = "country"
 			quadTextureSprite = "GFX_country_selection_minor_entry"
-			position = { x=0 y =0 }
+			position = { x=0 y =-22 }
 			clicksound = click_checkbox
 		}
 
 		iconType = {
 			name = "new_content"
-			position = { x = 100 y = 15 }
+			position = { x = 100 y = -5 }
 			spriteType = "GFX_unplayed_content_notification"
 			alwaystransparent = yes
 		}
@@ -891,7 +889,7 @@ guiTypes = {
 			iconType ={
 				name ="pol_faction_icon"
 				spriteType = "GFX_pol_factions_strip"
-				position = { x= 0 y = 0 }
+				position = { x= 0 y = -15 }
 				frame = 1
 			}
 

@@ -1237,9 +1237,6 @@ country_event = {
 	option = {
 		name = "Out of the ashes..."
 		custom_effect_tooltip = ZAZ_end_for_now_tt
-		ZAZ = {
-			create_faction = "Zazuan Empire"
-		}
 	}
 }
 

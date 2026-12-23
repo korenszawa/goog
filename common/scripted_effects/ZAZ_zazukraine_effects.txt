@@ -245,6 +245,7 @@ ZAZ_zazukraine_initiate = {
 				}
 				transfer_state = 1034
 				transfer_state = 1029
+				transfer_state = 1028
 				transfer_state = 1037
 				transfer_state = 1035
 				transfer_state = 1036
