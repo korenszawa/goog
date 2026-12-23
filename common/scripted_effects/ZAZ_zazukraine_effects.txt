@@ -133,6 +133,12 @@ ZAZ_zazukraine_initiate = {
 			}
 			ARM = {
 				white_peace = SOV
+				transfer_state = 230
+				transfer_state = 1030
+				transfer_state = 1039
+				transfer_state = 1031
+				transfer_state = 1040
+				transfer_state = 1038
 			}
 			BYA = {
 				transfer_state = 564
@@ -173,67 +179,7 @@ ZAZ_zazukraine_initiate = {
 			release = AZR
 			release = FIN
 			release = ROM
-			# if any of these already existed, release may leave cores behind with the Soviets
-			if = {
-				limit = { country_exists = ARM }
-				every_state = {
-					limit = {
-						is_core_of = ARM
-						is_owned_by = SOV
-					}
-					ARM = { transfer_state = PREV }
-				}
-			}
-			if = {
-				limit = { country_exists = BSK }
-				every_state = {
-					limit = {
-						is_core_of = BSK
-						is_owned_by = SOV
-					}
-					BSK = { transfer_state = PREV }
-				}
-			}
-			if = {
-				limit = { country_exists = CHU }
-				every_state = {
-					limit = {
-						is_core_of = CHU
-						is_owned_by = SOV
-					}
-					CHU = { transfer_state = PREV }
-				}
-			}
-			if = {
-				limit = { country_exists = UDM }
-				every_state = {
-					limit = {
-						is_core_of = UDM
-						is_owned_by = SOV
-					}
-					UDM = { transfer_state = PREV }
-				}
-			}
-			if = {
-				limit = { country_exists = GEO }
-				every_state = {
-					limit = {
-						is_core_of = GEO
-						is_owned_by = SOV
-					}
-					GEO = { transfer_state = PREV }
-				}
-			}
-			if = {
-				limit = { country_exists = AZR }
-				every_state = {
-					limit = {
-						is_core_of = AZR
-						is_owned_by = SOV
-					}
-					AZR = { transfer_state = PREV }
-				}
-			}
+			
 			DAG = {
 				add_ideas = DAG_emirate
 				add_popularity = {
@@ -297,6 +243,13 @@ ZAZ_zazukraine_initiate = {
 					ruling_party = neutrality
 					elections_allowed = no
 				}
+				transfer_state = 1034
+				transfer_state = 1029
+				transfer_state = 1037
+				transfer_state = 1035
+				transfer_state = 1036
+				transfer_state = 229
+				transfer_state = 1026
 			}
 			ARM = {
 				add_ideas = ARM_military_state
@@ -347,6 +300,12 @@ ZAZ_zazukraine_initiate = {
 					target = GEO
 					end_wars = yes
 				}
+			}
+			GEO = {
+				transfer_state = 826
+				transfer_state = 1033
+				transfer_state = 231
+				transfer_state = 1044
 			}
 			ZAZ = {
 				puppet = {
@@ -440,6 +399,7 @@ ZAZ_zazukraine_initiate = {
 				}
 			}
 			UDM = {
+				transfer_state = 399
 				add_popularity = {
 					ideology = democratic
 					popularity = 0.2
@@ -458,6 +418,7 @@ ZAZ_zazukraine_initiate = {
 				}
 			}
 			MEL = {
+				transfer_state = 833
 				add_popularity = {
 					ideology = democratic
 					popularity = 0.2
@@ -494,6 +455,7 @@ ZAZ_zazukraine_initiate = {
 				}
 			}
 			BSK = {
+				transfer_state = 651
 				add_ideas = BSK_south_ural
 				add_popularity = {
 					ideology = democratic
@@ -4419,11 +4381,11 @@ ZAZ_tec_permeate = {
 ZAZ_sob_blood_state_finale = {
 	if = {
 		limit = { country_exists = DON }
-		annex_country = { target = DON transfer_troops = yes }
+		ZAZ = { annex_country = { target = DON transfer_troops = yes } }
 	}
 	if = {
 		limit = { country_exists = KAL }
-		annex_country = { target = KAL transfer_troops = yes }
+		ZAZ = { annex_country = { target = KAL transfer_troops = yes } }
 	}
 	241 = {
 		transfer_state_to = ZAZ

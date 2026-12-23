@@ -104,7 +104,65 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = "A new world begins here!"
+		name = "So begins the descent."
+		set_party_name = {
+			ideology = neutrality
+			long_name = ZAZ_effervescents_party_long
+			name = ZAZ_effervescents_party
+		}
+		custom_effect_tooltip = futurist_event.444.tt
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = { has_character = ZAZ_jezper }
+					NOT = { any_country = { has_character = ZAZ_jezper } }
+				}
+				recruit_character = ZAZ_jezper
+			}
+			# only once he is really ours, so the tooltip never touches a missing character
+			if = {
+				limit = { has_character = ZAZ_jezper }
+				add_country_leader_role = {
+					character = ZAZ_jezper
+					promote_leader = no
+					country_leader = {
+						ideology = anarchism
+						expire = "1965.1.1"
+						traits = { }
+					}
+				}
+			}
+		}
+		93 = {
+			set_demilitarized_zone = yes
+		}
+		91 = {
+			set_demilitarized_zone = yes
+		}
+		89 = {
+			set_demilitarized_zone = yes
+		}
+		199 = {
+			set_demilitarized_zone = yes
+		}
+		193 = {
+			set_demilitarized_zone = yes
+		}
+		225 = {
+			set_demilitarized_zone = yes
+		}
+		200 = {
+			set_demilitarized_zone = yes
+		}
+		196 = {
+			set_demilitarized_zone = yes
+		}
+		1041 = {
+			set_demilitarized_zone = yes
+		}
+		137 = {
+			set_demilitarized_zone = yes
+		}
 	}
 }
 
@@ -117,7 +175,30 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = "A new world begins here!"
+		name = "As my god commands."
+		custom_effect_tooltip = futurist_event.443.tt
+		hidden_effect = {
+			every_country = {
+				limit = { has_character = ZAZ_sasha }
+				retire_character = ZAZ_sasha
+			}
+			every_country = {
+				limit = { has_character = ZAZ_george }
+				retire_character = ZAZ_george
+			}
+			every_country = {
+				limit = { has_character = ZAZ_lily }
+				retire_character = ZAZ_lily
+			}
+			every_country = {
+				limit = { has_character = ZAZ_jezper }
+				retire_character = ZAZ_jezper
+			}
+			every_country = {
+				limit = { has_character = ZAZ_fat }
+				retire_character = ZAZ_fat
+			}
+		}
 	}
 }
 
@@ -130,7 +211,53 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = "A new world begins here!"
+		name = "Entangled in the threads of life, I continue the endless descent. Until the Future dissolves my soul."
+		custom_effect_tooltip = futurist_event.442.tt
+		# the Effervescents are gone
+		add_popularity = {
+			ideology = neutrality
+			popularity = -1
+		}
+		hidden_effect = {
+			if = {
+				limit = { has_character = ZAZ_jezper }
+				remove_country_leader_role = {
+					character = ZAZ_jezper
+					ideology = anarchism
+				}
+			}
+		}
+		# undo the demilitarizations from Round and Round We Go
+		93 = {
+			set_demilitarized_zone = no
+		}
+		91 = {
+			set_demilitarized_zone = no
+		}
+		89 = {
+			set_demilitarized_zone = no
+		}
+		199 = {
+			set_demilitarized_zone = no
+		}
+		193 = {
+			set_demilitarized_zone = no
+		}
+		225 = {
+			set_demilitarized_zone = no
+		}
+		200 = {
+			set_demilitarized_zone = no
+		}
+		196 = {
+			set_demilitarized_zone = no
+		}
+		1041 = {
+			set_demilitarized_zone = no
+		}
+		137 = {
+			set_demilitarized_zone = no
+		}
 	}
 }
 
@@ -374,7 +501,7 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = "Was this really a good call?"
+		name = "So, was this really a good call?"
 		custom_effect_tooltip = faust_event_tt
 		set_country_flag = ZAZ_wtf
 		set_country_flag = ZAZ_wtf_1
@@ -398,22 +525,6 @@ country_event = {
 			id = futurist_event.988
 			days = 11
 		}
-	}
-}
-
-country_event = {
-	id = futurist_event.989
-	title = futurist_event.989.t
-	desc = futurist_event.989.d
-	picture = GFX_event_ZAZ_ascendance_picture
-	
-	
-	is_triggered_only = yes
-	
-	option = {
-		name = "And I'll watch it all unfold in my little mental prison cell."
-		set_cosmetic_tag = ZAZ_final_futurist
-		custom_effect_tooltip = ZAZ_dire_tt
 	}
 }
 

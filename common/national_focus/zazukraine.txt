@@ -2806,6 +2806,7 @@
 
 		completion_reward = {
 			add_ideas = ZAZ_ukrzaliznytsia_idea
+			recruit_character = ZAZ_fat
 		}
 		ai_will_do = { factor = 1 }
 	}

@@ -1,0 +1,16 @@
+# Zazukraine advisor traits
+leader_traits = {
+	# Fat: runs the Ukrzaliznytsia and its railway building
+	ZAZ_ukrzaliznytsia_chairwoman = {
+		random = no
+		production_speed_rail_way_factor = 0.15
+		production_speed_supply_node_factor = 0.15
+	}
+
+	# Fat: Ukrzaliznytsia holds the monopoly over all rail transport
+	ZAZ_railroad_monopolist = {
+		random = no
+		production_speed_infrastructure_factor = 0.1
+		supply_node_range = 0.1
+	}
+}

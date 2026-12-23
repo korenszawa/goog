@@ -544,4 +544,28 @@ characters={
 			logistics_skill = 2
 		}
 	}
+	ZAZ_fat = {
+		name = "Fat"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_zaz_Fat_large
+				small = GFX_portrait_zaz_Fat_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = fat
+			allowed = {
+				original_tag = ZAZ
+			}
+			cost = 150
+			traits = {
+				ZAZ_ukrzaliznytsia_chairwoman
+				ZAZ_railroad_monopolist
+			}
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+	}
 }
