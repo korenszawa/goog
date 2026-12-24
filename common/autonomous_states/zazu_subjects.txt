@@ -54,9 +54,12 @@ autonomy_state = {
 		always = yes
 	}
 
-	# only for Zazukraine's subjects; can_take_level and can_lose_level keep it script-only
+	# only for the Sobornist endgame; can_take_level and can_lose_level keep it script-only
 	allowed = {
-		OVERLORD = { original_tag = ZAZ }
+		OVERLORD = {
+			original_tag = ZAZ
+			has_country_flag = ZAZ_klyns_unlocked
+		}
 	}
 
 	can_take_level = {

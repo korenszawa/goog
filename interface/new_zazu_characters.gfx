@@ -1,5 +1,9 @@
 spriteTypes = {
 	spriteType = {
+		name = "GFX_portrait_zaz_Mohu_small"
+		texturefile = "gfx/characters/ZAZ/portrait_small_Mohu.dds"
+	}
+	spriteType = {
 		name = "GFX_portrait_yak_Pooch_large"
 		texturefile = "gfx/leaders/ZAZ/portrait_large_Pooch.dds"
 	}
@@ -62,6 +66,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_portrait_zaz_FascistZazu_large"
 		texturefile = "gfx/leaders/ZAZ/portrait_large_FascistZazu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_zaz_FascistZazu1_large"
+		texturefile = "gfx/leaders/ZAZ/portrait_large_FascistZazu1.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_zaz_WhiskerCat_large"

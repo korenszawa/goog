@@ -26,6 +26,17 @@ on_actions = {
 
 	on_daily_ZAZ = {
 		effect = {
+			# Occupation Burden: one decay step every 60 days after A New Order Rises
+			if = {
+				limit = { has_country_flag = ZAZ_ob_decaying }
+				add_to_variable = { ZAZ_ob_days = 1 }
+				if = {
+					limit = { check_variable = { ZAZ_ob_days > 59 } }
+					set_variable = { ZAZ_ob_days = 0 }
+					ZAZ_occupation_decay_step = yes
+				}
+			}
+
 			# Mark of Apotheosis needs exactly 100, so Fragments can never overshoot
 			if = {
 				limit = { has_variable = ZAZ_kaleidoscope_fragments }
@@ -186,6 +197,9 @@ on_actions = {
 
 	on_weekly_ZAZ = {
 		effect = {
+			# keep track of the Trinity range in case its balance of power is replaced
+			ZAZ_trinity_record = yes
+
 			# The Rupture fades every 2 weeks while it is active
 			if = {
 				limit = { has_dynamic_modifier = { modifier = ZAZ_the_rupture } }

@@ -7050,6 +7050,7 @@ ai_will_do = {
 		available_if_capitulated = no
 
 		completion_reward = {
+			custom_effect_tooltip = new_decisions_tooltip
 			custom_effect_tooltip = ZAZ_odessa_resistance_begins
 			hidden_effect = {
 				UKR = {

@@ -149,18 +149,21 @@ country_event = {
 		set_country_flag = ZAZ_george_plan
 		set_country_flag = ZAZ_very_ready
 		mark_focus_tree_layout_dirty = yes
+		custom_effect_tooltip = new_decisions_tooltip
 		}
 	option = {
 		name = "Goober's plan. An elite force will destroy the enemy!"
 		set_country_flag = ZAZ_goober_plan
 		set_country_flag = ZAZ_very_ready
 		mark_focus_tree_layout_dirty = yes
+		custom_effect_tooltip = new_decisions_tooltip
 		}
 	option = {
 		name = "Jasper's plan. Mobilize the masses!"
 		set_country_flag = ZAZ_jasper_plan
 		set_country_flag = ZAZ_very_ready
 		mark_focus_tree_layout_dirty = yes
+		custom_effect_tooltip = new_decisions_tooltip
 		}
 }
 
@@ -332,6 +335,7 @@ country_event = {
             }
             
             UKR = {
+				add_manpower = 100000
                 set_state_owner = 192
                 set_state_controller = 192
                 set_state_owner = 197
@@ -378,6 +382,7 @@ country_event = {
             }
             
             BLR = {
+				add_manpower = 100000
                 division_template = {
                     name = "Liberation Army"
                     division_names_group = BLR_INF_01
@@ -1163,7 +1168,7 @@ country_event = {
 	
 	trigger = {
 		tag = SOV
-		surrender_progress > 0.69
+		surrender_progress > 0.59
 		NOT = {
 			controls_state = 195
 			controls_state = 219
@@ -1217,9 +1222,8 @@ country_event = {
 	fire_only_once = yes
 	
 	option = {
-		name = "Out of the ashes..."
-		custom_effect_tooltip = ZAZ_end_for_now_tt
-		ZAZ_initialize_mansion = yes
+        name = "She decided to cower in fear, fading away in the hurricane of ash."
+		custom_effect_tooltip = "You will continue playing as Zazu when the war ends."
 	}
 }
 
@@ -1347,18 +1351,22 @@ country_event = {
 		228 = {
 			add_core_of = NOV
 			add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier  } 
+			set_variable = { ZAZ_nov_str = 3 }
 		}
 		227 = {
 			add_core_of = NOV
 			add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier  } 
+			set_variable = { ZAZ_nov_str = 3 }
 		}
 		200 = {
 			add_claim_by = NOV
 			add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier  } 
+			set_variable = { ZAZ_nov_str = 2 }
 		}
 		196 = {
 			add_claim_by = NOV
 			add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier  } 
+			set_variable = { ZAZ_nov_str = 2 }
 		}
 		custom_effect_tooltip = novorossiya_tt
 		set_country_flag = ZAZ_novorossiyan_shit

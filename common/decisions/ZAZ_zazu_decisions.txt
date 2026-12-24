@@ -93,7 +93,7 @@ ZAZ_industry_subsidies = {
 	remove_effect = {
 			add_to_variable = {
 				var = ZAZ_industrial_score
-				value = 3
+				value = 0.03
 				tooltip = ZAZ_industrialscore_more3
 			} 
 		}
@@ -115,7 +115,7 @@ ZAZ_agricultural_mechanization = {
 	remove_effect = {
 			add_to_variable = {
 				var = ZAZ_landreform_score
-				value = 8
+				value = 0.08
 				tooltip = ZAZ_landreformscore_more8
 			} 
 		}
@@ -139,7 +139,7 @@ ZAZ_slash_regulations = {
 			add_stability = -0.025
 			add_to_variable = {
 				var = ZAZ_industrial_score
-				value = 5
+				value = 0.05
 				tooltip = ZAZ_industrialscore_more5
 			} 
 		}
@@ -164,7 +164,7 @@ ZAZ_split_large_estates = {
 			add_stability = 0.02
 			add_to_variable = {
 				var = ZAZ_landreform_score
-				value = 7
+				value = 0.07
 				tooltip = ZAZ_landreformscore_more7
 			} 
 		}
@@ -226,7 +226,7 @@ ZAZ_rural_credit_banks = {
 	remove_effect = {
 			add_to_variable = {
 				var = ZAZ_landreform_score
-				value = 9
+				value = 0.09
 				tooltip = ZAZ_landreformscore_more9
 			} 
 		}
@@ -257,7 +257,7 @@ ZAZ_revive_dniprohes_dam = {
 			}
 			add_to_variable = {
 				var = ZAZ_industrial_score
-				value = 7
+				value = 0.07
 				tooltip = ZAZ_industrialscore_more7
 			} 
 		}
@@ -279,7 +279,7 @@ ZAZ_expand_healthcare = {
 	remove_effect = {
 			add_to_variable = {
 				var = ZAZ_landreform_score
-				value = 6
+				value = 0.06
 				tooltip = ZAZ_landreformscore_more6
 			} 
 		}
@@ -319,18 +319,17 @@ ZAZ_kharkiv_steelworks = {
 			}
 			add_to_variable = {
 				var = ZAZ_industrial_score
-				value = 3
+				value = 0.03
 				tooltip = ZAZ_industrialscore_more3
 			} 
 		}
     ai_will_do = { factor = 1 }
 	}
-ZAZ_great_western_railways = {
+ZAZ_great_eastern_railways = {
 	icon = generic_construction
 	allowed = { original_tag = ZAZ }
-	visible = { has_country_flag = ZAZ_threeyearplan_active }
-	available = {
-	}
+	visible = {  }
+	available = { has_completed_focus = ZAZ_new_railway_projects	}
 	cost = 55
 	days_remove = 60
 	fire_only_once = yes
@@ -338,33 +337,12 @@ ZAZ_great_western_railways = {
 		civilian_factory_use = 2
 	}
 	remove_effect = {
-			1070 = {
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 2
-					instant_build = yes
-				}
-			}
-			1021 = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-			202 = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-		}
-	ai_will_do = { factor = 1 }
+		build_railway = { level = 2 fallback = yes start_state = 1070 target_state = 227 }
+		build_railway = { level = 2 fallback = yes start_state = 1070 target_state = 240 }
+		build_railway = { level = 2 fallback = yes start_state = 1070 target_state = 221 }
 	}
+	ai_will_do = { factor = 1 }
+}
 
 	ZAZ_mother_ukraine_construction = {
 		icon = decision_generic_construction

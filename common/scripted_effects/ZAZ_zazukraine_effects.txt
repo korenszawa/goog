@@ -1,9 +1,23 @@
 # ZAZUKRAINE: GENERAL
 
 ZAZ_zazukraine_initiate = {
+		if = {
+			limit = { country_exists = UKR }
+			UKR = {
+				if = {
+					limit = { is_subject = yes }
+					OVERLORD = { end_puppet = PREV }
+				}
+				delete_unit = { }
+			}
+		}
 
 		ZAZ = {
+			add_war_support = -0.7
 			create_faction = "Zazoonian Realm"
+			add_ideas = low_economic_mobilisation
+			add_ideas = volunteer_only
+		set_political_power = 100
 		}
 			every_state = {
 				limit = { has_state_flag = ZAZ_keep_demilitarized }
@@ -40,6 +54,10 @@ ZAZ_zazukraine_initiate = {
 				transfer_state = 226
 				transfer_state = 200
 				transfer_state = 196
+				remove_ideas = ZAZ_in_this_together2
+				remove_ideas = ZAZ_morecommieintel
+				remove_ideas = ZAZ_labortap
+				remove_ideas = ZAZ_cpz_information
 				remove_ideas = ZAZ_thunderyouth
 				remove_ideas = eastern_troubles
 				remove_ideas = goober_reform_plan
@@ -298,12 +316,14 @@ ZAZ_zazukraine_initiate = {
 					target = DAG
 					end_wars = yes
 				}
+				set_autonomy = { target = DAG autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = GEO
 					end_wars = yes
 				}
+				set_autonomy = { target = GEO autonomous_state = autonomy_integrated_puppet }
 			}
 			GEO = {
 				transfer_state = 826
@@ -316,66 +336,77 @@ ZAZ_zazukraine_initiate = {
 					target = AZR
 					end_wars = yes
 				}
+				set_autonomy = { target = AZR autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = KAR
 					end_wars = yes
 				}
+				set_autonomy = { target = KAR autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = ALT
 					end_wars = yes
 				}
+				set_autonomy = { target = ALT autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = UDM
 					end_wars = yes
 				}
+				set_autonomy = { target = UDM autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = CHU
 					end_wars = yes
 				}
+				set_autonomy = { target = CHU autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = MEL
 					end_wars = yes
 				}
+				set_autonomy = { target = MEL autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = ARM
 					end_wars = yes
 				}
+				set_autonomy = { target = ARM autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = TAT
 					end_wars = yes
 				}
+				set_autonomy = { target = TAT autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = BSK
 					end_wars = yes
 				}
+				set_autonomy = { target = BSK autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = BYA
 					end_wars = yes
 				}
+				set_autonomy = { target = BYA autonomous_state = autonomy_integrated_puppet }
 			}
 			ZAZ = {
 				puppet = {
 					target = BLR
 					end_wars = yes
 				}
+				set_autonomy = { target = BLR autonomous_state = autonomy_integrated_puppet }
 			}
 			KAR = {
 				transfer_state = 213
@@ -484,7 +515,7 @@ ZAZ_zazukraine_initiate = {
 				}
 			}
 			ZAZ = {
-				annex_country = { target = UKR transfer_troops = yes }
+				annex_country = { target = UKR transfer_troops = no }
 			}
 			if = {
 				limit = {
@@ -535,6 +566,7 @@ ZAZ_zazukraine_initiate = {
 					target = OVO
 					end_wars = yes
 				}
+				set_autonomy = { target = OVO autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###RASPBERRY UKRAINE###
@@ -607,6 +639,7 @@ ZAZ_zazukraine_initiate = {
 					target = DON
 					end_wars = yes
 				}
+				set_autonomy = { target = DON autonomous_state = autonomy_integrated_puppet }
 			}
 
 			ZAZ = {
@@ -770,6 +803,7 @@ ZAZ_zazukraine_initiate = {
 					target = KBK
 					end_wars = yes
 				}
+				set_autonomy = { target = KBK autonomous_state = autonomy_integrated_puppet }
 				set_cosmetic_tag = ZAZ_GREATUKRAINE
 			}
 
@@ -800,6 +834,7 @@ ZAZ_zazukraine_initiate = {
 					target = KAL
 					end_wars = yes
 				}
+				set_autonomy = { target = KAL autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###CAUCASUS DISTRICT###
@@ -823,6 +858,7 @@ ZAZ_zazukraine_initiate = {
 					target = CIN
 					end_wars = yes
 				}
+				set_autonomy = { target = CIN autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###NORTHERN ZONE###
@@ -849,6 +885,7 @@ ZAZ_zazukraine_initiate = {
 					target = KOM
 					end_wars = yes
 				}
+				set_autonomy = { target = KOM autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###URAL ZONE###
@@ -874,6 +911,7 @@ ZAZ_zazukraine_initiate = {
 					target = TAY
 					end_wars = yes
 				}
+				set_autonomy = { target = TAY autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###GREY UKRAINE###
@@ -901,6 +939,7 @@ ZAZ_zazukraine_initiate = {
 					target = YAM
 					end_wars = yes
 				}
+				set_autonomy = { target = YAM autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###SIBERIA FEDERATION###
@@ -933,6 +972,7 @@ ZAZ_zazukraine_initiate = {
 					target = KHA
 					end_wars = yes
 				}
+				set_autonomy = { target = KHA autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###YAKUT DISTRICT###
@@ -968,6 +1008,7 @@ ZAZ_zazukraine_initiate = {
 					target = YAK
 					end_wars = yes
 				}
+				set_autonomy = { target = YAK autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###GREEN UKRAINE###
@@ -991,6 +1032,7 @@ ZAZ_zazukraine_initiate = {
 					target = FER
 					end_wars = yes
 				}
+				set_autonomy = { target = FER autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###RIGA FREE CITY###
@@ -1017,6 +1059,7 @@ ZAZ_zazukraine_initiate = {
 					target = EST
 					end_wars = yes
 				}
+				set_autonomy = { target = EST autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###BALTIC UNION###
@@ -1058,6 +1101,7 @@ ZAZ_zazukraine_initiate = {
 					target = LAT
 					end_wars = yes
 				}
+				set_autonomy = { target = LAT autonomous_state = autonomy_integrated_puppet }
 			}
 
 			###CENTRAL ASIA###
@@ -1430,6 +1474,11 @@ ZAZ_zazukraine_initiate = {
 					popularity = 0.2
 				}
 			}
+			ZAZ = {
+				every_owned_state = {
+					add_core_of = ZAZ
+				}
+			}
 		}
 
 ZAZ_strength_of_UIA = {
@@ -1469,6 +1518,45 @@ ZAZ_strength_of_UIA = {
 	}
 }
 
+
+# Occupation Burden decay: each step removes a fifth of the starting debuffs
+ZAZ_occupation_decay_start = {
+	set_variable = { ZAZ_ob_step_target = ZAZ_resistance_target_on_our_occupied_states }
+	set_variable = { ZAZ_ob_step_growth = ZAZ_resistance_growth_on_our_occupied_states }
+	set_variable = { ZAZ_ob_step_activity = ZAZ_resistance_activity }
+	set_variable = { ZAZ_ob_step_conscription = ZAZ_occupation_conscription_factor }
+	set_variable = { ZAZ_ob_step_manpower = ZAZ_occupation_weekly_manpower }
+	divide_variable = { ZAZ_ob_step_target = 5 }
+	divide_variable = { ZAZ_ob_step_growth = 5 }
+	divide_variable = { ZAZ_ob_step_activity = 5 }
+	divide_variable = { ZAZ_ob_step_conscription = 5 }
+	divide_variable = { ZAZ_ob_step_manpower = 5 }
+	set_variable = { ZAZ_ob_days = 0 }
+	set_variable = { ZAZ_ob_steps = 0 }
+	set_country_flag = ZAZ_ob_decaying
+}
+
+ZAZ_occupation_decay_step = {
+	add_to_variable = { ZAZ_ob_steps = 1 }
+	subtract_from_variable = { ZAZ_resistance_target_on_our_occupied_states = ZAZ_ob_step_target }
+	subtract_from_variable = { ZAZ_resistance_growth_on_our_occupied_states = ZAZ_ob_step_growth }
+	subtract_from_variable = { ZAZ_resistance_activity = ZAZ_ob_step_activity }
+	subtract_from_variable = { ZAZ_occupation_conscription_factor = ZAZ_ob_step_conscription }
+	subtract_from_variable = { ZAZ_occupation_weekly_manpower = ZAZ_ob_step_manpower }
+	if = {
+		limit = { check_variable = { ZAZ_ob_steps > 4 } }
+		set_variable = { ZAZ_resistance_target_on_our_occupied_states = 0 }
+		set_variable = { ZAZ_resistance_growth_on_our_occupied_states = 0 }
+		set_variable = { ZAZ_resistance_activity = 0 }
+		set_variable = { ZAZ_occupation_conscription_factor = 0 }
+		set_variable = { ZAZ_occupation_weekly_manpower = 0 }
+		if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_occupation_burden } }
+			remove_dynamic_modifier = { modifier = ZAZ_occupation_burden }
+		}
+		clr_country_flag = ZAZ_ob_decaying
+	}
+}
 
 # FASCIST ZAZUKRAINE: THE MANSION OF OLD CARDS
 
@@ -3531,8 +3619,41 @@ ZAZ_epac_convert_all = {
 
 # ZAZUKRAINE VS JASPER: THE LONG FRONT (shown to both countries)
 
+# Remembers which Trinity range ZAZ sits in, so the result survives if the Long Front replaces the Trinity balance of power
+ZAZ_trinity_record = {
+	if = {
+		limit = { has_power_balance = { id = ZAZ_trinity_bop } }
+		clr_country_flag = ZAZ_trinity_rec_left
+		clr_country_flag = ZAZ_trinity_rec_right
+		clr_country_flag = ZAZ_trinity_rec_center
+		if = {
+			limit = {
+				OR = {
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_mid }
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_far }
+				}
+			}
+			set_country_flag = ZAZ_trinity_rec_left
+		}
+		else_if = {
+			limit = {
+				OR = {
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_right_mid }
+					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_right_far }
+				}
+			}
+			set_country_flag = ZAZ_trinity_rec_right
+		}
+		else = {
+			set_country_flag = ZAZ_trinity_rec_center
+		}
+	}
+}
+
 ZAZ_long_front_start = {
 	ZAZ = {
+		# lock in the Trinity result before the Long Front takes over the balance of power
+		ZAZ_trinity_record = yes
 		if = {
 			limit = { NOT = { has_power_balance = { id = ZAZ_long_front_bop } } }
 			set_power_balance = {
@@ -3540,6 +3661,10 @@ ZAZ_long_front_start = {
 				left_side = ZAZ_front_side_jasper
 				right_side = ZAZ_front_side_zazu
 			}
+		}
+		if = {
+			limit = { NOT = { has_idea = UKR_to_the_last } }
+			add_ideas = UKR_to_the_last
 		}
 		# The Rupture, values set by Mother Ukraine Statue
 		if = {
@@ -3551,6 +3676,10 @@ ZAZ_long_front_start = {
 		}
 	}
 	YAK = {
+		if = {
+			limit = { NOT = { has_idea = UKR_to_the_last } }
+			add_ideas = UKR_to_the_last
+		}
 		if = {
 			limit = { NOT = { has_power_balance = { id = ZAZ_long_front_bop } } }
 			set_power_balance = {
@@ -4123,58 +4252,108 @@ ZAZ_hollow_debug_skip = {
 
 
 # NOVOROSSIYAN INSURGENCY
-# State scope: lowers the rebel strength modifier by one level, or pacifies the state at level 1.
-ZAZ_nov_weaken_insurgents = {
+# Insurgent strength lives in the state variable ZAZ_nov_str (1 to 5); the modifiers only mirror it.
+# State scope: swaps the strength modifier to match ZAZ_nov_str.
+ZAZ_nov_apply_strength = {
+	if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
+	}
+	if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
+	}
+	if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
+	}
+	if = {
+		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier } }
+		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
+	}
 	if = {
 		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier } }
 		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier }
-		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
+	}
+	if = {
+		limit = { check_variable = { ZAZ_nov_str = 1 } }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
 	}
 	else_if = {
-		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier } }
-		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
-		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
-	}
-	else_if = {
-		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier } }
-		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
+		limit = { check_variable = { ZAZ_nov_str = 2 } }
 		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
 	}
 	else_if = {
-		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier } }
-		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
-		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
+		limit = { check_variable = { ZAZ_nov_str = 3 } }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
 	}
-	else = {
-		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
+	else_if = {
+		limit = { check_variable = { ZAZ_nov_str = 4 } }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
+	}
+	else_if = {
+		limit = { check_variable = { ZAZ_nov_str = 5 } }
+		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier }
+	}
+}
+
+# State scope: fills ZAZ_nov_str from the current modifier if it was never set (older saves), level 2 if there is none.
+ZAZ_nov_sync_strength = {
+	if = {
+		limit = {
+			NOT = { has_variable = ZAZ_nov_str }
+			NOT = { has_state_flag = ZAZ_nov_pacified }
+		}
+		if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier } }
+			set_variable = { ZAZ_nov_str = 5 }
+		}
+		else_if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier } }
+			set_variable = { ZAZ_nov_str = 4 }
+		}
+		else_if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier } }
+			set_variable = { ZAZ_nov_str = 3 }
+		}
+		else_if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier } }
+			set_variable = { ZAZ_nov_str = 2 }
+		}
+		else_if = {
+			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier } }
+			set_variable = { ZAZ_nov_str = 1 }
+		}
+		else = {
+			set_variable = { ZAZ_nov_str = 2 }
+		}
+		ZAZ_nov_apply_strength = yes
+	}
+}
+
+# State scope: lowers insurgent strength by one level, and pacifies the state once it hits 0.
+ZAZ_nov_weaken_insurgents = {
+	ZAZ_nov_sync_strength = yes
+	subtract_from_variable = { ZAZ_nov_str = 1 }
+	if = {
+		limit = { check_variable = { ZAZ_nov_str < 1 } }
+		set_variable = { ZAZ_nov_str = 0 }
+		ZAZ_nov_apply_strength = yes
 		set_state_flag = ZAZ_nov_pacified
 		remove_core_of = NOV
 		remove_claim_by = NOV
 	}
+	else = {
+		ZAZ_nov_apply_strength = yes
+	}
 }
 
-# State scope: raises the rebel strength modifier by one level, up to 5.
+# State scope: raises insurgent strength by one level, up to 5.
 ZAZ_nov_strengthen_insurgents = {
-	if = {
-		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier } }
-		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
-		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier }
-	}
-	else_if = {
-		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier } }
-		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
-		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
-	}
-	else_if = {
-		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier } }
-		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
-		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
-	}
-	else_if = {
-		limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier } }
-		remove_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
-		add_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
-	}
+	ZAZ_nov_sync_strength = yes
+	add_to_variable = { ZAZ_nov_str = 1 }
+	clamp_variable = { var = ZAZ_nov_str min = 1 max = 5 }
+	ZAZ_nov_apply_strength = yes
 }
 
 # Country scope (ZAZ): Novorossiyan Raids hit one random uncleared state.
@@ -4184,14 +4363,8 @@ ZAZ_nov_raid = {
 			OR = { state = 228 state = 227 state = 200 state = 196 }
 			NOT = { has_state_flag = ZAZ_nov_pacified }
 			is_owned_by = ROOT
-			OR = {
-				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
-				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
-				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
-				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
-				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier }
-			}
 		}
+		ZAZ_nov_sync_strength = yes
 		damage_building = { type = industrial_complex damage = 1 }
 		damage_building = { type = arms_factory damage = 1 }
 		damage_building = { type = infrastructure damage = 1 }
@@ -4199,7 +4372,6 @@ ZAZ_nov_raid = {
 	}
 }
 
-# Country scope (ZAZ): the Uprising. NOV takes every state still holding insurgents and ZAZ goes to war with it.
 ZAZ_nov_uprising = {
 	set_country_flag = ZAZ_nov_uprising
 	every_state = {
@@ -4207,14 +4379,8 @@ ZAZ_nov_uprising = {
 			OR = { state = 228 state = 227 state = 200 state = 196 }
 			NOT = { has_state_flag = ZAZ_nov_pacified }
 			is_owned_by = ROOT
-			OR = {
-				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier }
-				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier }
-				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier }
-				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier }
-				has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier }
-			}
 		}
+		ZAZ_nov_sync_strength = yes
 		set_state_flag = ZAZ_nov_rising
 		add_core_of = NOV
 	}
@@ -4248,7 +4414,7 @@ ZAZ_nov_uprising = {
 			is_owned_by = NOV
 		}
 		if = {
-			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_1_state_modifier } }
+			limit = { check_variable = { ZAZ_nov_str = 1 } }
 			create_unit = {
 				division = "name = \"Novorossiyan Militia\" division_template = \"Novorossiyan Militia\" start_experience_factor = 0.2"
 				owner = NOV
@@ -4256,7 +4422,7 @@ ZAZ_nov_uprising = {
 			}
 		}
 		if = {
-			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_2_state_modifier } }
+			limit = { check_variable = { ZAZ_nov_str = 2 } }
 			create_unit = {
 				division = "name = \"Novorossiyan Militia\" division_template = \"Novorossiyan Militia\" start_experience_factor = 0.2"
 				owner = NOV
@@ -4264,7 +4430,7 @@ ZAZ_nov_uprising = {
 			}
 		}
 		if = {
-			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_3_state_modifier } }
+			limit = { check_variable = { ZAZ_nov_str = 3 } }
 			create_unit = {
 				division = "name = \"Novorossiyan Militia\" division_template = \"Novorossiyan Militia\" start_experience_factor = 0.2"
 				owner = NOV
@@ -4272,7 +4438,7 @@ ZAZ_nov_uprising = {
 			}
 		}
 		if = {
-			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_4_state_modifier } }
+			limit = { check_variable = { ZAZ_nov_str = 4 } }
 			create_unit = {
 				division = "name = \"Novorossiyan Militia\" division_template = \"Novorossiyan Militia\" start_experience_factor = 0.2"
 				owner = NOV
@@ -4280,7 +4446,7 @@ ZAZ_nov_uprising = {
 			}
 		}
 		if = {
-			limit = { has_dynamic_modifier = { modifier = ZAZ_novorossiya_strength_5_state_modifier } }
+			limit = { check_variable = { ZAZ_nov_str = 5 } }
 			create_unit = {
 				division = "name = \"Novorossiyan Militia\" division_template = \"Novorossiyan Militia\" start_experience_factor = 0.2"
 				owner = NOV
@@ -4288,7 +4454,9 @@ ZAZ_nov_uprising = {
 			}
 		}
 	}
+	ZAZ = {
 	declare_war_on = { target = NOV type = annex_everything }
+	}
 }
 
 # Country scope: ends the insurgency once all four states are pacified.
@@ -4383,6 +4551,8 @@ ZAZ_tec_permeate = {
 }
 
 ZAZ_sob_blood_state_finale = {
+	# Klyns only exist from here on
+	ZAZ = { set_country_flag = ZAZ_klyns_unlocked }
 	if = {
 		limit = { country_exists = DON }
 		ZAZ = { annex_country = { target = DON transfer_troops = yes } }

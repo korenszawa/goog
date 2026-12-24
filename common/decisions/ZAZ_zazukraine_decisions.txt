@@ -17,10 +17,10 @@ ZAZ_favor_military = {
  
 	complete_effect = {
 		add_command_power = -25
-		add_to_variable = { ZAZ_military_support = 8 tooltip = ZAZ_tt_military_up }
-		add_to_variable = { ZAZ_technocrat_support = -3 tooltip = ZAZ_tt_technocrat_down }
-		add_to_variable = { ZAZ_fundamentalist_support = -2 tooltip = ZAZ_tt_fundamentalist_down }
-		add_to_variable = { ZAZ_futurist_support = -3 tooltip = ZAZ_tt_futurist_down }
+		add_to_variable = { ZAZ_military_support = 8 tooltip = ZAZ_tt_military_up_8 }
+		add_to_variable = { ZAZ_technocrat_support = -3 tooltip = ZAZ_tt_technocrat_down_3 }
+		add_to_variable = { ZAZ_fundamentalist_support = -2 tooltip = ZAZ_tt_fundamentalist_down_2 }
+		add_to_variable = { ZAZ_futurist_support = -3 tooltip = ZAZ_tt_futurist_down_3 }
 		clamp_variable = { var = ZAZ_military_support min = 0 max = 100 }
 		clamp_variable = { var = ZAZ_technocrat_support min = 0 max = 100 }
 		clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
@@ -44,9 +44,9 @@ ZAZ_favor_technocrat = {
 	days_re_enable = 40
 	
 	complete_effect = {
-		add_to_variable = { ZAZ_technocrat_support = 8 tooltip = ZAZ_tt_technocrat_up }
-		add_to_variable = { ZAZ_military_support = -4 tooltip = ZAZ_tt_military_down }
-		add_to_variable = { ZAZ_fundamentalist_support = -4 tooltip = ZAZ_tt_fundamentalist_down }
+		add_to_variable = { ZAZ_technocrat_support = 8 tooltip = ZAZ_tt_technocrat_up_8 }
+		add_to_variable = { ZAZ_military_support = -4 tooltip = ZAZ_tt_military_down_4 }
+		add_to_variable = { ZAZ_fundamentalist_support = -4 tooltip = ZAZ_tt_fundamentalist_down_4 }
 		clamp_variable = { var = ZAZ_technocrat_support min = 0 max = 100 }
 		clamp_variable = { var = ZAZ_military_support min = 0 max = 100 }
 		clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
@@ -69,9 +69,9 @@ ZAZ_favor_fundamentalist = {
 	days_re_enable = 40
  
 	complete_effect = {
-		add_to_variable = { ZAZ_fundamentalist_support = 8 tooltip = ZAZ_tt_fundamentalist_up }
-		add_to_variable = { ZAZ_technocrat_support = -4 tooltip = ZAZ_tt_technocrat_down }
-		add_to_variable = { ZAZ_futurist_support = -6 tooltip = ZAZ_tt_futurist_down }
+		add_to_variable = { ZAZ_fundamentalist_support = 8 tooltip = ZAZ_tt_fundamentalist_up_8 }
+		add_to_variable = { ZAZ_technocrat_support = -4 tooltip = ZAZ_tt_technocrat_down_4 }
+		add_to_variable = { ZAZ_futurist_support = -6 tooltip = ZAZ_tt_futurist_down_6 }
 		clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
 		clamp_variable = { var = ZAZ_technocrat_support min = 0 max = 100 }
 		clamp_variable = { var = ZAZ_futurist_support min = 0 max = 100 }
@@ -94,9 +94,9 @@ ZAZ_favor_futurist = {
 	days_re_enable = 40
  
 	complete_effect = {
-		add_to_variable = { ZAZ_futurist_support = 8 tooltip = ZAZ_tt_futurist_up }
-		add_to_variable = { ZAZ_fundamentalist_support = -6 tooltip = ZAZ_tt_fundamentalist_down }
-		add_to_variable = { ZAZ_military_support = -2 tooltip = ZAZ_tt_military_down }
+		add_to_variable = { ZAZ_futurist_support = 8 tooltip = ZAZ_tt_futurist_up_8 }
+		add_to_variable = { ZAZ_fundamentalist_support = -6 tooltip = ZAZ_tt_fundamentalist_down_6 }
+		add_to_variable = { ZAZ_military_support = -2 tooltip = ZAZ_tt_military_down_2 }
 		clamp_variable = { var = ZAZ_futurist_support min = 0 max = 100 }
 		clamp_variable = { var = ZAZ_fundamentalist_support min = 0 max = 100 }
 		clamp_variable = { var = ZAZ_military_support min = 0 max = 100 }

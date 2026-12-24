@@ -76,19 +76,20 @@ HoZ_the_self_nowhere_to_be_found = {
 		has_completed_focus = ZAZ_wading_dream
     }
 }
-HoZ_ashes = {
-    possible = {
-        difficulty > 1
-        has_start_date < 1936.01.02
-        has_any_custom_difficulty_setting = no
-        game_rules_allow_achievements = yes
-        original_tag = DON
-    }
+# DON achievement, returns next update
+#HoZ_ashes = {
+#    possible = {
+#        difficulty > 1
+#        has_start_date < 1936.01.02
+#        has_any_custom_difficulty_setting = no
+#        game_rules_allow_achievements = yes
+#        original_tag = DON
+#    }
 
-    happened = {
-		has_completed_focus = DON_memento_mori
-    }
-}
+#    happened = {
+#		has_completed_focus = DON_memento_mori
+#    }
+#}
 HoZ_unification = {
     possible = {
         difficulty > 1
@@ -103,19 +104,20 @@ HoZ_unification = {
     }
 }
 
-HoZ_tricolor = {
-    possible = {
-        difficulty > 1
-        has_start_date < 1936.01.02
-        has_any_custom_difficulty_setting = no
-        game_rules_allow_achievements = yes
-        original_tag = KUB
-    }
+# KUB achievement, returns next update
+#HoZ_tricolor = {
+#    possible = {
+#        difficulty > 1
+#        has_start_date < 1936.01.02
+#        has_any_custom_difficulty_setting = no
+#        game_rules_allow_achievements = yes
+#        original_tag = KUB
+#    }
 
-    happened = {
-		has_completed_focus = KUB_ecstacy_liberty
-    }
-}
+#    happened = {
+#		has_completed_focus = KUB_ecstacy_liberty
+#    }
+#}
 
 ZAZ_hollowed = {
     possible = {

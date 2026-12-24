@@ -26,6 +26,8 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
+				# makes annexing subjects too expensive to ever do
+				annex_subject_cost_factor = 1000
 			}
 		}
 		ZAZ_bright_minds_idea_fake = {

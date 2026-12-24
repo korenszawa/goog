@@ -568,4 +568,26 @@ characters={
 			}
 		}
 	}
+	ZAZ_mohu = {
+		name = "Mohu"
+		portraits = {
+			civilian = {
+				small = GFX_portrait_zaz_Mohu_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = mohu
+			allowed = {
+				original_tag = ZAZ
+			}
+			cost = 150
+			traits = {
+				ZAZ_northern_rebuilder
+			}
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+	}
 }

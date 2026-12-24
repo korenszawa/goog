@@ -11,24 +11,8 @@ country_event = {
 	
 	option = {
 		name = "Let the game begin?"
-		set_country_flag = ZAZ_mansion_active
-		set_variable = {
-			var = ZAZ_military_support
-			value = 60
-		}
-		set_variable = {
-			var = ZAZ_technocrat_support
-			value = 35
-		}
-		set_variable = {
-			var = ZAZ_fundamentalist_support
-			value = 42
-		}
-		set_variable = {
-			var = ZAZ_futurist_support
-			value = 10
-		}
 		add_dynamic_modifier = { modifier = ZAZ_factionalist_modifiers }
+		ZAZ_initialize_mansion = yes
 	}
 }
 
@@ -194,6 +178,12 @@ country_event = {
 			days = 11
 		}
 		custom_effect_tooltip = futurist_event.443.tt
+			ZAZ = {
+set_country_leader_portrait = {
+	ideology = fascism
+	portrait = GFX_portrait_zaz_FascistZazu1_large
+}
+			}
 		hidden_effect = {
 			every_country = {
 				limit = { has_character = ZAZ_sasha }
@@ -228,15 +218,13 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = "Entangled in the threads of life, I continue the endless descent. Until the Future dissolves my soul."
+		name = "Entangled in the threads of life, I continue the endless descent, until the Future dissolves my soul."
 		custom_effect_tooltip = futurist_event.442.tt
-		# back to the default neutrality party name
 		set_party_name = {
 			ideology = neutrality
 			long_name = neutrality
 			name = neutrality
 		}
-		# the Effervescents are gone
 		add_popularity = {
 			ideology = neutrality
 			popularity = -1
@@ -250,7 +238,6 @@ country_event = {
 				}
 			}
 		}
-		# undo the demilitarizations from Round and Round We Go
 		93 = {
 			set_demilitarized_zone = no
 		}
@@ -1332,6 +1319,10 @@ country_event = {
 				OR = {
 					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_mid }
 					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_far }
+					AND = {
+						NOT = { has_power_balance = { id = ZAZ_trinity_bop } }
+						has_country_flag = ZAZ_trinity_rec_left
+					}
 				}
 			}
 			country_event = { id = technocrat_event.2 }
@@ -1341,6 +1332,10 @@ country_event = {
 				OR = {
 					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_right_mid }
 					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_right_far }
+					AND = {
+						NOT = { has_power_balance = { id = ZAZ_trinity_bop } }
+						has_country_flag = ZAZ_trinity_rec_right
+					}
 				}
 			}
 			country_event = { id = technocrat_event.3 }
@@ -1365,6 +1360,46 @@ country_event = {
 
 	option = {
 		name = technocrat_event.2.a
+		country_event = { id = technocrat_event.22 days = 7 } 
+	}
+}
+
+country_event = {
+	id = technocrat_event.22
+	title = technocrat_event.22.t
+	desc = technocrat_event.22.d
+	is_triggered_only = yes
+
+	option = {
+		name = technocrat_event.22.a
+		set_country_flag = ZAZ_mps_logged
+		country_event = { id = technocrat_event.222 days = 7 } 
+	}
+}
+
+country_event = {
+	id = technocrat_event.222
+	title = technocrat_event.222.t
+	desc = technocrat_event.222.d
+	is_triggered_only = yes
+
+	option = {
+		name = technocrat_event.222.a
+		set_country_flag = ZAZ_mps_overseer
+		country_event = { id = technocrat_event.2222 days = 7 }
+	}
+}
+
+country_event = {
+	id = technocrat_event.2222
+	title = technocrat_event.2222.t
+	desc = technocrat_event.2222.d
+	is_triggered_only = yes
+
+	option = {
+		name = technocrat_event.2222.a
+		set_country_flag = ZAZ_great_trichilocosm
+		custom_effect_tooltip = technocrat_event.2222.tt
 	}
 }
 
@@ -1373,10 +1408,49 @@ country_event = {
 	id = technocrat_event.3
 	title = technocrat_event.3.t
 	desc = technocrat_event.3.d
-	picture = GFX_report_event_generic_focus_rally
 	is_triggered_only = yes
 
 	option = {
 		name = technocrat_event.3.a
+		country_event = { id = technocrat_event.33 days = 11 } 
+	}
+}
+
+country_event = {
+	id = technocrat_event.33
+	title = technocrat_event.33.t
+	desc = technocrat_event.33.d
+	is_triggered_only = yes
+
+	option = {
+		name = technocrat_event.33.a
+		set_country_flag = ZAZ_avatamsaka_conquest
+		country_event = { id = technocrat_event.333 days = 14 } 
+	}
+}
+
+country_event = {
+	id = technocrat_event.333
+	title = technocrat_event.333.t
+	desc = technocrat_event.333.d
+	is_triggered_only = yes
+
+	option = {
+		name = technocrat_event.333.a
+		country_event = { id = technocrat_event.3333 days = 14 } 
+	}
+}
+
+country_event = {
+	id = technocrat_event.3333
+	title = technocrat_event.3333.t
+	desc = technocrat_event.3333.d
+	is_triggered_only = yes
+
+	option = {
+		name = technocrat_event.3333.a
+		set_country_flag = ZAZ_great_trichilocosm
+		add_country_leader_trait = ZAZ_the_mirrored
+		custom_effect_tooltip = technocrat_event.3333.tt
 	}
 }

@@ -43,6 +43,9 @@
 
 
 		completion_reward = {
+			# Occupation Burden eases by 20% every 2 months, gone after 10
+			custom_effect_tooltip = ZAZ_occupation_decay_tt
+			hidden_effect = { ZAZ_occupation_decay_start = yes }
 			country_event = { id = zazu_event.24 }
 			hidden_effect = {
 				country_event = {
@@ -94,6 +97,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			89 = {
 				increase_state_category = yes
 			}
@@ -136,6 +141,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 5 tooltip = ZAZ_tt_fundamentalist_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			set_province_name = {
 				id = 11405
 				name = "Zaporizhzhia"
@@ -200,6 +207,8 @@
 		available_if_capitulated = no
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 5 tooltip = ZAZ_tt_technocrat_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			221 = {
 				add_extra_state_shared_building_slots = 1
 					add_state_modifier = {
@@ -242,6 +251,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			EST = {
 				swap_ideas = {
 					remove_idea = EST_city
@@ -272,6 +283,8 @@
 		available_if_capitulated = no
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 5 tooltip = ZAZ_tt_fundamentalist_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			set_province_name = {
 				id = 11479
 				name = "Lviv"
@@ -326,6 +339,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			KBK = {
 				swap_ideas = {
 					remove_idea = KBK_after_end
@@ -360,6 +375,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 5 tooltip = ZAZ_tt_military_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			damage_building = {
 				type = infrastructure
 				state = 191
@@ -411,6 +428,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 5 tooltip = ZAZ_tt_fundamentalist_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			137 = {
 				add_manpower = -17034
 			}
@@ -450,6 +469,9 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 3 tooltip = ZAZ_tt_fundamentalist_up_3 }
+			add_to_variable = { ZAZ_futurist_support = 3 tooltip = ZAZ_tt_futurist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			custom_effect_tooltip = ZAZ_industrialization_zazukraine_begin_tt
 			set_country_flag = ZAZ_threeyearplan_active
 			activate_mission = ZAZ_mother_ukraine_construction
@@ -480,6 +502,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 5 tooltip = ZAZ_tt_military_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_reorg_army_fake
@@ -500,62 +524,62 @@
 		}
 		ai_will_do = { factor = 1 }
 	}
-	focus = {
-		id = ZAZ_skies
-		icon = GFX_goal_generic_air_fighter
-		x = -1
-		y = 3
+#	focus = {
+#		id = ZAZ_skies
+#		icon = GFX_goal_generic_air_fighter
+#		x = -1
+#		y = 3
 		
-		cost = 4
-		prerequisite = { focus = ZAZ_new_military }
-		relative_position_id = ZAZ_new_military
+#		cost = 4
+#		prerequisite = { focus = ZAZ_new_military }
+#		relative_position_id = ZAZ_new_military
 
-		available = {	
-		}		
-		bypass = {
-		}
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+#		available = {	
+#		}		
+#		bypass = {
+#		}
 
 
+#		cancel_if_invalid = yes
+#		continue_if_invalid = no
+#		available_if_capitulated = no
 
 
-		completion_reward = {
-			country_event = { id = zazu_event.1 }
-		}
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = ZAZ_seas
-		icon = GFX_focus_BRA_navy
-		x = 1
-		y = 3
+
+
+#		completion_reward = {
+#			country_event = { id = zazu_event.1 }
+#		}
+#		ai_will_do = { factor = 1 }
+#	}
+#	focus = {
+#		id = ZAZ_seas
+#		icon = GFX_focus_BRA_navy
+#		x = 1
+#		y = 3
 		
-		cost = 4
-		prerequisite = { focus = ZAZ_new_military }
-		relative_position_id = ZAZ_new_military
+#		cost = 4
+#		prerequisite = { focus = ZAZ_new_military }
+#		relative_position_id = ZAZ_new_military
 
-		available = {	
-		}		
-		bypass = {
-		}
-
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+#		available = {	
+#		}		
+#		bypass = {
+#		}
 
 
+#		cancel_if_invalid = yes
+#		continue_if_invalid = no
+#		available_if_capitulated = no
 
 
-		completion_reward = {
-			country_event = { id = zazu_event.1 }
-		}
-		ai_will_do = { factor = 1 }
-	}
+
+
+#		completion_reward = {
+#			country_event = { id = zazu_event.1 }
+#		}
+#		ai_will_do = { factor = 1 }
+#	}
 	focus = {
 		id = ZAZ_newgen_soldiers
 		icon = GFX_focus_generic_money_for_equipment
@@ -580,6 +604,9 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			add_to_variable = { ZAZ_futurist_support = 3 tooltip = ZAZ_tt_futurist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_mr_fake
@@ -629,6 +656,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 5 tooltip = ZAZ_tt_military_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_gsf_fake
@@ -673,6 +702,9 @@
 		available_if_capitulated = no
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_afu_fake2
@@ -728,6 +760,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 5 tooltip = ZAZ_tt_military_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_afu_fake
@@ -776,6 +810,9 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			add_to_variable = { ZAZ_fundamentalist_support = 3 tooltip = ZAZ_tt_fundamentalist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_afu_fake1
@@ -811,6 +848,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_sof_fake
@@ -845,6 +884,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 5 tooltip = ZAZ_tt_military_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_mr_fake1
@@ -881,6 +922,9 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_gsf_fake4
@@ -918,6 +962,9 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			add_to_variable = { ZAZ_futurist_support = 3 tooltip = ZAZ_tt_futurist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_gsf_fake3
@@ -954,6 +1001,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_sof_fake2
@@ -1000,6 +1049,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 5 tooltip = ZAZ_tt_military_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_gsf_fake2
@@ -1049,6 +1100,9 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_mr_fake2
@@ -1097,6 +1151,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_sof_fake1
@@ -1144,6 +1200,8 @@
 
 
 		completion_reward = {	
+			add_to_variable = { ZAZ_military_support = 5 tooltip = ZAZ_tt_military_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_afu_fake3
@@ -1189,6 +1247,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_futurist_support = 5 tooltip = ZAZ_tt_futurist_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			country_event = { id = zazu_event.1 }
 		}
 		ai_will_do = { factor = 1 }
@@ -1224,6 +1284,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			country_event = { id = zazu_event.1 }
 		}
 		ai_will_do = { factor = 1 }
@@ -1256,6 +1318,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			country_event = { id = zazu_event.1 }
 		}
 		ai_will_do = { factor = 1 }
@@ -1289,6 +1353,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 5 tooltip = ZAZ_tt_military_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			swap_ideas = {
 				remove_idea = ZAZ_all_eyes_on_zazu
 				add_idea = ZAZ_all_eyes_on_zazu1
@@ -1323,6 +1389,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			add_ideas = ZAZ_ramp_up_security
 		}
 		ai_will_do = { factor = 1 }
@@ -1353,6 +1421,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 3 tooltip = ZAZ_tt_fundamentalist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			swap_ideas = {
 				remove_idea = ZAZ_all_eyes_on_zazu1
 				add_idea = ZAZ_all_eyes_on_zazu2
@@ -1386,6 +1456,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 5 tooltip = ZAZ_tt_fundamentalist_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			country_event = { id = zazu_event.1 }
 		}
 		ai_will_do = { factor = 1 }
@@ -1416,6 +1488,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 5 tooltip = ZAZ_tt_technocrat_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			add_ideas = ZAZ_ukraine_meritocracy
 		}
 		ai_will_do = { factor = 1 }
@@ -1446,6 +1520,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			swap_ideas = {
 				remove_idea = ZAZ_ukraine_meritocracy
 				add_idea = ZAZ_ukraine_meritocracy1
@@ -1479,6 +1555,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 5 tooltip = ZAZ_tt_technocrat_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			add_ideas = ZAZ_technocrats_in_government
 		}
 		ai_will_do = { factor = 1 }
@@ -1509,6 +1587,9 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 3 tooltip = ZAZ_tt_fundamentalist_up_3 }
+			add_to_variable = { ZAZ_futurist_support = 3 tooltip = ZAZ_tt_futurist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			add_ideas = ZAZ_patriotic_education_idea
 			add_research_slot = 1
 		}
@@ -1540,6 +1621,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 5 tooltip = ZAZ_tt_fundamentalist_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			add_ideas = ZAZ_revived_ukraine_culture
 			add_popularity = {
 				ideology = fascism
@@ -1574,6 +1657,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 3 tooltip = ZAZ_tt_fundamentalist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			swap_ideas = {
 				remove_idea = ZAZ_revived_ukraine_culture
 				add_idea = ZAZ_revived_ukraine_culture1
@@ -1607,6 +1692,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 3 tooltip = ZAZ_tt_fundamentalist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			add_war_support = 0.05
 			add_political_power = 50
 		}
@@ -1639,6 +1726,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 5 tooltip = ZAZ_tt_fundamentalist_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			add_stability = 0.1
 			add_political_power = 75
 		}
@@ -1671,6 +1760,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 3 tooltip = ZAZ_tt_fundamentalist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			swap_ideas = {
 				remove_idea = ZAZ_revived_ukraine_culture1
 				add_idea = ZAZ_revived_ukraine_culture2
@@ -1705,6 +1796,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 5 tooltip = ZAZ_tt_military_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			swap_ideas = {
 				remove_idea = ZAZ_all_eyes_on_zazu2
 				add_idea = ZAZ_all_eyes_on_zazu3
@@ -1744,6 +1837,9 @@
 
 
 			completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			swap_ideas = {
 				remove_idea = ZAZ_ukraine_meritocracy2
 				add_idea = ZAZ_ukraine_meritocracy3
@@ -1778,6 +1874,8 @@
 
 
 			completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 				random_owned_controlled_state = {
 					add_extra_state_shared_building_slots = 1
 					add_building_construction = {
@@ -1823,6 +1921,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 5 tooltip = ZAZ_tt_technocrat_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			swap_ideas = {
 				remove_idea = ZAZ_ukraine_meritocracy1
 				add_idea = ZAZ_ukraine_meritocracy2
@@ -1857,6 +1957,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_military_support = 3 tooltip = ZAZ_tt_military_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			swap_ideas = {
 				remove_idea = ZAZ_ukraine_meritocracy3
 				add_idea = ZAZ_ukraine_meritocracy4
@@ -1912,6 +2014,10 @@
 			}
 			mark_focus_tree_layout_dirty = yes
 			clr_country_flag = ZAZ_mansion_active
+			if = {
+				limit = { has_dynamic_modifier = { modifier = ZAZ_factionalist_modifiers } }
+				remove_dynamic_modifier = { modifier = ZAZ_factionalist_modifiers }
+			}
 		
 		}
 		ai_will_do = { factor = 1 }
@@ -1964,6 +2070,10 @@
 			}
 			mark_focus_tree_layout_dirty = yes
 			clr_country_flag = ZAZ_mansion_active
+			if = {
+				limit = { has_dynamic_modifier = { modifier = ZAZ_factionalist_modifiers } }
+				remove_dynamic_modifier = { modifier = ZAZ_factionalist_modifiers }
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -2739,6 +2849,10 @@
 			mark_focus_tree_layout_dirty = yes
 			set_cosmetic_tag = ZAZ_zazukraine_sobornist
 			clr_country_flag = ZAZ_mansion_active
+			if = {
+				limit = { has_dynamic_modifier = { modifier = ZAZ_factionalist_modifiers } }
+				remove_dynamic_modifier = { modifier = ZAZ_factionalist_modifiers }
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -2768,6 +2882,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 3 tooltip = ZAZ_tt_fundamentalist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			swap_ideas = {
 				remove_idea = ZAZ_european_immigration
 				add_idea = ZAZ_european_immigration1
@@ -2799,6 +2915,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_transitioning_economy_fake
@@ -2833,6 +2951,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			add_ideas = ZAZ_ukrzaliznytsia_idea
 			recruit_character = ZAZ_fat
 		}
@@ -2862,7 +2982,9 @@
 
 
 		completion_reward = {
-			country_event = { id = zazu_event.1 }
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
+			unlock_decision_tooltip = ZAZ_great_eastern_railways
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -2891,6 +3013,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_futurist_support = 3 tooltip = ZAZ_tt_futurist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_transitioning_economy_fake5
@@ -2928,6 +3052,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_transitioning_economy_fake1
@@ -2962,6 +3088,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			country_event = { id = zazu_event.1 }
 		}
 		ai_will_do = { factor = 1 }
@@ -2990,6 +3118,9 @@
 
 
 		completion_reward = {
+			recruit_character = ZAZ_mohu
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			225 = {
 				add_building_construction = {
 					type = infrastructure
@@ -3033,6 +3164,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			196 = {
 				add_building_construction = {
 					type = infrastructure
@@ -3077,6 +3210,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_transitioning_economy_fake4
@@ -3124,6 +3259,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 5 tooltip = ZAZ_tt_technocrat_up_5 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_transitioning_economy_fake6
@@ -3158,6 +3295,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_futurist_support = 3 tooltip = ZAZ_tt_futurist_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_transitioning_economy_fake7
@@ -3194,6 +3333,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_transitioning_economy_fake2
@@ -3230,6 +3371,8 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_transitioning_economy_fake3
@@ -3268,6 +3411,9 @@
 
 
 		completion_reward = {
+			add_to_variable = { ZAZ_fundamentalist_support = 3 tooltip = ZAZ_tt_fundamentalist_up_3 }
+			add_to_variable = { ZAZ_technocrat_support = 3 tooltip = ZAZ_tt_technocrat_up_3 }
+			hidden_effect = { ZAZ_recalculate_factions = yes }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = ZAZ_zazukrnomics_fake
@@ -4752,8 +4898,16 @@
 				OR = {
 					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_mid }
 					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_far }
+					AND = {
+						NOT = { has_power_balance = { id = ZAZ_trinity_bop } }
+						has_country_flag = ZAZ_trinity_rec_left
+					}
 					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_right_mid }
 					is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_right_far }
+					AND = {
+						NOT = { has_power_balance = { id = ZAZ_trinity_bop } }
+						has_country_flag = ZAZ_trinity_rec_right
+					}
 				}
 			}
 		}		
@@ -4773,6 +4927,10 @@
 					OR = {
 						is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_mid }
 						is_power_balance_in_range = { id = ZAZ_trinity_bop range = ZAZ_trinity_left_far }
+						AND = {
+							NOT = { has_power_balance = { id = ZAZ_trinity_bop } }
+							has_country_flag = ZAZ_trinity_rec_left
+						}
 					}
 				}
 				set_country_flag = ZAZ_story_told
